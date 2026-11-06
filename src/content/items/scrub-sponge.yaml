@@ -1,0 +1,156 @@
+﻿id: kitchen-001
+name: 清洁海绵
+brand: Scrub Daddy
+model: Original
+image:
+  src: /images/scrub-daddy-original.jpg
+  alt: Scrub Daddy Original 清洁海绵单只装，笑脸造型与两个圆孔
+  credit: The Sharpest Lives / Wikimedia Commons
+  license: CC BY-SA 4.0
+  source_url: "https://commons.wikimedia.org/wiki/File:Scrub_Daddy_single.jpg"
+  checked_at: 2026-11-05
+  width: 500
+  height: 482
+category: kitchen
+price_scope: Original 单只装
+test_duration: 30天
+suitable_for: 需要处理餐具与台面清洁，并愿意先确认材质适用范围的人。
+unsuitable_for: 需要直接用于易刮表面，且无法先做局部测试的人。
+pros:
+  - 待实测：不同水温下的触感变化是否便于控制
+  - 待实测：油污冲洗是否省时
+  - 待实测：不规则表面的贴合程度
+cons:
+  - 待实测：连续使用后是否出现掉屑
+  - 待实测：异味是否容易残留
+  - 待实测：对易刮表面的适用边界
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 纤维素清洁海绵, price_range: "5-15", note: "待实测：吸水性、干燥速度与掉屑情况" }
+  - { name: 密胺清洁海绵, price_range: "10-20", note: "待实测：耗材速度与材质适用边界" }
+price_refs:
+  - { platform: "品牌官网（美国）", spec: "Original 1ct 单只装", scope: same-spec, price_min: 3.99, price_max: 3.99, checked_at: 2026-11-04, note: "美元 USD，同规格，不入人民币带" }
+  - { platform: "淘宝/天猫", spec: "天猫国际自营 3只装", scope: other-pack, price_min: 64, price_max: 64, checked_at: 2026-11-04, note: "列表页直显，3 只装价格，不混入单只区间" }
+  - { platform: "淘宝/天猫", spec: "单只装", scope: headline, price_min: 19.9, price_max: 39, checked_at: 2026-11-04, note: "列表页直显，单只装多店铺区间" }
+
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-04
+  score: 65
+  score_breakdown:
+    price_value:
+      score: 15
+      basis: "同规格采集价 单只装 ¥19.9-39 淘宝直显；3 只装与美元价不入头条；同类纤维素海绵 ¥5-15、密胺 ¥10-20，明显偏高"
+    durability:
+      score: 10
+      basis: "本站实测未开始，仅公开评价可对照：摘要称耐用、不残留异味被频繁提到；少数差评指仿品混杂；无多批次对照"
+    repurchase:
+      score: 15
+      basis: "海绵为消耗品需定期更换，单只采集价 ¥19.9-39，年耗材成本一般；口碑摘要未见复购率数据"
+    evidence:
+      score: 25
+      basis: "沃尔玛 4.8/5（9673 条）与劳氏 4.8/5（1096 条）双源同向，品牌官网 4.6/5；5 国在售"
+  reasons:
+    - "温感材质冷水变硬、温水变软，是公开评价中反复提及的核心好评点"
+    - "多数评价认可其不易刮伤锅具与不粘涂层，耐用不残留异味"
+    - "品牌官网与天猫国际均可直采，价格透明（美国官网 $3.99/只）"
+  caveats:
+    - "少数差评集中在仿品混杂与单价偏高"
+updated_at: 2026-11-05
+
+aliases: [清洁海绵, 洗碗海绵, 厨房清洁, sponge]
+
+reputation:
+  score: 4.8
+  review_count: 9673
+  sources:
+    - platform: "Walmart"
+      url: "https://www.walmart.com/reviews/product/35849202"
+      checked_at: 2026-11-05
+      spec: "未标注"
+      score: 4.8
+      review_count: 9673
+      sample_basis: "商品评价页显示 4.8/5；5 星 9673 条占 89%、4 星 626 条"
+      stance: pro
+      independence: independent
+      group: "沃尔玛"
+      confidence: high
+      key_points:
+        - "好评集中在温感变硬/变软、去污不刮伤、不易留异味"
+        - "也有买家称近期批次更轻、纹理更粗，怀疑是仿品"
+      note: "直连商品页被反爬；数据取自搜索引擎对评价页的索引快照"
+    - platform: "Lowe's"
+      url: "https://www.lowes.com/reviews/scrub-daddy-sd2013i-cleaning-tools/999930084"
+      checked_at: 2026-11-05
+      spec: "未标注"
+      score: 4.8
+      review_count: 1093
+      sample_basis: "评价页显示 4.8/5、1093 条评价、95% 推荐；5 星 87%"
+      stance: pro
+      independence: independent
+      group: "劳氏"
+      confidence: high
+      key_points:
+        - "评价摘要称去污强且不刮伤，多数人认为比普通海绵耐用并会回购"
+        - "极少数提到耐久性不足"
+      note: "评价页可直读；同款 SD2013I"
+    - platform: "TODAY.com（NBC 旗下）"
+      url: "https://www.today.com/shop/scotch-brite-vs-scrub-daddy-sponge-rcna594182"
+      checked_at: 2026-11-05
+      spec: "未标注"
+      sample_basis: "编辑两周实测对比 Scotch-Brite，无打分、无样本量"
+      stance: pro
+      independence: independent
+      group: "TODAY"
+      confidence: high
+      key_points:
+        - "实测称 Scrub Daddy 在油脂和日常污渍上表现好，使用后未察觉残留异味"
+      note: "媒体编辑实测；发布于 2026-08-26"
+    - platform: "Reddit r/mildlyinteresting"
+      url: "https://rl.burggit.moe/r/mildlyinteresting/comments/1ua0nra/the_difference_in_thickness_between_my_15_month/"
+      checked_at: 2026-11-05
+      spec: "未标注"
+      sample_basis: "15 个月前后厚度对比帖，评论围绕寿命与变薄"
+      stance: mixed
+      independence: independent
+      group: "Reddit"
+      confidence: medium
+      key_points:
+        - "有评论称正常使用撑不了多久，也有人反驳可进洗碗机所以更耐用，两种说法同帖并存"
+      note: "原帖 reddit.com 无法直连，经第三方镜像读取；仅代表小样本讨论"
+  divergences:
+    - topic: "耐用性：整体满意度 vs 具体寿命 vs 批次品控"
+      why: "零售商评分是长期使用后的整体满意度，容易受幸存者偏差影响；Reddit 帖子讨论具体使用寿命，单条差评则指向近期批次的重量与孔隙差异。三者测的不是同一件事，样本量与场景也不同。"
+      confidence: high
+      sides:
+        - platform: "Lowe's"
+          claim: "评价摘要称多数人认为比普通海绵耐用得多、会回购，仅极少数提到耐久性不足。"
+          basis: "4.8/5、1093 条评价、95% 推荐；5 星占 87%"
+        - platform: "Walmart"
+          claim: "主流好评同样强调耐用、不易留异味。"
+          basis: "4.8/5；5 星 9673 条占 89%、4 星 626 条"
+        - platform: "Reddit r/mildlyinteresting"
+          claim: "有评论称“正常使用撑不了多久”，并贴出 15 个月前后厚度对比；同帖也有人反驳“可进洗碗机所以更耐用”。"
+          basis: "单帖多条评论；reddit.com 无法直连，经第三方镜像读取，小样本讨论"
+        - platform: "Walmart 评价页单条差评"
+          claim: "称近期收到的两块更轻（约轻 5 克）、孔隙更粗，客服承认该批 sub-par。"
+          basis: "同页单条差评，非系统抽样"
+  summary:
+    - "冷水变硬、温水变软的温感材质是被反复提及的核心好评点"
+    - "多数评价认可其不易刮伤锅具与不粘涂层，耐用与不残留异味也被频繁提到"
+    - "少数差评集中在仿品混杂与单价偏高"
+  method: 编辑摘要
+
+countries:
+  - { country: "美国", channel: "品牌官网在售 $3.99/只", as_of: "2026-11" }
+  - { country: "英国", channel: "品牌官网英国站在售 £3.49/只", as_of: "2026-11" }
+  - { country: "菲律宾", channel: "品牌官网菲律宾站 4只装 ₱810", as_of: "2026-11" }
+  - { country: "墨西哥", channel: "品牌官网墨西哥站在售 MX$89 起", as_of: "2026-11" }
+  - { country: "中国", channel: "天猫国际自营在售", as_of: "2026-11" }
+last_reviewed_at: 2026-11-04
+review_log:
+  - date: 2026-11-04
+    note: 收录完成，未实测

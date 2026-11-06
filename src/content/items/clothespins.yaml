@@ -1,0 +1,121 @@
+﻿id: cleaning-002
+name: 家用晾衣夹
+brand: 茶花
+model: 40 只（两袋）
+category: laundry
+price_scope: 40 只（两袋）
+test_duration: 30天
+suitable_for: 需要固定日常轻薄衣物，并能按衣物材质控制夹持位置的人。
+unsuitable_for: 需要固定厚重织物，或用于非晾晒承重场景的人。
+pros:
+  - 待实测：轻薄衣物的夹持是否稳固
+  - 待实测：单手开合是否省力
+  - 待实测：成组收纳与取用是否方便
+cons:
+  - 待实测：夹持后是否留下明显痕迹
+  - 待实测：户外使用后的塑料与弹簧状态
+  - 待实测：厚衣物上的夹口适配限制
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 塑料晾衣夹, price_range: "5-15", note: "待实测：夹力、夹痕与户外耐用情况" }
+  - { name: 不锈钢晾衣夹, price_range: "10-25", note: "待实测：重量、夹痕与潮湿环境适配" }
+price_refs:
+  - { platform: "京东", spec: "衣夹两袋共40只", scope: headline, price_min: 6.4, price_max: 12.4, checked_at: 2026-11-04, note: "转述（爆料页），40 只两袋券后价（更新 10-28），未直采" }
+  - { platform: "淘宝/天猫", spec: "晾衣夹（规格未标）", scope: cross-spec, price_min: 10, price_max: 10, checked_at: 2026-11-04, note: "转述（比价页），规格未标" }
+  - { platform: "拼多多", spec: "晾衣夹（规格未确认）", scope: cross-spec, price_min: 9, price_max: 9, checked_at: 2026-11-04, note: "转述（比价页），仅写「同上」，未确认只数" }
+price_gaps:
+  - { spec: "20 只装", note: "在售，未采集到分开报价" }
+  - { spec: "24 只装", note: "在售，未采集到分开报价" }
+
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-04
+  score: 55
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "同规格采集价 40 只两袋 ¥6.4-12.4（京东转述）；淘宝/拼多多规格未确认不入头条；与塑料夹 ¥5-15、不锈钢 ¥10-25 持平"
+    durability:
+      score: 5
+      basis: "本站实测未开始；口碑摘要明确提到塑料日晒老化这一失效模式，按「有明确失效反馈」档计分；无多批次对照"
+    repurchase:
+      score: 15
+      basis: "低单价成组售卖，老化后需整批更换；更换成本一般；复购率未核实"
+    evidence:
+      score: 15
+      basis: "京东好评率 99% 为爆料页转述且评价数未公开，拼多多畅销榜第 3 非评分；按「单一来源」档计分"
+  reasons:
+    - "夹力强防风，低单价成组售卖"
+    - "拼多多夹子畅销榜第 3 名、已拼 5000+ 件（页面显示）"
+  caveats:
+    - "塑料日晒老化是少数负面反馈点"
+    - "全平台价格均来自比价/爆料转述，无直采价支撑"
+updated_at: 2026-11-05
+
+aliases: [晾衣夹, 衣夹, 夹子, clothespin]
+
+reputation:
+  sources:
+    - platform: "京东优评（茶花家居旗舰店）"
+      url: "http://yp.jd.com/1620d0efa2a421292b78.html"
+      checked_at: 2026-11-05
+      spec: "茶花 40 只×2 袋（聚合页）"
+      sample_basis: "京东优评聚合页展示茶花家居商品评价摘录，无评分与总数"
+      stance: pro
+      independence: same-group
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "评价称塑料厚实、夹子牢固、40 只两袋耐用、性价比高"
+      note: "聚合页跨多个茶花商品，非单一 40 只 SKU"
+    - platform: "什么值得买（爆料/比价）"
+      url: "https://www.smzdm.com/p/184674264/"
+      checked_at: 2026-11-05
+      spec: "同款 40 只×2 袋（转述）"
+      sample_basis: "爆料页标注京东 商品好评率 99%；规格 40 只*2 袋、券后 6.4 元"
+      stance: pro
+      independence: same-group
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "爆料页本身不产生评价，只转述京东好评率"
+      note: "转述口径，非直采；时效性受爆料发布时间影响"
+    - platform: "京东消费决策中心（选购指南）"
+      url: "https://dir.jd.com/guide/jd-geo-guide-liang-yi-jia-zi-v1"
+      checked_at: 2026-11-05
+      spec: "茶花 20 只装"
+      sample_basis: "京东编辑选购指南，横向对比含茶花 20 只装（¥8.9）"
+      stance: mixed
+      independence: same-group
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "称茶花款夹得紧、无明显异味、数量足，不足是塑料长期户外暴晒会老化，并称有用户希望夹口更大"
+      note: "编辑导购/评测，非用户评分"
+  divergences:
+    - topic: "“结实耐用” vs “户外会老化”"
+      why: "短期室内使用与长期户外暴晒不是同一场景；聚合页好评谈夹力与数量，导购则提醒塑料长期暴晒的老化风险，二者并不在同一使用周期上比较。"
+      confidence: medium
+      sides:
+        - platform: "京东优评（茶花家居旗舰店）"
+          claim: "评价称塑料厚实、夹子牢固、40 只两袋耐用、性价比高。"
+          basis: "聚合页评价摘录，无评分与评价总数；跨多个茶花商品"
+        - platform: "京东消费决策中心（选购指南）"
+          claim: "称茶花款夹得紧、无明显异味、数量足，但明确写塑料长期户外暴晒下的老化是关注点。"
+          basis: "京东编辑选购指南，非用户评分；对比含茶花 20 只装"
+  summary:
+    - "夹力强、防风夹被子床单不易掉是主要卖点"
+    - "低单价成组售卖，用户看重性价比与包邮"
+    - "塑料耐晒老化是少数负面反馈点"
+  method: 编辑摘要
+
+countries:
+  - { country: "中国", channel: "京东/拼多多官方在售", as_of: "2026-11" }
+  - { country: "美国", channel: "经销商 iHome-houseware 在售", as_of: "2026-11" }
+last_reviewed_at: 2026-11-04
+review_log:
+  - date: 2026-11-04
+    note: 收录完成，未实测

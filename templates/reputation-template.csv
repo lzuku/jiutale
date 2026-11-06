@@ -1,0 +1,4 @@
+slug,platform,source_url,collected_at,sample_basis,score,review_count,summary_item,method
+scrub-sponge,京东,https://example.com/item/123,2026-11-02,公开页面显示的评价数,,,高频提到的优点：待人工核对后填写,编辑摘要
+# 每行一条摘要或一条来源；score/review_count 可留空；summary_item 必须来自实际来源，不得臆造
+# 填完后由人工转成对应 YAML 的 reputation 结构；不使用爬虫或第三方抓取服务

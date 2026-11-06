@@ -1,0 +1,271 @@
+---
+import { siteConfig } from '../config';
+import { REVIEW_MIN_SAMPLE, REVIEW_RATE_BELOW } from '../lib/items';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  noindex?: boolean;
+  /** 传入完整 title（含"就它了"后缀）时原样使用，用于单品页长尾标题 */
+  fullTitle?: string;
+  /** 页面级结构化数据：WebSite / Organization 为全站默认，这里只追加本页 schema */
+  schema?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const {
+  title = siteConfig.name,
+  description = siteConfig.description,
+  noindex = false,
+  fullTitle,
+  schema,
+} = Astro.props;
+const pageTitle = fullTitle || (title === siteConfig.name ? title : siteConfig.titleTemplate.replace('{page}', title));
+const canonical = new URL(Astro.url.pathname, siteConfig.url);
+const pathname = Astro.url.pathname;
+const base = siteConfig.url.replace(/\/$/, '');
+const globalSchema: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: siteConfig.name,
+    alternateName: siteConfig.brand,
+    url: base,
+    inLanguage: 'zh-CN',
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: { '@type': 'EntryPoint', urlTemplate: `${base}/search?q={search_term_string}` },
+      'query-input': 'required name=search_term_string',
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: siteConfig.brand,
+    url: base,
+    logo: `${base}/apple-touch-icon.png`,
+    email: siteConfig.contactEmail,
+  },
+];
+const pageSchema = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
+const allSchema = [...globalSchema, ...pageSchema];
+const ogImage = `${base}/og-default.png`;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow'} />
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>{pageTitle}</title>
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content={siteConfig.name} />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content={`${siteConfig.name}：每个品类只给一个结论`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <link rel="alternate" type="application/rss+xml" title={siteConfig.name} href="/rss.xml" />
+    {/* 中文搜索验证位：拿到百度/必应验证码后替换 content 即可 */}
+    <meta name="baidu-site-verification" content="REPLACE_WITH_BAIDU_CODE" />
+    <meta name="msvalidate.01" content="REPLACE_WITH_BING_CODE" />
+    {allSchema.map((item) => (
+      <script type="application/ld+json" is:inline set:html={JSON.stringify(item)} />
+    ))}
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到正文</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="/" aria-label={`${siteConfig.name}首页`}>
+          <span>{siteConfig.brand}</span>
+          <small>编辑推荐榜</small>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+          <a href="/search" aria-current={pathname === '/search' ? 'page' : undefined}>搜索</a>
+          <a href="/rankings" aria-current={pathname === '/rankings' ? 'page' : undefined}>榜单</a>
+          <a href="/items" aria-current={pathname === '/items' ? 'page' : undefined}>全部商品</a>
+          <a href="/standards" aria-current={pathname === '/standards' ? 'page' : undefined}>选品标准</a>
+          <a href="/about" aria-current={pathname === '/about' ? 'page' : undefined}>关于与披露</a>
+          <a href="/saved" aria-current={pathname === '/saved' ? 'page' : undefined}>收藏 <span class="saved-count" data-saved-count></span></a>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="footer-brand" href="/">{siteConfig.brand}</a>
+          <p>{siteConfig.description}</p>
+          <p class="footer-claim">「就它了」不是一句口号：每个品类只留一个结论，结论由编辑按公开量表给出，用过的人可以点头或摇头。</p>
+        </div>
+        <div class="footer-links">
+          <a href="/standards">统计与选品口径</a>
+          <a href="/about">利益披露与联系</a>
+          <a href="/changelog">更新日志</a>
+          <a href="/subscribe">订阅每周一封</a>
+          <a href="/rss.xml">RSS</a>
+          <a href="/corrections">纠错与核查记录</a>
+          <a href="/privacy">隐私说明</a>
+          <a href="/terms">使用条款</a>
+          <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>
+        </div>
+      </div>
+      <div class="container footer-note">
+        本站不设购买链接、不接受厂商合作与付费上榜，结论来自编辑公开打分与用户投票印证。<br />
+        价格与使用体验会随规格、批次和个人场景变化；榜单不构成消费承诺。<br />
+        编辑：本站编辑组 · 数据核对：2026-11-04 · 信息有误？<a href="/corrections">提交纠错</a>，48 小时内核查并公开结果。
+      </div>
+    </footer>
+    <script>
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-in');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.2 });
+      document.querySelectorAll('.stitle, .flash-deco, .rise, .kv').forEach((el) => io.observe(el));
+    </script>
+    <script>
+      // 表格横滑提示：仅在内容宽度超过可视宽度时渲染
+      function syncTableHints() {
+        document.querySelectorAll('.table-wrap').forEach((wrap) => {
+          let hint = wrap.previousElementSibling;
+          if (!hint || !hint.classList || !hint.classList.contains('table-scroll-hint')) {
+            hint = document.createElement('p');
+            hint.className = 'table-scroll-hint';
+            hint.textContent = '← 左右滑动查看全部列 →';
+            hint.hidden = true;
+            wrap.parentNode.insertBefore(hint, wrap);
+          }
+          hint.hidden = wrap.scrollWidth <= wrap.clientWidth + 1;
+        });
+      }
+      syncTableHints();
+      addEventListener('resize', syncTableHints);
+      addEventListener('load', syncTableHints);
+    </script>
+    <script>
+      // 收藏：localStorage mh-saved = [slug]，事件委托处理所有收藏按钮
+      const SAVED_KEY = 'mh-saved';
+      const getSaved = () => { try { return JSON.parse(localStorage.getItem(SAVED_KEY) || '[]'); } catch { return []; } };
+      const setSaved = (arr) => { try { localStorage.setItem(SAVED_KEY, JSON.stringify(arr)); } catch {} syncSavedUI(); };
+      function syncSavedUI() {
+        const saved = getSaved();
+        document.querySelectorAll('[data-saved-count]').forEach((el) => { el.textContent = saved.length ? `(${saved.length})` : ''; });
+        document.querySelectorAll('[data-fav]').forEach((btn) => {
+          const on = saved.includes(btn.dataset.fav);
+          btn.classList.toggle('is-active', on);
+          btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+          btn.querySelector('span').textContent = on ? '已收藏' : '收藏';
+        });
+      }
+      document.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-fav]');
+        if (!btn) return;
+        const slug = btn.dataset.fav;
+        const saved = getSaved();
+        setSaved(saved.includes(slug) ? saved.filter((s) => s !== slug) : [...saved, slug]);
+      });
+      syncSavedUI();
+    </script>
+    <script>
+      // 复制链接：优先 navigator.clipboard，失败回退 execCommand；不打开任何站外链接
+      document.addEventListener('click', async (e) => {
+        const btn = e.target.closest('[data-copy-link]');
+        if (!btn) return;
+        const text = btn.dataset.copyLink || location.href;
+        const labelEl = btn.querySelector('span');
+        const label = labelEl ? labelEl.textContent : btn.textContent;
+        const done = () => {
+          if (labelEl) labelEl.textContent = '已复制'; else btn.textContent = '已复制';
+          setTimeout(() => {
+            if (labelEl) labelEl.textContent = label; else btn.textContent = label;
+          }, 1600);
+        };
+        try {
+          if (!navigator.clipboard || !window.isSecureContext) throw new Error('no-clipboard');
+          await navigator.clipboard.writeText(text);
+          done();
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy') ? done() : (btn.textContent = '复制失败'); } catch { btn.textContent = '复制失败'; }
+          ta.remove();
+        }
+      });
+    </script>
+    <script define:vars={{ voteApi: siteConfig.voteApiBase, voteMin: REVIEW_MIN_SAMPLE, reviewBelow: REVIEW_RATE_BELOW, seedSample: siteConfig.seedSample }}>
+      // 卡片实时票数：批量拉投票接口；失败时保留构建时数值，只在控制台留痕
+      (async () => {
+        const cards = [...document.querySelectorAll('[data-live-slug]')];
+        if (!cards.length) return;
+        const seedQ = seedSample ? '' : '?seed=0';
+        let failed = 0;
+        await Promise.all(cards.map(async (card) => {
+          try {
+            const res = await fetch(`${voteApi}/${card.dataset.liveSlug}${seedQ}`);
+            if (!res.ok) throw new Error(String(res.status));
+            const d = await res.json();
+            const rated = d.up + d.down;
+            const rate = rated > 0 ? Math.round((d.up / rated) * 1000) / 10 : null;
+            card.dataset.liveSample = String(d.sample);
+            card.dataset.liveRate = rate === null ? '' : String(rate);
+            const cell = card.querySelector('[data-live-sample-cell]');
+            if (cell) cell.hidden = d.sample === 0;
+            const s = card.querySelector('[data-live-sample]');
+            if (s && d.sample > 0) s.textContent = `N=${d.sample}`;
+            const counts = card.querySelector('[data-live-counts-text]');
+            if (counts) {
+              counts.textContent = d.sample === 0
+                ? '样本同步中'
+                : d.sample < voteMin || rate === null
+                  ? `已有 ${d.sample} 人表态`
+                  : `${d.sample} 人表态 · ${rate}% 认可（${d.up} 认可 / ${d.down} 不认可）`;
+            }
+            const stage = card.querySelector('[data-live-stage]');
+            if (stage) {
+              let st = 'pending', txt = '样本同步中';
+              const review = d.sample >= voteMin && rated > 0 && (d.up / rated) * 100 < reviewBelow;
+              if (review) { st = 'review'; txt = '复核中'; }
+              else if (d.sample > 0 && d.sample < voteMin) { st = 'voting'; txt = `已有 ${d.sample} 人表态`; }
+              else if (d.sample >= voteMin && rate !== null) { st = 'reached'; txt = `${d.sample} 人表态 · ${rate}% 认可`; }
+              stage.dataset.stage = st;
+              stage.textContent = txt;
+            }
+          } catch {
+            failed++;
+          }
+        }));
+        if (failed > 0) {
+          console.warn(`[vote] ${failed}/${cards.length} 张卡片的实时表态未取到，已保留构建时数值`);
+        }
+      })();
+    </script>
+  </body>
+</html>

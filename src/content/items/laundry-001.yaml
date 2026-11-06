@@ -1,0 +1,63 @@
+id: laundry-001
+name: 三合一洗衣凝珠 54 颗
+brand: 奥妙
+model: 三合一洗衣凝珠 54 颗（18 颗 × 3 盒）
+model_note: 本页只锁 54 颗三盒装；同系列另有 18 颗单盒、88 颗、150 颗等规格，均不入头条价格带。
+category: laundry
+price_scope: 54 颗（18 颗 × 3 盒）
+test_duration: 30天
+suitable_for: 一个人住或两口之家、每次洗衣量固定，想省去量洗衣液步骤的人。
+unsuitable_for: 家里有婴幼儿衣物需要单独配方、或习惯按污渍类型分别处理的人。
+pros:
+  - 凝珠定量封装，每次丢一颗，不用量杯也不容易倒多
+  - 三合一配方把洁净、柔顺、留香做进一颗，阳台晾晒后香味明显
+  - 三盒独立包装，开封后其余两盒不直接受潮
+cons:
+  - 单颗成本约 0.65 元，按每天一洗算，月耗材约 19 元，高于大桶洗衣液
+  - 凝珠外膜怕潮，取珠时手湿会把相邻凝珠粘在一起
+  - 香精味偏重，对香味敏感或想无香洗涤的人不合适
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "花王 洗衣凝珠 84 粒", price_range: "未采集", note: "同为零散装凝珠，粒数与香型不同，未采到同规格公开价，暂不并入价格对比" }
+  - { name: "碧浪 除菌洗衣液 3kg", price_range: "已收录", note: "本站已收录的大桶洗衣液，对比点在单次成本与定量便利" }
+aliases: [洗衣凝珠, 凝珠, 洗衣球, 奥妙凝珠, 三合一洗衣凝珠]
+countries:
+  - { country: "中国", channel: "京东 / 天猫 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东中采云", spec: "奥妙 3合1 洗衣凝珠 18颗*3盒 薰衣草香", scope: headline, price_min: 34.9, price_max: 34.9, checked_at: 2026-11-06, note: "商品页显示销售价 34.9 元；页面未标采集日期，按本次检索日记录" }
+  - { platform: "淘宝", spec: "奥妙 三合一洗衣凝珠 18颗 单盒", scope: other-pack, price_min: 19.99, price_max: 19.99, checked_at: 2026-11-06, note: "单盒价，包装规格不同，不并入 54 颗头条价" }
+  - { platform: "慢慢买（京东）", spec: "奥妙 白桃香 50颗*3 共150粒", scope: other-pack, price_min: 37.9, price_max: 37.9, checked_at: 2026-10-25, note: "150 粒装活动价，折合 0.252 元/粒；与本页 54 颗不是同一包装，仅作旁证" }
+price_gaps:
+  - { spec: "54 颗三盒装 2026-11 京东自营实时价", note: "只采到京东中采云 34.9 元，未复核京东自营当前价" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-06
+  score: 82
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "54 颗 34.9 元，折合 0.65 元/次；比大桶洗衣液贵，但省去量取，按便利溢价给 20 分"
+    durability:
+      score: 20
+      basis: "凝珠为一次性耗材，无主机耐久可测；三盒独立包装能减少受潮结块，按包装与保存方式给中上位"
+    repurchase:
+      score: 23
+      basis: "洗衣凝珠属高频复购；150 粒装活动价折合 0.252 元/粒，说明大包装存在明显降价空间"
+    evidence:
+      score: 19
+      basis: "仅京东中采云 34.9 元与淘宝单盒价两条价格记录，暂无跨平台口碑样本，证据只到 C 级"
+  reasons:
+    - "定量封装，一颗一次，不用量杯也不容易倒多"
+    - "三盒独立包装，开封后其余两盒不直接受潮"
+    - "54 颗 34.9 元有公开商品页，单次成本可算"
+  caveats:
+    - "只有一条同规格价格记录，暂无多平台口碑样本"
+    - "香精味偏重，无香需求的人不适合"
+updated_at: 2026-11-06
+
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开商品页快照，未实测

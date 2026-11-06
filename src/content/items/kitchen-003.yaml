@@ -1,0 +1,63 @@
+id: kitchen-003
+name: PE 保鲜膜 30cm × 30m
+brand: 妙洁
+model: PE 保鲜膜 30cm × 30m 盒装
+model_note: 本页只锁 30cm×30m 单卷；同系列 30cm×20m、30cm×90m、点断式 50m 均不入头条。
+category: kitchen
+price_scope: 30cm × 30m 单卷
+test_duration: 30天
+suitable_for: 经常给碗盘、切开的水果盖膜，或需要微波炉短时加热的人。
+unsuitable_for: 需要进烤箱、接触高温油脂，或想完全不用一次性塑料的人。
+pros:
+  - 30cm 宽幅能盖住大多数家用碗盘，不用两张拼接
+  - PE 材质可进微波炉短时加热，日常剩菜覆盖够用
+  - 盒装带切割口，单手拉膜比散装好操作
+cons:
+  - 30m 单卷用量偏少，天天用一个月左右就见底
+  - 膜体偏薄，盖深盘时容易粘成一团
+  - 只采到一条同规格价格记录，暂无多平台比价
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "妙洁 点断式保鲜膜 30cm × 50m", price_range: "13.9", note: "淘宝 13.90 元；点断裁线，规格更长，单价口径不同" }
+  - { name: "3M 思高 保鲜膜", price_range: "未采集", note: "同类产品，未采到同规格公开价，只作方向对照" }
+aliases: [保鲜膜, 妙洁保鲜膜, PE保鲜膜, 食品保鲜膜, 微波炉保鲜膜]
+countries:
+  - { country: "中国", channel: "天猫 / 淘宝 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "淘宝", spec: "妙洁 一次性保鲜膜 30cm*30m 1卷", scope: headline, price_min: 7.9, price_max: 7.9, checked_at: 2026-11-06, note: "淘宝商品页 7.90 元，标注正品、冰箱微波炉适用" }
+  - { platform: "1688", spec: "妙洁 保鲜膜 30m*30cm + 15m*20cm 组合", scope: other-pack, price_min: 9.11, price_max: 9.11, checked_at: 2026-11-06, note: "含 15m 小卷的组合装，不是单卷 30m，不入头条" }
+  - { platform: "淘宝", spec: "妙洁 PE 保鲜膜 30cm*90m", scope: cross-spec, price_min: 5.9, price_max: 5.9, checked_at: 2026-11-06, note: "90m 大卷 5.90 元，长度不同，不入头条" }
+price_gaps:
+  - { spec: "30cm×30m 京东自营价", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-06
+  score: 64
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "30m 单卷 7.90 元，折合约 0.26 元/米；90m 大卷 5.90 元的每米价更低"
+    durability:
+      score: 14
+      basis: "一次性耗材，无耐久；膜体偏薄，深盘覆盖容易粘连，按厚度与操作性给中位"
+    repurchase:
+      score: 19
+      basis: "保鲜膜属高频复购，30m 单卷用量偏少，复购周期短"
+    evidence:
+      score: 10
+      basis: "只有一条 30m 同规格价格记录，其余为组合装或跨长度旁证；证据 C 级"
+  reasons:
+    - "30cm 宽幅能盖住大多数家用碗盘"
+    - "PE 材质可进微波炉短时加热"
+    - "盒装带切割口，单手操作方便"
+  caveats:
+    - "膜体偏薄，盖深盘容易粘成一团"
+    - "只有一条同规格价格记录"
+updated_at: 2026-11-06
+
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

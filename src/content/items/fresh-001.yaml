@@ -1,0 +1,63 @@
+id: fresh-001
+name: 密实袋 大中小组合 40 只
+brand: 妙洁
+model: 密实袋 大中小组合装，共 40 只
+model_note: 本页只锁 40 只组合装；中号 25 只单盒、60 只组合价不入头条。
+category: fresh
+price_scope: 大中小组合 40 只
+test_duration: 30天
+suitable_for: 需要分装肉类、水果、干货，想用自封袋替代保鲜盒的人。
+unsuitable_for: 需要长期冷冻超过三个月，或要装带尖锐骨刺食物的人。
+pros:
+  - 大中小三种尺寸一次配齐，分装不同食材不用另买
+  - 自封条可反复开合，短期存取比一次性保鲜膜方便
+  - 40 只组合 9.99 元，单只约 0.25 元
+cons:
+  - 袋体偏薄，装带骨肉类容易被扎破
+  - 自封条进油后密封性下降，需要擦干再封
+  - 只采到一条同规格价格记录，暂无多平台比价
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "Ziploc 密保诺 冷冻保鲜袋 152 只", price_range: "已收录", note: "本站已收录的冷冻袋，只数更多，对比点在厚度与单只成本" }
+  - { name: "特百惠 保鲜盒", price_range: "未采集", note: "可重复使用，对比点在一次性袋与盒的清洗成本" }
+aliases: [密实袋, 自封袋, 保鲜袋, 密封袋, 妙洁密实袋, 分装袋]
+countries:
+  - { country: "中国", channel: "京东 / 天猫 / 苏宁在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东（经慢慢买）", spec: "妙洁 站立式加厚双链条密实袋 大中小组合装 40只", scope: headline, price_min: 9.99, price_max: 9.99, checked_at: 2026-11-03, note: "慢慢买记录 11-03 13:14 京东价 9.99 元" }
+  - { platform: "苏宁易购", spec: "妙洁 增厚型密实袋 1小+1中+1大 共60只", scope: other-pack, price_min: 49.9, price_max: 49.9, checked_at: 2026-11-06, note: "60 只组合价，只数与本页 40 只不同，不入头条" }
+  - { platform: "淘宝", spec: "妙洁 密实袋 大小号组合", scope: other-pack, price_min: 25.9, price_max: 25.9, checked_at: 2026-11-06, note: "页面未写清只数，规格不明，仅作旁证" }
+price_gaps:
+  - { spec: "40 只组合的具体尺寸分配", note: "检索结果只写大中小组合，未采集各尺寸只数" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-06
+  score: 66
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "40 只 9.99 元，单只约 0.25 元；比同品牌 60 只 49.90 元的单只价低"
+    durability:
+      score: 14
+      basis: "一次性 PE 袋，袋体偏薄；装带骨食材易扎破，按厚度给中位"
+    repurchase:
+      score: 20
+      basis: "分装袋属高频复购，40 只组合用量适中，复购周期短"
+    evidence:
+      score: 11
+      basis: "只有一条 40 只同规格价格记录，其余为异包装旁证；证据 C 级"
+  reasons:
+    - "大中小三种尺寸一次配齐"
+    - "40 只 9.99 元，单只约 0.25 元"
+    - "自封条可反复开合，短期存取方便"
+  caveats:
+    - "袋体偏薄，装带骨肉类容易扎破"
+    - "各尺寸只数未采集"
+updated_at: 2026-11-06
+
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

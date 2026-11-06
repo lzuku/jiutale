@@ -1,0 +1,109 @@
+﻿id: storage-002
+name: 家用十字螺丝刀
+brand: 世达
+model: 62312 PH2×100mm
+category: storage
+price_scope: 62312 PH2×100mm
+test_duration: 30天
+suitable_for: 需要处理日常柜门、桌椅小螺丝，并能先核对螺丝规格的人。
+unsuitable_for: 需要电气作业、专业维修或高扭矩操作的人，应选择对应专业工具与防护。
+pros:
+  - 待实测：握柄形状是否便于控制
+  - 待实测：刀头与常见家用螺丝的匹配程度
+  - 待实测：收纳体积与规格辨识是否清楚
+cons:
+  - 待实测：规格不匹配时的滑牙风险
+  - 待实测：刀头反复使用后的磨损情况
+  - 待实测：握柄沾灰或沾油后的防滑表现
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 单支十字螺丝刀, price_range: "8-20", note: "待实测：刀头规格、握柄与使用场景差异" }
+  - { name: 多头螺丝刀组, price_range: "20-40", note: "待实测：携带、换头与批头匹配情况" }
+price_refs:
+  - { platform: "京东（工品汇）", spec: "62312 PH2×100mm", scope: headline, price_min: 18.9, price_max: 18.9, checked_at: 2026-11-04, note: "页面直显工品价" }
+  - { platform: "淘宝/天猫", spec: "A系列小规格（62202/62302等）", scope: other-model, price_min: 7, price_max: 7, checked_at: 2026-11-04, note: "列表价起价，非 62312" }
+
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-04
+  score: 60
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "同型号采集价 62312 PH2×100mm ¥18.9 京东直显；淘宝 A 系列小规格 ¥7 非同型号不入头条；与单支款 ¥8-20、多头组 ¥20-40 对照"
+    durability:
+      score: 10
+      basis: "本站实测未开始；官方宣称符合或高于 ANSI、DIN 并终身保用，属官方承诺而非第三方耐用证据；无对照"
+    repurchase:
+      score: 20
+      basis: "耐用品且官方承诺终身保用，几乎无耗材成本；复购数据未核实"
+    evidence:
+      score: 10
+      basis: "公开页未见电商评分，口碑仅来自品牌官方手册与渠道铺货描述，按「仅官方描述」档计分"
+  reasons:
+    - "官方宣称符合或高于 ANSI、DIN 标准并提供终身保用"
+    - "京东工品汇 ¥18.9 页面直显，专业级定位的中端价位"
+  caveats:
+    - "公开页未见电商评分，口碑证据有限"
+updated_at: 2026-11-05
+
+aliases: [螺丝刀, 起子, 螺丝批, screwdriver]
+
+reputation:
+  sources:
+    - platform: "京东单品晒单（62312）"
+      url: "https://club.jd.com/repay/100033926181_T6NbO8d0i5ktdRKAWaKfx36H_1.html"
+      checked_at: 2026-11-05
+      spec: "62312 单支"
+      sample_basis: "单条晒单评价，5 分"
+      stance: mixed
+      independence: same-group
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "买家称价格不贵、PH2 常用、适合装插座面板，但把手有点滑"
+      note: "单条样本；这是全部来源中唯一提到缺点的具体评价"
+    - platform: "京东型号聚合页（62312）"
+      url: "https://m.jd.com/cppf/9855c33069f7c309788d.html?page=2"
+      checked_at: 2026-11-05
+      spec: "62312 聚合"
+      sample_basis: "型号聚合页显示 62312 约有 2000+ 条评论，未显示平均分"
+      stance: unclear
+      independence: same-group
+      group: "京东"
+      confidence: low
+      key_points:
+        - "页面只展示评论量与商品条目，无评分与观点摘要"
+      note: "无法核验具体好评率；仅作评论量旁证"
+    - platform: "淘宝/天猫（62311–62315 组套链接）"
+      url: "https://www.taobao.com/list/item/736438008473.htm"
+      checked_at: 2026-11-05
+      spec: "A 系列组套（含 62312）"
+      score: 4.9
+      sample_basis: "商品页显示 4.9 分，评价条数未显示；链接为 A 系列多规格组套（含 62312）"
+      stance: pro
+      independence: independent
+      group: "淘宝"
+      confidence: medium
+      key_points:
+        - "页面以高硬度、强磁、工业级为卖点，评分维持在 4.9"
+      note: "为多规格组套链接，非 62312 单支；评分为店铺展示口径"
+  summary:
+    - "官方宣称产品符合或高于 ANSI、DIN 标准并提供终身保用"
+    - "代工体系通过 ISO 9001 认证，走专业级定位"
+    - "多国工具零售渠道铺货广，被视为中端性价比工具"
+  method: 编辑摘要
+
+countries:
+  - { country: "中国", channel: "京东世达频道在售", as_of: "2026-11" }
+  - { country: "印度尼西亚", channel: "Tokopedia SATA 官方店", as_of: "2026-11" }
+  - { country: "马来西亚", channel: "DK Tools 在售 62312", as_of: "2026-11" }
+  - { country: "英国", channel: "BestPriced UK 在售 62312", as_of: "2026-11" }
+  - { country: "越南", channel: "thietbi24h 在售 62312", as_of: "2026-11" }
+last_reviewed_at: 2026-11-04
+review_log:
+  - date: 2026-11-04
+    note: 收录完成，未实测

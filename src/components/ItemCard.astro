@@ -1,0 +1,90 @@
+---
+import type { ItemEntry } from '../lib/items';
+import { categoryLabels, formatMonthDay, formatVoteCounts, getEndorsementBadge, getPriceHeadline } from '../lib/items';
+import EvidenceBar from './EvidenceBar.astro';
+import { getEvidenceTier, getSourceTag } from '../lib/reputation';
+
+interface Props {
+  entry: ItemEntry;
+  rank?: number;
+  filterable?: boolean;
+  /** index：/items 索引页专用排版，锁四区、同高、整卡可点 */
+  variant?: 'default' | 'index';
+}
+
+const { entry, rank, filterable = false, variant = 'default' } = Astro.props;
+const item = entry.data;
+const stage = getEndorsementBadge(item.votes);
+const sourceTag = getSourceTag(item, entry.id);
+const price = getPriceHeadline(item);
+const hasVotes = item.votes.sample > 0;
+const tier = item.editor_pick && item.editor_pick.tier !== 'none' ? item.editor_pick.tier : null;
+const tierLabel = tier === 'primary' ? '本月首选' : tier === 'alternative' ? '编辑备选' : '';
+const evidence = getEvidenceTier(item);
+---
+
+<article
+  class:list={['item-card', { 'item-card--index': variant === 'index', 'js-category-item': filterable }]}
+  data-category={filterable ? item.category : undefined}
+  data-live-slug={entry.id}
+>
+  {variant === 'index' ? (
+    <>
+      <div class="ic-top">
+        {tier && <span class="status-badge">{tierLabel}</span>}
+        <span class:list={['evidence-badge', `evidence-badge--${evidence.tier.toLowerCase()}`]} title={evidence.note || evidence.label}>{evidence.label}</span>
+        <button type="button" class="fav-btn" data-fav={entry.id} aria-pressed="false" aria-label={`收藏 ${item.name}`}>
+          <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M8 1.8l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.7 4.2 13.6l.7-4.3-3.1-3 4.3-.6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+          <span>收藏</span>
+        </button>
+      </div>
+      <h3 class="ic-title"><a class="item-link" href={`/items/${entry.id}`}><span class="title-group"><b>{item.brand}</b> <span class="tt-name">{item.name}</span></span></a></h3>
+      <p class="ic-spec">
+        <span class="item-model">{item.model}</span>
+        {price && <span class="ic-basis">{formatMonthDay(price.date)}</span>}
+      </p>
+      {item.suitable_for && <p class="ic-suitable">适合：{item.suitable_for}</p>}
+      {evidence.tier === 'C' && <p class="ic-evidence-note">单一来源，结论待更多反馈印证</p>}
+      <div class="ic-foot">
+        <span class="vote-stage" data-live-stage data-stage={stage.stage}>{stage.label}</span>
+        <span class="ic-price">
+          <span class="price-label-full">同规格采集价</span><span class="price-label-short" aria-hidden="true">采集价</span>
+          <strong>{price ? `¥${price.text}` : '未采集'}</strong>
+        </span>
+      </div>
+    </>
+  ) : (
+    <>
+      <div class="item-card-topline">
+        <span class="category-label">{categoryLabels[item.category]}</span>
+        <span class="rank-number" data-live-rank class:list={[{ 'rank-first': rank === 1 }]} hidden={!rank}>{rank ? `No. ${rank}` : ''}</span>
+        {tier && <span class="status-badge">{tierLabel}</span>}
+        <span class:list={['evidence-badge', `evidence-badge--${evidence.tier.toLowerCase()}`]} title={evidence.note || evidence.label}>{evidence.label}</span>
+        <span class="vote-stage" data-live-stage data-stage={stage.stage}>{stage.label}</span>
+        <button type="button" class="fav-btn" data-fav={entry.id} aria-pressed="false" aria-label={`收藏 ${item.name}`}>
+          <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M8 1.8l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.7 4.2 13.6l.7-4.3-3.1-3 4.3-.6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+          <span>收藏</span>
+        </button>
+      </div>
+      <h3><a class="item-link" href={`/items/${entry.id}`}><span class="title-group"><b>{item.brand}</b> <span class="tt-name">{item.name}</span></span></a></h3>
+      <p class="item-spec">
+        <span class="item-model">{item.model}</span>
+        <span class="price-tag">
+          <span class="price-label-full">同规格采集价</span><span class="price-label-short" aria-hidden="true">采集</span>
+          {price ? `¥${price.text}` : '未采集'}
+          {price && <span class="price-scope-inline">· {!price.scope.startsWith(item.model) ? `${price.scope} · ` : ''}{formatMonthDay(price.date)}</span>}
+        </span>
+      </p>
+      {item.suitable_for && <p class="item-suitable">适合：{item.suitable_for}</p>}
+      <EvidenceBar entry={entry} />
+      <a class:list={['source-tag', `source-tag-${sourceTag.kind}`]} href={sourceTag.href}>{sourceTag.label}</a>
+      <div class="item-metrics" aria-label="编辑打分与表态信息">
+        {tier && (
+          <span>编辑打分 <strong>{item.editor_pick!.score}</strong></span>
+        )}
+        <span data-live-counts><span data-live-counts-text>{formatVoteCounts(item.votes)}</span></span>
+        <span data-live-sample-cell hidden={!hasVotes}>样本 <strong data-live-sample>{hasVotes ? `N=${item.votes.sample}` : ''}</strong></span>
+      </div>
+    </>
+  )}
+</article>

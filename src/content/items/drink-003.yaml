@@ -1,0 +1,109 @@
+id: drink-003
+name: 电水壶 1.5L 双层防烫
+brand: 美的
+model: MK-SH15Colour102 1.5L 白色
+model_note: 本页只锁 MK-SH15Colour102 1.5L；SH15X301 恒温款、SH15X301-PR 多段控温款和 1.7L 款均不入头条。
+category: drink
+price_scope: MK-SH15Colour102 1.5L
+test_duration: 30天
+suitable_for: 租房或两口之家日常烧水，想要 304 内胆、双层防烫、预算 60 元左右的人。
+unsuitable_for: 需要恒温或多段控温、要 1.7L 以上大容量的人。
+pros:
+  - 京东页面价 58.88 元，满 20 减 5 后 53.88 元，页面显示 99% 好评率
+  - 官方参数写明 1.5L、304 不锈钢内胆、双层防烫、可收纳电源线
+  - 淘宝同型号 58.90 元，两个平台价格基本一致
+cons:
+  - 没有恒温功能，同品牌 SH15X301 恒温款淘宝 63.90–74.90 元
+  - 53.88 元为券后价，日常价可能回到 60 元以上
+  - 只采到两个平台价格，未见第三方拆机或温控实测
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "美的 SH15X301 恒温款 1.5L", price_range: "63.90-74.90", note: "淘宝列表页两家店直显；带保温一体，型号不同，不入头条" }
+  - { name: "美的 1.7L 电水壶", price_range: "未采集", note: "容量不同，未采到同系列公开价，只作方向对照" }
+aliases: [电水壶, 电热水壶, 烧水壶, 美的电水壶, 304不锈钢电水壶]
+countries:
+  - { country: "中国", channel: "京东 / 淘宝 / 美的商城在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "美的 MK-SH15Colour102 1.5L", scope: headline, price_min: 58.88, price_max: 58.88, checked_at: 2026-11-06, note: "逛丢记录京东在售价 58.88 元，满 20 减 5 券后 53.88 元；页面显示 99% 好评率" }
+  - { platform: "淘宝", spec: "美的 MK-SH15Colour102 电热水壶", scope: headline, price_min: 58.9, price_max: 58.9, checked_at: 2026-11-06, note: "淘宝列表页直显 58.90 元，100+ 人付款" }
+price_gaps:
+  - { spec: "MK-SH15Colour102 美的商城会员价", note: "页面价格显示不完整，未采集" }
+  - { spec: "MK-SH15Colour102 额定功率", note: "检索结果未给出该型号功率，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-06
+  score: 71
+  score_breakdown:
+    price_value:
+      score: 24
+      basis: "58.88 元、券后 53.88 元；同品牌恒温款 63.90 元起，本款是不带恒温的低价选择"
+    durability:
+      score: 17
+      basis: "304 内胆与双层防烫为官方参数；无本站实测与拆机记录，按结构与品牌售后给中位"
+    repurchase:
+      score: 12
+      basis: "电水壶属耐用品，复购周期长；滤网/密封件是否可购未采集"
+    evidence:
+      score: 18
+      basis: "京东 99% 好评率 + 京东/淘宝两个同型号价；独立运营方 2 个，证据 B 级"
+  reasons:
+    - "58.88 元、券后 53.88 元，60 元内拿到 304 内胆"
+    - "官方参数写明双层防烫，租房场景更安全"
+    - "淘宝同型号 58.90 元，价格互相印证"
+  caveats:
+    - "没有恒温功能"
+    - "低价依赖券与补贴，日常价会更高"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东（经逛丢）"
+      url: "https://b.iguangdiu.com/m/mdetail.php?id=29473272"
+      checked_at: 2026-11-06
+      spec: "美的 MK-SH15Colour102 1.5L"
+      sample_basis: "逛丢页面记录京东在售价 58.88 元、券后 53.88 元，并显示“京东好评率 99%、历史好价 49 条”；未显示评价总数"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "京东好评率 99%"
+        - "券后 53.88 元，98 天新低"
+      note: "好评率由第三方比价页转述，未在京东页面复核"
+    - platform: "淘宝"
+      checked_at: 2026-11-06
+      spec: "美的 MK-SH15Colour102 电热水壶"
+      sample_basis: "列表页直显 58.90 元、100+ 人付款；未显示评分"
+      stance: unclear
+      independence: same-group
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "同型号 58.90 元"
+      note: "仅价格与付款人数，不计入口碑方向"
+    - platform: "美的商城"
+      url: "https://m.midea.cn/shop/search?fsid=1000000000400702&navid=201965"
+      checked_at: 2026-11-06
+      spec: "美的电水壶 MK-SH15Colour102 白 1.5L 304 不锈钢"
+      sample_basis: "官方会员店页面列出型号、1.5L 容量、304 不锈钢内胆、外塑内钢双层防烫、可收纳电源线；未显示评分"
+      stance: unclear
+      independence: independent
+      group: "美的"
+      confidence: high
+      key_points:
+        - "1.5L、304 不锈钢内胆"
+        - "外塑内钢双层防烫、可收纳电源线"
+      note: "官方参数，不计入口碑方向"
+  summary:
+    - "同型号京东 58.88 元、淘宝 58.90 元，价格一致"
+    - "官方参数为 1.5L、304 内胆、双层防烫，无恒温"
+    - "京东 99% 好评率为第三方页转述，评价总数不可见"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

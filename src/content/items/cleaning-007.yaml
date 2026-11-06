@@ -1,0 +1,63 @@
+id: cleaning-007
+name: 地板清洁剂 600g
+brand: 蓝月亮
+model: 地板清洁剂 600g/瓶，柠檬香
+model_note: 本页只锁 600g 单瓶；2kg、1kg 与 600g×2 规格不同，价格不入头条。
+category: cleaning
+price_scope: 600g 单瓶
+test_duration: 30天
+suitable_for: 家里以瓷砖或木地板为主、想用拖把水加清洁剂做日常去污的人。
+unsuitable_for: 只接受清水拖地，或地板已打蜡需要专用蜡水的人。
+pros:
+  - 600g 单瓶 10.90 元，按每次一小盖算，单次成本低
+  - 柠檬香型拖完地面气味清爽，不像消毒水那样刺鼻
+  - 液体可与拖把桶直接兑水，不用额外喷壶
+cons:
+  - 600g 容量偏小，大户型整屋拖地消耗快
+  - 木地板用量过多会留黏感，需要按说明稀释
+  - 只采到一条同规格价格记录，暂无多平台比价
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "花王 万洁灵地板清洁剂 3L", price_range: "64.9", note: "京东中采云 64.90 元；大桶浓缩，单价口径与本页 600g 不同" }
+  - { name: "威猛先生 地板清洁剂", price_range: "未采集", note: "同类产品，未采到同规格公开价，只作方向对照" }
+aliases: [地板清洁剂, 地板净, 拖地水, 蓝月亮地板清洁剂, 瓷砖清洁剂]
+countries:
+  - { country: "中国", channel: "京东 / 天猫 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东中采云", spec: "蓝月亮 地板清洗剂 600g/瓶 柠檬香", scope: headline, price_min: 10.9, price_max: 10.9, checked_at: 2026-11-06, note: "商品页显示 10.90 元；页面未标采集日期，按本次检索日记录" }
+  - { platform: "平安好医生商城（京东直供）", spec: "蓝月亮 地板清洗剂 2kg/瓶", scope: cross-spec, price_min: 27.9, price_max: 27.9, checked_at: 2026-11-06, note: "2kg 规格 27.90 元，容量不同，不入头条" }
+  - { platform: "天猫（经什么值得买）", spec: "蓝月亮 地板清洁剂 柠檬香 1kg", scope: other-pack, price_min: 55.9, price_max: 55.9, checked_at: 2026-10-26, note: "1kg 装活动价 55.90 元；与本页 600g 不是同一规格" }
+price_gaps:
+  - { spec: "600g 单瓶 2026-11 京东自营实时价", note: "只采到京东中采云 10.90 元，未复核自营当前价" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-06
+  score: 66
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "600g 单瓶 10.90 元，按每次一小盖算单次成本低；大桶 2kg 27.90 元折算更便宜"
+    durability:
+      score: 16
+      basis: "液体清洁剂无耐久概念；600g 容量偏小，大户型消耗快，按容量给中位"
+    repurchase:
+      score: 16
+      basis: "日常拖地属高频复购，但大桶装会拉长复购周期，单瓶复购频率中等"
+    evidence:
+      score: 12
+      basis: "只有一条 600g 同规格价格记录，其余为跨规格旁证；暂无用户评分样本，证据 C 级"
+  reasons:
+    - "600g 单瓶 10.90 元，单次成本低"
+    - "可与拖把桶直接兑水，不用额外喷壶"
+    - "柠檬香型拖完不刺鼻"
+  caveats:
+    - "600g 容量偏小，大户型消耗快"
+    - "只有一条同规格价格记录"
+updated_at: 2026-11-06
+
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

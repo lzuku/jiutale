@@ -1,0 +1,99 @@
+id: fresh-003
+name: 保鲜膜 30cm × 30m
+brand: 妙洁
+model: M100E PE 保鲜膜 30cm × 30m 单卷
+model_note: 本页只锁 30cm×30m 单卷；30m+15m 组合、90m 大卷、30 卷整箱均不入头条。
+category: fresh
+price_scope: 30cm × 30m 单卷
+test_duration: 30天
+suitable_for: 日常盖碗、包水果、微波炉加热，想买单卷先试的人。
+unsuitable_for: 需要覆盖大盘子、或一次囤一年用量的人。
+pros:
+  - 淘宝单卷 7.9 元、4.9 分；同页整箱 30 卷 151.88 元
+  - 京东优评 99% 好评度，买家印象为“做工精致 36”“韧性很强 5”
+  - PE 材质，商品页标食品级、不含塑化剂
+cons:
+  - 京东 99% 好评度对应的是 30m+15m 组合装，不是单卷
+  - 单卷 7.9 元与当当 47 元差异大，后者疑似多卷装，未核实
+  - 盒装刀口是否好撕未实测
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "妙洁 30m+15m 组合装", price_range: "未采集", note: "京东优评 99% 对应此规格；组合价未采集，不入头条" }
+  - { name: "妙洁 30cm×90m 大卷", price_range: "5.90", note: "淘宝列表 5.90 元、27 人付款；长度不同，不入头条" }
+aliases: [保鲜膜, 厨房保鲜膜, 微波炉保鲜膜, PE保鲜膜, 妙洁保鲜膜]
+countries:
+  - { country: "中国", channel: "淘宝 / 京东 / 苏宁在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "淘宝", spec: "妙洁 一次性保鲜膜 30cm×30m 1 卷", scope: headline, price_min: 7.9, price_max: 7.9, checked_at: 2026-11-06, note: "淘宝列表页直显 7.9 元、4.9 分" }
+  - { platform: "淘宝", spec: "妙洁 M100E 30m×30cm 整箱 30 卷", scope: other-pack, price_min: 151.88, price_max: 151.88, checked_at: 2026-11-06, note: "整箱 30 卷，折算单卷约 5.06 元；卷数不同，不入头条" }
+  - { platform: "当当", spec: "妙洁 保鲜膜 30 米×30cm", scope: other-pack, price_min: 47, price_max: 49, checked_at: 2026-11-06, note: "两家专营店 47–49 元，疑似多卷装，规格未写清，不入头条" }
+price_gaps:
+  - { spec: "单卷官方建议零售价", note: "未采集" }
+  - { spec: "30cm 单卷净重", note: "检索结果未给出，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-06
+  score: 70
+  score_breakdown:
+    price_value:
+      score: 24
+      basis: "单卷 7.9 元；整箱 30 卷 151.88 元，折算单卷约 5.06 元，囤货更省"
+    durability:
+      score: 12
+      basis: "一次性耗材，按卷消耗；厚度与韧性只有买家印象，本站未实测"
+    repurchase:
+      score: 24
+      basis: "保鲜膜属高频复购，单卷先用、整箱复购的路径清晰"
+    evidence:
+      score: 10
+      basis: "京东 99% 好评度对应组合装，单卷只有淘宝一条价格；证据停在 B 级"
+  reasons:
+    - "单卷 7.9 元，先试成本低"
+    - "整箱 30 卷折算单卷约 5.06 元"
+    - "PE 材质，商品页标食品级"
+  caveats:
+    - "京东好评对应的不是单卷规格"
+    - "当当 47 元规格未写清，未并入价格"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/6196cdd0f1f059cfb1da.html"
+      checked_at: 2026-11-06
+      spec: "妙洁 大号保鲜膜 30m×30cm 送小号 15m 组合装"
+      sample_basis: "页面显示 99% 好评度；买家印象为做工精致 36、操作简便 8、比较方便 8、韧性很强 5、无怪异味道 4"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "做工精致 36、韧性很强 5"
+        - "无怪异味道 4、材质厚实 4"
+      note: "对应 30m+15m 组合装，不是单卷；未显示评价总数"
+    - platform: "淘宝"
+      url: "https://www.taobao.com/list/product/%E5%A6%99%E6%B4%81%E4%BF%9D%E9%B2%9C%E8%86%9C30m.htm"
+      checked_at: 2026-11-06
+      spec: "妙洁 一次性保鲜膜 30cm×30m 1 卷"
+      score: 4.9
+      sample_basis: "列表页显示 7.9 元、4.9 分；评价数未显示"
+      stance: pro
+      independence: same-group
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "单卷 7.9 元、4.9 分"
+      note: "评分无评价数，权重低"
+  summary:
+    - "单卷 7.9 元，整箱折算约 5.06 元/卷"
+    - "京东 99% 对应组合装，单卷证据偏薄"
+    - "PE 食品级为商品页标注，本站未实测"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

@@ -1,0 +1,113 @@
+id: storage-005
+name: 高曼 无痕挂钩 6 只装
+brand: 3M
+model: 3M 高曼 透明无痕挂钩 6 只装
+model_note: 本页只锁 6 只装；4 只装厨房挂钩、经济装与替换胶条均不入头条。
+seo_title: 3M 高曼无痕挂钩 6 只装：免打孔挂轻物
+seo_description: 3M 高曼透明无痕挂钩 6 只装，免打孔贴瓷砖、玻璃挂毛巾钥匙。京东 29.9 元、淘宝 20 元；京东优评 98% 好评度，编辑列为收纳备选（71 分），承重只适合轻物。
+category: storage
+price_scope: 高曼无痕挂钩 6 只装
+test_duration: 30天
+suitable_for: 租房或不想打孔，在瓷砖、玻璃上挂毛巾、钥匙、小厨具的人。
+unsuitable_for: 挂重物、挂乳胶漆墙面，或需要长期承重的人。
+pros:
+  - 京东百亿补贴 29.9 元 6 只，淘宝单只 20 元档
+  - 免打孔，粘贴后按压即可用
+  - 京东优评 98% 好评度，粘力十足印象 114 条
+cons:
+  - 承重标注 225g 级，挂湿毛巾或锅铲偏吃力
+  - 乳胶漆墙面撕下可能带漆，官方“不留痕”未实测
+  - 6 只装单价高于同系列经济装
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "3M 高曼 厨房挂钩 4 只装", price_range: "未采集", note: "承重标注 225g，只数少 2 只，价格未采到" }
+  - { name: "3M 高曼 无痕魔力扣组合装", price_range: "未采集", note: "魔力扣用于挂相框，与本条挂钩结构不同" }
+aliases: [无痕挂钩, 免打孔挂钩, 粘钩, 3M挂钩, 高曼挂钩]
+countries:
+  - { country: "中国", channel: "3M 官网 / 京东 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "3M 高曼 无痕挂钩 6 只装", scope: headline, price_min: 29.9, price_max: 29.9, checked_at: 2026-11-06, note: "慢慢买记录京东自营百亿补贴 29.9 元（2026-11-03）" }
+  - { platform: "京东", spec: "3M 高曼 无痕挂钩 6 只装", scope: same-spec, price_min: 39.89, price_max: 39.89, checked_at: 2026-11-06, note: "慢慢买记录京东自营 39.89 元（2026-11-05），非补贴价" }
+  - { platform: "淘宝", spec: "3M 高曼 无痕挂钩", scope: headline, price_min: 20.0, price_max: 20.0, checked_at: 2026-11-06, note: "淘宝列表页 20 元、4.9 分、3 人说“与描述一致”；未标只数，按单件装参考" }
+price_gaps:
+  - { spec: "6 只装官方建议零售价", note: "未采集" }
+  - { spec: "单只承重实测值", note: "官方标 225g 级，未实测" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-06
+  score: 71
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "京东补贴 29.9 元 6 只，折合 4.98 元/只；淘宝 20 元单件，低于日常价"
+    durability:
+      score: 17
+      basis: "3M 胶条口碑集中在粘力，但承重仅 225g 级，墙面适配未实测"
+    repurchase:
+      score: 20
+      basis: "挂钩属多场景消耗品，租住与搬家后都会补货"
+    evidence:
+      score: 13
+      basis: "京东优评 98% + 淘宝 4.9 分 + 京东/淘宝同规格价；证据 A 级但承重未实测"
+  reasons:
+    - "京东百亿补贴 29.9 元 6 只"
+    - "京东优评 98%，粘力十足 114 条"
+    - "免打孔，租房可用"
+  caveats:
+    - "只适合轻物，承重 225g 级"
+    - "乳胶漆墙面撕下可能带漆"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/1318515151e869085eaa.html"
+      checked_at: 2026-11-06
+      spec: "3M 高曼 厨房挂钩 4 只装（与本条 6 只装同系列）"
+      sample_basis: "京东优评显示 98% 好评度；买家印象：粘力十足 114、做工精致 32、收纳强大 15、稳固耐用 5"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "粘力十足 114"
+        - "做工精致 32"
+      note: "对应 4 只装，只数与本条不同，仅作同系列参考"
+    - platform: "淘宝"
+      url: "http://www.taobao.com/list/product/3m%E9%AB%98%E6%9B%BC%E6%97%A0%E7%97%95.htm"
+      checked_at: 2026-11-06
+      spec: "3M 高曼 无痕挂钩"
+      sample_basis: "列表页显示 4.9 分、20 元、3 人说“与描述一致”"
+      stance: pro
+      independence: independent
+      group: "阿里巴巴"
+      confidence: medium
+      key_points:
+        - "4.9 分"
+        - "与描述一致"
+      note: "未标只数，评分对应单件链接"
+    - platform: "3M 中国官网"
+      url: "https://www.3m.com.cn/3M/zh_CN/p/d/v000491856/"
+      checked_at: 2026-11-06
+      spec: "3M 高曼 无痕常规挂钩经济装"
+      sample_basis: "官网称“粘贴牢固，承重力强”“轻松取下，不留痕迹，不伤墙面”；未给出评分"
+      stance: unclear
+      independence: same-group
+      group: "3M"
+      confidence: low
+      key_points:
+        - "官方称取下不留痕"
+      note: "品牌官方宣称，本站未实测；不计入口碑方向"
+  summary:
+    - "京东百亿补贴 29.9 元 6 只；淘宝 20 元单件"
+    - "京东优评 98%，淘宝 4.9 分"
+    - "承重仅 225g 级，重物不适用"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

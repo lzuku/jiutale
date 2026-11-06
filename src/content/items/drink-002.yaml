@@ -1,0 +1,110 @@
+id: drink-002
+name: 滤芯 6 枚装 MAXTRA+ 标准版
+brand: 碧然德
+model: MAXTRA+ 标准版滤芯 6 枚装
+model_note: 本页只锁 MAXTRA+ 标准版 6 枚；12 枚装、MAXTRA Pro 去水垢专家版、单枚装均不入头条。
+category: drink
+price_scope: MAXTRA+ 标准版 6 枚装
+test_duration: 30天
+suitable_for: 已有碧然德滤水壶、按官方 150L 一芯计算想一次备半年用量的人。
+unsuitable_for: 用其他品牌滤水壶，或只想买一枚先试的人。
+pros:
+  - 6 枚装对应约半年用量（官方称单枚可滤 150L）
+  - 京东优评 99% 好评度，买家印象集中在“没有水垢”“耐用性佳”
+  - 与单枚装相比，6 枚装减少反复下单，渠道价 106.03–144.53 元
+cons:
+  - 官方建议零售价未在检索结果中给出，只能比对渠道价
+  - 天猫超市 106.03 元为需用券价，京东 144.53 元为页面快照，价差近 40 元
+  - MAXTRA、MAXTRA+、MAXTRA Pro 代次名称接近，买错代次可能与旧壶不匹配
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "碧然德 MAXTRA Pro 去水垢专家版 6 只装", price_range: "209", note: "慢慢买记录京东自营 209 元（含国补）；版本不同，不入头条" }
+  - { name: "碧然德 12 枚装", price_range: "187", note: "什么值得买记录 187 元起；枚数不同，折算单枚更低，不入头条" }
+aliases: [滤芯, 碧然德滤芯, Brita滤芯, MAXTRA, 滤水壶滤芯, 净水壶滤芯]
+countries:
+  - { country: "中国", channel: "京东 / 天猫超市 / 天猫国际在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "碧然德 Maxtra 多效滤芯 6 枚装", scope: headline, price_min: 144.53, price_max: 144.53, checked_at: 2026-11-06, note: "什么值得买页面显示京东 144.53 元，未在京东商品页复核" }
+  - { platform: "天猫超市", spec: "碧然德 MAXTRA 系列 6 枚装", scope: headline, price_min: 106.03, price_max: 106.03, checked_at: 2026-11-06, note: "慢慢买记录需用券价 106.03 元；同页另有 148.08 元含淘金币抵扣记录" }
+  - { platform: "天猫国际", spec: "碧然德 MAXTRA 三代 滤芯 6 只装", scope: other-model, price_min: 240, price_max: 240, checked_at: 2026-11-06, note: "淘宝列表页天猫国际自营 240 元、8000+ 人付款；代次与 MAXTRA+ 标准版不同，不入头条" }
+price_gaps:
+  - { spec: "MAXTRA+ 标准版 6 枚装官方建议零售价", note: "官网产品页未给出价格，未采集" }
+  - { spec: "单枚装价格", note: "检索结果未覆盖单枚装，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-06
+  score: 74
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "6 枚 106.03–144.53 元，按半年用量折算单枚约 17.7–24.1 元；12 枚 187 元起折算更低"
+    durability:
+      score: 16
+      basis: "滤芯为一次性耗材，寿命由官方 150L 标称决定；本站无实测"
+    repurchase:
+      score: 24
+      basis: "滤芯属定期复购，6 枚装正好覆盖约半年，复购节奏明确"
+    evidence:
+      score: 13
+      basis: "京东 99% 好评度 + 两个阿里系渠道价；独立运营方实际 2 个，证据停在 B 级"
+  reasons:
+    - "6 枚装约半年用量，单枚折算 17.7–24.1 元"
+    - "京东优评 99% 好评度，印象集中在“没有水垢”"
+    - "106.03 元券后价是本期采集到的同规格低点"
+  caveats:
+    - "天猫超市 106.03 元需用券，非人人可得"
+    - "代次多，购买前需核对滤水壶型号"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/73700807a1e5db45ac4.html"
+      checked_at: 2026-11-06
+      spec: "碧然德 Maxtra 多效滤芯 6 枚装"
+      sample_basis: "页面显示 99% 好评度；买家印象为没有水垢 2459、耐用性佳 1220、方便省事 1181、安装便捷 901、出水迅速 704"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "没有水垢 2459、耐用性佳 1220"
+        - "安装便捷 901、出水迅速 704"
+      note: "页面未显示评价总数，样本量不可核"
+    - platform: "天猫超市"
+      checked_at: 2026-11-06
+      spec: "碧然德 MAXTRA 系列 6 枚装"
+      sample_basis: "慢慢买页面记录 6 枚装 106.03 元（需用券）；未显示评分与评价数"
+      stance: unclear
+      independence: same-group
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "6 枚装券后 106.03 元"
+      note: "仅价格记录，不计入口碑方向"
+    - platform: "碧然德中国官网"
+      url: "https://www.brita.cn/water-filter-system/water-filter-cartridges/maxtra-universal-plus-pack-6-cartridges"
+      checked_at: 2026-11-06
+      spec: "MAXTRA+ 标准版滤芯 6 枚装"
+      sample_basis: "官网产品页介绍 6 枚装可满足约半年用量，单枚可滤 150L；未给出评分与价格"
+      stance: unclear
+      independence: independent
+      group: "碧然德"
+      confidence: high
+      key_points:
+        - "官方称 6 枚装约半年用量"
+        - "单枚可滤 150L"
+      note: "官方参数，不计入口碑方向"
+  summary:
+    - "6 枚装约半年用量，渠道价 106.03–144.53 元"
+    - "京东 99% 好评度，但样本总数不可见"
+    - "代次与枚数组合多，头条只锁 MAXTRA+ 标准版 6 枚"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

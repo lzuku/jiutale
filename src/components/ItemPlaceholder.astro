@@ -1,0 +1,52 @@
+---
+interface ItemImage {
+  src: string;
+  alt: string;
+  credit: string;
+  license: string;
+  source_url?: string;
+  width: number;
+  height: number;
+}
+
+interface Props {
+  brand: string;
+  model: string;
+  name: string;
+  categoryLabel: string;
+  image?: ItemImage;
+}
+
+const { brand, model, name, categoryLabel, image } = Astro.props;
+const shortName = categoryLabel && name.startsWith(categoryLabel) ? name.slice(categoryLabel.length).trim() : name;
+const categoryLine = shortName ? `${categoryLabel} · ${shortName}` : categoryLabel;
+---
+
+<figure class="item-ph">
+  {image ? (
+    <>
+      <img
+        src={image.src}
+        alt={image.alt}
+        width={image.width}
+        height={image.height}
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption class="item-ph-credit">
+        图：{image.source_url
+          ? <a href={image.source_url} target="_blank" rel="noopener noreferrer nofollow">{image.credit}</a>
+          : image.credit} · {image.license}
+        {image.source_url && <span class="ph-credit-hint">（点击查看原始文件与许可）</span>}
+      </figcaption>
+    </>
+  ) : (
+    <div class="ph-inner" role="img" aria-label={`${brand} ${model} 图片占位，官方图待授权`}>
+      <span class="ph-kicker">图片位 · 待实拍</span>
+      <strong class="ph-brand">{brand}</strong>
+      <span class="ph-model">{model}</span>
+      <span class="ph-cat">{categoryLine}</span>
+      <span class="ph-lic">官方图待授权 · 可自购后实拍替换</span>
+    </div>
+  )}
+</figure>

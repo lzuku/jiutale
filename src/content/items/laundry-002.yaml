@@ -1,0 +1,83 @@
+id: laundry-002
+name: 滚筒式除尘器 40 张
+brand: 宜家
+model: BÄSTIS 贝思迪 滚筒式除尘器，灰色，40 张粘纸
+model_note: 本页只锁单支装 40 张；补充装单独售卖，价格不入头条。
+category: laundry
+price_scope: 单支 40 张
+test_duration: 30天
+suitable_for: 养宠、深色外套多，出门前需要快速粘掉浮毛与灰尘的人。
+unsuitable_for: 大面积地毯、床垫除毛，或希望水洗反复使用的人。
+pros:
+  - 40 张粘纸可逐层撕掉，粘性变弱时不用换整支
+  - 体积小，玄关、办公室抽屉都能放，出门前滚两下就用
+  - 宜家官网标价 4.99 元，试错成本低
+cons:
+  - 粘纸是持续耗材，用完要另买补充装
+  - 对嵌入织物的短毛、宠物硬毛抓取有限，需要反复滚
+  - 粘面暴露存放会沾灰，影响下一次使用
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "妙洁 粘毛滚筒", price_range: "未采集", note: "同类可撕式滚筒，未采到同规格公开价，暂不并入价格对比" }
+  - { name: "3M 思高 粘毛滚筒", price_range: "未采集", note: "同类产品，粘纸张数与替换装规格不同，只作方向对照" }
+aliases: [粘毛滚筒, 粘毛器, 除尘滚筒, 宜家粘毛器, 贝思迪, 粘尘纸]
+countries:
+  - { country: "中国", channel: "宜家官网 / 宜家门店在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "宜家中国官网", spec: "BÄSTIS 贝思迪 滚筒式除尘器 灰色 40 张", scope: headline, price_min: 4.99, price_max: 4.99, checked_at: 2026-11-06, note: "官网商品页显示 ¥4.99，会员满 349 元免邮" }
+  - { platform: "淘宝（宜家代购）", spec: "贝思迪 粘毛滚筒 40 张", scope: headline, price_min: 6, price_max: 6, checked_at: 2026-11-06, note: "代购页 6.00 元，含代购加价；另有 7.99、9.99 元同款" }
+  - { platform: "宜家中国官网", spec: "BÄSTIS 贝思迪 补充装", scope: other-model, price_min: 19.99, price_max: 19.99, checked_at: 2026-11-06, note: "补充装价格，非单支装，不入头条" }
+price_gaps:
+  - { spec: "补充装具体张数", note: "官网页面未在检索结果中给出张数，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-06
+  score: 62
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "单支 4.99 元，40 张；代购 6 元，价差主要来自代购加价，本体定价低"
+    durability:
+      score: 15
+      basis: "塑料手柄无实测耐久数据；粘纸为一次性耗材，用完需补"
+    repurchase:
+      score: 15
+      basis: "复购发生在补充装（官网 19.99 元），但补充装张数未采到，单张成本无法算"
+    evidence:
+      score: 10
+      basis: "官网与代购两条价格记录，暂无用户评分样本；等级 B 只代表价格可核，不代表口碑充分"
+  reasons:
+    - "单支 4.99 元，试错成本低"
+    - "40 张可逐层撕，粘性下降不用换整支"
+    - "体积小，玄关和办公室都能放"
+  caveats:
+    - "补充装张数未采集，长期单张成本算不出来"
+    - "对嵌入织物的短毛抓取有限"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "宜家中国官网"
+      url: "https://www.ikea.cn/cn/zh/p/baestis-bei-si-di-gun-tong-shi-chu-chen-qi-hui-se-70425627/"
+      checked_at: 2026-11-06
+      spec: "BÄSTIS 贝思迪 滚筒式除尘器 灰色 40 张"
+      sample_basis: "官网商品页：标注 40 张粘纸、¥4.99；页内清洁用品榜第 5 名，无用户评分"
+      stance: unclear
+      independence: independent
+      group: "宜家"
+      confidence: high
+      key_points:
+        - "官方描述可用于衣服、家具和汽车表面除尘"
+        - "页面标注 40 张粘纸"
+      note: "仅官方参数，不计入口碑方向"
+  summary:
+    - "官方定位是衣物、家具、汽车表面除尘，不是大面积地毯除毛"
+    - "耗材补充装单独售卖"
+  method: 编辑摘要
+
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格来自宜家官网与代购页，未实测

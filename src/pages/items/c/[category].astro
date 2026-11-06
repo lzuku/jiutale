@@ -1,0 +1,124 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ItemCard from '../../../components/ItemCard.astro';
+import {
+  categoryDescriptions,
+  categoryLabels,
+  getCategoryLead,
+  getItems,
+  sortByUpdated,
+  type Category,
+} from '../../../lib/items';
+import { getEvidenceTier } from '../../../lib/reputation';
+
+export function getStaticPaths() {
+  return (Object.keys(categoryLabels) as Category[]).map((category) => ({ params: { category } }));
+}
+
+const { category } = Astro.params as { category: Category };
+const label = categoryLabels[category];
+const desc = categoryDescriptions[category];
+const all = await getItems();
+const categories = Object.keys(categoryLabels) as Category[];
+const entries = sortByUpdated(all.filter((entry) => entry.data.category === category));
+const lead = getCategoryLead(entries);
+// 重排后若品类第 1 名的证据仍只有 C 级（或打分低于 60），显式说明结论待补证，不假装权威
+const categoryPicks = entries
+  .filter((entry) => entry.data.editor_pick && entry.data.editor_pick.tier !== 'none')
+  .sort((a, b) => a.data.editor_pick!.category_rank - b.data.editor_pick!.category_rank);
+const primary = categoryPicks.find((entry) => entry.data.editor_pick!.tier === 'primary');
+const primaryEvidence = primary ? getEvidenceTier(primary.data) : null;
+const weakEvidence = Boolean(
+  primary &&
+    primaryEvidence &&
+    (primaryEvidence.tier === 'C' || primary.data.editor_pick!.score < 60),
+);
+const countOf = (key: Category) => all.filter((entry) => entry.data.category === key).length;
+const total = all.length;
+---
+
+<BaseLayout
+  title={`${label} · 全部商品`}
+  description={`${label}类目前收录 ${entries.length} 件，按更新时间排列。${desc}。每个品类只给一个结论。`}
+>
+  <header class="page-band">
+    <div class="container page-band-inner">
+      <nav class="breadcrumbs" aria-label="面包屑">
+        <a href="/">首页</a><span>/</span><a href="/items">全部商品</a><span>/</span><span>{label}</span>
+      </nav>
+      <p class="eyebrow">ALL ITEMS / {category.toUpperCase()}</p>
+      <h1>{label}</h1>
+      <p>{desc}。当前收录 {entries.length} 件，按更新时间排列，不是推荐排序。{lead}</p>
+      {weakEvidence && (
+        <div class="disclosure-box category-evidence-note">
+          <strong>该类目前证据偏弱，结论待补证。</strong>
+          <p>本月首选「{primary!.data.name}」编辑打分 {primary!.data.editor_pick!.score} 分，但公开证据为 {primaryEvidence!.label}（{primaryEvidence!.sourceCount} 个可核来源）。排序按现有分数与证据等级得出，不代表已完成横向实测，后续补到第二、第三来源后会重新评定。</p>
+        </div>
+      )}
+    </div>
+  </header>
+
+  <div class="container items-page">
+    <nav class="filter-chips filter-chips--scroll items-chips" aria-label="按品类筛选">
+      <a href="/items">全部 <span class="chip-count">{total}</span></a>
+      {categories.map((key) => (
+        <a
+          href={`/items/c/${key}`}
+          class:list={{ 'is-active': key === category }}
+          aria-current={key === category ? 'page' : undefined}
+        >{categoryLabels[key]} <span class="chip-count">{countOf(key)}</span></a>
+      ))}
+    </nav>
+
+    <div class="items-layout">
+      <aside class="items-nav" aria-label="品类导航">
+        <p class="items-nav-title">// 品类</p>
+        <ul>
+          <li>
+            <a href="/items"><span>全部</span><span class="items-nav-count">{total}</span></a>
+          </li>
+          {categories.map((key) => (
+            <li>
+              <a
+                href={`/items/c/${key}`}
+                class:list={{ 'is-active': key === category }}
+                aria-current={key === category ? 'page' : undefined}
+              >
+                <span>{categoryLabels[key]}</span><span class="items-nav-count">{countOf(key)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </aside>
+
+      <div class="items-main">
+        <p class="archive-status">{label} · 共 {entries.length} 件</p>
+        {entries.length > 0 ? (
+          <div class="items-grid items-grid--full">
+            {entries.map((entry) => <ItemCard entry={entry} variant="index" />)}
+          </div>
+        ) : (
+          <div class="items-empty">
+            <h3>该品类暂未收录</h3>
+            <p>骨架里已列出位置，采集完成后会补上。可以先看看 <a class="text-link" href="/items">其他品类</a>。</p>
+          </div>
+        )}
+        <p class="items-more"><a class="text-link" href="/items">← 返回全部商品</a></p>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .category-evidence-note {
+    margin-top: var(--space-3);
+    max-width: 60ch;
+    background: rgba(232, 200, 0, 0.1);
+    border-left: 3px solid var(--c-accent);
+    color: #f2f4f6;
+  }
+  .category-evidence-note p {
+    color: #c7ccd4;
+    margin-top: 6px;
+  }
+</style>

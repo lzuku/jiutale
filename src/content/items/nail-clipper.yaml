@@ -1,0 +1,115 @@
+﻿id: personal-002
+name: 平口指甲刀
+brand: 贝印
+model: 119 / KF-1000
+category: personal
+price_scope: 119 系列单把
+test_duration: 30天
+suitable_for: 需要日常修整手指甲，并愿意按个人指甲条件控制修剪力度的人。
+unsuitable_for: 需要处理厚硬趾甲或特殊护理需求的人，应先确认专用工具与专业建议。
+pros:
+  - 待实测：刃口咬合与修剪整齐度
+  - 待实测：握持时是否容易控制方向
+  - 待实测：体积是否便于收纳与携带
+cons:
+  - 待实测：修剪厚硬指甲时的适用限制
+  - 待实测：金属表面是否容易留下划痕
+  - 待实测：长期使用后的刃口状态
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 斜口指甲刀, price_range: "8-20", note: "待实测：边角修整与控制难度" }
+  - { name: 大号趾甲刀, price_range: "15-35", note: "待实测：开口尺寸与适用指甲类型" }
+price_refs:
+  - { platform: "京东", spec: "001系列 中号M 单把", scope: other-model, price_min: 29.6, price_max: 29.6, checked_at: 2026-11-04, note: "转述（比价站），自营补贴价；001 系列，非 119" }
+  - { platform: "淘宝/天猫", spec: "119系列防飞溅指甲钳 单把", scope: headline, price_min: 28.8, price_max: 49.9, checked_at: 2026-11-04, note: "列表页直显，119 系列多店区间" }
+  - { platform: "拼多多", spec: "001系列 单把", scope: other-model, price_min: 15.9, price_max: 15.9, checked_at: 2026-11-04, note: "转述（爆料页），多人团价；001 系列，非 119" }
+
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-04
+  score: 75
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "同规格采集价 119 系列 ¥28.8-49.9 淘宝直显；001 系列转述价不入头条；与斜口款 ¥8-20、大号趾甲刀 ¥15-35 对照"
+    durability:
+      score: 10
+      basis: "本站实测未开始，仅公开评价：摘要称刀刃锋利、防飞溅收纳壳被广泛认可；未见失效反馈；无多批次对照"
+    repurchase:
+      score: 20
+      basis: "耐用品几乎无耗材；摘要称 15-50 元到手价被普遍认为物有所值；复购数据未核实"
+    evidence:
+      score: 25
+      basis: "淘宝列表页一款显示 4.9 分、2000+ 评价，Skinsli 显示 5.0 分；双源评分且评价量过千；6 国在售"
+  reasons:
+    - "刀刃锋利、剪切省力，防飞溅收纳壳设计被广泛认可"
+    - "淘宝列表页一款显示 4.9 分、2000+ 评价"
+    - "15-50 元到手价被普遍认为物有所值"
+  caveats:
+    - "京东与拼多多价格来自比价/爆料转述，未直采"
+updated_at: 2026-11-05
+
+aliases: [指甲刀, 指甲钳, 指甲剪, nail clipper]
+
+reputation:
+  score: 4.9
+  review_count: 2000
+  sources:
+    - platform: "京东优评（119 系列 M）"
+      url: "http://yp.jd.com/16721bc22e9d2b631949.html"
+      checked_at: 2026-11-05
+      spec: "119 系列 中号 M"
+      sample_basis: "页面显示 119 系列中号 M 好评度 97%；买家印象计数：精致美观 61、清爽舒适 56、手感扎实 18"
+      stance: pro
+      independence: same-group
+      group: "京东"
+      confidence: high
+      key_points:
+        - "买家称锋利、防飞溅、手感扎实、做工精致"
+        - "也有人写价格小贵但比较好用"
+      note: "京东只显示好评度不显示评价总数；买家印象计数为标签聚合"
+    - platform: "京东单品晒单（100011337608）"
+      url: "https://club.jd.com/repay/100011337608_T6NbPsRzjZUtdhqGX66Ywn-F_1.html"
+      checked_at: 2026-11-05
+      spec: "119 系列（型号未标）"
+      sample_basis: "单条晒单评价，5 分"
+      stance: pro
+      independence: same-group
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "买家称指甲钳锋利、附带锉刀打磨方便、五星好评"
+      note: "单条样本，代表性有限"
+    - platform: "淘宝/天猫列表页"
+      url: "https://www.taobao.com/list/product/%E6%97%A5%E6%9C%AC%E5%85%B3%E5%B1%B1%E5%85%AD%E6%8C%87%E7%94%B2%E5%88%80.htm"
+      checked_at: 2026-11-05
+      spec: "119 高端款"
+      score: 4.9
+      sample_basis: "列表页显示 4.9 分、1000+ 评价（119 高端款）；同页另一款为 4.7 分/700+ 评价"
+      stance: pro
+      independence: independent
+      group: "淘宝"
+      confidence: medium
+      key_points:
+        - "评价标签以质量很好\"锋利防夹无毛刺为主"
+      note: "列表页聚合多个店铺，无法对应单一 SKU；评分为店铺展示口径"
+  summary:
+    - "刀刃锋利、剪切省力是核心好评点"
+    - "防飞溅收纳壳设计被广泛认可"
+    - "约15-50元的到手价被普遍认为物有所值"
+  method: 编辑摘要
+
+countries:
+  - { country: "日本", channel: "品牌原产国（零售页标注日本制造）", as_of: "2026-11" }
+  - { country: "中国", channel: "京东自营列表在售", as_of: "2026-11" }
+  - { country: "美国", channel: "美国沃尔玛在售 KF1001 $18.99", as_of: "2026-11" }
+  - { country: "中国台湾", channel: "BigGo 比价 KF-1001 NT$129", as_of: "2026-11" }
+  - { country: "韩国", channel: "Skinsli 在售 KF-1000 $18.00", as_of: "2026-11" }
+  - { country: "印度尼西亚", channel: "Tokopedia 在售", as_of: "2026-11" }
+last_reviewed_at: 2026-11-04
+review_log:
+  - date: 2026-11-04
+    note: 收录完成，未实测

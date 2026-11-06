@@ -1,0 +1,134 @@
+id: humidity-002
+name: 除湿机 22L/天 家用
+brand: 德业
+model: DYD-T22A3
+model_note: 本页只锁 DYD-T22A3；DYD-W20A3（20L）、DYD-D50A3（50L）与工业机型均不入头条。
+category: humidity
+price_scope: DYD-T22A3
+test_duration: 30天
+suitable_for: 南方回南天、40–50㎡ 客厅或卧室需要整屋除湿，预算 1100–1400 元的人。
+unsuitable_for: 只想给衣柜局部除湿，或预算 200 元以内的人。
+pros:
+  - 同型号三平台价格可核：苏宁 1,388 元、淘宝 1,178 元、京东国补后 1,098.23 元
+  - 京东优评 99% 好评度，买家印象为“除湿强劲 4210”“易于操控 3070”；苏宁旗舰店好评率 100%
+  - 上海市消保委 20 款除湿机测评中，德业被列为综合表现优秀的样品之一
+cons:
+  - 同一型号容量口径不一致：京东标题写 25 升/天，苏宁商品页写 22 升/天
+  - 三平台价差约 290 元，1,098.23 元为 10-20 的国补+券快照
+  - 压缩机机型的工作噪音与水箱容量未在本次采集中拿到官方数值
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "德业 DYD-W20A3 20L/天", price_range: "未采集", note: "同品牌小户型款，除湿量更低，未采到同规格公开价" }
+  - { name: "美的 / 欧井 除湿机", price_range: "未采集", note: "消保委测评同列综合优秀，具体型号与价格未采集，只作方向对照" }
+aliases: [除湿机, 抽湿机, 德业除湿机, 回南天除湿, 家用除湿器]
+countries:
+  - { country: "中国", channel: "苏宁 / 京东 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁", spec: "德业 DYD-T22A3 除湿机", scope: headline, price_min: 1388, price_max: 1388, checked_at: 2026-11-06, note: "苏宁商品页直显 ¥1388.00，德业电器旗舰店销售，页面显示好评率 100%" }
+  - { platform: "淘宝", spec: "德业 DYD-T22A3 25 升", scope: headline, price_min: 1178, price_max: 1178, checked_at: 2026-11-06, note: "淘宝列表页直显 1178 元，96 人付款" }
+  - { platform: "京东", spec: "德业 DYD-T22A3 22L/D", scope: headline, price_min: 1098.23, price_max: 1098.23, checked_at: 2026-10-20, note: "什么值得买记录京东自营 1098.23 元（需用券、含国补），页面标好评率 99%" }
+price_gaps:
+  - { spec: "DYD-T22A3 官方建议零售价", note: "德业官网检索结果未给出该型号价格，未采集" }
+  - { spec: "水箱容量与额定功率", note: "本次检索结果未给出，未采集" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-06
+  score: 80
+  score_breakdown:
+    price_value:
+      score: 19
+      basis: "同型号 1,098.23–1,388 元，价差约 290 元；国补价不是人人可得，按苏宁常规价看偏高"
+    durability:
+      score: 22
+      basis: "压缩机除湿机结构成熟，德业为专业除湿品牌；上海市消保委测评列为综合优秀，但无本站长测"
+    repurchase:
+      score: 16
+      basis: "整机属耐用品，复购周期长；滤网与冷媒维修成本未采集"
+    evidence:
+      score: 23
+      basis: "京东 99% 好评度、苏宁 100% 好评率、消保委测评三方同向，另有淘宝价格；证据 A 级"
+  reasons:
+    - "同型号三平台价格可核，1,098.23 元是国补后低点"
+    - "京东优评 99%，买家印象集中在除湿强劲"
+    - "上海市消保委测评把德业列入综合优秀样品"
+  caveats:
+    - "22L/天与 25L/天两种容量口径并存"
+    - "低价依赖国补与券，常规价接近 1,400 元"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/6728f6f9ff097a4474b8.html"
+      checked_at: 2026-11-06
+      spec: "德业除湿机 DYD-T22A3"
+      sample_basis: "京东优评页面显示 99% 好评度；买家印象为除湿强劲 4210、易于操控 3070、非常好用 1753、美观大方 1745、声音很轻 1057"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "除湿强劲 4210、易于操控 3070"
+        - "声音很轻 1057、不占空间 735"
+      note: "印象计数为除湿机类目聚合，未单独标注 T22A3 评价总数"
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0070138810/12403361084.html"
+      checked_at: 2026-11-06
+      spec: "德业 DYD-T22A3 22 升/天"
+      sample_basis: "苏宁商品页显示 ¥1388.00，德业电器旗舰店好评率 100%；评价总数未在检索结果中显示"
+      stance: pro
+      independence: independent
+      group: "苏宁"
+      confidence: medium
+      key_points:
+        - "旗舰店好评率 100%"
+        - "页面容量口径为 22 升/天"
+      note: "未显示评价条数，100% 好评率需谨慎看待"
+    - platform: "上海市消保委测评（经新民晚报）"
+      url: "https://img1.xinmin.cn/xmwb/2025-05-23/60523.pdf"
+      checked_at: 2026-11-06
+      spec: "20 款除湿机样品（含德业）"
+      sample_basis: "上海市消保委对 20 款除湿机做对比测评，除湿量实测相差 41.7%、耗电量相差近一倍；综合表现优秀的样品包括德业、西屋、美的、欧井、海信、TCL"
+      stance: pro
+      independence: independent
+      group: "上海市消保委"
+      confidence: high
+      key_points:
+        - "德业列入综合表现优秀样品"
+        - "样品间除湿量实测差异达 41.7%"
+      note: "第三方对比测评，非用户评价；未给出德业具体型号得分"
+    - platform: "淘宝"
+      checked_at: 2026-11-06
+      spec: "德业 DYD-T22A3 25 升"
+      sample_basis: "列表页直显 1178 元、96 人付款；未显示评分"
+      stance: unclear
+      independence: same-group
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "同型号 1178 元"
+      note: "仅价格，不计入口碑方向"
+  divergences:
+    - topic: "同一型号标 22L/天 还是 25L/天"
+      why: "厂商标称口径可能对应不同温湿度工况（如 30℃/RH80% 与 27℃/RH60%），本页不判定哪个为准"
+      confidence: medium
+      sides:
+        - platform: "苏宁商品页"
+          claim: "除湿量 22 升/天"
+          basis: "商品标题与参数区"
+        - platform: "京东商品页"
+          claim: "除湿量 25 升/天、适用 45㎡"
+          basis: "商品标题"
+  summary:
+    - "同型号三平台 1,098.23–1,388 元，价差明显"
+    - "京东 99%、苏宁 100%，消保委测评同向"
+    - "22L/天与 25L/天口径并存，购买前需按房间面积核对"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格与口碑来自公开页面，未实测

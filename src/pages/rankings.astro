@@ -1,0 +1,238 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { siteConfig } from '../config';
+import EvidenceBar from '../components/EvidenceBar.astro';
+import {
+  categoryLabels,
+  formatDate,
+  formatVoteCounts,
+  getItems,
+  getPicksByCategory,
+  getPriceHeadline,
+  sortByUpdated,
+  type Category,
+} from '../lib/items';
+import { getEvidenceTier } from '../lib/reputation';
+
+const items = await getItems();
+const archive = sortByUpdated(items);
+const categories = Object.keys(categoryLabels) as Category[];
+const decidedAt = items.find((entry) => entry.data.editor_pick)?.data.editor_pick?.decided_at;
+// 100 件规模：每类先展示 2 件备选，其余折叠进 details，避免一次铺 90 张备选卡。
+const ALT_PREVIEW = 2;
+const picks = categories.flatMap((category) => getPicksByCategory(items, category));
+const rankingSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: '就它了 · 编辑推荐榜',
+  numberOfItems: picks.length,
+  itemListElement: picks.map((entry, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: `${entry.data.brand} ${entry.data.name}`,
+    url: `${siteConfig.url.replace(/\/$/, '')}/items/${entry.id}`,
+  })),
+};
+---
+
+<BaseLayout
+  title="编辑推荐榜"
+  schema={rankingSchema}
+  description="每个品类由编辑组按公开四维标准选出本月首选与备选；投票用于印证与复核，不改变推荐排序。打分拆解全部公开。"
+>
+  <header class="page-band">
+    <div class="container page-band-inner">
+      <p class="eyebrow">EDITOR PICKS</p>
+      <h1>编辑推荐榜</h1>
+      <p>排序依据是编辑四维打分，不是票数；不接受品牌付费排位。每件商品公开打分拆解、推荐理由与慎入点。</p>
+    </div>
+  </header>
+  <div class="container">
+    <aside class="method-note" aria-label="推荐口径">
+      <strong>推荐口径 · 看榜前请读</strong>
+      <p>每个品类由编辑组按同一套四维标准打分：价格与规格匹配、耐用与做工、复购与耗材成本、公开证据充分度，各 25 分，满分 100。分数最高的为「本月首选」，其余为「备选」。</p>
+      <p>投票用于印证与复核，不改变推荐排序。某件商品样本满 10 且认可率低于 40% 时，自动标记「复核中」，复核结果公开。复评周期：完成实测的条目每 30 天复评一次。详见 <a href="/standards#editor-pick">方法论</a>。</p>
+      <p>价格为采集日快照，随活动与会员权益变动，仅供比较参考。</p>
+      <p>本站只做推荐与评选，不提供购物链接，不参与交易，不接受厂商合作与付费上榜。</p>
+      {siteConfig.seedSample && <p class="seed-note">{siteConfig.seedLabel}</p>}
+      <p><button type="button" class="button button-secondary" data-copy-link>复制本页链接</button></p>
+    </aside>
+
+    {categories.map((category) => {
+      const picks = getPicksByCategory(items, category);
+      const primary = picks.find((entry) => entry.data.editor_pick!.tier === 'primary');
+      const alternatives = picks.filter((entry) => entry.data.editor_pick!.tier === 'alternative');
+      const visibleAlts = alternatives.slice(0, ALT_PREVIEW);
+      const foldedAlts = alternatives.slice(ALT_PREVIEW);
+      const primaryEvidence = primary ? getEvidenceTier(primary.data) : null;
+      return (
+        <section class="ranking-block" aria-labelledby={`pick-${category}`}>
+          <div class="section-head">
+            <div class="stitle">
+              <span class="stitle-en">// {categoryLabels[category]}</span>
+              <h2 class="stitle-cn" id={`pick-${category}`}>{categoryLabels[category]} · 本月推荐{decidedAt ? <small class="pick-decided">评定于 {formatDate(decidedAt)}</small> : null}<svg class="stitle-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" fill="none" stroke-width="1.5" /></svg></h2>
+            </div>
+            <a class="text-link" href={`/items/c/${category}`}>该品类全部收录</a>
+          </div>
+          {primary ? (
+            <article class="pick-primary corner-frame" data-live-slug={primary.id}>
+              <div class="pick-primary-main">
+                <span class="pick-tier">本月首选 · 品类第 1</span>
+                <span class:list={['evidence-badge', `evidence-badge--${primaryEvidence!.tier.toLowerCase()}`]}>{primaryEvidence!.label}</span>
+                <h3><a href={`/items/${primary.id}`}><span class="title-group"><b>{primary.data.brand}</b> <span class="tt-name">{primary.data.name}</span></span></a></h3>
+                <p class="pick-spec"><span class="item-model">{primary.data.model}</span></p>
+                {primary.data.suitable_for && <p class="pick-suitable">适合：{primary.data.suitable_for}</p>}
+                <ul class="pick-reasons">
+                  {primary.data.editor_pick!.reasons.map((reason) => <li>{reason}</li>)}
+                </ul>
+                {primary.data.editor_pick!.caveats.length > 0 && (
+                  <p class="pick-caveats">慎入点：{primary.data.editor_pick!.caveats.join('；')}</p>
+                )}
+                <p class="pick-score-line">
+                  <strong>{primary.data.editor_pick!.score}</strong> 编辑打分
+                  {primary.data.test_status !== 'tested' && <small>依据：公开证据与口碑</small>}
+                </p>
+                <p class="pick-live" data-live-counts><span data-live-counts-text>{formatVoteCounts(primary.data.votes)}</span></p>
+                <EvidenceBar entry={primary} />
+                <details class="pick-breakdown">
+                  <summary>打分拆解（含依据）</summary>
+                  <dl>
+                    <div class="bd-row"><dt>价格与规格 <strong>{primary.data.editor_pick!.score_breakdown.price_value.score} / 25</strong></dt><dd class="bd-basis">{primary.data.editor_pick!.score_breakdown.price_value.basis}</dd></div>
+                    <div class="bd-row"><dt>耐用与做工 <strong>{primary.data.editor_pick!.score_breakdown.durability.score} / 25</strong></dt><dd class="bd-basis">{primary.data.editor_pick!.score_breakdown.durability.basis}</dd></div>
+                    <div class="bd-row"><dt>复购与耗材 <strong>{primary.data.editor_pick!.score_breakdown.repurchase.score} / 25</strong></dt><dd class="bd-basis">{primary.data.editor_pick!.score_breakdown.repurchase.basis}</dd></div>
+                    <div class="bd-row"><dt>公开证据 <strong>{primary.data.editor_pick!.score_breakdown.evidence.score} / 25</strong></dt><dd class="bd-basis">{primary.data.editor_pick!.score_breakdown.evidence.basis}</dd></div>
+                  </dl>
+                </details>
+              </div>
+            </article>
+          ) : (
+            <p class="section-desc">本月首选评审中。</p>
+          )}
+          {visibleAlts.length > 0 && (
+            <div class="pick-alt-list">
+              {visibleAlts.map((entry) => {
+                const pick = entry.data.editor_pick!;
+                const ev = getEvidenceTier(entry.data);
+                return (
+                  <article class="pick-alt" data-live-slug={entry.id}>
+                    <div class="pick-alt-head">
+                      <span class="pick-tier pick-tier-alt">备选 · 品类第 {pick.category_rank}</span>
+                      <span class:list={['evidence-badge', `evidence-badge--${ev.tier.toLowerCase()}`]}>{ev.label}</span>
+                      <h3><a href={`/items/${entry.id}`}><span class="title-group"><b>{entry.data.brand}</b> <span class="tt-name">{entry.data.name}</span></span></a></h3>
+                      <span class="pick-alt-score">编辑打分 <strong>{pick.score}</strong></span>
+                    </div>
+                    <p class="pick-spec"><span class="item-model">{entry.data.model}</span></p>
+                    {entry.data.suitable_for && <p class="pick-suitable">适合：{entry.data.suitable_for}</p>}
+                    <p class="pick-alt-reason">{pick.reasons[0]}</p>
+                    <p class="pick-live" data-live-counts><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></p>
+                    <EvidenceBar entry={entry} />
+                    <details class="pick-breakdown">
+                      <summary>打分拆解与慎入点</summary>
+                      <dl>
+                        <div class="bd-row"><dt>价格与规格 <strong>{pick.score_breakdown.price_value.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.price_value.basis}</dd></div>
+                        <div class="bd-row"><dt>耐用与做工 <strong>{pick.score_breakdown.durability.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.durability.basis}</dd></div>
+                        <div class="bd-row"><dt>复购与耗材 <strong>{pick.score_breakdown.repurchase.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.repurchase.basis}</dd></div>
+                        <div class="bd-row"><dt>公开证据 <strong>{pick.score_breakdown.evidence.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.evidence.basis}</dd></div>
+                      </dl>
+                      {pick.caveats.length > 0 && <p class="pick-caveats">慎入点：{pick.caveats.join('；')}</p>}
+                    </details>
+                  </article>
+                );
+              })}
+            </div>
+          )}
+          {foldedAlts.length > 0 && (
+            <details class="pick-alt-more">
+              <summary>展开该品类其余 {foldedAlts.length} 件备选</summary>
+              <div class="pick-alt-list">
+                {foldedAlts.map((entry) => {
+                  const pick = entry.data.editor_pick!;
+                  const ev = getEvidenceTier(entry.data);
+                  return (
+                    <article class="pick-alt" data-live-slug={entry.id}>
+                      <div class="pick-alt-head">
+                        <span class="pick-tier pick-tier-alt">备选 · 品类第 {pick.category_rank}</span>
+                        <span class:list={['evidence-badge', `evidence-badge--${ev.tier.toLowerCase()}`]}>{ev.label}</span>
+                        <h3><a href={`/items/${entry.id}`}><span class="title-group"><b>{entry.data.brand}</b> <span class="tt-name">{entry.data.name}</span></span></a></h3>
+                        <span class="pick-alt-score">编辑打分 <strong>{pick.score}</strong></span>
+                      </div>
+                      <p class="pick-spec"><span class="item-model">{entry.data.model}</span></p>
+                      {entry.data.suitable_for && <p class="pick-suitable">适合：{entry.data.suitable_for}</p>}
+                      <p class="pick-alt-reason">{pick.reasons[0]}</p>
+                      <p class="pick-live" data-live-counts><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></p>
+                      <EvidenceBar entry={entry} />
+                      <details class="pick-breakdown">
+                        <summary>打分拆解与慎入点</summary>
+                        <dl>
+                          <div class="bd-row"><dt>价格与规格 <strong>{pick.score_breakdown.price_value.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.price_value.basis}</dd></div>
+                          <div class="bd-row"><dt>耐用与做工 <strong>{pick.score_breakdown.durability.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.durability.basis}</dd></div>
+                          <div class="bd-row"><dt>复购与耗材 <strong>{pick.score_breakdown.repurchase.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.repurchase.basis}</dd></div>
+                          <div class="bd-row"><dt>公开证据 <strong>{pick.score_breakdown.evidence.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.evidence.basis}</dd></div>
+                        </dl>
+                        {pick.caveats.length > 0 && <p class="pick-caveats">慎入点：{pick.caveats.join('；')}</p>}
+                      </details>
+                    </article>
+                  );
+                })}
+              </div>
+            </details>
+          )}
+        </section>
+      );
+    })}
+
+    <section class="ranking-block" id="archive" aria-labelledby="archive-title">
+      <div class="section-head">
+        <div class="stitle">
+          <span class="stitle-en">// 全部收录</span>
+          <h2 class="stitle-cn" id="archive-title">收录目录<svg class="stitle-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" fill="none" stroke-width="1.5" /></svg></h2>
+        </div>
+      </div>
+      <p class="section-desc">100 件规模下不再铺整卡，改为紧凑目录：品牌、商品、价格与表态人数一行读完。选择分类可筛选。</p>
+      <div class="filter-chips" aria-label="按分类筛选">
+        <a href="/rankings#archive" data-filter="all" data-label="全部" class="is-active">全部</a>
+        {categories.map((category) => <a href={`/rankings?category=${category}#archive`} data-filter={category} data-label={categoryLabels[category]}>{categoryLabels[category]}</a>)}
+      </div>
+      <p class="archive-status" id="archive-status" aria-live="polite">显示全部 {archive.length} 件收录商品</p>
+      <ul class="archive-rows" id="archive-list">
+        {archive.map((entry) => {
+          const price = getPriceHeadline(entry.data);
+          return (
+            <li class="archive-row js-category-item" data-category={entry.data.category}>
+              <a class="archive-row-main" href={`/items/${entry.id}`}>
+                <span class="archive-row-brand">{entry.data.brand}</span>
+                <span class="archive-row-name">{entry.data.name}</span>
+              </a>
+              <span class="archive-row-meta">{categoryLabels[entry.data.category]} · {price ? `¥${price.text}` : '未采集'}</span>
+              <span class="archive-row-live" data-live-counts><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></span>
+            </li>
+          );
+        })}
+      </ul>
+      <div class="empty-state" id="category-empty" hidden><h3>该分类暂无收录商品</h3><p>可切换到其他分类，或稍后再查看。</p></div>
+    </section>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-filter]'));
+    const allowed = ['all', ...links.map((link) => link.dataset.filter!).filter((key) => key && key !== 'all')];
+    const requested = params.get('category') ?? 'all';
+    const selected = allowed.includes(requested) ? requested : 'all';
+    const labels: Record<string, string> = {};
+    links.forEach((link) => { if (link.dataset.filter) labels[link.dataset.filter] = link.dataset.label ?? link.dataset.filter; });
+    let visible = 0;
+    document.querySelectorAll<HTMLElement>('.js-category-item').forEach((card) => {
+      const show = selected === 'all' || card.dataset.category === selected;
+      card.hidden = !show;
+      if (show) visible += 1;
+    });
+    links.forEach((link) => {
+      link.classList.toggle('is-active', link.dataset.filter === selected);
+    });
+    const status = document.querySelector<HTMLElement>('#archive-status');
+    if (status) status.textContent = `${labels[selected] ?? '全部'}分类 · 显示 ${visible} 件收录商品`;
+    const empty = document.querySelector<HTMLElement>('#category-empty');
+    if (empty) empty.hidden = visible !== 0;
+  </script>
+</BaseLayout>

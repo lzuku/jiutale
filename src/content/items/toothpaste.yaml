@@ -1,0 +1,120 @@
+﻿id: personal-004
+name: 日常护理牙膏
+brand: 舒适达
+model: 多效护理 120g ~ 180g
+model_note: 采集到 120g 与 180g 两个在售规格，未确认单一规格
+category: personal
+price_scope: 多效护理 120g 单支
+test_duration: 30天
+suitable_for: 需要按成分表选择日常牙膏，并愿意结合个人口腔情况判断的人。
+unsuitable_for: 存在持续口腔不适，或期望牙膏替代检查与专业护理的人。
+pros:
+  - 待实测：膏体挤出与日常使用便利度
+  - 待实测：口味与漱口后的主观感受
+  - 待实测：成分与规格信息是否便于核对
+cons:
+  - 待实测：个体口味与成分耐受差异
+  - 待实测：软管接近用尽时的挤出情况
+  - 待实测：不同渠道规格与价格的核对成本
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 常规含氟牙膏, price_range: "10-25", note: "待实测：成分表、口味与日常场景差异" }
+  - { name: 低研磨牙膏, price_range: "20-40", note: "待核对：适用人群、成分与专业建议" }
+price_refs:
+  - { platform: "京东", spec: "多效护理 120g 单支", scope: headline, price_min: 14.31, price_max: 14.31, checked_at: 2026-11-04, note: "转述来源（第三方爆料页），京东活动价（11-03），未直采" }
+  - { platform: "淘宝/天猫", spec: "天猫超市70g / 淘宝100g起", scope: cross-spec, price_min: 14.9, price_max: 15.4, checked_at: 2026-11-04, note: "转述来源；70g/100g 混列，未拆分" }
+  - { platform: "拼多多", spec: "牙龈护理 100g+30g×2", scope: other-model, price_min: 16.03, price_max: 16.03, checked_at: 2026-11-04, note: "转述来源（附订单截图），牙龈护理系列，非本型号" }
+price_gaps:
+  - { spec: "多效护理 70g", note: "与 100g 混列，未拆分" }
+  - { spec: "多效护理 100g", note: "与 70g 混列，未拆分" }
+  - { spec: "多效护理 180g", note: "在售规格，未采集到单支价" }
+
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-04
+  score: 65
+  score_breakdown:
+    price_value:
+      score: 15
+      basis: "同规格采集价 ¥14.31（120g，转述），其余规格不入头条；高于常规含氟牙膏 ¥10-25；抗敏感定位视为额外价值"
+    durability:
+      score: 10
+      basis: "本站实测未开始，仅公开评价：摘要称温和不刺激为高频反馈；部分款膏体偏稀；无多批次对照"
+    repurchase:
+      score: 20
+      basis: "按月更换，转述价约 ¥14-16/支，成本可接受；口碑摘要未见复购率数据"
+    evidence:
+      score: 20
+      basis: "京东显示 99% 好评（评价数未公开），塔吉特在售款 4.64/5；双源但评价量未公开；4 国在售"
+  reasons:
+    - "缓解冷热酸甜刺激的效果是最常见好评点"
+    - "牙医推荐背景被认为增强可信度"
+    - "塔吉特在售款 4.64/5"
+  caveats:
+    - "三条价格全部来自转述页，非商品页直采"
+    - "部分款膏体偏稀"
+updated_at: 2026-11-05
+
+aliases: [牙膏, 洁齿, toothpaste]
+
+reputation:
+  score: 4.64
+  sources:
+    - platform: "京东优评（多效护理 180g）"
+      url: "http://yp.jd.com/1675082c120b8c0d3d085.html"
+      checked_at: 2026-11-05
+      spec: "多效护理 180g"
+      sample_basis: "页面显示多效护理 180g 好评度 99%；买家印象标签含口气清新 3347、温和无刺激 2237 等"
+      stance: pro
+      independence: same-group
+      group: "京东"
+      confidence: high
+      key_points:
+        - "评价称冷热刺激酸痛缓解、泡沫细腻温和、性价比高、适合囤货"
+      note: "京东不显示评价总数；买家印象计数为品类聚合"
+    - platform: "淘宝/天猫列表"
+      url: "https://www.taobao.com/list/product/%E7%B1%B3%E5%85%9C%E5%A6%88%E5%A6%88%E6%8E%A8%E8%8D%90%E7%89%99%E8%86%8F.htm"
+      checked_at: 2026-11-05
+      spec: "列表款（型号未对应）"
+      score: 4.9
+      sample_basis: "搜索列表显示 4.9 分、1000+ 评价、已售 1 万+ 件"
+      stance: pro
+      independence: independent
+      group: "淘宝"
+      confidence: low
+      key_points:
+        - "商品标题以抗敏感\"专业修护为主，评价标签以效果为主"
+      note: "列表商品名未明确为多效护理 120g，型号口径存疑；非直采商品页"
+    - platform: "Walmart.ca（Multi-Action 系列）"
+      url: "https://www.walmart.ca/en/reviews/product/6000201980128"
+      checked_at: 2026-11-05
+      spec: "Multi-Action 加拿大版"
+      score: 4.7
+      review_count: 392
+      sample_basis: "评价页显示 4.7/5、392 个评分、324 条已验证评价；5 星 75%"
+      stance: pro
+      independence: independent
+      group: "沃尔玛"
+      confidence: medium
+      key_points:
+        - "摘要称对冷热敏感缓解有效、薄荷味温和、价格合适"
+        - "中性项提到香味偏淡/粉感"
+      note: "页面标题未回显，按同系列 Multi-Action 记录；加拿大版，规格与国内多效护理不同"
+  summary:
+    - "缓解冷热酸甜刺激的效果是最常见好评点"
+    - "温和不刺激、口气清新为高频反馈，牙医推荐背景被认为增强可信度"
+    - "吐槽集中在单价偏高、部分款膏体偏稀"
+  method: 编辑摘要
+
+countries:
+  - { country: "中国", channel: "品牌官网在售", as_of: "2026-11" }
+  - { country: "英国", channel: "英国亚马逊在售 £3.48 起", as_of: "2026-11" }
+  - { country: "美国", channel: "美国沃尔玛/塔吉特在售", as_of: "2026-11" }
+  - { country: "阿联酋等中东多国", channel: "Haleon 官方说明书（阿语区）", as_of: "2026-11" }
+last_reviewed_at: 2026-11-04
+review_log:
+  - date: 2026-11-04
+    note: 收录完成，未实测

@@ -1,0 +1,137 @@
+id: personal-005
+name: 保温杯 500ml 弹盖款
+brand: 膳魔师
+model: JNL-502 500ml 弹盖
+model_note: 同系列另有 350ml、600ml 等容量与多种配色；本页价格只锁 500ml 单只，不含杯套等配件。
+category: personal
+price_scope: JNL-502 500ml 单只
+test_duration: 30天
+suitable_for: 通勤或开车，想单手开盖、500ml 一天够喝，并愿意拆开中栓清洗的人。
+unsuitable_for: 嫌清洗麻烦、希望整杯丢进洗碗机，或主要用来装碳酸饮料的人。
+pros:
+  - 500ml 容量配弹盖，单手可按开，常见车载杯架能放下
+  - 官方标称 6 小时保温 68℃ 以上、保冷 6 小时 10℃ 以下（厂商标称，非本站实测）
+  - 304 不锈钢内胆，参数在官网与苏宁参数页均有标注
+cons:
+  - 弹盖与中栓缝隙多，清洗比旋盖款费事，需拆开手洗
+  - 苏宁 8,428 条评价中有 18 条差评，提到胶皮味与客服响应
+  - 同规格渠道价差大：天猫国际 69 元到苏宁 139 元
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "象印 SV-GR50 500ml", price_range: "149", note: "慢慢买记录京东自营 149 元（2026-11-05）；同容量旋盖款，对比点在开盖方式与清洗" }
+  - { name: "象印 SM-AZE50 500ml", price_range: "90-115", note: "淘宝列表页多店直显 90 / 115 元（2026-11 检索），多店混列，未逐店核验" }
+aliases: [保温杯, 保温瓶, 车载杯]
+countries:
+  - { country: "中国", channel: "苏宁 / 京东 / 天猫国际在售", as_of: "2026-11" }
+  - { country: "中国台湾", channel: "THERMOS 台湾官网产品页", as_of: "2026-11" }
+  - { country: "印度尼西亚", channel: "Tokopedia 在售（JNL-502-CP）", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁", spec: "JNL-502 500ml 单只", scope: headline, price_min: 139, price_max: 139, checked_at: 2026-11-06, note: "苏宁商品页直显 139.00 元" }
+  - { platform: "京东（百亿补贴，经慢慢买）", spec: "JNL-502 500ml 单只", scope: headline, price_min: 98, price_max: 98, checked_at: 2026-10-28, note: "慢慢买记录京东百亿补贴 98 元，2026-10-28" }
+  - { platform: "天猫国际（经什么值得买）", spec: "JNL-502 500ml 单只", scope: same-spec, price_min: 69, price_max: 69, checked_at: 2026-11-02, note: "跨境渠道价 69 元，是否含税/运费未核实，不入头条" }
+  - { platform: "识货比价", spec: "JNL-502 500ml", scope: same-spec, price_min: 90, price_max: 130, checked_at: 2026-11-06, note: "聚合比价：天猫 90 / 得物 100 / 京东 100 / 淘宝 130，未逐平台核验" }
+price_gaps:
+  - { spec: "JNL-502 500ml 京东自营日常价（非百亿补贴）", note: "只采到补贴价，日常价未采集" }
+  - { spec: "JNL-502 350ml / 600ml", note: "同系列其它容量未采集价格" }
+
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-06
+  score: 78
+  score_breakdown:
+    price_value:
+      score: 18
+      basis: "同规格 500ml 头条 98–139 元；天猫国际 69 元为跨境价不入头条；容量与价格匹配，但高于象印淘宝 90–115 元"
+    durability:
+      score: 20
+      basis: "304 不锈钢内胆为官网标注；京东优评「做工精致」14；苏宁 8,428 条评价好评 8,397 条；无本站实测与跌落记录"
+    repurchase:
+      score: 18
+      basis: "耐用品，复购周期长；杯盖密封圈属可损件但官方配件价未采集；无公开复购率数据"
+    evidence:
+      score: 22
+      basis: "苏宁 8,428 条、京东优评 99%、Tokopedia 4.9/5（132 条）三个独立运营方；保温时长为厂商标称，无第三方实测"
+  reasons:
+    - "苏宁 8,428 条评价、好评 8,397 条，样本量在本站收录件里排前列"
+    - "98–139 元拿到 500ml、304 内胆与弹盖，同容量价格带清楚"
+    - "京东优评 99% 与 Tokopedia 4.9/5 对同一型号方向一致"
+  caveats:
+    - "保温 6 小时 68℃ 是厂商标称，本站未实测"
+    - "苏宁差评提到胶皮味；天猫国际 69 元为跨境渠道价"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://review.suning.com/cmmdty_review/general-000000010755127700-0000000000-1-total.htm"
+      checked_at: 2026-11-06
+      spec: "JNL-502 500ml"
+      review_count: 8428
+      sample_basis: "评价页显示全部 8,428 条：好评 8,397、中评 13、差评 18；页面另显示 100% 好评率"
+      stance: pro
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "好评集中在保温够用、容量合适、弹盖单手可开"
+        - "参数页标注 304 不锈钢内胆与弹盖结构"
+      note: "好评率 100% 与 18 条差评并存，口径见分歧条目"
+    - platform: "京东优评"
+      checked_at: 2026-11-06
+      spec: "膳魔师 JNL-502 500ml"
+      sample_basis: "页面显示 99% 好评度；买家印象为容量足够 19、保温性好 19、做工精致 14、颜值颇高 7、高端大气 7"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "容量足够 19、保温性好 19、做工精致 14"
+        - "印象计数为单条 SKU 聚合，未标注评价总数"
+      note: "未显示评价总数，样本量不可核"
+    - platform: "Tokopedia"
+      checked_at: 2026-11-06
+      spec: "JNL-502-CP（同型号不同配色）"
+      score: 4.9
+      review_count: 132
+      sample_basis: "页面显示 4.9/5.0、132 个评分、53 条评论、96.21% 五星"
+      stance: pro
+      independence: independent
+      group: "Tokopedia"
+      confidence: medium
+      key_points:
+        - "评分集中在保温表现与做工，负面评价比例低"
+      note: "印尼站，型号后缀为配色代码"
+  divergences:
+    - topic: "好评率 100% 与 18 条差评并存"
+      why: "聚合好评率与分项计数可能采用不同口径（四舍五入或剔除规则），本页只列原始计数"
+      confidence: medium
+      sides:
+        - platform: "苏宁评价页"
+          claim: "页面显示 100% 好评率"
+          basis: "评价页顶部好评率展示"
+        - platform: "苏宁评价分项"
+          claim: "同一页分项为好评 8,397、中评 13、差评 18"
+          basis: "评价页「全部/好评/中评/差评」计数"
+    - topic: "开盖后是否有胶皮味"
+      why: "气味属个体感受，差评与好评文本方向不同；本站无实物可复核"
+      confidence: low
+      sides:
+        - platform: "苏宁差评"
+          claim: "「胶皮味道太大，客服极差」"
+          basis: "18 条差评中的原文"
+        - platform: "京东优评"
+          claim: "买家印象集中在容量、保温、做工，未出现气味负向项"
+          basis: "京东优评印象词列表"
+  summary:
+    - "500ml 弹盖、304 内胆，通勤与车载场景顺手"
+    - "保温 6 小时 68℃ 是厂商标称，本站未做温度实测"
+    - "三个独立运营方来源同向，但差评里的胶皮味与大促渠道价差需注意"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格与口碑来自公开页面，保温时长为厂商标称，未实测

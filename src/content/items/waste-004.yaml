@@ -1,0 +1,111 @@
+id: waste-004
+name: 脚踏垃圾桶 10.4L
+brand: 佳帮手
+model: 脚踏 + 手按双开盖垃圾桶 10.4L
+model_note: 本页只锁 10.4L 中号双开盖款；7.3L、13.2L、16.4L 与 21.4L 均不入头条。
+seo_title: 佳帮手 10.4L 脚踏垃圾桶：券后 20 元档
+seo_description: 佳帮手 10.4L 脚踏加手按双开盖垃圾桶，适合卧室与卫生间。京东面价 39.8 元，券后 16.23–19.4 元；聚超值显示月销 1000+，但只有京东单一渠道，证据停在 B 级。
+category: waste
+price_scope: 10.4L 双开盖脚踏款
+test_duration: 30天
+suitable_for: 卧室、卫生间门口放一个中等桶，想脚踩开盖又偶尔手按的人。
+unsuitable_for: 厨房大量湿垃圾、或需要分类双桶的人。
+pros:
+  - 京东面价 39.8 元，叠券后可到 19 元档，10L 级容量里价格低
+  - 脚踏 + 手按双开盖，手上拿东西时也能开
+  - 10.4L 比 7.3L 更适合卫生间与卧室两三天一倒
+cons:
+  - 低价依赖满减与 Plus 券，非活动期回到 30 元以上
+  - 双开盖连杆多，塑料件长期踩可能松
+  - 内桶是否可取出、桶身尺寸均未采集
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "佳帮手 7.3L 脚踏带盖", price_range: "19.9", note: "站内已收录的 7.3L 款，容量小 3.1L，价格区间相近" }
+  - { name: "佳帮手 16.4L 手按 + 脚踏", price_range: "未采集", note: "容量大 6L，属厨房大桶，不入头条" }
+aliases: [脚踏垃圾桶, 双开盖垃圾桶, 中号垃圾桶, 佳帮手, 卫生间垃圾桶]
+countries:
+  - { country: "中国", channel: "京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "佳帮手 脚踏垃圾桶 10.4L 双开盖", scope: headline, price_min: 28.9, price_max: 39.8, checked_at: 2026-11-06, note: "逛丢记录面价 39.8 元、满 29 减 10 后 19.4 元；聚超值记录 28.9 元、月销 1000+" }
+  - { platform: "京东", spec: "佳帮手 脚踏垃圾桶 10.4L 双开盖", scope: same-spec, price_min: 16.23, price_max: 16.23, checked_at: 2026-11-06, note: "微博爆料领 6 元券并叠 Plus 95 折后 16.23 元，属极限凑单价" }
+price_gaps:
+  - { spec: "10.4L 桶身尺寸与内桶配置", note: "检索结果未给出长宽高与是否带内桶，未采集" }
+  - { spec: "淘宝 / 天猫同规格价", note: "未采集，本轮只核到京东渠道" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-06
+  score: 64
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "面价 39.8 元，券后 16.23–19.4 元；非活动期价格回落不明显，按可复现价给分"
+    durability:
+      score: 15
+      basis: "脚踏 + 手按双连杆，塑料件磨损未实测，按结构复杂度给中位"
+    repurchase:
+      score: 16
+      basis: "10.4L 属过渡容量，客厅偏小、桌面偏大，复购场景有限"
+    evidence:
+      score: 12
+      basis: "只有京东单一渠道价格与单条评价，独立来源不足，证据停在 B 级"
+  reasons:
+    - "京东面价 39.8 元，券后 16.23–19.4 元"
+    - "10.4L 双开盖，脚踏手按都能开"
+    - "聚超值显示月销 1000+"
+  caveats:
+    - "低价依赖券，非活动期 30 元以上"
+    - "仅京东单一渠道，证据 B 级"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://club.jd.com/repay/100039463931_T6NbOMR1i5QtdROEXKKbwHaB_1.html"
+      checked_at: 2026-11-06
+      spec: "佳帮手 脚踏垃圾桶 10.4L 双开盖"
+      sample_basis: "京东评价页显示 5 分，买家称“价廉物美，安装方便，家人喜欢”"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "价廉物美"
+        - "安装方便"
+      note: "单条精选评价，未显示好评率与评价总数"
+    - platform: "聚超值"
+      url: "https://best.pconline.com.cn/youhui/t1298/m1/0/4.html"
+      checked_at: 2026-11-06
+      spec: "佳帮手 脚踏垃圾桶 10.4L"
+      sample_basis: "优惠页标价 28.9 元、月销 1000+，未显示评分"
+      stance: unclear
+      independence: independent
+      group: "聚超值"
+      confidence: low
+      key_points:
+        - "28.9 元，月销 1000+"
+      note: "销量旁证，不计入口碑方向"
+    - platform: "什么值得买"
+      url: "https://m.weibo.cn/detail/5314420600211836"
+      checked_at: 2026-11-06
+      spec: "佳帮手 脚踏垃圾桶 10.4L"
+      sample_basis: "爆料记录领 6 元券叠加 Plus 95 折后 16.23 元；提到“买过的姐妹反馈质量不错”"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: low
+      key_points:
+        - "券后 16.23 元"
+      note: "转述型爆料，未给出评分"
+  summary:
+    - "京东面价 39.8 元，券后 16.23–19.4 元"
+    - "10.4L 双开盖，聚超值显示月销 1000+"
+    - "只有京东单一渠道价，证据 B 级"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { siteConfig } from '../config';
+---
+
+<BaseLayout
+  title="使用条款"
+  description={`${siteConfig.brand}的使用条款：价格为采集日快照、结论为主观评价、本站不参与交易。`}
+>
+  <div class="container">
+    <section class="page-hero">
+      <p class="eyebrow">// TERMS</p>
+      <h1>使用条款</h1>
+      <p>这是一份测评与投票存档的使用说明，不是购物指南，也不构成任何购买建议。</p>
+    </section>
+
+    <div class="prose">
+      <section class="prose-section">
+        <h2>价格与库存</h2>
+        <p>同规格采集价取主推规格在采集日各平台公开页的最低~最高价，只在同一规格内可比；不同规格不合成区间，未采集的规格写「未采集」。平台参考价按规格分行列出、每行标自己的采集日期。价格随活动与会员权益变动，仅供比较参考；规格与批次也会影响价格，下单前请以平台页面实际显示为准。</p>
+      </section>
+
+      <section class="prose-section">
+        <h2>结论的性质</h2>
+        <p>编辑打分与用户投票都是主观评价：前者依据公开量表与已采集证据，后者来自读者自我表态。它们不保证商品适合每一个人，也不构成质量担保。</p>
+        <p>尚未开始实测的条目按公开证据与观察点展示，与实测结论分开呈现。</p>
+      </section>
+
+      <section class="prose-section">
+        <h2>不参与交易</h2>
+        <p>本站不提供购买链接、不参与交易、不收取成交抽成，也不接受付费上榜。因购买、使用商品产生的纠纷，由消费者与销售平台或品牌方处理。</p>
+      </section>
+
+      <section class="prose-section">
+        <h2>内容纠错</h2>
+        <p>发现价格、型号、来源或结论有误，请到<a class="text-link" href="/corrections">纠错页</a>提交；我们承诺 48 小时内核查并公开结果。</p>
+      </section>
+    </div>
+  </div>
+</BaseLayout>

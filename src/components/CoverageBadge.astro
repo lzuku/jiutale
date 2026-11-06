@@ -1,0 +1,10 @@
+---
+interface Props {
+  kind: 'none' | 'single' | 'multi';
+  label: string;
+}
+
+const { kind, label } = Astro.props;
+---
+
+<p class="evidence-bar" data-evidence-bar data-coverage={kind}>{label}</p>

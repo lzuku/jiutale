@@ -1,0 +1,123 @@
+﻿id: personal-001
+name: 按动中性笔
+brand: 晨光
+model: K-35 0.5mm
+category: personal
+price_scope: K-35 0.5mm
+test_duration: 30天
+suitable_for: 需要随身记录，并希望按动结构便于单手操作的人。
+unsuitable_for: 对笔尖粗细、握持重量或特定纸张有明确要求，但无法先试写的人。
+pros:
+  - 待实测：连续书写时的出墨连续性
+  - 待实测：按动结构是否便于单手使用
+  - 待实测：替芯是否容易购入与更换
+cons:
+  - 待实测：不同纸张上的洇墨与透印情况
+  - 待实测：握持位置长时间使用是否疲劳
+  - 待实测：笔夹与按动件的耐用程度
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 拔帽中性笔, price_range: "1-4", note: "待实测：密封、便携与丢失笔帽的使用成本" }
+  - { name: 直液式走珠笔, price_range: "3-8", note: "待实测：出墨、干燥速度与纸张适配" }
+price_refs:
+  - { platform: "淘宝（全球站）", spec: "金品K35 单支 0.5mm", scope: headline, price_min: 5.6, price_max: 5.6, checked_at: 2026-11-04, note: "搜索页直显；京东12支盒装价动态加载未采集" }
+price_gaps:
+  - { spec: "京东 12 支盒装", note: "动态加载未显示，未采集" }
+
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-04
+  score: 70
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "同规格采集价 K-35 单支 ¥5.6 淘宝全球站直显；京东 12 支盒装未采集不入区间；与拔帽款 ¥1-4、直液式 ¥3-8 对照"
+    durability:
+      score: 10
+      basis: "本站实测未开始，仅公开评价：摘要称书写顺滑出墨浓黑，另有评测指部分纸面偏滑、偶发出墨过猛；无对照"
+    repurchase:
+      score: 20
+      basis: "替芯可换、单支约 2 元，耗材成本低；口碑摘要未见复购率数据"
+    evidence:
+      score: 20
+      basis: "京东主力款页面显示 200 万条评价（未见评分），中东代购平台同款 4.8 分；评分仅单源；5 国在售"
+  reasons:
+    - "约 2 元/支的价位被认为性价比突出"
+    - "书写顺滑、出墨浓黑是普遍认可的好评点"
+    - "京东主力款页面显示 200 万条评价"
+  caveats:
+    - "有评测指出部分纸面偏滑、偶发出墨过猛"
+updated_at: 2026-11-05
+
+aliases: [中性笔, 签字笔, 水笔, gel pen]
+
+reputation:
+  review_count: 2000000
+  sources:
+    - platform: "京东（K35 型号排行榜）"
+      url: "https://m.jd.com/phb/key_6706b5f2791f4cc7bba.html"
+      checked_at: 2026-11-05
+      spec: "K-35 型号榜"
+      sample_basis: "榜单页聚合的商品评价摘录，无评分与评价总数"
+      stance: pro
+      independence: same-group
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "评价称质量稳定、价格实惠、字迹清晰、出墨均匀，适合办公囤货"
+      note: "平台编辑聚合页，非独立测评，无量化口径"
+    - platform: "深圳市消费者委员会（2025 中性笔比较试验）"
+      url: "http://m.toutiao.com/group/7551706901503918630/"
+      checked_at: 2026-11-05
+      spec: "20 款样品（未点名 K-35）"
+      sample_basis: "20 款中性笔比较试验，晨光在列；11 款获五星；报道未点名 K-35"
+      stance: unclear
+      independence: independent
+      group: "深圳消委会"
+      confidence: low
+      key_points:
+        - "测试覆盖安全性能与使用性能，晨光为参测国产品牌之一"
+        - "无法确认 K-35 是否获五星"
+      note: "消委会原始报告未见公开 PDF，仅媒体转载；型号不对应"
+    - platform: "什么值得买/知乎横评（转载）"
+      url: "http://m.toutiao.com/group/6909693690436993539/"
+      checked_at: 2026-11-05
+      spec: "14 款横评（型号未明）"
+      sample_basis: "14 款国产中性笔横评，无量化总分"
+      stance: mixed
+      independence: independent
+      group: "值得买/知乎"
+      confidence: low
+      key_points:
+        - "文章对参评按动笔的优点记为价格便宜、书写顺滑、笔握舒适，缺点为笔尖过滑、外观普通、干速一般"
+      note: "可读片段未明确型号，是否 K-35 存疑，仅作旁证"
+  divergences:
+    - topic: "同一特性“顺滑”被当作优点与缺点"
+      why: "同一物理特性（低摩擦）在一方是优点、另一方是缺点，取决于用纸与书写场景；横评可读片段未明确型号，不能确认参评的就是 K-35，只能作旁证。"
+      confidence: low
+      sides:
+        - platform: "京东 K-35 型号排行榜"
+          claim: "评价称书写顺滑、出墨均匀、字迹清晰，适合办公囤货。"
+          basis: "榜单页聚合评价摘录，无评分与评价总数"
+        - platform: "什么值得买/知乎横评（转载）"
+          claim: "称参评按动笔书写流畅顺滑，同时列缺点“笔尖过滑，在本身就滑的纸上几乎没法好好写字”。"
+          basis: "14 款国产中性笔横评，可读片段未明确型号；旁证，未标型号"
+  summary:
+    - "约2元/支的价位被认为性价比突出"
+    - "书写顺滑、出墨浓黑是普遍认可的好评点"
+    - "有评测指出部分纸面偏滑、偶发出墨过猛"
+  method: 编辑摘要
+
+countries:
+  - { country: "中国", channel: "京东等品牌渠道在售", as_of: "2026-11" }
+  - { country: "美国", channel: "ABC Toy Shop 零售在售 $9.99 起", as_of: "2026-11" }
+  - { country: "新加坡", channel: "Lazada SG 在售 6/12支装", as_of: "2026-11" }
+  - { country: "印度尼西亚", channel: "Tokopedia 在售", as_of: "2026-11" }
+  - { country: "泰国", channel: "Kaceebest 在售 2支装", as_of: "2026-11" }
+last_reviewed_at: 2026-11-04
+review_log:
+  - date: 2026-11-04
+    note: 收录完成，未实测

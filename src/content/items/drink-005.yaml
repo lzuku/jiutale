@@ -1,0 +1,113 @@
+id: drink-005
+name: 玻璃冷水壶 1.0L
+brand: 乐扣乐扣
+model: 乐扣乐扣 LLG969 高硼硅玻璃冷水壶 1.0L
+model_note: 本页只锁 LLG969 1.0L 玻璃款；塑料 900ml 冷水壶、不锈钢保温壶 1.3L 与 1.5L 款均不入头条。
+seo_title: 乐扣乐扣 LLG969 玻璃冷水壶 1L：可进冰箱
+seo_description: 乐扣乐扣 LLG969 高硼硅玻璃冷水壶 1.0L，可整壶放进冰箱冷藏，壶盖可密封也可敞口。京东自营 60.34 元、淘宝 75–89 元；编辑列为饮水备选（70 分），玻璃壶身偏重。
+category: drink
+price_scope: LLG969 1.0L
+test_duration: 30天
+suitable_for: 夏天想喝凉白开、冷泡茶，习惯整壶放冰箱的人。
+unsuitable_for: 需要保温、或经常带出门的人。
+pros:
+  - 京东自营 60.34 元，淘宝 75–89 元
+  - 高硼硅玻璃壶身，可整壶放进冰箱冷藏
+  - 壶盖可密封也可敞口，倒水不用每次拧盖
+cons:
+  - 装满 1L 后壶身偏重，单手拿不稳
+  - 玻璃不耐摔，厨房台面磕碰风险高
+  - 京东评价只有单条 5 分，样本小
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "乐扣乐扣 塑料冷水壶 900ml", price_range: "16", note: "淘宝 16 元起，轻便但不可装开水，材质不同" }
+  - { name: "乐扣乐扣 不锈钢保温壶 1.3L", price_range: "128.48", note: "慢慢买记录 128.48 元，主打保温，用途不同" }
+aliases: [冷水壶, 凉水壶, 玻璃壶, 冷泡壶, 乐扣冷水壶, LLG969]
+countries:
+  - { country: "中国", channel: "京东自营 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "乐扣乐扣 LLG969 玻璃冷水壶 1.0L", scope: headline, price_min: 60.34, price_max: 60.34, checked_at: 2026-11-06, note: "慢慢买记录京东自营 60.34 元（2026-11-04）" }
+  - { platform: "淘宝", spec: "乐扣乐扣 玻璃凉水壶 家用大容量", scope: same-spec, price_min: 75.0, price_max: 75.0, checked_at: 2026-11-06, note: "淘宝 75 元、400+ 人付款，未锁 LLG969 型号" }
+  - { platform: "淘宝", spec: "乐扣乐扣 玻璃冷水壶 耐高温扎壶", scope: same-spec, price_min: 89.0, price_max: 89.0, checked_at: 2026-11-06, note: "专卖店 89 元、6000+ 人付款，未锁型号" }
+price_gaps:
+  - { spec: "壶身耐温范围与密封圈材质", note: "检索结果未给出，未采集" }
+  - { spec: "官方建议零售价", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-06
+  score: 70
+  score_breakdown:
+    price_value:
+      score: 18
+      basis: "京东自营 60.34 元，淘宝 75–89 元；玻璃壶属中价，非最低价"
+    durability:
+      score: 17
+      basis: "高硼硅玻璃耐冷热，但玻璃易磕碰；密封圈寿命未实测"
+    repurchase:
+      score: 15
+      basis: "冷水壶属长期用品，复购频率低"
+    evidence:
+      score: 20
+      basis: "京东自营价与京东单条评价同属京东，淘宝两条未锁型号；证据 B 级且样本小"
+  reasons:
+    - "京东自营 60.34 元"
+    - "可整壶放冰箱冷藏"
+    - "壶盖可密封可敞口"
+  caveats:
+    - "玻璃壶身重且怕磕碰"
+    - "评价样本只有 1 条"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://club.jd.com/repay/100181246348_cdc3c3a9c4a15572e810fe1a6be93c39_1.html"
+      checked_at: 2026-11-06
+      spec: "乐扣乐扣 LLG969 高硼硅冷水壶 1.0L"
+      sample_basis: "商品评价 5 分，买家称“玻璃壶材质健康，能装进冰箱冷藏，可密封也可不密封，比较容易清洁”"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "材质健康"
+        - "可进冰箱"
+        - "易清洁"
+      note: "单条评价，样本极小"
+    - platform: "慢慢买"
+      url: "https://zhekou.manmanbuy.com/m/tag/lengshuihu"
+      checked_at: 2026-11-06
+      spec: "乐扣乐扣 LLG969_1L 玻璃冷水壶"
+      sample_basis: "比价页记录京东自营 60.34 元（2026-11-04）；无评分"
+      stance: unclear
+      independence: independent
+      group: "慢慢买"
+      confidence: low
+      key_points:
+        - "京东自营 60.34 元"
+      note: "仅作价格旁证，不计入口碑方向"
+    - platform: "淘宝"
+      url: "https://mobile-phone.taobao.com/chanpin/7a878a749a1a172e8f07c3583b929283833795d2378387df63be457387299cb6b919e927f4867350ea3f80aa8214fac7.html"
+      checked_at: 2026-11-06
+      spec: "乐扣乐扣 玻璃冷水壶"
+      sample_basis: "列表页显示 89 元、6000+ 人付款、75 元、400+ 人付款；未显示评分"
+      stance: unclear
+      independence: independent
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "6000+ 人付款"
+      note: "销量旁证，不计入口碑方向"
+  summary:
+    - "京东自营 60.34 元、淘宝 75–89 元"
+    - "可整壶放冰箱，壶盖可密封可敞口"
+    - "京东只有 1 条 5 分评价，样本小"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

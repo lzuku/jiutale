@@ -1,0 +1,110 @@
+id: humidity-004
+name: 活性炭 12kg 360 包
+brand: 绿之源
+model: 360 升级版活性炭除甲醛碳包 12kg
+model_note: 本页只锁 360 升级版 12kg；6kg、4kg、1kg×10 盒与 100g×40 包均不入头条。
+category: humidity
+price_scope: 12kg（360 包）
+test_duration: 30天
+suitable_for: 新房装修后想用吸附类炭包做辅助除味、预算 100–160 元的人。
+unsuitable_for: 指望炭包替代开窗通风，或需要检测甲醛浓度的人。
+pros:
+  - 京东优评 99% 好评度，买家印象为“吸力强劲 125”“环保无味 50”“除味神器 32”
+  - 12kg 大箱装，天猫旗舰店 98.02 元/件（需 88VIP、2 件起），京东日常 153.9 元
+  - 独立小包分装，可分散放进柜子、抽屉与新车
+cons:
+  - 价格波动大：京东历史记录 54.72 元、71.9 元，当前 153.9 元
+  - 除甲醛效果为品牌官方宣称，本站未实测，不能替代通风与专业检测
+  - 苏宁同款为 1kg×10 盒，规格不同，无法并入价格对比
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "绿之源 活性炭 6kg", price_range: "未采集", note: "克重减半，未采到同规格公开价，只作方向对照" }
+  - { name: "绿之源 活性炭 100g×40 包 整箱", price_range: "31.89", note: "天猫超市需买 2 件、用券后 31.89 元；小包规格，不入头条" }
+aliases: [活性炭, 炭包, 除甲醛, 新房除味, 装修除味, 绿之源活性炭]
+countries:
+  - { country: "中国", channel: "京东 / 天猫在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "天猫", spec: "绿之源 360 升级版活性炭 12kg", scope: headline, price_min: 98.02, price_max: 98.02, checked_at: 2026-11-05, note: "慢慢买记录天猫旗舰店 98.02 元/件，需 88VIP 消费券且 2 件起" }
+  - { platform: "京东", spec: "绿之源 360 升级版活性炭 12kg", scope: headline, price_min: 153.9, price_max: 153.9, checked_at: 2026-11-06, note: "慢慢买品牌页记录京东 153.9 元，未标注是否需券" }
+  - { platform: "京东", spec: "绿之源 活性炭 12kg 360", scope: same-spec, price_min: 71.9, price_max: 71.9, checked_at: 2026-03-31, note: "历史低价记录 71.9 元，含首购优惠；已过期，仅作波动参考" }
+  - { platform: "苏宁", spec: "绿之源 净化王改性活性炭 1kg×10 盒", scope: cross-spec, price_min: 198.8, price_max: 198.8, checked_at: 2026-11-06, note: "1kg×10 盒/箱，非 12kg 炭包，不入头条" }
+price_gaps:
+  - { spec: "12kg 官方建议零售价", note: "未在检索结果中给出，未采集" }
+  - { spec: "碘值或比表面积", note: "品牌页面未给出，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-06
+  score: 66
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "天猫凑单 98.02 元、京东 153.9 元；历史低价 71.9 元，当前价差大"
+    durability:
+      score: 12
+      basis: "炭包为消耗品，吸附饱和后需更换；官方未给更换周期，本站未实测"
+    repurchase:
+      score: 15
+      basis: "新房除味属阶段性需求，复购周期长；12kg 一次覆盖多房间"
+    evidence:
+      score: 19
+      basis: "京东 99% 好评度 + 京东/天猫两个渠道价；独立运营方 2 个，证据 A 级"
+  reasons:
+    - "12kg 大箱，柜子、抽屉、新车都能分装"
+    - "京东优评 99%，买家印象集中在吸力与除味"
+    - "天猫凑单价 98.02 元，是当前同规格低点"
+  caveats:
+    - "除甲醛为品牌官方宣称，本站未实测"
+    - "价格波动大，下单前需复核"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "https://yp.jd.com/1620a3ed5bd34053291d.html"
+      checked_at: 2026-11-06
+      spec: "绿之源 360 升级版活性炭 12kg"
+      sample_basis: "页面显示 99% 好评度；买家印象为吸力强劲 125、环保无味 50、大小均匀 34、除味神器 32"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "吸力强劲 125、除味神器 32"
+        - "环保无味 50、大小均匀 34"
+      note: "未显示评价总数"
+    - platform: "天猫"
+      checked_at: 2026-11-06
+      spec: "绿之源 360 升级版活性炭 12kg"
+      sample_basis: "慢慢买记录天猫旗舰店 98.02 元/件（需 88VIP、2 件起）；未显示评分"
+      stance: unclear
+      independence: same-group
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "凑单价 98.02 元/件"
+      note: "仅价格，不计入口碑方向"
+    - platform: "京东"
+      checked_at: 2026-11-06
+      spec: "绿之源 360 升级版活性炭 12kg"
+      sample_basis: "慢慢买记录京东 153.9 元；历史低价 71.9 元（2026-03-31）"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "当前 153.9 元"
+        - "历史低价 71.9 元"
+      note: "仅价格，不计入口碑方向"
+  summary:
+    - "天猫凑单 98.02 元、京东 153.9 元，价差近 56 元"
+    - "京东优评 99%，但评价总数不可见"
+    - "除甲醛为品牌官方宣称，本站未实测"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

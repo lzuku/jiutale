@@ -1,0 +1,133 @@
+﻿id: cleaning-003
+name: 除菌洗衣液 3kg
+brand: ARIEL 碧浪
+model: 3kg 单瓶（草本清新）
+model_note: 同系列另有 700g、3kg×2 瓶等包装在售；本页头条价只锁 3kg 单瓶，其它包装只在价格表旁证。
+category: laundry
+price_scope: 3kg 单瓶
+test_duration: 30天
+suitable_for: 用洗衣机固定机洗、每周洗 3–5 次，希望去污、除菌和留香一次解决的家庭。
+unsuitable_for: 主要手洗少量衣物、对香精敏感，或需要无香/婴童专用配方的人。
+pros:
+  - 观察点：冷水短程序下的日常污渍洗净表现
+  - 观察点：阴干后香味残留是否过重
+  - 观察点：3kg 大瓶的倒取与用量控制是否顺手
+cons:
+  - 观察点：羊毛、真丝等娇贵面料的适用性（瓶身未见可洗标注）
+  - 观察点：领口袖口等局部顽固污渍是否需要预涂
+  - 观察点：大瓶长期存放是否分层或结块
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 洗衣凝珠, price_range: "30-90", note: "单次定量、免倒取，但单价更高且不便调节用量" }
+  - { name: 洗衣粉, price_range: "10-40", note: "同重量更便宜，冷水溶解与残留表现需分开看" }
+price_refs:
+  - { platform: "京东（经什么值得买）", spec: "3kg 单瓶 草本清新", scope: headline, price_min: 34.9, price_max: 34.9, checked_at: 2026-11-06, note: "值得买动态页直显『实时低价 34.9 元』；同页趋势：常卖价 39.9、30 天低价 26.03、历史低价 21.18；京东原商品页价格异步，未直读" }
+  - { platform: "天猫超市（经什么值得买）", spec: "3kg×2 瓶 共 6kg", scope: other-pack, price_min: 47.07, price_max: 47.07, checked_at: 2026-11-06, note: "页面原价 119.8，需 88VIP 95 折 + 50-6 / 39-7 券 + 品牌金 + 超市补贴后实付；为两瓶总价，不入单瓶头条" }
+price_gaps:
+  - { spec: "700g 单瓶", note: "未采集：未复核到可访问的当前价页面" }
+  - { spec: "英国版 1.55L", note: "未采集人民币折算：不同区域配方与单位不同，不做 kg/ml 换算" }
+reputation:
+  sources:
+    - platform: "什么值得买"
+      url: "https://m.smzdm.com/dynamic_detail/25793015"
+      checked_at: 2026-11-06
+      spec: "碧浪 专业抗菌除螨 3kg 草本清新"
+      sample_basis: "商品页『真实的值友购后体验』标签计数：清新好闻 25、去污力强 18、易漂洗 4、洁净亮白 4、泡沫丰富 3、留香持久 3；另有 2 条长评"
+      stance: pro
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "标签集中在气味清新与去污力，未出现集中负面标签"
+        - "长评提到瓶身侧窗可见余量、瓶口不易溢出"
+      note: "平台未公开总评分与评价总数，只有标签计数，不能换算成星级"
+    - platform: "Tesco"
+      url: "https://www.tesco.com/shop/en-GB/products/320562398"
+      checked_at: 2026-11-06
+      spec: "Ariel Original 洗衣液 1550ml（50 次用量）"
+      score: 4.7
+      review_count: 9749
+      sample_basis: "商品页显示 4.7/5，9,749 条评价；售价 £10.00（£6.45/L）"
+      stance: pro
+      independence: independent
+      group: "Tesco"
+      confidence: high
+      key_points:
+        - "英国在售为 Ariel Original 线，不是中国版的抗菌除螨线"
+        - "评价围绕冷水去污与留香，未逐条读取"
+    - platform: "Waitrose"
+      url: "https://www.waitrose.com/ecom/products/ariel-liquid-original-washing-liquid/740788-494640-494641"
+      checked_at: 2026-11-06
+      spec: "Ariel Liquid Original 1.55L"
+      score: 4.5
+      review_count: 371
+      sample_basis: "商品页显示 4.5/5，371 条评价；售价 £11.35（£7.32/L）"
+      stance: pro
+      independence: independent
+      group: "Waitrose"
+      confidence: high
+      key_points:
+        - "同规格 1.55L 与 Tesco 一致，可横向对照"
+        - "页面标注产地法国，与中国版产地不同"
+  summary:
+    - "中文侧口碑集中在气味清新、去污力强，负面标签很少"
+    - "英国两站点评分 4.7 / 4.5，样本量大且方向一致"
+    - "中国版为抗菌除螨线、英国版为 Original 线，配方与香型不同，不能互相代替结论"
+  method: 编辑摘要
+  divergences:
+    - topic: "中国版与英国版是不是同一款"
+      why: "两地产品线命名与主打功能不同，评分不能直接平移"
+      confidence: high
+      sides:
+        - platform: "什么值得买"
+          claim: "商品为碧浪专业抗菌除螨洗衣液 3kg，主打除菌率与防螨"
+          basis: "商品标题与商品介绍原文"
+        - platform: "Tesco / Waitrose"
+          claim: "英国在售为 Ariel Original 1.55L，主打冷水去污与节能"
+          basis: "两个商品页标题、规格与卖点文案"
+    - topic: "口碑强度的判断口径"
+      why: "一边只有标签计数，一边是聚合星级，量级不可比"
+      confidence: medium
+      sides:
+        - platform: "什么值得买"
+          claim: "标签计数最多 25 条，未见总评分"
+          basis: "页面标签栏数字"
+        - platform: "Tesco"
+          claim: "4.7/5，9,749 条评价"
+          basis: "页面评分区数字"
+countries:
+  - { country: "中国", channel: "京东、天猫超市在售（经比价页转述）", as_of: "2026-11" }
+  - { country: "英国", channel: "Tesco、Waitrose 在售 1.55L 规格", as_of: "2026-11" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-06
+  score: 80
+  score_breakdown:
+    price_value:
+      score: 23
+      basis: "3kg 单瓶采集价 ¥34.9，折 ¥11.6/kg；天猫超市两瓶实付 ¥47.07 折 ¥7.8/kg，但需会员与多张券"
+    durability:
+      score: 19
+      basis: "公开口碑称去污力强、留香持久；本站未实测，冷水与娇贵面料的边界未验证"
+    repurchase:
+      score: 21
+      basis: "3kg 大瓶属囤货型包装，常卖价 39.9 与历史低价 21.18 区间大，适合按促销节奏复购"
+    evidence:
+      score: 17
+      basis: "中文标签计数 3 个来源、英国 4.7/9,749 与 4.5/371 双站同向；但两地产品线不同，不能合并成同一结论"
+  reasons:
+    - "价格与规格清晰：¥34.9 / 3kg 为主推口径，另有 2 瓶装旁证"
+    - "中英两侧口碑同向，样本量在英国侧较大"
+  caveats:
+    - "中国版为抗菌除螨线，评分只能参考英国 Original 线，不等同"
+updated_at: 2026-11-06
+
+aliases: [洗衣液, 碧浪, 除菌洗衣液, 除螨洗衣液, 抗菌洗衣液, 机洗洗衣液]
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成，价格与口碑均来自公开页面采集，未实测

@@ -1,0 +1,13 @@
+---
+import { getTestStatus, type Item } from '../lib/items';
+
+interface Props {
+  item: Item;
+  className?: string;
+}
+
+const { item, className } = Astro.props;
+const status = getTestStatus(item);
+---
+
+<span class:list={['test-status', `test-status-${status.kind}`, className]}>{status.label}</span>

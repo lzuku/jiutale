@@ -1,0 +1,115 @@
+id: utility-003
+name: 家用剪刀 175mm
+brand: 得力
+model: 77790 人机造型剪刀 175mm（黑刃防锈）
+model_note: 本页只锁 77790 175mm 单把；180mm 双把装 33215、0603 与特氟龙款 77753 均不入头条。
+seo_title: 得力 77790 剪刀 175mm：十元档家用剪
+seo_description: 得力 77790 人机造型剪刀 175mm，黑刃防锈，拆快递剪纸够用。京东中采云 9.51 元、苏宁 11 元、淘宝 11.5 元；编辑列为工具与用电备选（76 分），无锁扣是主要缺点。
+category: utility
+price_scope: 77790 175mm 单把
+test_duration: 30天
+suitable_for: 拆快递、剪纸、剪布料线头，想要一把十元档耐用手剪的人。
+unsuitable_for: 经常剪厚纸板、金属片或需要省力杠杆结构的人。
+pros:
+  - 京东中采云 9.51 元、苏宁 11 元、淘宝 11.5 元，十元档
+  - 175mm 长度，家用与办公桌面都够用
+  - 黑刃防锈处理，买家反馈剪硬纸板不费劲
+cons:
+  - 普通杠杆结构，连续剪厚纸板会夹手累
+  - 发黑刀刃剪胶带后容易留胶，需擦净
+  - 无锁扣，抽屉收纳时刀刃常开
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "得力 33215 180mm 双把装", price_range: "9.03", note: "京东中采云 9.03 元两把，规格与包装不同，不入头条" }
+  - { name: "得力 77753 特氟龙防粘款", price_range: "12.75", note: "阳光校采 12.75 元，涂层不同，价格略高" }
+aliases: [剪刀, 家用剪刀, 办公剪刀, 得力剪刀, "77790"]
+countries:
+  - { country: "中国", channel: "京东 / 苏宁 / 淘宝 / 1688 在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东中采云", spec: "得力 77790 175mm 人机造型剪刀", scope: headline, price_min: 9.51, price_max: 9.51, checked_at: 2026-11-06, note: "商品详情页销售价 9.51 元，销量 78 件" }
+  - { platform: "苏宁", spec: "得力 77790 175mm 黑色/蓝色防锈剪刀", scope: headline, price_min: 11.0, price_max: 11.0, checked_at: 2026-11-06, note: "苏宁参数页标价 11.00 元" }
+  - { platform: "淘宝", spec: "得力 77790 175mm 不锈钢防锈剪子", scope: headline, price_min: 11.5, price_max: 11.5, checked_at: 2026-11-06, note: "淘宝评价页标价 11.5 元，运费 8 元" }
+  - { platform: "京东", spec: "得力 77790 175mm 剪刀", scope: same-spec, price_min: 9.9, price_max: 9.9, checked_at: 2026-11-06, note: "政府采购参考价标注参考价格 9.90 元" }
+  - { platform: "1688", spec: "得力 77790 剪刀（2 把起批）", scope: other-pack, price_min: 5.12, price_max: 10.15, checked_at: 2026-11-06, note: "批发 2 把起批 5.12–10.15 元，非零售单把价" }
+price_gaps:
+  - { spec: "刀刃材质标号与硬度", note: "检索结果只写不锈钢发黑处理，未给出标号，未采集" }
+  - { spec: "官方建议零售价", note: "未采集" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-06
+  score: 76
+  score_breakdown:
+    price_value:
+      score: 24
+      basis: "9.51–11.5 元，十元档；批发 5.12 元起但需两把起批"
+    durability:
+      score: 17
+      basis: "不锈钢发黑刀刃，家用强度足够；硬度与刃口保持性未实测"
+    repurchase:
+      score: 20
+      basis: "剪刀属低频复购，一把可用数年，替换成本低"
+    evidence:
+      score: 15
+      basis: "京东、苏宁、淘宝三平台同规格价，加京东排行榜评价；证据 A 级但缺硬度数据"
+  reasons:
+    - "京东 9.51 元、苏宁 11 元、淘宝 11.5 元"
+    - "175mm 家用办公都够，黑刃防锈"
+    - "买家反馈剪纸板不费劲、握感不硌手"
+  caveats:
+    - "无锁扣，收纳需注意刀刃"
+    - "连续剪厚纸板会累"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东排行榜"
+      url: "https://www.jd.com/phb/key_6706b4e8d506d7adc62.html"
+      checked_at: 2026-11-06
+      spec: "得力 77790 175mm 剪刀"
+      sample_basis: "排行榜页收录买家点评：“握感舒适不硌手，刀刃锋利顺滑，裁剪干脆利落”；未显示好评率与评价总数"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "握感舒适"
+        - "刀刃锋利"
+        - "做工扎实"
+      note: "排行榜点评，非结构化评分"
+    - platform: "苏宁"
+      url: "https://www.suning.com/itemcanshu/0000000000/000000012386142273.html"
+      checked_at: 2026-11-06
+      spec: "得力 77790 175mm 黑色/蓝色防锈剪刀"
+      sample_basis: "苏宁参数页列出型号 77790、材质塑胶、尺寸 17.5×7.5 厘米，标价 11.00 元；无评分"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: low
+      key_points:
+        - "175mm，发黑工艺"
+      note: "仅作规格与价格旁证，不计入口碑方向"
+    - platform: "1688"
+      url: "http://m.1688.com/offer/876621301486.html"
+      checked_at: 2026-11-06
+      spec: "得力 77790 剪刀"
+      sample_basis: "批发页列出 77790/77750/0603-F 混批，5.12–10.15 元，2 把起批；无评分"
+      stance: unclear
+      independence: independent
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "批发 5.12 元起"
+      note: "批发渠道，规格混列，仅作价格旁证"
+  summary:
+    - "京东 9.51 元、苏宁 11 元、淘宝 11.5 元"
+    - "买家反馈握感舒适、剪纸板不费劲"
+    - "刀刃硬度与官方零售价未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

@@ -1,0 +1,121 @@
+﻿id: storage-001
+name: 透明胶带
+brand: 3M
+model: Scotch 600
+category: storage
+price_scope: 19mm×32.9m 单卷
+test_duration: 30天
+suitable_for: 需要日常封箱、固定轻物，并会先在小范围确认表面适配的人。
+unsuitable_for: 需要承重固定，或用于贵重、敏感表面且无法接受残胶风险的人。
+pros:
+  - 待实测：起头与撕取是否顺手
+  - 待实测：日常封箱时的贴合情况
+  - 待实测：卷轴与常用切割器的适配程度
+cons:
+  - 待实测：移除后是否留下残胶
+  - 待实测：不同温湿度下的粘贴变化
+  - 待实测：胶带是否容易回粘或侧裂
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 纸胶带, price_range: "3-10", note: "待实测：可移除性、残胶与适用表面" }
+  - { name: 布基胶带, price_range: "8-20", note: "待实测：厚度、手撕与固定场景差异" }
+price_refs:
+  - { platform: "京东", spec: "600-CQ33 19mm×32.9m 自营", scope: headline, price_min: 10.01, price_max: 10.01, checked_at: 2026-11-04, note: "京东中采云页直显（标注当前区域不可售）" }
+  - { platform: "淘宝/天猫", spec: "12.7–19mm×32.9m", scope: cross-spec, price_min: 6, price_max: 9.09, checked_at: 2026-11-04, note: "搜索页多店直显，12.7/19mm 混列" }
+  - { platform: "美国亚马逊", spec: "1卷 3/4in×1296in（19mm×32.9m）", scope: same-spec, price_min: 4.92, price_max: 4.92, checked_at: 2026-11-04, note: "美元 USD，同规格，不入人民币带" }
+price_gaps:
+  - { spec: "12.7mm×32.9m 单卷", note: "混列未单列，未采集" }
+
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-04
+  score: 70
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "同规格采集价 19mm×32.9m ¥10.01 直显；淘宝 12.7–19mm 混合区间不入头条；与纸胶带 ¥3-10、布基胶带 ¥8-20 基本持平"
+    durability:
+      score: 10
+      basis: "本站实测未开始，仅公开评价：摘要称粘性稳定、不易留残胶；另有低价件假货风险提示；无多批次对照"
+    repurchase:
+      score: 20
+      basis: "低单价耗材，单卷 ¥6-10，更换成本可接受；口碑摘要未见复购率数据"
+    evidence:
+      score: 20
+      basis: "塔吉特 4.7/5（653 条）与百思买同款 4.6/5（59 条）双源同向但评价量不足千条；6 国在售"
+  reasons:
+    - "粘性稳定、不易留残胶，是办公修补常青款"
+    - "京东/淘宝/美亚三个平台均可直采，价格带 ¥6-10"
+    - "塔吉特 4.7/5、653 条评价，多源口碑一致"
+  caveats:
+    - "市面办公版与工业版并存、价差大，低价件需防假货"
+updated_at: 2026-11-05
+
+aliases: [胶带, 透明胶, 封箱胶, tape]
+
+reputation:
+  score: 4.7
+  review_count: 653
+  sources:
+    - platform: "Walmart"
+      url: "https://www.walmart.com/ip/3M-600-Transparent-Cellophane-Tape-3-4-x-36-yds/14929566"
+      checked_at: 2026-11-05
+      spec: "600 透明胶带 3/4×36yds"
+      score: 4.8
+      sample_basis: "商品页显示 4.8/5，未显示评价总数"
+      stance: pro
+      independence: independent
+      group: "沃尔玛"
+      confidence: medium
+      key_points:
+        - "页面卖点与评价集中在不变黄、无残胶、多用途"
+        - "未读取到逐条评论原文"
+      note: "直连评价页触发机器人验证，数据取自搜索索引快照"
+    - platform: "Walmart.ca"
+      url: "https://www.walmart.ca/en/reviews/product/720FMZIJ2MYW"
+      checked_at: 2026-11-05
+      spec: "6 卷装"
+      score: 4.7
+      review_count: 83
+      sample_basis: "评价页显示 4.7/5；5 星 72 条占 87%、4 星 5 条"
+      stance: pro
+      independence: same-group
+      group: "沃尔玛"
+      confidence: high
+      key_points:
+        - "评价称粘度够、贴上几乎看不见、撕取顺畅，适合封装与日常修补"
+      note: "加拿大站，规格为 6 卷装"
+    - platform: "Best Buy（厂商站同步评分）"
+      url: "https://www.bestbuy.com/product/scotch-tape-refill-3-4-x-27-77-yds--1-core-24-rolls-pack-transparent-clear/J7LYSFGSL4"
+      checked_at: 2026-11-05
+      spec: "600K24 整箱 24 卷"
+      score: 4.6
+      review_count: 59
+      sample_basis: "页面标注 Syndicated rating 4.6/5，来源为 scotchbrand.com 的 59 条评价"
+      stance: pro
+      independence: same-group
+      group: "3M 厂商同步"
+      confidence: medium
+      key_points:
+        - "作为 600K24 整箱装的同步评分，反映品牌整体口碑"
+      note: "并非 Best Buy 自有评价，是厂商站同步数据"
+  summary:
+    - "粘性稳定、透明度高且不易留残胶，是办公修补常青款"
+    - "除办公外被大量用作油墨附着力/百格测试胶带"
+    - "市面办公版与工业版并存、价差大，低价件需防假货"
+  method: 编辑摘要
+
+countries:
+  - { country: "美国", channel: "美国亚马逊在售（B00006IF5W）", as_of: "2026-11" }
+  - { country: "中国", channel: "3M中国官网产品页", as_of: "2026-11" }
+  - { country: "加拿大", channel: "Scotch 官网加拿大站产品页", as_of: "2026-11" }
+  - { country: "澳大利亚", channel: "Scotch 官网澳大利亚站产品页", as_of: "2026-11" }
+  - { country: "印度尼西亚", channel: "BigGo ID 比价在售", as_of: "2026-11" }
+  - { country: "中国香港", channel: "easybonding 香港站在售", as_of: "2026-11" }
+last_reviewed_at: 2026-11-04
+review_log:
+  - date: 2026-11-04
+    note: 收录完成，未实测

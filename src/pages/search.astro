@@ -1,0 +1,185 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { siteConfig } from '../config';
+import { categoryLabels } from '../lib/items';
+
+const categories = Object.entries(categoryLabels).map(([key, label]) => ({ key, label }));
+---
+
+<BaseLayout
+  title="搜索"
+  noindex
+  description={`在${siteConfig.brand}按名称、品类、功能或场景查找已收录的平价好物；无匹配时可提名补充。`}
+>
+  <div class="container">
+    <section class="page-hero">
+      <p class="eyebrow">// 站内搜索</p>
+      <h1>查找已收录的好物</h1>
+      <p>支持商品名、品牌、品类、别名与口语场景（如「擦不掉的油」「抽屉乱」）。只展示已收录条目；只有别名相近、用途不同的结果会单独标为「相近」，不计入命中。</p>
+    </section>
+    <div class="search-bar">
+      <input
+        id="search-input"
+        type="search"
+        placeholder="输入关键词，如：指甲刀 / 胶带 / 收纳盒 / 清洁海绵"
+        aria-label="搜索商品"
+        autocomplete="off"
+      />
+    </div>
+    <p class="archive-status" id="search-status" aria-live="polite">输入关键词开始筛选</p>
+
+    <noscript>
+      <div class="empty-state">
+        <h2>站内搜索需要浏览器脚本；可先看榜单页或提名入口</h2>
+        <p>直接浏览四个品类：</p>
+        <div class="filter-chips">
+          {categories.map((c) => <a href={`/items/c/${c.key}`}>{c.label}</a>)}
+        </div>
+        <p>也可以看 <a class="text-link" href="/rankings">编辑推荐榜</a>，或<a href={`mailto:${siteConfig.contactEmail}?subject=提名好物`}>提名一件好物</a>。</p>
+      </div>
+    </noscript>
+
+    <div class="unmatched-note" id="search-unmatched" role="status" hidden></div>
+
+    <section id="tier-ranked" hidden>
+      <p class="tier-label">// 编辑推荐（打分排序）</p>
+      <div class="item-list" id="results-ranked"></div>
+    </section>
+    <section id="tier-pending" hidden>
+      <p class="tier-label">// 未入选本月推荐</p>
+      <div class="item-list" id="results-pending"></div>
+    </section>
+    <section id="tier-related" hidden>
+      <p class="tier-label">// 相近条目（用途不同，需自行核对）</p>
+      <div class="item-list" id="results-related"></div>
+    </section>
+
+    <div class="empty-state" id="search-empty" hidden>
+      <h2 id="empty-title">没有匹配的收录商品</h2>
+      <p>可以从相近分类继续浏览：</p>
+      <div class="filter-chips" id="empty-categories">
+        {categories.slice(0, 3).map((c) => <a href={`/items/c/${c.key}`}>{c.label}</a>)}
+      </div>
+      <p>或者<a href={`mailto:${siteConfig.contactEmail}?subject=提名好物`}>提名这件好物</a>，附上名称与品牌信息，我们会按选品标准核对。</p>
+    </div>
+  </div>
+
+  <script>
+    const input = document.getElementById('search-input');
+    const status = document.getElementById('search-status');
+    const tierRanked = document.getElementById('tier-ranked');
+    const tierPending = document.getElementById('tier-pending');
+    const tierRelated = document.getElementById('tier-related');
+    const listRanked = document.getElementById('results-ranked');
+    const listPending = document.getElementById('results-pending');
+    const listRelated = document.getElementById('results-related');
+    const empty = document.getElementById('search-empty');
+    const emptyTitle = document.getElementById('empty-title');
+    const unmatched = document.getElementById('search-unmatched');
+    let index = [];
+    let indexReady = false;
+
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const card = (it) => `
+      <article class="item-card">
+        <div class="item-card-topline">
+          <span class="category-label">${esc(it.categoryLabel)}</span>
+          ${it.pickTier === 'primary' ? '<span class="status-badge">本月首选</span>' : it.pickTier === 'alternative' ? '<span class="status-badge">编辑备选</span>' : ''}
+        </div>
+        <h2><a href="/items/${esc(it.slug)}"><span class="title-group"><b>${esc(it.brand)}</b> <span class="tt-name">${esc(it.name)}</span></span></a></h2>
+        <p class="item-spec"><span class="item-model">${esc(it.model || '无型号标注')}</span><span>同规格采集价 ${esc(it.price)}${it.countries.length ? ` · ${esc(it.countries.join('、'))}在售` : ''}</span></p>
+        ${it.suitableFor ? `<p class="item-suitable">适合：${esc(it.suitableFor)}</p>` : ''}
+        <div class="item-metrics">
+          ${it.pickScore !== null ? `<span>编辑打分 <strong>${it.pickScore}</strong></span>` : ''}
+          <span>表态 <strong>${it.sample === 0 ? '样本同步中' : it.sample + ' 人'}</strong></span>
+        </div>
+      </article>`;
+
+    function setTier(section, list, items) {
+      section.hidden = items.length === 0;
+      list.innerHTML = items.map(card).join('');
+    }
+
+    function setRelated(items) {
+      tierRelated.hidden = items.length === 0;
+      listRelated.innerHTML = items.map((it) => `
+        <div class="related-item">
+          ${card(it)}
+          <p class="related-note">${esc(it.relatedNote)}</p>
+        </div>`).join('');
+    }
+
+    function classify(it, q) {
+      const core = [it.name, it.brand, it.categoryLabel].map((f) => String(f).toLowerCase());
+      const terms = it.terms || [];
+      const coreHit = core.some((f) => f.includes(q));
+      const exactHit = terms.find((t) => t.kind === 'exact' && String(t.term).toLowerCase().includes(q));
+      const relatedHit = terms.find((t) => t.kind === 'related' && String(t.term).toLowerCase().includes(q));
+      if (coreHit || exactHit) return { kind: 'exact' };
+      if (relatedHit) return { kind: 'related', note: relatedHit.note || '用途相近，请先核对规格。' };
+      return null;
+    }
+
+    function search(q) {
+      q = q.trim().toLowerCase();
+      unmatched.hidden = true;
+      unmatched.innerHTML = '';
+      if (!indexReady) { status.textContent = '搜索索引载入中…'; return; }
+      if (!q) {
+        setTier(tierRanked, listRanked, []); setTier(tierPending, listPending, []);
+        setRelated([]); empty.hidden = true; status.textContent = '输入关键词开始筛选'; return;
+      }
+      const exact = [];
+      const related = [];
+      index.forEach((it) => {
+        const hit = classify(it, q);
+        if (!hit) return;
+        if (hit.kind === 'exact') exact.push(it);
+        else related.push({ ...it, relatedNote: hit.note });
+      });
+      const ranked = exact.filter((it) => it.pickTier && it.pickTier !== 'none')
+        .sort((a, b) => (a.pickRank ?? 99) - (b.pickRank ?? 99));
+      const pending = exact.filter((it) => !it.pickTier || it.pickTier === 'none');
+      setTier(tierRanked, listRanked, ranked);
+      setTier(tierPending, listPending, pending);
+      setRelated(related);
+      empty.hidden = exact.length > 0 || related.length > 0;
+      if (exact.length > 0) {
+        status.textContent = `「${q.trim()}」命中 ${exact.length} 件收录商品`;
+      } else if (related.length > 0) {
+        status.textContent = `「${q.trim()}」站内暂未收录，以下为相近条目`;
+        unmatched.hidden = false;
+        unmatched.innerHTML = `「${esc(q.trim())}」站内暂未收录。最接近的是「${esc(related[0].name)}」——${esc(related[0].relatedNote)}`;
+      } else {
+        status.textContent = `「${q.trim()}」站内暂未收录`;
+        emptyTitle.textContent = `「${q.trim()}」站内暂未收录`;
+      }
+    }
+
+    function loadIndex() {
+      status.textContent = '搜索索引载入中…';
+      fetch('/search-index.json').then((r) => {
+        if (!r.ok) throw new Error(String(r.status));
+        return r.json();
+      }).then((data) => {
+        index = data;
+        indexReady = true;
+        const q = new URLSearchParams(location.search).get('q') || input.value || '';
+        input.value = q;
+        if (q) search(q);
+        else status.textContent = '输入关键词开始筛选';
+      }).catch(() => {
+        status.textContent = '搜索暂时不可用，';
+        const retry = document.createElement('button');
+        retry.type = 'button';
+        retry.className = 'text-link';
+        retry.textContent = '重试';
+        retry.addEventListener('click', loadIndex);
+        status.appendChild(retry);
+      });
+    }
+
+    loadIndex();
+    input.addEventListener('input', () => search(input.value));
+  </script>
+</BaseLayout>

@@ -1,0 +1,257 @@
+---
+import { siteConfig } from '../config';
+import type { Item } from '../lib/items';
+import { REVIEW_MIN_SAMPLE, REVIEW_RATE_BELOW, formatVoteCounts, needsReview } from '../lib/items';
+import { getSeedVotes } from '../data/seed-votes';
+
+interface Props {
+  item: Item;
+  slug: string;
+}
+
+const { item, slug } = Astro.props;
+const inReview = needsReview(item.votes);
+const hasVotes = item.votes.sample > 0;
+const seedSkip = siteConfig.seedSample ? getSeedVotes(slug).skip : 0;
+const seedSample = siteConfig.seedSample ? getSeedVotes(slug).sample : 0;
+const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
+---
+
+<div
+  class="vote-panel"
+  id="vote-panel"
+  data-slug={slug}
+  data-api={siteConfig.voteApiBase}
+  data-nominate-api={nominateApi}
+  data-review-min={REVIEW_MIN_SAMPLE}
+  data-review-below={REVIEW_RATE_BELOW}
+  data-seed-disabled={siteConfig.seedSample ? 'false' : 'true'}
+>
+  <h3 class="vote-panel-title">这个推荐，你认可吗</h3>
+  <p class="vote-note">投票用于印证与复核，不改变推荐排序。样本满 {REVIEW_MIN_SAMPLE} 且认可率低于 {REVIEW_RATE_BELOW}% 时，该推荐自动进入复核并公示结果。</p>
+  <p class="review-flag" data-vote-review hidden={!inReview}>用户反馈与编辑推荐不一致，已进入复核。</p>
+  <div class="vote-summary">
+    <div>
+      <span class="metric-label">用户印证</span>
+      <strong data-vote-rate aria-live="polite">{formatVoteCounts(item.votes)}</strong>
+    </div>
+    <div>
+      <span class="metric-label">表态人数</span>
+      <strong data-vote-sample aria-live="polite">{hasVotes ? `N=${item.votes.sample}` : '样本同步中'}</strong>
+    </div>
+    <div>
+      <span class="metric-label">没用过</span>
+      <strong data-vote-skip aria-live="polite">{hasVotes ? seedSkip : '样本同步中'}</strong>
+    </div>
+  </div>
+  {seedSample > 0 && (
+    <p class="vote-seed-note" data-vote-seed-note>
+      样本含编辑部内测：本页 <span data-vote-seed-total>{item.votes.sample}</span> 条表态中 <strong>{seedSample}</strong> 条为内测样本，非真实用户投票。
+    </p>
+  )}
+  {!siteConfig.seedSample && hasVotes && (
+    <p class="vote-seed-note" data-vote-seed-note>
+      本页 <span data-vote-seed-total>{item.votes.sample}</span> 条表态均为真实用户投票。
+    </p>
+  )}
+  <div class="paddle-row" data-paddle-row role="group" aria-label="投票选项：认可或不认可">
+    <button type="button" class="paddle paddle-up" data-choice="up" aria-pressed="false">
+      <span class="paddle-face" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><path d="M10 25.5 20 35 38 14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="paddle-stick" aria-hidden="true"></span>
+      <span class="paddle-label">用过，认可</span>
+    </button>
+    <button type="button" class="paddle paddle-down" data-choice="down" aria-pressed="false">
+      <span class="paddle-face" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="42" height="42" aria-hidden="true"><path d="M14 14 34 34M34 14 14 34" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>
+      </span>
+      <span class="paddle-stick" aria-hidden="true"></span>
+      <span class="paddle-label">用过，不认可</span>
+    </button>
+  </div>
+  <button type="button" class="vote-skip-toggle" data-choice="skip" aria-pressed="false">没用过，先看看</button>
+  <p class="fine-print" data-vote-status aria-live="polite">每人一票，可重复点击更改选择；更改会覆盖原票。发现异常集中票按公示规则剔除。</p>
+  <p class="fine-print vote-error" data-vote-error role="alert" aria-live="assertive" hidden>这次没记上，请再点一次。</p>
+</div>
+
+<script>
+  const panel = document.getElementById('vote-panel');
+  if (panel) {
+    const slug = panel.dataset.slug;
+    const api = panel.dataset.api;
+    const reviewMin = Number(panel.dataset.reviewMin || 10);
+    const reviewBelow = Number(panel.dataset.reviewBelow || 40);
+    const seedQ = panel.dataset.seedDisabled === 'true' ? '?seed=0' : '';
+    const els = {
+      rate: panel.querySelector('[data-vote-rate]'),
+      sample: panel.querySelector('[data-vote-sample]'),
+      skip: panel.querySelector('[data-vote-skip]'),
+      review: panel.querySelector('[data-vote-review]'),
+      status: panel.querySelector('[data-vote-status]'),
+      error: panel.querySelector('[data-vote-error]'),
+    };
+    const row = panel.querySelector('[data-paddle-row]');
+    const buttons = panel.querySelectorAll('[data-choice]');
+    // 提名区只在「不认可」后出现：静态页不重复输出表单，降低 10 个单品页的体积
+    panel.insertAdjacentHTML('beforeend', `
+      <section class="nominate-box" data-nominate hidden aria-labelledby="nominate-title">
+        <h4 class="nominate-title" id="nominate-title">你觉得该买哪件？</h4>
+        <form class="nominate-form" data-nominate-form>
+          <label class="nominate-field"><span class="nominate-label">商品名 <em>必填 · ≤60 字</em></span><input type="text" name="name" data-nominate-name maxlength="60" required autocomplete="off" /></label>
+          <label class="nominate-field"><span class="nominate-label">品牌 / 型号 <small>选填 · ≤40 字</small></span><input type="text" name="brand" data-nominate-brand maxlength="40" autocomplete="off" /></label>
+          <label class="nominate-field"><span class="nominate-label">理由 <small>选填 · ≤140 字</small></span><textarea name="reason" data-nominate-reason maxlength="140" rows="2"></textarea></label>
+          <div class="nominate-actions"><button type="submit" class="button button-primary nominate-submit" data-nominate-submit>提交给编辑</button></div>
+          <p class="fine-print nominate-privacy">提交内容不会直接公开；编辑核对后会决定是否收录，结果公布在 <a href="/corrections">/corrections</a>。</p>
+          <p class="nominate-status" data-nominate-status role="status" aria-live="polite"></p>
+        </form>
+      </section>`);
+    const nominateApi = panel.dataset.nominateApi;
+    const nominateBox = panel.querySelector('[data-nominate]');
+    const nominateForm = panel.querySelector('[data-nominate-form]');
+    const nominateStatus = panel.querySelector('[data-nominate-status]');
+    const nominateSubmit = panel.querySelector('[data-nominate-submit]');
+
+    let token = null;
+    try {
+      token = localStorage.getItem('mh-voter-token');
+    } catch {}
+    if (!token) {
+      token = crypto.randomUUID();
+      try { localStorage.setItem('mh-voter-token', token); } catch {}
+    }
+    const defaultStatus = els.status ? els.status.textContent : '';
+
+    function render(data) {
+      if (els.error) els.error.hidden = true;
+      const rated = data.up + data.down;
+      const rateNum = rated > 0 ? Math.round((data.up / rated) * 1000) / 10 : null;
+      const inReview = data.sample >= reviewMin && rated > 0 && rateNum < reviewBelow;
+      els.rate.textContent = data.sample === 0
+        ? '样本同步中'
+        : data.sample < reviewMin || rateNum === null
+          ? `已有 ${data.sample} 人表态`
+          : `${data.sample} 人表态 · ${rateNum}% 认可（${data.up} 认可 / ${data.down} 不认可）`;
+      els.sample.textContent = data.sample === 0 ? '样本同步中' : `N=${data.sample}`;
+      els.skip.textContent = data.sample === 0 ? '样本同步中' : String(data.skip);
+      const seedTotal = panel.querySelector('[data-vote-seed-total]');
+      if (seedTotal) seedTotal.textContent = data.sample === 0 ? '0' : String(data.sample);
+      if (els.review) els.review.hidden = !inReview;
+      buttons.forEach((b) => {
+        const active = b.dataset.choice === data.myVote;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      row.classList.toggle('has-active', data.myVote === 'up' || data.myVote === 'down');
+      // 仅「用过，不认可」时展开推荐入口；改回认可/没用过立即收起
+      if (nominateBox) nominateBox.hidden = data.myVote !== 'down';
+    }
+
+    function showError(btn, message) {
+      els.error.textContent = message || '这次没记上，请再点一次。';
+      els.error.hidden = false;
+      if (btn) {
+        btn.classList.add('paddle-shake');
+        setTimeout(() => btn.classList.remove('paddle-shake'), 400);
+      }
+    }
+
+    async function load() {
+      try {
+        const res = await fetch(`${api}/${slug}${seedQ}${seedQ ? '&' : '?'}token=${encodeURIComponent(token)}`);
+        if (!res.ok) throw new Error(String(res.status));
+        const data = await res.json();
+        render(data);
+      } catch {
+        showError();
+      }
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        buttons.forEach((b) => (b.disabled = true));
+        row?.setAttribute('aria-busy', 'true');
+        if (els.status) els.status.textContent = '提交中…';
+        try {
+          const res = await fetch(`${api}/${slug}${seedQ}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ choice: btn.dataset.choice, token }),
+          });
+          const data = await res.json().catch(() => null);
+          if (res.status === 429) {
+            showError(btn, '操作太频繁，请 10 分钟后再试');
+            if (els.status) els.status.textContent = defaultStatus;
+            return;
+          }
+          if (!res.ok || !data) throw new Error(String(res.status));
+          render(data);
+          // 本地记录"我投过的"，用于 /saved 回访与新票提示；本地存储不可用时静默跳过
+          let votes = {};
+          try { votes = JSON.parse(localStorage.getItem('mh-votes') || '{}'); } catch { votes = {}; }
+          votes[slug] = { choice: btn.dataset.choice, sample: data.sample, at: Date.now() };
+          try { localStorage.setItem('mh-votes', JSON.stringify(votes)); } catch {}
+          els.status.textContent = data.changed ? '已记录你的选择；再次点击其他选项可改票。' : '已记录你的选择。';
+        } catch {
+          showError(btn);
+          if (els.status) els.status.textContent = defaultStatus;
+        } finally {
+          row?.removeAttribute('aria-busy');
+          buttons.forEach((b) => (b.disabled = false));
+        }
+      });
+    });
+
+    nominateForm?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!nominateStatus || !nominateSubmit) return;
+      const name = nominateForm.querySelector('[data-nominate-name]').value.trim();
+      const brand = nominateForm.querySelector('[data-nominate-brand]').value.trim();
+      const reason = nominateForm.querySelector('[data-nominate-reason]').value.trim();
+      nominateStatus.textContent = '';
+      if (!name) {
+        nominateStatus.textContent = '请填写商品名（必填，60 字以内）。';
+        return;
+      }
+      nominateSubmit.disabled = true;
+      const nominateLabel = nominateSubmit.textContent;
+      nominateSubmit.textContent = '提交中…';
+      try {
+        const res = await fetch(nominateApi, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ slug, name, brand, reason, token }),
+        });
+        if (res.status === 429) {
+          nominateStatus.textContent = '提交太频繁，请 10 分钟后再试。';
+          return;
+        }
+        if (res.status === 409) {
+          nominateStatus.textContent = '你已为这件商品提交过提名，编辑核对后会公布结果。';
+          return;
+        }
+        if (res.status === 413) {
+          nominateStatus.textContent = '提交内容过长，请精简后重试。';
+          return;
+        }
+        if (res.status === 400) {
+          const data = await res.json().catch(() => null);
+          nominateStatus.textContent = data?.error === 'invalid_name'
+            ? '商品名需为 1–60 字。'
+            : '提交内容不符合要求，请核对商品名、品牌/型号与理由长度。';
+          return;
+        }
+        if (!res.ok) throw new Error(String(res.status));
+        nominateStatus.textContent = '已收到，编辑核对后决定是否收录；见 /corrections';
+        nominateForm.reset();
+      } catch {
+        nominateStatus.textContent = '提交失败，请检查网络后重试。';
+      } finally {
+        nominateSubmit.disabled = false;
+        nominateSubmit.textContent = nominateLabel;
+      }
+    });
+
+    load();
+  }
+</script>

@@ -1,0 +1,20 @@
+{
+  "name": "jiutale-reader-rankings",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "prebuild": "node scripts/gen-edge-data.mjs",
+    "build": "astro build",
+    "preview": "astro preview",
+    "edge:dev": "npx wrangler pages dev dist --kv VOTES --port 8788",
+    "edge:deploy": "npx wrangler pages deploy dist --project-name jiutale"
+  },
+  "dependencies": {
+    "astro": "^7.4.5"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  }
+}

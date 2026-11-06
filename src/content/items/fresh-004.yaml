@@ -1,0 +1,112 @@
+id: fresh-004
+name: 免抽气真空压缩袋 6 件套
+brand: 太力
+model: 免抽气真空压缩袋 6 件套（2 特大 + 2 中立体 + 2 中号）
+model_note: 本页只锁 2 特大 + 2 中立体 + 2 中号 的 6 件套；3 特大立 + 3 中立体、4 件套、单袋均不入头条。
+category: fresh
+price_scope: 6 件套（2 特大 + 2 中立体 + 2 中号）
+test_duration: 30天
+suitable_for: 换季收棉被羽绒服、搬家压缩体积，不想另买抽气泵的人。
+unsuitable_for: 只收几件衣服、或需要长期反复开合取物的人。
+pros:
+  - 免抽气，压出空气即可，不用抽气泵
+  - 京东优评 98% 好评度，买家反馈“做工厚实、密封性好”
+  - 什么值得买记录 6 件套 24.38 元（需用券）
+cons:
+  - 同规格只有 1 条价格记录，京东 69.9 元为 3 特大立 + 3 中立体，组合不同
+  - “抗菌/防螨”为品牌官方宣称，本站未实测
+  - 立体袋折痕处是否漏气要长期用才知道，本站未实测
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "太力 3 特大立 + 3 中立体 6 件套", price_range: "69.9", note: "京东自营百亿补贴 69.9 元；同为 6 件但尺寸组合不同，不入头条" }
+  - { name: "太力 4 件套（特大/中号混装）", price_range: "29.80", note: "淘宝 29.80 元、4.9 分；件数不同，不入头条" }
+aliases: [真空压缩袋, 压缩袋, 收纳袋, 被子收纳, 搬家收纳, 太力压缩袋]
+countries:
+  - { country: "中国", channel: "京东 / 淘宝 / 天猫超市在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "太力 免抽气真空压缩袋 2 特大 + 2 中立体 + 2 中号", scope: headline, price_min: 24.38, price_max: 24.38, checked_at: 2026-11-05, note: "什么值得买记录 24.38 元（需用券），未标注平台但为国内优惠" }
+  - { platform: "京东", spec: "太力 防螨 3 特大立 + 3 中立体 6 件套", scope: other-pack, price_min: 69.9, price_max: 69.9, checked_at: 2026-11-03, note: "京东自营百亿补贴 69.9 元；组合不同，不入头条" }
+  - { platform: "淘宝", spec: "太力 真空压缩袋 4 个装", scope: other-pack, price_min: 29.8, price_max: 29.8, checked_at: 2026-11-06, note: "4 个装、4.9 分；件数不同，不入头条" }
+price_gaps:
+  - { spec: "6 件套官方建议零售价", note: "未采集" }
+  - { spec: "袋体厚度（丝）", note: "检索结果未给出，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-06
+  score: 62
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "6 件套 24.38 元（需券），另一 6 件组合 69.9 元；组合差异大，价格可比性弱"
+    durability:
+      score: 13
+      basis: "免抽气袋靠压合阀与折痕密封；耐用性只有买家印象，本站未实测"
+    repurchase:
+      score: 15
+      basis: "换季与搬家属阶段性需求，复购周期长；袋体可重复使用"
+    evidence:
+      score: 13
+      basis: "京东 98% 好评度 + 1 条同规格价格 + 2 条异组合价格；证据停在 C 级"
+  reasons:
+    - "免抽气，不用额外买泵"
+    - "6 件套 24.38 元（需券）"
+    - "京东 98% 好评度，反馈集中在厚实与密封"
+  caveats:
+    - "同规格价格只有 1 条"
+    - "抗菌/防螨为品牌官方宣称，本站未实测"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/1620f7a2481023f47433.html"
+      checked_at: 2026-11-06
+      spec: "太力 真空压缩收纳袋 6 中号等"
+      sample_basis: "页面显示 98% 好评度；评价提到做工厚实、密封性好、抽气后节省空间、重复使用不漏气"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "98% 好评度"
+        - "做工厚实、密封性好"
+      note: "评价未统一标注 6 件套组合，可能混有其它规格"
+    - platform: "苏宁易购（买家图文）"
+      url: "https://c.m.suning.com/bcdetail.htm?contentId=7780960692"
+      checked_at: 2026-11-06
+      spec: "太力 免抽气真空压缩袋"
+      sample_basis: "苏宁图文页收录用户购买与使用记录，提到免抽气、立体设计、封口夹好用"
+      stance: pro
+      independence: independent
+      group: "苏宁"
+      confidence: low
+      key_points:
+        - "免抽气、不用泵"
+        - "立体设计与封口夹好用"
+      note: "单篇图文，非聚合评分"
+    - platform: "太力官网（转载央视《生活圈》）"
+      url: "https://www.zs-taili.com/index.php/home/article/detail/36/690"
+      checked_at: 2026-11-06
+      spec: "太力 免抽气真空压缩袋"
+      sample_basis: "品牌官网转载央视《生活圈》节目内容，称百人亲测团使用、一个月后复查未漏气或胀袋"
+      stance: pro
+      independence: same-group
+      group: "太力"
+      confidence: low
+      key_points:
+        - "节目称百人亲测"
+        - "一个月后复查未漏气"
+      note: "品牌官网转载，未找到央视原片，按品牌自述降权"
+  summary:
+    - "京东 98% 好评度，反馈集中在厚实与密封"
+    - "同规格仅 1 条价格记录，证据停在 C 级"
+    - "抗菌/防螨为品牌官方宣称，本站未实测"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

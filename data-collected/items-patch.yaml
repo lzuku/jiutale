@@ -1,0 +1,232 @@
+# items-patch.yaml — 公开数据采集补丁（采集日期 2026-11-04）
+# 用法：按 slug 将 price_refs / reputation / countries 合并进 src/content/items/<slug>.yaml
+# 字段与 src/content.config.ts schema 对齐；reputation.method 固定为「编辑摘要」
+# 说明：Amazon 美国站与 Walmart 美国行的 price_min/price_max 为美元（USD），已在 note 标注；其余为人民币（CNY）
+# 仅包含已核实条目；「未核实/未采集」的平台未写入 price_refs
+
+scrub-sponge:
+  price_refs:
+    - { platform: 品牌官网（美国）, spec: "Original 1ct 单只装", price_min: 3.99, price_max: 3.99, checked_at: 2026-11-04, note: "美元 USD；https://scrubdaddy.com/product/scrub-daddy-original/" }
+    - { platform: 淘宝/天猫, spec: "天猫国际自营 3只装", price_min: 64.00, price_max: 64.00, checked_at: 2026-11-04, note: "列表页直显；https://mobile-phone.taobao.com/chanpin/108354b08c438b2f749358107914f149.html" }
+    - { platform: 淘宝/天猫, spec: "单只装", price_min: 19.90, price_max: 39.00, checked_at: 2026-11-04, note: "列表页直显，多店铺区间；来源同上" }
+  reputation:
+    score: 4.8
+    review_count: 9673
+    sources:
+      - { platform: Walmart, url: "https://www.walmart.com/reviews/product/35849202", collected_at: 2026-11-04, sample_basis: "4.8/5，五星评价9673条（占比89%）" }
+      - { platform: Lowe's, url: "https://www.lowes.com/reviews/scrub-daddy-sd2013i-sponges-and-scouring-pads/999930084", collected_at: 2026-11-04, sample_basis: "4.8/5，1096条评价，95%推荐" }
+      - { platform: 品牌官网, url: "https://scrubdaddy.com/product/scrub-daddy-original/", collected_at: 2026-11-04, sample_basis: "4.6/5，28条评价" }
+    summary:
+      - "冷水变硬、温水变软的温感材质是被反复提及的核心好评点"
+      - "多数评价认可其不易刮伤锅具与不粘涂层"
+      - "耐用性与不易残留异味被频繁提到"
+      - "少数差评集中在仿品混杂与单价偏高"
+    method: 编辑摘要
+  countries:
+    - { country: 美国, channel: "品牌官网在售 $3.99/只", as_of: "2026-11" }
+    - { country: 英国, channel: "品牌官网英国站在售 £3.49/只", as_of: "2026-11" }
+    - { country: 菲律宾, channel: "品牌官网菲律宾站 4只装 ₱810", as_of: "2026-11" }
+    - { country: 墨西哥, channel: "品牌官网墨西哥站在售 MX$89 起", as_of: "2026-11" }
+    - { country: 中国, channel: "天猫国际自营在售", as_of: "2026-11" }
+
+gel-pen:
+  price_refs:
+    - { platform: 淘宝（全球站）, spec: "金品K35 单支 0.5mm", price_min: 5.60, price_max: 5.60, checked_at: 2026-11-04, note: "搜索页直显；京东12支盒装价动态加载未采集（item.m.jd.com/product/241191.html）" }
+  reputation:
+    review_count: 2000000
+    sources:
+      - { platform: 京东, url: "https://m.jd.com/brand/6707d337c6b8a528135.html", collected_at: 2026-11-04, sample_basis: "主力款（ID 241191）页面显示2000000条评价" }
+      - { platform: desertcart, url: "https://www.desertcart.sc/products/206846509-12-pcs-m-g-k-35-0-5mm-roller-gel-pen-retractable-smooth-writing-black", collected_at: 2026-11-04, sample_basis: "同款显示4.8分" }
+    summary:
+      - "约2元/支的价位被认为性价比突出"
+      - "书写顺滑、出墨浓黑是普遍认可的好评点"
+      - "有评测指出部分纸面偏滑、偶发出墨过猛"
+      - "第三方测评中国货中性笔整体性价比高于进口款"
+    method: 编辑摘要
+  countries:
+    - { country: 中国, channel: "京东等品牌渠道在售", as_of: "2026-11" }
+    - { country: 美国, channel: "ABC Toy Shop 零售在售 $9.99 起", as_of: "2026-11" }
+    - { country: 新加坡, channel: "Lazada SG 在售 6/12支装", as_of: "2026-11" }
+    - { country: 印度尼西亚, channel: "Tokopedia 在售", as_of: "2026-11" }
+    - { country: 泰国, channel: "Kaceebest 在售 2支装", as_of: "2026-11" }
+
+nail-clipper:
+  price_refs:
+    - { platform: 京东, spec: "001系列 中号M 单把", price_min: 29.60, price_max: 29.60, checked_at: 2026-11-04, note: "第三方比价站转述京东自营百亿补贴价；http://cu.manmanbuy.com/Share_zhijiaqian.aspx" }
+    - { platform: 淘宝/天猫, spec: "119系列防飞溅指甲钳 单把", price_min: 28.80, price_max: 49.90, checked_at: 2026-11-04, note: "列表页直显，其中一款显示已售1000+件；https://www.taobao.com/list/product/日本关孙六指甲刀.htm" }
+    - { platform: 拼多多, spec: "001系列 单把", price_min: 15.90, price_max: 15.90, checked_at: 2026-11-04, note: "第三方爆料转述多人团价（实付低至¥10.90）；https://m.smzdm.com/p/185407048/" }
+  reputation:
+    score: 4.9
+    review_count: 2000
+    sources:
+      - { platform: 淘宝, url: "https://www.taobao.com/list/product/%E6%97%A5%E6%9C%AC%E5%85%B3%E5%B1%B1%E5%85%AD%E6%8C%87%E7%94%B2%E5%88%80.htm", collected_at: 2026-11-04, sample_basis: "列表页一款贝印商品显示4.9分、2000+评价" }
+      - { platform: Skinsli, url: "https://skinsli.com/products/kai-nail-clippers-kf-1000", collected_at: 2026-11-04, sample_basis: "KF-1000 显示5.0分" }
+    summary:
+      - "刀刃锋利、剪切省力是核心好评点"
+      - "防飞溅收纳壳设计被广泛认可"
+      - "约15-50元的到手价被普遍认为物有所值"
+      - "百亿补贴渠道常出现明显低价"
+    method: 编辑摘要
+  countries:
+    - { country: 日本, channel: "品牌原产国（零售页标注日本制造）", as_of: "2026-11" }
+    - { country: 中国, channel: "京东自营列表在售", as_of: "2026-11" }
+    - { country: 美国, channel: "Walmart 在售 KF1001 $18.99", as_of: "2026-11" }
+    - { country: 中国台湾, channel: "BigGo 比价 KF-1001 NT$129", as_of: "2026-11" }
+    - { country: 韩国, channel: "Skinsli 在售 KF-1000 $18.00", as_of: "2026-11" }
+    - { country: 印度尼西亚, channel: "Tokopedia 在售", as_of: "2026-11" }
+
+toothpaste:
+  price_refs:
+    - { platform: 京东, spec: "多效护理 120g 单支", price_min: 14.31, price_max: 14.31, checked_at: 2026-11-04, note: "第三方爆料转述京东活动价（11-03）；https://m.smzdm.com/p/185342734/" }
+    - { platform: 淘宝/天猫, spec: "天猫超市70g / 淘宝100g起", price_min: 14.90, price_max: 15.40, checked_at: 2026-11-04, note: "列表页与比价页直显；https://cu.manmanbuy.com/ShareSiteAll_huliyagao_0_1.aspx" }
+    - { platform: 拼多多, spec: "牙龈护理 100g+30g×2", price_min: 16.03, price_max: 16.03, checked_at: 2026-11-04, note: "第三方爆料转述百亿补贴实付价，附订单截图；https://www.smzdm.com/p/183622718/" }
+  reputation:
+    score: 4.64
+    sources:
+      - { platform: 京东, url: "http://yp.jd.com/13166238dcbfed8b1fec.html", collected_at: 2026-11-04, sample_basis: "京东自营显示99%好评度，评价总数未公开" }
+      - { platform: Target, url: "https://www.target.com/p/pronamel-gentle-whitening-toothpaste/-/A-13356878", collected_at: 2026-11-04, sample_basis: "Pronamel 4oz 显示4.64/5" }
+    summary:
+      - "缓解冷热酸甜刺激的效果是最常见好评点"
+      - "温和不刺激、口气清新为高频反馈"
+      - "牙医推荐背景被普遍认为增强可信度"
+      - "吐槽集中在单价偏高、部分款膏体偏稀"
+    method: 编辑摘要
+  countries:
+    - { country: 中国, channel: "品牌官网在售", as_of: "2026-11" }
+    - { country: 英国, channel: "Amazon UK 在售 £3.48 起", as_of: "2026-11" }
+    - { country: 美国, channel: "Walmart/Target 在售", as_of: "2026-11" }
+    - { country: 阿联酋等中东多国, channel: "Haleon 官方说明书（阿语区）", as_of: "2026-11" }
+
+bathroom-foam:
+  price_refs:
+    - { platform: 京东, spec: "浴室清洁剂 500ml", price_min: 25.00, price_max: 25.00, checked_at: 2026-11-04, note: "聚合渠道快照价，非京东直采页；http://m.shihuo.cn/page/supplierList/197403793" }
+    - { platform: 淘宝/天猫, spec: "500ml 玫瑰香", price_min: 19.99, price_max: 19.99, checked_at: 2026-11-04, note: "搜索页直显，页面显示2000+人付款；https://mobile-phone.taobao.com/chanpin/149b5fbd9b6aa6f70a6536dcda7c8e1a11a1f35aa2b48df410a749d815c9bf6e.html" }
+    - { platform: 拼多多, spec: "500ml", price_min: 25.00, price_max: 25.00, checked_at: 2026-11-04, note: "聚合渠道快照价，拼多多页有反爬未直采；来源同京东行" }
+    - { platform: Walmart美国, spec: "500ml 台版", price_min: 13.99, price_max: 13.99, checked_at: 2026-11-04, note: "美元 USD，第三方卖家在售；https://www.walmart.com/ip/781635517" }
+  reputation:
+    score: 4.26
+    sources:
+      - { platform: Walmart, url: "https://www.walmart.com/ip/781635517", collected_at: 2026-11-04, sample_basis: "500ml款约4.26/5；400ml除霉款约4.3/5，评价总数未公开显示" }
+      - { platform: 什么值得买, url: "https://wiki.m.smzdm.com/p/zm18gre/", collected_at: 2026-11-04, sample_basis: "380ml款全网收录内容9篇" }
+    summary:
+      - "泡沫挂壁去水垢与皮脂垢省力，喷后静置再冲洗是主流用法"
+      - "版本复杂（日版380ml、台版/泰国产500ml），价差与气味差异明显需注意区分"
+      - "除霉与玻璃水垢场景反馈较好，重垢需配合擦拭"
+    method: 编辑摘要
+  countries:
+    - { country: 日本, channel: "花王日本官网产品页", as_of: "2026-11" }
+    - { country: 中国, channel: "京东等主流电商在售", as_of: "2026-11" }
+    - { country: 中国台湾, channel: "花王台湾官网产品页", as_of: "2026-11" }
+    - { country: 新加坡, channel: "花王新加坡官网产品页", as_of: "2026-11" }
+    - { country: 马来西亚, channel: "花王马来西亚官网", as_of: "2026-11" }
+    - { country: 泰国, channel: "花王泰国官网产品页", as_of: "2026-11" }
+    - { country: 美国, channel: "Walmart 第三方在售（台版500ml）", as_of: "2026-11" }
+
+tape:
+  price_refs:
+    - { platform: 京东, spec: "600-CQ33 19mm×32.9m 自营", price_min: 10.01, price_max: 10.01, checked_at: 2026-11-04, note: "京东中采云页直显（标注当前区域不可售）；https://mkt-ytu.zhongcy.com/mall-view/product/search?itemType=1&pType=1&aType=10&cid=1225144" }
+    - { platform: 淘宝/天猫, spec: "12.7–19mm×32.9m", price_min: 6.00, price_max: 9.09, checked_at: 2026-11-04, note: "搜索页多店直显；https://mobile-phone.taobao.com/chanpin/dcd51e99316df4e38d9a870c0c0aed577c505963abaf8fe7f599edbfb06d5d4c.html" }
+    - { platform: Amazon美国站, spec: "1卷 3/4in×1296in", price_min: 4.92, price_max: 4.92, checked_at: 2026-11-04, note: "美元 USD，商品页购买框直显；https://www.amazon.com/dp/B00006IF5W" }
+  reputation:
+    score: 4.7
+    review_count: 653
+    sources:
+      - { platform: Target, url: "https://www.target.com/s/insulating+tape?Nao=24", collected_at: 2026-11-04, sample_basis: "透明胶带4.7/5、653条评价" }
+      - { platform: BestBuy, url: "https://www.bestbuy.com/product/scotch-tape-refill-3-4-x-27-77-yds--1-core-24-rolls-pack-transparent-clear/J7LYSFGSL4/sku/11206204", collected_at: 2026-11-04, sample_basis: "同款600K24聚合4.6/5、59条（源scotchbrand.com）" }
+      - { platform: 京东, url: "https://iguangdiu.com/api/showdetail.php?bc=1&btn=1&id=22531285&kepler=1", collected_at: 2026-11-04, sample_basis: "600-HC33 页面转述京东好评率99%" }
+    summary:
+      - "粘性稳定、透明度高且不易留残胶，是办公修补常青款"
+      - "除办公外被大量用作油墨附着力/百格测试胶带"
+      - "市面办公版与工业版并存、价差大，低价件需防假货"
+    method: 编辑摘要
+  countries:
+    - { country: 美国, channel: "Amazon 在售（B00006IF5W）", as_of: "2026-11" }
+    - { country: 中国, channel: "3M中国官网产品页", as_of: "2026-11" }
+    - { country: 加拿大, channel: "Scotch 官网加拿大站产品页", as_of: "2026-11" }
+    - { country: 澳大利亚, channel: "Scotch 官网澳大利亚站产品页", as_of: "2026-11" }
+    - { country: 印度尼西亚, channel: "BigGo ID 比价在售", as_of: "2026-11" }
+    - { country: 中国香港, channel: "easybonding.com.hk 在售", as_of: "2026-11" }
+
+screwdriver:
+  price_refs:
+    - { platform: 京东（工品汇）, spec: "62312 PH2×100mm", price_min: 18.90, price_max: 18.90, checked_at: 2026-11-04, note: "页面直显工品价；https://gph.jd.com/product/1573612" }
+    - { platform: 淘宝/天猫, spec: "A系列小规格（62202/62302等）", price_min: 7.00, price_max: 7.00, checked_at: 2026-11-04, note: "多店铺列表价起价，62312单价未单列；https://mobile-phone.taobao.com/chanpin/d7191d60266c185a1dbee1489fa067b8071cdca2a14bad34ac074b7cf086c14e.html" }
+  reputation:
+    sources:
+      - { platform: 品牌官方, url: "https://www.satatools.eu/sites/sata_emea/files/2023-06/SATA_Brand_Brochure_EN.pdf", collected_at: 2026-11-04, sample_basis: "官方品牌手册：符合/高于ANSI、DIN标准并终身保用（公开页未见电商评分，score/review_count未核实）" }
+    summary:
+      - "官方宣称产品符合或高于 ANSI、DIN 标准并提供终身保用"
+      - "代工体系通过 ISO 9001 认证，走专业级定位"
+      - "多国工具零售渠道铺货广，被视为中端性价比工具"
+    method: 编辑摘要
+  countries:
+    - { country: 中国, channel: "京东世达频道在售", as_of: "2026-11" }
+    - { country: 印度尼西亚, channel: "Tokopedia SATA 官方店", as_of: "2026-11" }
+    - { country: 马来西亚, channel: "DK Tools 在售 62312", as_of: "2026-11" }
+    - { country: 英国, channel: "BestPriced UK 在售 62312", as_of: "2026-11" }
+    - { country: 越南, channel: "thietbi24h 在售 62312", as_of: "2026-11" }
+
+storage-box:
+  price_refs:
+    - { platform: 宜家官网（中国）, spec: "SAMLA 5L 附盖（28×20×14cm）", price_min: 9.99, price_max: 9.99, checked_at: 2026-11-04, note: "官网在售价；https://www.ikea.cn/cn/zh/cat/samla-sa-mu-la-xi-lie-12553/" }
+    - { platform: 淘宝/天猫, spec: "SAMLA 5L/11L/22L 代购", price_min: 6.00, price_max: 29.90, checked_at: 2026-11-04, note: "代购店铺列表价；https://mobile-phone.taobao.com/chanpin/bfb2d0ae1ec2537ff31a9becd381fb519c7f178330506af85746d78df9d54edd.html" }
+  reputation:
+    score: 4.7
+    sources:
+      - { platform: 宜家德国站, url: "https://www.ikea.com/de/de/cat/kleinaufbewahrung-organisation-st007/?page=17", collected_at: 2026-11-04, sample_basis: "SAMLA 5L 显示4.7/5" }
+      - { platform: 宜家台湾站, url: "https://www.ikea.com.tw/en/products/boxes-and-organisers/boxes-and-baskets/samla-spr-19440848", collected_at: 2026-11-04, sample_basis: "SAMLA 5L 显示5.0分、24条评价" }
+    summary:
+      - "透明盒身便于识别内容物是普遍好评点"
+      - "同系列尺寸成比例、可叠放，盖子使堆叠稳固"
+      - "部分用户认为塑料偏薄，不适合重物"
+      - "价格低，常被作为入门收纳首选"
+    method: 编辑摘要
+  countries:
+    - { country: 中国, channel: "ikea.cn 在售", as_of: "2026-11" }
+    - { country: 美国, channel: "ikea.com/us 在售", as_of: "2026-11" }
+    - { country: 德国, channel: "ikea.com/de 在售", as_of: "2026-11" }
+    - { country: 沙特阿拉伯, channel: "ikea.com/sa 在售", as_of: "2026-11" }
+    - { country: 中国台湾, channel: "ikea.com.tw 在售", as_of: "2026-11" }
+    - { country: 日本, channel: "ikea.com/jp 在售", as_of: "2026-11" }
+
+clothespins:
+  price_refs:
+    - { platform: 京东, spec: "衣夹两袋共40只", price_min: 6.40, price_max: 12.40, checked_at: 2026-11-04, note: "第三方爆料转述券后价（页面更新2026-10-28）；https://www.smzdm.com/p/184932121/" }
+    - { platform: 淘宝/天猫, spec: "晾衣夹（规格未标）", price_min: 10.00, price_max: 10.00, checked_at: 2026-11-04, note: "比价聚合页显示价；http://m.shihuo.cn/page/supplierList/393138279" }
+    - { platform: 拼多多, spec: "同上规格", price_min: 9.00, price_max: 9.00, checked_at: 2026-11-04, note: "比价聚合页显示百亿补贴价；PDD移动页价格被隐藏显示；来源同上行" }
+  reputation:
+    sources:
+      - { platform: 京东, url: "https://www.smzdm.com/p/184932121/", collected_at: 2026-11-04, sample_basis: "爆料页引用京东好评率99%，评价总数未公开显示" }
+      - { platform: 拼多多, url: "https://m.pinduoduo.com/m_goods-list?keyword=chahua", collected_at: 2026-11-04, sample_basis: "页面显示夹子畅销榜第3名、已拼5000+件" }
+    summary:
+      - "夹力强、防风夹被子床单不易掉是主要卖点"
+      - "低单价成组售卖，用户看重性价比与包邮"
+      - "塑料耐晒老化是少数负面反馈点"
+    method: 编辑摘要
+  countries:
+    - { country: 中国, channel: "京东/拼多多官方在售", as_of: "2026-11" }
+    - { country: 美国, channel: "经销商 iHome-houseware 在售", as_of: "2026-11" }
+
+lip-balm:
+  price_refs:
+    - { platform: 淘宝/天猫, spec: "7g 单只 / 7g×2（天猫超市）", price_min: 24.90, price_max: 32.90, checked_at: 2026-11-04, note: "天猫超市公开页；https://mobile-phone.taobao.com/chanpin/da169124c18bb8414766973a497511b52e7e49b4272adc2e0599fd36055203b4.html" }
+    - { platform: 拼多多, spec: "经典修护组合装", price_min: 40.00, price_max: 40.00, checked_at: 2026-11-04, note: "比价聚合页显示百亿补贴价，PDD页面价格需App内查看；http://m.shihuo.cn/page/supplierList/431385247" }
+    - { platform: Amazon美国站, spec: "Lip Therapy Stick 原味 12支盒装", price_min: 15.00, price_max: 15.00, checked_at: 2026-11-04, note: "美元 USD，页面直显（订阅价$14.25）；https://www.amazon.com/dp/B09RXZYWW8" }
+  reputation:
+    score: 4.69
+    sources:
+      - { platform: Target, url: "https://www.target.com/p/vaseline-lip-therapy-original-0-25oz/-/A-14502702", collected_at: 2026-11-04, sample_basis: "4.69/5" }
+      - { platform: Boots, url: "https://www.boots.com/vaseline-lip-therapy-tin-original-20g-10005072", collected_at: 2026-11-04, sample_basis: "4.6/5" }
+      - { platform: iHerb, url: "https://at.iherb.com/pr/vaseline-lip-therapy-original-lip-balm-0-25-oz-7-g/92781", collected_at: 2026-11-04, sample_basis: "4.8/5" }
+      - { platform: 京东, url: "https://yp.jd.com/1316cff42edbec523f48.html", collected_at: 2026-11-04, sample_basis: "京东显示99%好评度，评价总数未公开" }
+    summary:
+      - "保湿封闭性强、修护干裂见效快是核心好评点"
+      - "原味无香、成分简单被认为温和低刺激"
+      - "部分用户觉得质地偏厚重油腻，更适合夜间厚敷"
+    method: 编辑摘要
+  countries:
+    - { country: 中国, channel: "天猫超市在售", as_of: "2026-11" }
+    - { country: 美国, channel: "Target/Amazon 在售", as_of: "2026-11" }
+    - { country: 英国, channel: "Boots 在售", as_of: "2026-11" }
+    - { country: 马来西亚, channel: "凡士林官网马来站产品页", as_of: "2026-11" }
+    - { country: 印度尼西亚, channel: "凡士林官网印尼站产品页", as_of: "2026-11" }

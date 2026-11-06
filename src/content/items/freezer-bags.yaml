@@ -1,0 +1,138 @@
+﻿id: kitchen-002
+name: 冷冻保鲜袋 152 只
+brand: Ziploc 密保诺
+model: 大号 152 只（4 盒 × 38 只）
+model_note: 中文页面只写「大号 152 个」，未标尺寸与容量单位；美国同规格页写明为 Gallon 尺寸、每只 10 9/16"×10 3/4"、四盒各 38 只，此处按该页交叉对应，仍以中文页面为准。
+category: kitchen
+price_scope: 大号 152 只（4×38）
+test_duration: 30天
+suitable_for: 需要分装冷冻肉类、汤汁，且一次买一整箱、按季度补货的家庭。
+unsuitable_for: 只偶尔用几只、想先试尺寸，或更在意单只成本而能接受较薄袋体的人。
+pros:
+  - 观察点：双链封口在冷冻后是否仍然好开好合
+  - 观察点：装带汤汁食物时的渗漏表现
+  - 观察点：盒装抽取与收纳是否顺手
+cons:
+  - 观察点：袋体厚度是否比旧版更薄
+  - 观察点：冷冻后袋口是否容易冻在一起
+  - 观察点：单只成本明显高于国产平口保鲜袋
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 保鲜膜, price_range: "8-30", note: "覆盖包裹更灵活，但密封与直立性不如拉链袋" }
+  - { name: 食品收纳盒, price_range: "15-80", note: "可重复使用、可堆叠，但占体积且清洗成本高" }
+price_refs:
+  - { platform: "天猫专营店（经慢慢买）", spec: "双链冷冻保鲜袋 大号 152 个", scope: headline, price_min: 89.37, price_max: 89.37, checked_at: 2026-11-06, note: "慢慢买记录时间 2026-11-04 10:46：面价 179，官方 8.5 折 + 限时优惠 48.1 + 淘金币 14.68 后实付 89.37" }
+  - { platform: "天猫旗舰店（经慢慢买）", spec: "双链大号 19 个 × 1 盒", scope: cross-spec, price_min: 21.75, price_max: 21.75, checked_at: 2026-11-04, note: "百亿补贴价 21.75 + 0.15 淘金币；包装为可站立款，与冷冻款不同线" }
+  - { platform: "天猫国际（经慢慢买）", spec: "双链 大号 14 个", scope: cross-spec, price_min: 18.23, price_max: 18.23, checked_at: 2026-11-03, note: "含国补，需 88VIP 95 折；小包装单价明显更高" }
+  - { platform: "Walmart.com", spec: "Gallon 152 ct（4×38）", scope: same-spec, price_min: 17.97, price_max: 17.97, checked_at: 2026-11-06, note: "美元 USD，同规格同包装，不入人民币价格带" }
+price_gaps:
+  - { spec: "大号 152 只 天猫旗舰店 / 天猫超市价", note: "未采集：站内未找到同规格自营报价" }
+  - { spec: "袋体尺寸与容量（中文页）", note: "未采集：中文商品页未标注尺寸或容量单位" }
+reputation:
+  sources:
+    - platform: "Walmart.com"
+      url: "https://www.walmart.com/ip/Ziploc-Easy-Open-Tabs-Freezer-Gallon-Bags-152-ct/180543151"
+      checked_at: 2026-11-06
+      spec: "Gallon 152 ct（4×38）"
+      score: 4.8
+      review_count: 16800
+      sample_basis: "页面显示 4.8/5、16.8K 条评分、3,742 条文字评价；5 星 88%、4 星 7%、1 星 3%"
+      stance: pro
+      independence: independent
+      group: "沃尔玛"
+      confidence: high
+      key_points:
+        - "好评集中在密封可靠、不串味、冷冻数周不结霜"
+        - "1 星里有『发错货、收到普通保鲜袋』的履约问题，非产品本身"
+        - "页面明确为四盒各 38 只，与中文 152 只口径对应"
+    - platform: "Target"
+      url: "https://www.target.com/p/ziploc-freezer-quart-bags-with-grip-39-n-seal-technology-75ct/-/A-14730769"
+      checked_at: 2026-11-06
+      spec: "Quart 60ct"
+      score: 4.42
+      review_count: 1512
+      sample_basis: "页面显示 4.42/5，1,512 条评价；售价 $7.99（$0.13/只）"
+      stance: pro
+      independence: independent
+      group: "塔吉特"
+      confidence: medium
+      key_points:
+        - "规格为中号 Quart，不是本条的大号 Gallon，仅作同品牌系列旁证"
+        - "页面主打冷冻防霜 12 周"
+    - platform: "Lowe's"
+      url: "https://www.lowes.com/reviews/sc-johnson-johnsonwax-baskets-storage-containers/5018765153"
+      checked_at: 2026-11-06
+      spec: "1 Gal Double Zipper 16-Count"
+      score: 3.4
+      review_count: 496
+      sample_basis: "页面显示 3.4/5、496 条评价；5 星 51%、1 星 34%，60% 推荐；页面声明含激励评价"
+      stance: mixed
+      independence: independent
+      group: "劳氏"
+      confidence: high
+      key_points:
+        - "差评集中在开封时袋口撕裂、封不严、袋体变薄"
+        - "AI 摘要同时指出仍有大量长期用户继续购买"
+      note: "同为大号拉链冷冻袋，但包装为 16 只装，规格与本条不同"
+  summary:
+    - "大样本侧（沃尔玛 1.68 万条）评价很高，密封与防霜是主要好评点"
+    - "劳氏 496 条里 1 星占 34%，集中反映袋体变薄与开封撕裂，方向与沃尔玛相反"
+    - "塔吉特的中号规格评分居中，说明口碑会随规格与批次波动"
+  method: 编辑摘要
+  divergences:
+    - topic: "同一品牌的好评与差评为何差距这么大"
+      why: "两个平台的规格、批次与激励评价构成不同，不能简单平均"
+      confidence: high
+      sides:
+        - platform: "Walmart.com"
+          claim: "4.8/5，1.68 万条评分，1 星仅 3%"
+          basis: "商品页评分分布"
+        - platform: "Lowe's"
+          claim: "3.4/5，496 条评价，1 星 34%，并标注含激励评价"
+          basis: "评价页评分分布与页面声明"
+    - topic: "152 只到底是不是 Gallon 大号"
+      why: "中文页面没有尺寸，只能靠海外同规格页面反推"
+      confidence: medium
+      sides:
+        - platform: "天猫专营店"
+          claim: "大号 152 个，未标尺寸与容量"
+          basis: "慢慢买商品标题"
+        - platform: "Walmart.com"
+          claim: "152 ct 为 Gallon 尺寸，四盒各 38 只，单只 10 9/16\"×10 3/4\""
+          basis: "商品页 Key features 与规格区"
+countries:
+  - { country: "中国", channel: "天猫专营店 / 天猫旗舰店 / 天猫国际在售（经比价页转述）", as_of: "2026-11" }
+  - { country: "美国", channel: "Walmart.com、Target、Lowe's 在售同系列", as_of: "2026-11" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-06
+  score: 70
+  score_breakdown:
+    price_value:
+      score: 14
+      basis: "152 只实付 ¥89.37，折 ¥0.59/只；同页 19 只 ¥21.75 折 ¥1.14/只，小包装更贵，但整体仍高于国产平口袋"
+    durability:
+      score: 16
+      basis: "沃尔玛侧称冷冻数周不结霜、很少渗漏；劳氏 1 星 34% 反映袋体变薄与开封撕裂，两向证据并存"
+    repurchase:
+      score: 18
+      basis: "整箱 152 只属囤货包装，按每周 3–5 只估算可用约半年；单价偏高会压低复购意愿"
+    evidence:
+      score: 22
+      basis: "三个独立运营方、最大样本 1.68 万条评分；但三个来源规格不同（152ct / 60ct / 16ct），只能按系列对照"
+  reasons:
+    - "整箱 152 只，拉链冷冻袋里规格与价格都能对上"
+    - "海外大样本评价与小样本差评同时收录，不粉饰变薄问题"
+  caveats:
+    - "中文页未标尺寸，152 只对应 Gallon 是靠海外同规格页交叉得出"
+updated_at: 2026-11-06
+
+aliases: [保鲜袋, 密封袋, 冷冻袋, 密实袋, 自封袋, 拉链保鲜袋, 保鲜袋大号]
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成，价格取比价页记录，口碑取自三个海外零售站，未实测

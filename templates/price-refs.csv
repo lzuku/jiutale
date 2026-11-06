@@ -1,0 +1,5 @@
+slug,platform,spec,price_min,price_max,checked_at,note
+scrub-sponge,京东,2 片装,19.9,29.9,2026-11-02,活动价波动
+# 字段说明：slug=商品文件名；platform=平台名（允许：京东/淘宝/天猫/拼多多/Amazon，其他需注明全称）
+# spec=规格；price_min/price_max=页面显示价区间（数字，单位元）；checked_at=查询日期 YYYY-MM-DD；note 可留空
+# 只录入人工在平台公开页面看到的真实价格；不粘贴任何商品链接；不使用爬虫或第三方抓取服务

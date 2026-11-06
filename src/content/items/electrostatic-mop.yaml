@@ -1,0 +1,133 @@
+id: cleaning-005
+name: 静电除尘平板拖把 42 片装
+brand: 3M 思高
+model: X4 平板拖 26cm，杆长 115cm，共 42 片（干纸 + 湿巾）
+model_note: 页面只写「共 42 片」，未拆分干纸与湿巾各多少片；同系列另有 X5、裸装不含纸版本，本页价格只锁 42 片套装。
+category: cleaning
+price_scope: 26cm 拖头 + 42 片装
+test_duration: 30天
+suitable_for: 家里以木地板或瓷砖为主、掉发多或养宠，希望用一次性除尘纸减少洗拖布频率的人。
+unsuitable_for: 厨房重油污、湿垃圾多，或不愿意长期购买除尘纸耗材的人。
+pros:
+  - 静电纸靠吸附带走毛发与浮灰，用完即抛，不用洗拖布
+  - 拖头可转动，沙发底、床底与踢脚线能伸进去
+  - 拖把杆可伸缩，站着拖地不用弯腰
+cons:
+  - 除尘纸是持续开销：30 片 16.9 元（2024-05-25 记录），约合 0.56 元/片
+  - 干湿纸处理不了油污和湿垃圾，仍需另做局部清洁
+  - 26cm 拖头偏窄，大户型整屋拖一遍更费时
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "妙洁 免手洗平板拖（可水洗）", price_range: "49.9", note: "苏宁 49.90 直显；无耗材但要洗拖布，对比点在耗材成本与清洗频率" }
+  - { name: "3M 思高 T0 旋转拖套装", price_range: "77.3", note: "什么值得买记录天猫 2025-11 活动价；带桶，占地比平板拖大" }
+aliases: [拖把, 平板拖把, 静电除尘拖把, 除尘纸拖把, 懒人拖把, 3M拖把]
+countries:
+  - { country: "中国", channel: "京东 / 苏宁 / 天猫在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东自营（经什么值得买）", spec: "X4 平板拖 26cm 杆长 115cm 共 42 片", scope: headline, price_min: 94.05, price_max: 94.05, checked_at: 2026-10-06, note: "京东活动价 99 元，PLUS 95 折后 94.05 元；什么值得买 10-06 23:28 记录，标注 117 天新低" }
+  - { platform: "京东（经什么值得买）", spec: "静电除尘干纸 30 张/包", scope: other-model, price_min: 16.9, price_max: 16.9, checked_at: 2024-05-25, note: "耗材价，2024-05-25 记录；仅用于折算 0.56 元/片，2026 年当前价未复核" }
+  - { platform: "1688", spec: "X4 带 5 包干纸（批发）", scope: other-model, price_min: 95, price_max: 95, checked_at: 2026-11-06, note: "批发渠道，非零售可比价，仅作旁证" }
+price_gaps:
+  - { spec: "苏宁 X4 裸装拖把", note: "商品页显示「暂无报价」，未采集" }
+  - { spec: "静电除尘干纸 30 张/包 2026 年当前价", note: "只采到 2024-05-25 记录，未复核" }
+
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-06
+  score: 70
+  score_breakdown:
+    price_value:
+      score: 18
+      basis: "同规格 42 片装 94.05 元（2026-10-06）；按耗材 0.56 元/片折算，42 片约 23.5 元，拖把本体约 70 元，高于可水洗平板拖 49.9 元"
+    durability:
+      score: 18
+      basis: "无本站实测；京东优评品类聚合里「结实耐用」78、「做工精湛」69；一次性纸属消耗件，主机耐久缺批次对照"
+    repurchase:
+      score: 14
+      basis: "复购主要发生在除尘纸上（16.9 元/30 片）；主机换新周期与复购率无公开数据，只按耗材属性给中位"
+    evidence:
+      score: 20
+      basis: "京东优评 98%（品类聚合）、什么值得买 4:0 值、京东自营好评率 98%；苏宁 0 评价，样本集中在一个运营方"
+  reasons:
+    - "静电纸抓毛发直接带走，掉发多与养宠家庭省一步洗拖布"
+    - "同规格 42 片装 94.05 元，耗材可折算到 0.56 元/片"
+    - "京东优评 98%、什么值得买标注 117 天新低，价格与口碑都有据"
+  caveats:
+    - "苏宁同款 0 评价，第三条口碑来源缺样本"
+    - "耗材单价只采到 2024 年记录，长期成本需按当时价重算"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/15901f8f27653fb147b0f.html"
+      checked_at: 2026-11-06
+      spec: "3M 平板拖把 26cm 共 42 片（品类聚合）"
+      sample_basis: "页面显示 98% 好评度；买家印象计数为「3M 拖把」品类聚合，非本 SKU 单独计数"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "操作简便 492、清洁力强 276、超强吸水 112、结实耐用 78、做工精湛 69"
+        - "评价原文集中在「即用即抛、不用洗手洗拖布」「毛发一拖就带走了」"
+      note: "印象计数跨多个 3M 平板拖 SKU 聚合，不能当单一型号的精确样本量"
+    - platform: "什么值得买"
+      url: "https://www.smzdm.com/p/183521397/"
+      checked_at: 2026-11-06
+      spec: "3M 平板拖把 26cm 共 42 片"
+      sample_basis: "爆料页「100% 的值友认为值」4:0；商品页标京东自营好评率 98%"
+      stance: pro
+      independence: independent
+      group: "什么值得买"
+      confidence: low
+      key_points:
+        - "记录价 94.05 元，标注 117 天新低"
+        - "值/不值投票仅 4 人，只能作方向旁证"
+      note: "投票样本极小；好评率 98% 系转述京东口径"
+    - platform: "苏宁易购"
+      url: "https://review.suning.com/cmmdty_review/general-000000012409406458-0000000000-1-total.htm"
+      checked_at: 2026-11-06
+      spec: "3M 思高静电除尘平板拖（X4）"
+      sample_basis: "评价页显示全部 0 条、好评 0 条，另有 1 条「系统默认好评」"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: low
+      key_points:
+        - "无可判定的用户样本，只能证明该 SKU 在苏宁在售"
+      note: "无有效样本，不计入口碑方向"
+  divergences:
+    - topic: "耗材到底费不费"
+      why: "一方按长期开销算，一方按单次便利算，结论方向不同；本页只列事实，不判定谁对"
+      confidence: medium
+      sides:
+        - platform: "京东消费决策中心"
+          claim: "静电纸对毛发浮灰吸附直接，但「纸用得偏快，长期用要算耗材成本」"
+          basis: "京东导购页对 3M 静电除尘拖把的优缺点归纳"
+        - platform: "什么值得买"
+          claim: "把「即用即抛、免手洗」列为主要优点，94.05 元被标为 117 天新低"
+          basis: "爆料页商品介绍与值率投票"
+    - topic: "苏宁 0 评价是否说明产品不好"
+      why: "渠道铺货与评价沉淀差异，不能用单一渠道的 0 评价推断产品表现"
+      confidence: medium
+      sides:
+        - platform: "苏宁易购"
+          claim: "该 SKU 评价 0 条"
+          basis: "苏宁评价页「全部(0)」"
+        - platform: "京东优评"
+          claim: "同系列 98% 好评度，印象计数上百"
+          basis: "京东优评品类页"
+  summary:
+    - "静电除尘纸拖的核心价值是免洗拖布，适合掉发多、养宠、木地板家庭"
+    - "耗材是持续成本：30 片 16.9 元，约 0.56 元/片"
+    - "口碑样本集中在京东，苏宁无评价，第三方独立样本偏少"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格、口碑、耗材价均来自公开页面，未实测

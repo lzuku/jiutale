@@ -1,0 +1,138 @@
+﻿id: cleaning-001
+name: 浴室泡沫清洁剂
+brand: 花王
+model: 500ml
+model_note: 在售采集均为 500ml；一条口碑来源为 380ml 本体，未确认单一规格
+category: cleaning
+price_scope: 500ml
+test_duration: 30天
+suitable_for: 需要定期清洁浴室台面与墙面，并能按标签做好通风的人。
+unsuitable_for: 对清洁成分敏感，或家中材质未确认能否接触该类清洁剂的人。
+pros:
+  - 待实测：泡沫在垂直表面的停留情况
+  - 待实测：日常水垢的冲洗便利度
+  - 待实测：喷头覆盖范围是否便于控制
+cons:
+  - 待实测：气味与通风要求
+  - 待实测：不同浴室材质的适用限制
+  - 待实测：喷头长期使用时是否滴漏
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 通用浴室清洁剂, price_range: "15-30", note: "待实测：日常水垢与皂垢的清洁场景差异" }
+  - { name: 柠檬酸清洁剂, price_range: "10-25", note: "待实测：成分、气味与材质限制" }
+price_refs:
+  - { platform: "京东", spec: "浴室清洁剂 500ml", scope: headline, price_min: 25, price_max: 25, checked_at: 2026-11-04, note: "转述（聚合快照），非直采页" }
+  - { platform: "淘宝/天猫", spec: "500ml 玫瑰香", scope: headline, price_min: 19.99, price_max: 19.99, checked_at: 2026-11-04, note: "搜索页直显，2000+人付款" }
+  - { platform: "拼多多", spec: "500ml", scope: headline, price_min: 25, price_max: 25, checked_at: 2026-11-04, note: "转述（聚合快照），页面反爬未直采" }
+  - { platform: "美国沃尔玛", spec: "500ml 台版", scope: same-spec, price_min: 13.99, price_max: 13.99, checked_at: 2026-11-04, note: "美元 USD，同容量，不入人民币带" }
+price_gaps:
+  - { spec: "380ml 日版本体", note: "仅口碑来源，未采集" }
+
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-04
+  score: 65
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "同规格采集价 500ml ¥19.99-25.00（淘宝直显、京东/拼多多转述）；380ml 未采集不入区间；与通用浴室清洁剂 ¥15-30 持平"
+    durability:
+      score: 10
+      basis: "本站实测未开始，仅公开评价：摘要称除霉与玻璃水垢场景反馈较好；未见做工失效反馈；无多批次对照"
+    repurchase:
+      score: 20
+      basis: "500ml 约 ¥20-25，按月消耗成本可接受；口碑摘要未见复购率数据"
+    evidence:
+      score: 15
+      basis: "仅沃尔玛单源评分约 4.26/5 且评价总数未公开；什么值得买收录 9 篇非评分证据；7 国在售"
+  reasons:
+    - "泡沫挂壁去水垢与皮脂垢省力，喷后静置再冲洗即可"
+    - "淘宝搜索页直显 ¥19.99 且显示 2000+ 人付款"
+    - "沃尔玛在售款约 4.26/5"
+  caveats:
+    - "版本复杂（日版380ml、台版/泰国产500ml），价差与气味差异需注意区分"
+    - "重垢需配合擦拭"
+updated_at: 2026-11-05
+
+aliases: [浴室清洁剂, 泡沫清洁剂, 浴室去垢, bathroom cleaner]
+
+reputation:
+  score: 4.26
+  sources:
+    - platform: "@cosme（本体）"
+      url: "https://www.cosme.net/products/10099188/review/"
+      checked_at: 2026-11-05
+      spec: "380ml 本体"
+      score: 4.9
+      review_count: 81
+      sample_basis: "@cosme 显示 4.9/5、81 条口コミ，浴室清洁剂类第 7 名"
+      stance: pro
+      independence: independent
+      group: "@cosme"
+      confidence: high
+      key_points:
+        - "评论称便宜但清洁力很强，泡沫好冲、回购多，适合日常浴室水垢"
+      note: "日本社区评论，含长期使用者"
+    - platform: "my-best（日本实测媒体）"
+      url: "https://my-best.com/4160"
+      checked_at: 2026-11-05
+      spec: "24 款横评（同系列）"
+      score: 4.53
+      review_count: 24
+      sample_basis: "my-best 对 24 款浴室清洁剂实测；泡立ちスプレー 得 4.53 分，排第 9"
+      stance: mixed
+      independence: independent
+      group: "my-best"
+      confidence: high
+      key_points:
+        - "清洁力维度得分 4.53、总排名第 9"
+        - "同系列除菌 EX 款 4.86 分排第 4，说明本品在同门中并不占优"
+      note: "独立媒体实测；评分体系与电商星级不同，不可直接横比"
+    - platform: "@cosme（SUPER CLEAN 版本）"
+      url: "https://www.cosme.net/products/10153808/review/sk-2/"
+      checked_at: 2026-11-05
+      spec: "SUPER CLEAN 版本（非本体）"
+      review_count: 276
+      sample_basis: "同系列 SUPER CLEAN 版本的口コミ页显示 276 条评论（未显示评分）"
+      stance: mixed
+      independence: same-group
+      group: "@cosme"
+      confidence: medium
+      key_points:
+        - "有用户称以为会起绵密泡沫，结果泡沫很弱、很快变成液体，属于对泡沫形态的负面反馈"
+      note: "版本/香型与本品不同，仅作系列旁证；不能代表 380ml 本体"
+  divergences:
+    - topic: "用户体感 4.9 分 vs 横评实测 4.53 分"
+      why: "@cosme 是长期使用后的满意度评分；my-best 是对 24 款产品做单次去污量化的横评，两者测的维度和评分体系不同，不能直接横比。SUPER CLEAN 版本还涉及泡沫形态与香型差异。"
+      confidence: high
+      sides:
+        - platform: "@cosme（本体）"
+          claim: "评论称“便宜但清洁力很强”，泡沫好冲、回购多，适合日常浴室水垢。"
+          basis: "4.9/5、81 条口コミ，浴室清洁剂类第 7 名"
+        - platform: "my-best（日本实测媒体）"
+          claim: "清洁力维度 4.53 分，24 款中排第 9；同系列除菌 EX 款 4.86 分排第 4。"
+          basis: "独立媒体实测 24 款；评分体系与电商星级不同"
+        - platform: "@cosme（SUPER CLEAN 版本）"
+          claim: "有用户称“以为会起绵密泡沫，结果泡沫很弱、很快变成液体”。"
+          basis: "同系列另一版本 276 条评论的负面反馈，不代表 380ml 本体"
+  summary:
+    - "泡沫挂壁去水垢与皮脂垢省力，喷后静置再冲洗是主流用法"
+    - "版本复杂（日版380ml、台版/泰国产500ml），价差与气味差异明显需注意区分"
+    - "除霉与玻璃水垢场景反馈较好，重垢需配合擦拭"
+  method: 编辑摘要
+
+countries:
+  - { country: "日本", channel: "花王日本官网产品页", as_of: "2026-11" }
+  - { country: "中国", channel: "京东等主流电商在售", as_of: "2026-11" }
+  - { country: "中国台湾", channel: "花王台湾官网产品页", as_of: "2026-11" }
+  - { country: "新加坡", channel: "花王新加坡官网产品页", as_of: "2026-11" }
+  - { country: "马来西亚", channel: "花王马来西亚官网", as_of: "2026-11" }
+  - { country: "泰国", channel: "花王泰国官网产品页", as_of: "2026-11" }
+  - { country: "美国", channel: "美国沃尔玛第三方在售（台版500ml）", as_of: "2026-11" }
+last_reviewed_at: 2026-11-04
+review_log:
+  - date: 2026-11-04
+    note: 收录完成，未实测

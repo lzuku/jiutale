@@ -1,0 +1,113 @@
+id: fresh-005
+name: 站立密封袋 60 只
+brand: 妙洁
+model: 妙洁 站立密封袋 小中号组合 共 60 只
+model_note: 本页只锁小中号组合 60 只；中号 25 只单包、背心式保鲜袋 400 只与点断式保鲜袋均不入头条。
+seo_title: 妙洁站立密封袋 60只：冰箱分装不漏汤
+seo_description: 妙洁站立密封袋，小中号组合共 60 只，双轨夹链可站立，冰箱分装肉类蔬果不串味。京东 18.5 元（券后 5.9 元）、天猫超市 15.9 元；京东优评 99%，编辑列为食品保鲜备选（72 分）。
+category: fresh
+price_scope: 小中号组合 60 只
+test_duration: 30天
+suitable_for: 冰箱分装肉类、蔬果、零食，想要能立住、可反复开合的人。
+unsuitable_for: 需要真空密封、或只装大件食材的人。
+pros:
+  - 京东 18.5 元 60 只，券后可到 5.9 元
+  - 京东优评 99% 好评度，使用方便印象 67 条
+  - 双轨夹链可站立，装汤水不漏（买家反馈）
+cons:
+  - 5.9 元需确认收货返券，不是常态价
+  - 小中号比例固定，大件食材装不下
+  - 加厚袋身能否反复清洗未实测
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "妙洁 中号密封袋 25 只", price_range: "未采集", note: "单规格单包，京东优评 99% 对应此规格，价格未采到" }
+  - { name: "妙洁 背心式保鲜袋 400 只", price_range: "25.4", note: "京东自营 25.4 元 400 只，不可密封，用途不同" }
+aliases: [密封袋, 保鲜袋, 密实袋, 自封袋, 站立密封袋, 妙洁]
+countries:
+  - { country: "中国", channel: "京东 / 天猫超市 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "妙洁 站立密封袋 共 60 只 小中号组合", scope: headline, price_min: 18.5, price_max: 18.5, checked_at: 2026-11-06, note: "逛丢记录活动价 18.5 元，确认收货返 10 元券后 5.9 元；京东好评率 99%" }
+  - { platform: "天猫超市", spec: "妙洁 站立密实袋 食品级自封口 中小号组合", scope: same-spec, price_min: 15.9, price_max: 15.9, checked_at: 2026-11-06, note: "淘宝列表页天猫超市 15.9 元、3 万+人付款" }
+  - { platform: "淘宝", spec: "妙洁 密封袋 食品级站立式", scope: same-spec, price_min: 20.9, price_max: 20.9, checked_at: 2026-11-06, note: "专卖店 20.9 元、400+ 人付款，未标只数" }
+price_gaps:
+  - { spec: "60 只组合的小号/中号各多少只", note: "检索结果未给出拆分，未采集" }
+  - { spec: "袋身厚度（丝）", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-06
+  score: 72
+  score_breakdown:
+    price_value:
+      score: 23
+      basis: "京东 18.5 元 60 只，折合 0.31 元/只，券后更低；天猫超市 15.9 元"
+    durability:
+      score: 17
+      basis: "加厚袋身 + 双轨夹链，买家反馈不易戳破；反复清洗未实测"
+    repurchase:
+      score: 21
+      basis: "保鲜袋属高频消耗品，冰箱分装场景稳定复购"
+    evidence:
+      score: 11
+      basis: "京东优评与京东店铺价同属京东生态，天猫/淘宝价未锁只数；证据 B 级，厚度未实测"
+  reasons:
+    - "京东 18.5 元 60 只，券后 5.9 元"
+    - "京东优评 99%，使用方便 67 条"
+    - "双轨夹链可站立，装汤不漏"
+  caveats:
+    - "5.9 元依赖返券"
+    - "大小号比例固定"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "https://yp.jd.com/6196671ce5a24ae06677.html"
+      checked_at: 2026-11-06
+      spec: "妙洁 中号密封袋 25 只"
+      sample_basis: "京东优评显示 99% 好评度；买家印象：使用方便 67、容量足够 17、无怪异味道 19、容量合适 18"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: high
+      key_points:
+        - "使用方便 67"
+        - "无怪异味道 19"
+      note: "评价对应中号 25 只单包，与本条同系列"
+    - platform: "京东排行榜"
+      url: "https://m.jd.com/phb/key_6196535deb2ed4a441ec.html"
+      checked_at: 2026-11-06
+      spec: "妙洁 密封袋组合装 大中小号 15+25+20 只共 60 只"
+      sample_basis: "排行榜点评称“加厚袋身韧性很强，双轨夹链封口按压严实，装水不漏”"
+      stance: pro
+      independence: same-group
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "双轨夹链"
+        - "装水不漏"
+      note: "与优评同属京东，按运营方去重"
+    - platform: "天猫超市"
+      url: "https://mobile-phone.taobao.com/chanpin/3a4b793916abfc9cf03f86b1ee1c212157407c0a4cbb43d2add2750d70d3d375.html"
+      checked_at: 2026-11-06
+      spec: "妙洁 站立密实袋 中小号组合"
+      sample_basis: "列表页显示 15.9 元、3 万+人付款；未显示评分"
+      stance: unclear
+      independence: independent
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "3 万+人付款"
+      note: "销量旁证，不计入口碑方向"
+  summary:
+    - "京东 18.5 元 60 只，券后 5.9 元；天猫超市 15.9 元"
+    - "京东优评 99%，双轨夹链装水不漏"
+    - "60 只的大小号拆分未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

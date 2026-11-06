@@ -1,0 +1,111 @@
+id: humidity-003
+name: 可挂式除湿袋 230g × 10 袋
+brand: 老管家
+model: 薰衣草香 可挂式除湿袋 230g × 10 袋
+model_note: 本页只锁 230g×10 袋；230g×9、2 片×9 包、100g 装与除湿盒均不入头条。
+category: humidity
+price_scope: 230g × 10 袋
+test_duration: 30天
+suitable_for: 衣柜、鞋柜、储物间挂式除湿，想一次覆盖回南天和梅雨季的人。
+unsuitable_for: 需要整屋除湿，或不想反复更换一次性耗材的人。
+pros:
+  - 淘宝 49.9 元、4.9 分、8000+ 评价、已售 1000+ 件
+  - 京东优评 99% 好评度，买家印象为“操作简便 714”“清新好闻 437”“除湿力强 137”
+  - 天猫超市页面价 39.9 元，券后记录 16.55–17.47 元；挂式设计不占层板
+cons:
+  - 一次性耗材，吸满即换，10 袋用完要复购
+  - 京东未显示评价总数，99% 好评度的样本量不可核
+  - 薰衣草香味对气味敏感的人可能不喜欢
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "老管家 除湿盒 230g×3 盒", price_range: "12.90", note: "本站已收录；盒装适合平放，袋装适合悬挂，形态不同" }
+  - { name: "绿之源 可挂式除湿袋 250g×10 袋", price_range: "未采集", note: "同形态竞品，克重不同，未采到同规格公开价" }
+aliases: [除湿袋, 干燥剂, 防潮袋, 挂式除湿袋, 老管家除湿袋, 衣柜除湿]
+countries:
+  - { country: "中国", channel: "淘宝 / 天猫超市 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "淘宝", spec: "老管家 可挂式除湿袋 230g×10 袋", scope: headline, price_min: 49.9, price_max: 49.9, checked_at: 2026-11-06, note: "淘宝列表页直显 49.9 元，已售 1000+ 件、4.9 分、8000+ 评价" }
+  - { platform: "天猫超市", spec: "老管家 挂式除湿袋 230g×10 袋", scope: headline, price_min: 39.9, price_max: 39.9, checked_at: 2026-11-06, note: "慢慢买记录天猫超市面价 39.9 元；券后 16.55–17.47 元，需领券" }
+price_gaps:
+  - { spec: "老管家 230g×10 袋京东自营价", note: "京东页面价格未在检索结果中显示，未采集" }
+  - { spec: "单袋吸湿量", note: "官方未在检索结果中给出具体吸湿克数，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-06
+  score: 70
+  score_breakdown:
+    price_value:
+      score: 24
+      basis: "淘宝 49.9 元 10 袋、单袋约 4.99 元；天猫超市券后 16.55 元更低，但需领券"
+    durability:
+      score: 14
+      basis: "一次性吸湿袋，吸满即弃；无耐久结构，按挂袋厚度与集水设计给中位"
+    repurchase:
+      score: 24
+      basis: "回南天与梅雨季集中复购，10 袋装覆盖一个季节，复购节奏明确"
+    evidence:
+      score: 16
+      basis: "京东 99% 好评度 + 淘宝 4.9 分 8000+ 评价 + 两个阿里系渠道价；独立运营方实际 2 个，证据 A 级但独立性偏弱"
+  reasons:
+    - "淘宝 4.9 分、8000+ 评价，样本量在本站除湿类里最大"
+    - "10 袋装覆盖一个回南天，单袋约 4.99 元"
+    - "挂式不占层板，衣柜横杆直接挂"
+  caveats:
+    - "一次性耗材，用完要复购"
+    - "京东评价总数不可见"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/1620a4edbd74f28dd70f.html"
+      checked_at: 2026-11-06
+      spec: "老管家 月听风吟香除湿袋 230g×10 袋"
+      sample_basis: "页面显示 99% 好评度；买家印象为操作简便 714、清新好闻 437、不占空间 140、除湿力强 137、吸力强劲 117、分量充足 111"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "操作简便 714、清新好闻 437"
+        - "除湿力强 137、不占空间 140"
+      note: "未显示评价总数，样本量不可核"
+    - platform: "淘宝"
+      url: "https://www.taobao.com/list/product/%E9%99%A4%E6%B9%BF%E8%A2%8B%E9%98%B2%E6%BD%AE%E5%89%82.htm"
+      checked_at: 2026-11-06
+      spec: "老管家 可挂式除湿袋 230g×10 袋"
+      score: 4.9
+      review_count: 8000
+      sample_basis: "列表页显示 4.9 分、8000+ 评价、已售 1000+ 件、49.9 元"
+      stance: pro
+      independence: same-group
+      group: "阿里巴巴"
+      confidence: medium
+      key_points:
+        - "4.9 分、8000+ 评价"
+        - "已售 1000+ 件"
+      note: "与天猫超市同属阿里系，按运营方去重后只算 1 个独立来源"
+    - platform: "天猫超市"
+      checked_at: 2026-11-06
+      spec: "老管家 挂式除湿袋 230g×10 袋"
+      sample_basis: "慢慢买记录面价 39.9 元、券后 16.55–17.47 元；未显示评分"
+      stance: unclear
+      independence: same-group
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "面价 39.9 元，券后 16.55 元"
+      note: "仅价格，不计入口碑方向"
+  summary:
+    - "淘宝 4.9 分、8000+ 评价，是本期样本量最大的除湿条目"
+    - "10 袋装 49.9 元，单袋约 4.99 元；天猫超市券后更低"
+    - "京东 99% 好评度与淘宝方向一致，但评价总数不可见"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

@@ -1,0 +1,15 @@
+{
+  "name": "就它了 · 每类只留一个结论",
+  "short_name": "就它了",
+  "description": "每个品类只给一个结论：本站已替你选好，你只需确认认不认可。",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#383838",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

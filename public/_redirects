@@ -1,0 +1,3 @@
+# 旧品类路由 301 到新入口，避免两套页面重复收录
+/c/:category  /items/c/:category/  301
+/c/*  /items/c/:splat/  301

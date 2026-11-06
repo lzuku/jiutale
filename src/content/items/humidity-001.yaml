@@ -1,0 +1,63 @@
+id: humidity-001
+name: 除湿盒 230g × 3 盒
+brand: 老管家
+model: 除湿盒 230g × 3 盒装
+model_note: 本页只锁 230g×3 盒；230g×9、350g 补充包、500ml 桶装均不入头条。
+category: humidity
+price_scope: 230g × 3 盒
+test_duration: 30天
+suitable_for: 衣柜、鞋柜、书柜局部返潮，想用小盒吸湿又不插电的人。
+unsuitable_for: 整屋大面积除湿，或希望可重复使用的人。
+pros:
+  - 230g×3 盒 12.90 元，单盒约 4.3 元，放衣柜试错成本低
+  - 无需插电，放在衣柜角落即可，适合出租房
+  - 盒体透明，吸水后能看到积水量，知道什么时候换
+cons:
+  - 吸满水后必须整盒丢弃，属一次性耗材
+  - 单盒覆盖体积有限，大衣柜要放两盒以上
+  - 只采到一条同规格价格记录，暂无多平台比价
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "花仙子 除湿盒", price_range: "未采集", note: "同类一次性除湿盒，未采到同规格公开价，只作方向对照" }
+  - { name: "绿之源 除湿盒", price_range: "未采集", note: "同类产品，克重与盒数不同，暂不并入价格对比" }
+aliases: [除湿盒, 干燥剂, 防潮盒, 老管家除湿盒, 衣柜除湿]
+countries:
+  - { country: "中国", channel: "天猫 / 淘宝 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "天猫（经慢慢买）", spec: "老管家 薰衣草除湿盒 230g 3盒装", scope: headline, price_min: 12.9, price_max: 12.9, checked_at: 2026-11-04, note: "慢慢买记录 11-04 天猫价 12.90 元" }
+  - { platform: "淘宝", spec: "老管家 活性炭除湿盒 230g*9盒", scope: other-pack, price_min: 32.85, price_max: 32.85, checked_at: 2026-11-06, note: "9 盒装，盒数不同，不入头条" }
+  - { platform: "天猫超市（经慢慢买）", spec: "老管家 除湿桶补充包 350g", scope: cross-spec, price_min: 14.75, price_max: 14.75, checked_at: 2026-11-04, note: "350g 补充包，非 230g 盒装，不入头条" }
+price_gaps:
+  - { spec: "230g×3 盒的适配体积", note: "检索结果未给出官方适用面积/体积，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-06
+  score: 68
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "230g×3 盒 12.90 元，单盒约 4.3 元；9 盒装 32.85 元折算单盒更低"
+    durability:
+      score: 15
+      basis: "一次性吸湿盒，吸满即弃；无耐久结构，按盒体厚度与可视积水设计给中位"
+    repurchase:
+      score: 20
+      basis: "回南天、梅雨季集中复购；单盒覆盖体积有限，大柜需要多盒"
+    evidence:
+      score: 11
+      basis: "只有一条 230g×3 同规格价格记录，其余为异盒数或异克重旁证；证据 C 级"
+  reasons:
+    - "12.90 元 3 盒，单盒约 4.3 元"
+    - "无需插电，衣柜角落就能放"
+    - "盒体透明，能看到积水量"
+  caveats:
+    - "吸满即弃，属一次性耗材"
+    - "适配体积未采集"
+updated_at: 2026-11-06
+
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

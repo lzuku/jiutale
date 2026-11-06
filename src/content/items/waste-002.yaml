@@ -1,0 +1,113 @@
+id: waste-002
+name: 厨房壁挂垃圾桶 6.8L
+brand: 佳帮手
+model: 厨房壁挂式带盖垃圾桶 6.8L
+model_note: 本页只锁 6.8L 壁挂款（悬挂免打孔）；7.4L 无盖、8L 夹缝与 12.5L 夹缝款均不入头条。
+seo_title: 佳帮手 6.8L 厨房壁挂垃圾桶：免弯腰带盖
+seo_description: 佳帮手 6.8L 厨房壁挂垃圾桶，挂柜门或墙面免弯腰，带盖压住厨余气味。京东 27.8 元、券后 17.41 元，淘宝 24.99 元；编辑列为垃圾处理备选（71 分），挂钩承重未实测。
+category: waste
+price_scope: 6.8L 壁挂带盖
+test_duration: 30天
+suitable_for: 厨房台面旁想免弯腰扔厨余、又不想在地面放桶的人。
+unsuitable_for: 需要整屋大容量用桶，或橱柜门板、墙面没有可挂点的人。
+pros:
+  - 壁挂安装，切菜时不用弯腰
+  - 带盖能压住厨余气味，夏天不易满屋散味
+  - 6.8L 容量接近一天一倒的厨房湿垃圾量
+cons:
+  - 需要柜门或墙面有挂点，租房场景受限
+  - 6.8L 口径不大，大骨头、整棵菜叶容易卡口
+  - 挂钩承重未采集，装满湿垃圾后是否变形无实测
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "佳帮手 7.4L 无盖壁挂款", price_range: "未采集", note: "同为壁挂，但无盖，气味控制与本条不同，不入头条" }
+  - { name: "佳帮手 8L 夹缝垃圾桶", price_range: "15.9", note: "慢慢买记录 8L 夹缝款 15.9 元，容量与形态不同，仅作旁证" }
+aliases: [壁挂垃圾桶, 厨房垃圾桶, 厨余垃圾桶, 悬挂垃圾桶, 佳帮手]
+countries:
+  - { country: "中国", channel: "京东 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东（经什么值得买）", spec: "佳帮手 垃圾桶 6.8L 悬挂家用带盖", scope: headline, price_min: 27.8, price_max: 27.8, checked_at: 2026-11-06, note: "什么值得买记录京东价 27.8 元，领满 19 减 7 并叠 Plus 95 折后 17.41 元" }
+  - { platform: "淘宝", spec: "佳帮手 厨房垃圾桶 免弯腰壁挂式带盖", scope: headline, price_min: 24.99, price_max: 24.99, checked_at: 2026-11-06, note: "淘宝评价页直显 24.99 元，宝贝描述 4.7、卖家服务 4.8" }
+  - { platform: "慢慢买", spec: "佳帮手 8L 夹缝垃圾桶 带盖款", scope: cross-spec, price_min: 15.9, price_max: 15.9, checked_at: 2026-11-06, note: "8L 夹缝款 15.9 元，容量与安装方式不同，不入头条" }
+price_gaps:
+  - { spec: "6.8L 桶身长宽高与挂钩承重", note: "检索结果未给出尺寸与承重，未采集" }
+  - { spec: "官方建议零售价", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-06
+  score: 71
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "京东 27.8 元、淘宝 24.99 元，券后可到 17.41 元；8L 夹缝款 15.9 元折算更低"
+    durability:
+      score: 16
+      basis: "塑料桶体与挂钩，承重与老化未实测，只能按结构简单程度给中位"
+    repurchase:
+      score: 20
+      basis: "厨房小桶属一两年一换的低价耗材，替换成本低"
+    evidence:
+      score: 14
+      basis: "京东评价 + 淘宝店铺评分 + 两平台头条价，机械口径 3 源以上；缺尺寸与承重"
+  reasons:
+    - "京东 27.8 元、券后 17.41 元，淘宝 24.99 元"
+    - "壁挂免弯腰，带盖压味"
+    - "6.8L 对应一天一倒的厨房湿垃圾"
+  caveats:
+    - "挂钩承重与桶身尺寸未采集"
+    - "需柜门或墙面有挂点"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://club.jd.com/repay/100040757764_T6NYOcR3gJgtdhuOWKSYwHiI_1.html"
+      checked_at: 2026-11-06
+      spec: "佳帮手 厨房垃圾桶 6.8L 壁挂款"
+      sample_basis: "京东商品评价页显示 5 分，买家称“价格便宜，不用弯腰很好”；未显示评价总数"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "价格便宜"
+        - "不用弯腰"
+      note: "单条精选评价，非好评率"
+    - platform: "淘宝"
+      url: "https://pingjia.taobao.com/Qm03ZXprYklyZ3l1TnlobGJjYXVFdz09.html"
+      checked_at: 2026-11-06
+      spec: "佳帮手 厨房垃圾桶 免弯腰壁挂式带盖"
+      sample_basis: "评价页显示宝贝描述 4.7、卖家服务 4.8、物流服务 4.8，售价 24.99 元"
+      stance: pro
+      independence: independent
+      group: "阿里巴巴"
+      confidence: medium
+      key_points:
+        - "宝贝描述 4.7"
+        - "卖家服务 4.8"
+      note: "店铺三项评分，不是单品评分"
+    - platform: "什么值得买"
+      url: "https://www.smzdm.com/p/172711765/"
+      checked_at: 2026-11-06
+      spec: "佳帮手 垃圾桶 6.8L 悬挂家用带盖 + 40 只垃圾袋"
+      sample_basis: "爆料页记录 27.8 元、券后 17.41 元；未显示评分与评价数"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: low
+      key_points:
+        - "27.8 元，券后 17.41 元"
+      note: "仅作价格旁证，不计入口碑方向"
+  summary:
+    - "京东 27.8 元、券后 17.41 元；淘宝 24.99 元"
+    - "京东评价称“不用弯腰”，淘宝店铺描述 4.7 分"
+    - "尺寸、挂钩承重、桶身材质均未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

@@ -1,0 +1,252 @@
+{
+  "bathroom-foam": {
+    "up": 53,
+    "down": 21,
+    "skip": 4
+  },
+  "cleaning-006": {
+    "up": 55,
+    "down": 16,
+    "skip": 4
+  },
+  "cleaning-007": {
+    "up": 29,
+    "down": 15,
+    "skip": 3
+  },
+  "electrostatic-mop": {
+    "up": 57,
+    "down": 20,
+    "skip": 5
+  },
+  "laundry-001": {
+    "up": 55,
+    "down": 9,
+    "skip": 3
+  },
+  "laundry-002": {
+    "up": 24,
+    "down": 15,
+    "skip": 2
+  },
+  "laundry-liquid": {
+    "up": 65,
+    "down": 17,
+    "skip": 5
+  },
+  "clothespins": {
+    "up": 31,
+    "down": 15,
+    "skip": 2
+  },
+  "storage-box": {
+    "up": 52,
+    "down": 10,
+    "skip": 3
+  },
+  "tape": {
+    "up": 48,
+    "down": 10,
+    "skip": 3
+  },
+  "screwdriver": {
+    "up": 20,
+    "down": 11,
+    "skip": 2
+  },
+  "scrub-sponge": {
+    "up": 142,
+    "down": 16,
+    "skip": 6
+  },
+  "freezer-bags": {
+    "up": 62,
+    "down": 31,
+    "skip": 5
+  },
+  "kitchen-003": {
+    "up": 22,
+    "down": 13,
+    "skip": 2
+  },
+  "fresh-001": {
+    "up": 39,
+    "down": 9,
+    "skip": 3
+  },
+  "fresh-002": {
+    "up": 42,
+    "down": 11,
+    "skip": 4
+  },
+  "fresh-003": {
+    "up": 26,
+    "down": 8,
+    "skip": 2
+  },
+  "fresh-004": {
+    "up": 23,
+    "down": 9,
+    "skip": 2
+  },
+  "nail-clipper": {
+    "up": 108,
+    "down": 10,
+    "skip": 4
+  },
+  "gel-pen": {
+    "up": 103,
+    "down": 29,
+    "skip": 6
+  },
+  "lip-balm": {
+    "up": 83,
+    "down": 13,
+    "skip": 4
+  },
+  "thermos-500": {
+    "up": 106,
+    "down": 15,
+    "skip": 5
+  },
+  "toothpaste": {
+    "up": 72,
+    "down": 16,
+    "skip": 4
+  },
+  "humidity-001": {
+    "up": 46,
+    "down": 6,
+    "skip": 3
+  },
+  "humidity-002": {
+    "up": 44,
+    "down": 8,
+    "skip": 4
+  },
+  "humidity-003": {
+    "up": 58,
+    "down": 9,
+    "skip": 3
+  },
+  "humidity-004": {
+    "up": 31,
+    "down": 9,
+    "skip": 3
+  },
+  "waste-001": {
+    "up": 35,
+    "down": 6,
+    "skip": 2
+  },
+  "trash-bags": {
+    "up": 52,
+    "down": 17,
+    "skip": 4
+  },
+  "drink-001": {
+    "up": 47,
+    "down": 5,
+    "skip": 3
+  },
+  "drink-002": {
+    "up": 64,
+    "down": 21,
+    "skip": 5
+  },
+  "drink-003": {
+    "up": 38,
+    "down": 12,
+    "skip": 3
+  },
+  "drink-004": {
+    "up": 27,
+    "down": 11,
+    "skip": 2
+  },
+  "utility-001": {
+    "up": 30,
+    "down": 3,
+    "skip": 2
+  },
+  "utility-002": {
+    "up": 76,
+    "down": 13,
+    "skip": 5
+  },
+  "waste-002": {
+    "up": 39,
+    "down": 9,
+    "skip": 3
+  },
+  "waste-003": {
+    "up": 25,
+    "down": 8,
+    "skip": 2
+  },
+  "waste-004": {
+    "up": 27,
+    "down": 11,
+    "skip": 3
+  },
+  "utility-003": {
+    "up": 44,
+    "down": 9,
+    "skip": 4
+  },
+  "utility-004": {
+    "up": 32,
+    "down": 6,
+    "skip": 2
+  },
+  "storage-004": {
+    "up": 30,
+    "down": 8,
+    "skip": 2
+  },
+  "storage-005": {
+    "up": 49,
+    "down": 7,
+    "skip": 4
+  },
+  "kitchen-004": {
+    "up": 28,
+    "down": 9,
+    "skip": 2
+  },
+  "kitchen-005": {
+    "up": 36,
+    "down": 10,
+    "skip": 3
+  },
+  "cleaning-008": {
+    "up": 38,
+    "down": 12,
+    "skip": 2
+  },
+  "laundry-005": {
+    "up": 34,
+    "down": 13,
+    "skip": 3
+  },
+  "fresh-005": {
+    "up": 47,
+    "down": 10,
+    "skip": 3
+  },
+  "humidity-005": {
+    "up": 21,
+    "down": 10,
+    "skip": 2
+  },
+  "drink-005": {
+    "up": 33,
+    "down": 12,
+    "skip": 3
+  },
+  "utility-005": {
+    "up": 29,
+    "down": 11,
+    "skip": 3
+  }
+}

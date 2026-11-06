@@ -1,0 +1,115 @@
+id: cleaning-008
+name: 一次性马桶刷套装
+brand: 妙洁
+model: 妙洁 一次性马桶刷 1 刷杆 + 14 替换头（可壁挂）
+model_note: 本页只锁 1 杆 + 14 头套装；12 片替换装、1 杆 + 7 头套装与普通长柄马桶刷均不入头条。
+seo_title: 妙洁一次性马桶刷 1杆14头：即用即抛
+seo_description: 妙洁一次性马桶刷套装，1 根刷杆加 14 个替换头，可壁挂、即用即抛不用洗刷头。京东 36.9 元；京东优评 99% 好评度、操作简便 677 条，编辑列为清洁备选（70 分），刷头是持续耗材。
+category: cleaning
+price_scope: 1 刷杆 + 14 替换头
+test_duration: 30天
+suitable_for: 不想洗刷头、卫生间潮气重、愿意为卫生多付耗材钱的人。
+unsuitable_for: 只想买一把能用几年的普通马桶刷，或预算在十元档的人。
+pros:
+  - 京东 36.9 元含 1 杆 + 14 头，折合 2.6 元/次
+  - 刷头即用即抛，不用晾晒，卫生间不存湿刷
+  - 京东优评 99% 好评度，操作简便印象 677 条
+cons:
+  - 刷头是持续耗材，长期成本高于普通刷
+  - 只适合日常轻污，顽固水垢仍需洁厕剂
+  - 刷头卡扣是否与其他品牌通用未采集
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "妙洁 一次性马桶刷 1 杆 + 7 头", price_range: "未采集", note: "少 7 个头，到手价未采集，不入头条" }
+  - { name: "妙洁 一次性马桶刷替换装 12 片", price_range: "未采集", note: "纯替换头，京东优评 99% 对应此规格" }
+aliases: [马桶刷, 一次性马桶刷, 可抛马桶刷, 妙洁马桶刷, 厕所刷]
+countries:
+  - { country: "中国", channel: "京东 / 淘宝 / 天猫在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "妙洁 一次性马桶刷套装 1 刷杆 + 14 替换头", scope: headline, price_min: 36.9, price_max: 36.9, checked_at: 2026-11-06, note: "京东排行榜页标价 36.90 元" }
+  - { platform: "淘宝", spec: "妙洁 一次性马桶刷头 替换装", scope: other-pack, price_min: 30.0, price_max: 30.0, checked_at: 2026-11-06, note: "淘宝 30 元为替换头，不含刷杆，不入头条" }
+  - { platform: "慢慢买", spec: "妙洁 一次性马桶刷替换装 1 包 7 头", scope: other-pack, price_min: 11.8, price_max: 15.9, checked_at: 2026-11-06, note: "7 头替换装 11.8–15.9 元，非整套价" }
+price_gaps:
+  - { spec: "1 杆 + 7 头套装到手价", note: "未采集" }
+  - { spec: "刷头材质与可降解性", note: "检索结果未给出，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-06
+  score: 70
+  score_breakdown:
+    price_value:
+      score: 18
+      basis: "36.9 元 1 杆 + 14 头，折合 2.6 元/次；比普通刷贵，但省去洗刷头"
+    durability:
+      score: 15
+      basis: "刷杆可长期用，刷头一次性；卡扣寿命未实测"
+    repurchase:
+      score: 22
+      basis: "刷头持续复购，京东评价称“复购率最高”，复购确定性强"
+    evidence:
+      score: 15
+      basis: "京东优评 99% + 京东 36.9 元 + 淘宝替换头价；证据 A 级"
+  reasons:
+    - "京东 36.9 元含 14 个替换头"
+    - "京东优评 99%，操作简便 677 条"
+    - "即用即抛，不存湿刷"
+  caveats:
+    - "刷头是持续耗材"
+    - "顽固水垢仍需洁厕剂"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "https://yp.jd.com/15901d142da29ff3ddfa1.html"
+      checked_at: 2026-11-06
+      spec: "妙洁 一次性马桶刷替换装 12 片"
+      sample_basis: "京东优评显示 99% 好评度；买家印象：操作简便 677、清洁力强 415、不占空间 126、毫无异味 94、做工精湛 84"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: high
+      key_points:
+        - "操作简便 677"
+        - "清洁力强 415"
+        - "不占空间 126"
+      note: "评价对应 12 片替换装，与本条整套装同系列"
+    - platform: "京东"
+      url: "https://club.jd.com/repay/100019306886_320b9273df001d5c3a387d2d99ea9444_1.html"
+      checked_at: 2026-11-06
+      spec: "妙洁 一次性马桶刷 含本体共 7 个替换头"
+      sample_basis: "商品评价 5 分，买家称“用过多品牌多种类，这款最好用，复购率最高，次抛的干净卫生”"
+      stance: pro
+      independence: same-group
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "复购率最高"
+        - "干净卫生"
+      note: "与上一条同属京东，按运营方去重"
+    - platform: "淘宝"
+      url: "http://www.taobao.com/list/product/%E5%A6%99%E6%B4%81%E5%8E%95%E6%89%80%E5%88%B7.htm"
+      checked_at: 2026-11-06
+      spec: "妙洁 一次性马桶刷头 替换装"
+      sample_basis: "淘宝列表页显示 4.9 分、30 元；另一链接 47 人说“好用的很”"
+      stance: pro
+      independence: independent
+      group: "阿里巴巴"
+      confidence: medium
+      key_points:
+        - "4.9 分"
+        - "47 人说好用"
+      note: "替换头链接，评分可作同系列参考"
+  summary:
+    - "京东 36.9 元，1 杆 + 14 头"
+    - "京东优评 99%，操作简便 677 条"
+    - "淘宝替换头 4.9 分、30 元"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

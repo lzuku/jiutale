@@ -1,0 +1,15 @@
+---
+import CoverageBadge from './CoverageBadge.astro';
+import { getCoverageBadge } from '../lib/reputation';
+import type { Item, ItemEntry } from '../lib/items';
+
+interface Props {
+  entry: ItemEntry;
+}
+
+const { entry } = Astro.props;
+const item: Item = entry.data;
+const badge = getCoverageBadge(item);
+---
+
+<CoverageBadge kind={badge.kind} label={badge.label} />

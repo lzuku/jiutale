@@ -1,0 +1,128 @@
+﻿id: storage-003
+name: 带盖收纳盒
+brand: 宜家
+model: SAMLA 5L
+image:
+  src: /images/ikea-samla-5l.jpg
+  alt: 宜家代尔夫特店内 SAMLA 透明收纳盒陈列与价签（系列陈列，非 5L 单品特写）
+  credit: Donald Trung Quoc Don / Wikimedia Commons
+  license: CC BY-SA 4.0
+  source_url: "https://commons.wikimedia.org/wiki/File:Samla,_IKEA_Delft_(2020)_01.jpg"
+  checked_at: 2026-11-05
+  width: 500
+  height: 889
+category: storage
+price_scope: SAMLA 5L 附盖
+test_duration: 30天
+suitable_for: 已测量柜体或桌面空间，需要整理轻质日用品的人。
+unsuitable_for: 未测量空间，或需要密封食品、承重堆叠与长期防潮的人。
+pros:
+  - 待实测：尺寸是否便于放入常见柜体
+  - 待实测：盒盖开合与日常取物是否顺手
+  - 待实测：表面清洁与标签粘贴是否方便
+cons:
+  - 待实测：空盒与装载后的堆叠稳定性
+  - 待实测：边角与盒盖的耐用程度
+  - 待实测：不同批次的尺寸和颜色一致性
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 布艺收纳箱, price_range: "20-40", note: "待实测：承重、清洁与潮湿环境适配" }
+  - { name: 抽屉式收纳盒, price_range: "30-60", note: "待实测：取物方式、滑轨与空间利用" }
+price_refs:
+  - { platform: "宜家官网（中国）", spec: "SAMLA 5L 附盖（28×20×14cm）", scope: headline, price_min: 9.99, price_max: 9.99, checked_at: 2026-11-04, note: "官网在售价，直采" }
+  - { platform: "淘宝/天猫", spec: "SAMLA 5L/11L/22L 代购", scope: cross-spec, price_min: 6, price_max: 29.9, checked_at: 2026-11-04, note: "代购列表直显，5L/11L/22L 混列，非官方渠道" }
+price_gaps:
+  - { spec: "SAMLA 11L 附盖", note: "混列未单列，未采集" }
+  - { spec: "SAMLA 22L 附盖", note: "混列未单列，未采集" }
+
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-04
+  score: 75
+  score_breakdown:
+    price_value:
+      score: 25
+      basis: "同规格采集价 SAMLA 5L ¥9.99 官网直采，11L/22L 未采集不入区间；明显低于布艺收纳箱 ¥20-40 与抽屉式 ¥30-60"
+    durability:
+      score: 10
+      basis: "本站实测未开始，仅公开评价：摘要称透明盒身与叠放稳固受好评，但塑料偏薄不适合重物；无多批次对照"
+    repurchase:
+      score: 20
+      basis: "耐用品低单价，扩容成本低；摘要称常被作为入门收纳首选；复购率未核实"
+    evidence:
+      score: 20
+      basis: "宜家德国站 4.7/5 与台湾站 5.0/5 双源同向，但台湾站仅 24 条评价、德国站评价数未公开；6 国在售"
+  reasons:
+    - "宜家中国官网 ¥9.99 直采，是全站最硬的一条官方价"
+    - "透明盒身便于识别，同系列尺寸成比例可叠放"
+    - "宜家德国站 4.7/5"
+  caveats:
+    - "塑料偏薄不适合重物"
+updated_at: 2026-11-05
+
+aliases: [收纳盒, 整理盒, 储物盒, storage box]
+
+reputation:
+  score: 4.7
+  sources:
+    - platform: "IKEA 韩国站（5L 附盖）"
+      url: "https://www.ikea.com/kr/ko/p/samla-box-with-lid-transparent-s19440848/"
+      checked_at: 2026-11-05
+      spec: "SAMLA 5L 附盖 194.408.48"
+      score: 4.7
+      review_count: 7664
+      sample_basis: "商品页显示 4.7/5、共 7664 条评价"
+      stance: pro
+      independence: same-group
+      group: "宜家"
+      confidence: high
+      key_points:
+        - "页面描述强调透明易找、可叠放、适合收纳夹子与小工具"
+        - "评价量在同系列中很高"
+      note: "同一商品货号 194.408.48；评价原文未逐条读取"
+    - platform: "IKEA 加拿大站（SAMLA 系列页）"
+      url: "https://www.ikea.com/ca/en/cat/samla-series-12553/"
+      checked_at: 2026-11-05
+      spec: "系列页 55L 款"
+      score: 4.6
+      sample_basis: "系列页商品卡片显示 4.6/5（对应 55L 款），未显示条数"
+      stance: pro
+      independence: same-group
+      group: "宜家"
+      confidence: medium
+      key_points:
+        - "系列页强调可叠放、click-lock 盖、透明可视"
+      note: "为系列内不同容量款，非 5L 单款；同一零售商不同站点，独立性有限"
+    - platform: "IKEA 新加坡站（SAMLA 系列页）"
+      url: "https://www.ikea.com/sg/en/cat/samla-boxes-series-12553/"
+      checked_at: 2026-11-05
+      spec: "系列页（容量未标）"
+      score: 4.7
+      sample_basis: "系列页显示 4.7/5，条数未显示"
+      stance: pro
+      independence: same-group
+      group: "宜家"
+      confidence: medium
+      key_points:
+        - "页面卖点为可叠放与透明可视，属同系列共性"
+      note: "同一零售商不同站点，独立性有限"
+  summary:
+    - "透明盒身便于识别内容物是普遍好评点"
+    - "同系列尺寸成比例、可叠放，盖子使堆叠稳固"
+    - "部分用户认为塑料偏薄不适合重物；价格低，常被作为入门收纳首选"
+  method: 编辑摘要
+
+countries:
+  - { country: "中国", channel: "宜家中国官网在售", as_of: "2026-11" }
+  - { country: "美国", channel: "宜家美国官网在售", as_of: "2026-11" }
+  - { country: "德国", channel: "宜家德国官网在售", as_of: "2026-11" }
+  - { country: "沙特阿拉伯", channel: "宜家沙特官网在售", as_of: "2026-11" }
+  - { country: "中国台湾", channel: "宜家台湾官网在售", as_of: "2026-11" }
+  - { country: "日本", channel: "宜家日本官网在售", as_of: "2026-11" }
+last_reviewed_at: 2026-11-04
+review_log:
+  - date: 2026-11-04
+    note: 收录完成，未实测

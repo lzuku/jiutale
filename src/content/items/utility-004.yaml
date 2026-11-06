@@ -1,0 +1,115 @@
+id: utility-004
+name: 大号美工刀 18mm
+brand: 得力
+model: 2041 锋利型美工刀 18mm
+model_note: 本页只锁 2041 18mm 单把；2041S 自锁款、TD216 小号 9mm 与 2054 便携款均不入头条。
+seo_title: 得力 2041 美工刀 18mm：5.9 元开箱刀
+seo_description: 得力 2041 大号美工刀，18mm 通用刀片，适合拆快递、裁纸、切壁纸。淘宝 5.9 元、1688 4.45 元起；苏宁 100% 好评率、46 条评价，编辑列为工具与用电备选（72 分）。
+category: utility
+price_scope: 2041 18mm 单把
+test_duration: 30天
+suitable_for: 拆快递、裁纸、切壁纸，想要一把几元钱随手用的人。
+unsuitable_for: 每天切厚板材、需要自锁或工业级刀架的人。
+pros:
+  - 淘宝 5.9 元、1688 4.45 元起，单把价格低
+  - 18mm 刀片通用，替换片容易买到
+  - 苏宁 100% 好评率、46 条评价，印象集中在“办公必备”
+cons:
+  - 刀架为塑料材质，重摔是否开裂未实测
+  - 刀片是消耗件，替换片成本未采集
+  - 无官方硬度数据，刃口保持性只能参考买家反馈
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "得力 2041S 自锁美工刀", price_range: "6.44", note: "京东中采云 6.44 元，带自锁机构，型号不同不入头条" }
+  - { name: "得力 TD216 小号 9mm", price_range: "未采集", note: "刀片宽度不同，适合精细裁切，不入头条" }
+aliases: [美工刀, 裁纸刀, 壁纸刀, 开箱刀, 得力美工刀, "2041"]
+countries:
+  - { country: "中国", channel: "淘宝 / 1688 / 苏宁 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "淘宝", spec: "得力 2041 大号美工刀 18mm", scope: headline, price_min: 5.9, price_max: 5.9, checked_at: 2026-11-06, note: "淘宝列表页直显 5.9 元、1000+ 人付款" }
+  - { platform: "1688", spec: "得力 2041 美工刀 18mm", scope: same-spec, price_min: 4.45, price_max: 4.65, checked_at: 2026-11-06, note: "批发页 4.45–4.65 元，成交 741–6801 把" }
+  - { platform: "京东中采云", spec: "得力 2041S 自锁美工刀", scope: other-model, price_min: 6.44, price_max: 6.44, checked_at: 2026-11-06, note: "2041S 自锁款 6.44 元，型号不同，不入头条" }
+price_gaps:
+  - { spec: "2041 京东 / 苏宁自营单价", note: "未采集，本轮只核到淘宝与 1688 零售/批发价" }
+  - { spec: "刀片材质与硬度", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-06
+  score: 72
+  score_breakdown:
+    price_value:
+      score: 24
+      basis: "淘宝 5.9 元、1688 4.45 元起，单把价格低，替换成本小"
+    durability:
+      score: 15
+      basis: "塑料刀架 + 通用刀片，耐用性依赖刀片更换；摔落与刃口保持未实测"
+    repurchase:
+      score: 18
+      basis: "刀片可单买，刀架属低频复购，复购主要发生在刀片"
+    evidence:
+      score: 15
+      basis: "苏宁 100% 好评率 46 条 + 京东优评 + 淘宝/1688 同规格价；证据 A 级但缺硬度数据"
+  reasons:
+    - "淘宝 5.9 元、1688 4.45 元起"
+    - "苏宁 100% 好评率、46 条评价"
+    - "18mm 通用刀片，替换片好买"
+  caveats:
+    - "塑料刀架，重摔风险未实测"
+    - "非自锁款，精细裁切需注意"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "苏宁"
+      url: "https://review.suning.com/wap/review_page/general-000000012301260902-0000000000.htm"
+      checked_at: 2026-11-06
+      spec: "得力 2041 美工刀 大号"
+      sample_basis: "苏宁评价页显示 100% 好评率、46 条评价；印象：办公必备 1、品质保证 1、大小合适 1、携带方便 1"
+      stance: pro
+      independence: independent
+      group: "苏宁"
+      confidence: medium
+      key_points:
+        - "办公必备"
+        - "大小合适"
+        - "携带方便"
+      note: "评价量小，仅有 46 条"
+    - platform: "京东优评"
+      url: "http://yp.jd.com/9855c577e1a00677abc5.html"
+      checked_at: 2026-11-06
+      spec: "得力美工刀（页面未锁 2041 型号）"
+      sample_basis: "京东优评页收录买家反馈：“价格实惠，用料扎实，质感很好，得力的产品质量稳定”"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "价格实惠"
+        - "用料扎实"
+        - "质量稳定"
+      note: "聚合页未锁型号，不能完全等同于 2041"
+    - platform: "得力官网"
+      url: "https://www.nbdeli.com/products/productinfo/5101.html"
+      checked_at: 2026-11-06
+      spec: "得力 2041 锋利型美工刀 18mm（黄色）"
+      sample_basis: "官网列出物料编码 100126728、最小销售单位 1 把；未显示价格与评分"
+      stance: unclear
+      independence: independent
+      group: "得力"
+      confidence: low
+      key_points:
+        - "18mm 规格确认"
+      note: "仅作规格旁证，不计入口碑方向"
+  summary:
+    - "淘宝 5.9 元、1688 4.45 元起"
+    - "苏宁 100% 好评率、46 条评价"
+    - "京东自营价、刀片硬度均未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

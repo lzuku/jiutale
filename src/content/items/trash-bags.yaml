@@ -1,0 +1,145 @@
+﻿id: cleaning-004
+name: 平底垃圾袋 60 只
+brand: 妙洁
+model: 50×60cm 60 只/包
+model_note: 同品牌 50×60cm 另有平口蓝色点断式 60 只、24 只装，以及 45×50cm 90 只装在售；产品线与包装不同，本页头条价只锁 50×60cm 60 只/包。
+category: waste
+price_scope: 50×60cm 60 只/包
+test_duration: 30天
+suitable_for: 厨房用 50cm 左右口径的脚踏或敞口桶、每天换一次袋，愿意为厚度和不易破多付一点的人。
+unsuitable_for: 只装干垃圾、追求最低单只成本，或需要抽绳收口的人。
+pros:
+  - 观察点：装厨余湿垃圾后提拉是否渗漏
+  - 观察点：点断处撕取是否连袋
+  - 观察点：50×60cm 对常见厨房桶的适配程度
+cons:
+  - 观察点：单只成本高于同尺寸平口大包装
+  - 观察点：装尖锐骨头等硬物时的抗穿刺表现
+  - 观察点：袋口无抽绳，收口与打结是否麻烦
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 抽绳垃圾袋, price_range: "10-30", note: "收口方便、不易洒漏，但同尺寸单价更高" }
+  - { name: 背心式垃圾袋, price_range: "8-25", note: "可当提手拎，适合小桶，但袋体普遍更薄" }
+price_refs:
+  - { platform: "苏宁易购（妙洁家居旗舰店）", spec: "加韧耐用平底 50×60cm 60 只/包", scope: headline, price_min: 28, price_max: 28, checked_at: 2026-11-06, note: "商品页直显 ¥28.00，同页标注 100+ 评价 / 100% 好评，月销 100+" }
+  - { platform: "苏宁易购（妙洁家居旗舰店）", spec: "加韧耐用平底 45×50cm 90 只/包", scope: cross-spec, price_min: 28, price_max: 28, checked_at: 2026-11-06, note: "同为 ¥28.00，尺寸与只数不同，不并入头条" }
+  - { platform: "京东自营（经什么值得买）", spec: "平口蓝色 50×60cm 60 只 单面 0.9 丝", scope: same-spec, price_min: 9.9, price_max: 9.9, checked_at: 2026-11-06, note: "爆料发布于 2025-11-06，活动价 9.9、叠券后低至 2.9，距今约一年可能已过期，不入头条" }
+  - { platform: "京东自营（经慢慢买）", spec: "平口黑色 50×60cm 24 只 双面 2.0 丝", scope: other-pack, price_min: 5.5, price_max: 5.5, checked_at: 2026-11-06, note: "慢慢买记录时间 2026-11-06 01:20，只数不同，仅作单价旁证" }
+price_gaps:
+  - { spec: "平口蓝色 50×60cm 60 只 京东自营当前价", note: "未采集：京东商品页价格异步，页面未直显当前售价" }
+  - { spec: "天猫超市同规格价", note: "未采集：未找到可访问的同规格报价页面" }
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://m.suning.com/product/0071662289/12453463645.html"
+      checked_at: 2026-11-06
+      spec: "加韧耐用平底 50×60cm 60 只/包"
+      review_count: 100
+      sample_basis: "商品页标注『100+ 评价 · 100% 好评』，未给星级分与评价总数"
+      stance: pro
+      independence: independent
+      group: "苏宁"
+      confidence: medium
+      key_points:
+        - "与本页头条价同规格同店，是唯一价格与评价同源的来源"
+        - "页面只给好评率，没有可读星级分"
+    - platform: "京东优评"
+      url: "http://yp.jd.com/list/6196_6227_6232.html"
+      checked_at: 2026-11-06
+      spec: "平口蓝色 50×60cm 60 只 双面 1.8 丝"
+      sample_basis: "页面显示商品好评度 99%；买家印象计数：操作简便 246、尺寸适宜 208、结实耐用 130、材质厚实 108、毫无异味 85"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "印象计数集中在尺寸适宜与结实耐用，与厨余场景相关"
+        - "页面未显示评价总数，只有好评度与印象条数"
+    - platform: "淘宝"
+      url: "https://www.taobao.com/list/product/%E5%A6%99%E6%B4%81%E5%9E%83%E5%9C%BE%E8%A2%8B.htm"
+      checked_at: 2026-11-06
+      spec: "平口 大中小号混列"
+      score: 4.9
+      review_count: 5000
+      sample_basis: "列表页显示 4.9 分、5000+ 评价；该条目为多规格合并展示，非单一 50×60cm 60 只"
+      stance: pro
+      independence: independent
+      group: "淘宝"
+      confidence: low
+      key_points:
+        - "样本量最大，但规格混列，只能作品牌线旁证"
+      note: "列表页评分为多规格合并值"
+  summary:
+    - "三个平台都指向正面：尺寸合适、袋体结实、几乎没有异味"
+    - "京东侧买家印象里『结实耐用』130 条，是评量最高的功能词之一"
+    - "唯一同规格同店评价来自苏宁，样本仅 100+，置信度有限"
+  method: 编辑摘要
+  divergences:
+    - topic: "同名 50×60cm 60 只，其实是几条不同产品线"
+      why: "平底加韧、平口点断、大中小混列在页面上都叫『妙洁垃圾袋』，评分不能当成同一件"
+      confidence: high
+      sides:
+        - platform: "苏宁易购"
+          claim: "加韧耐用平底 50×60cm 60 只/包"
+          basis: "商品标题与规格栏"
+        - platform: "京东优评"
+          claim: "平口 蓝色 50×60cm 60 只 双面 1.8 丝点断式"
+          basis: "商品标题"
+        - platform: "淘宝"
+          claim: "平口 大中小号混列，评分 4.9"
+          basis: "列表页标题与评分"
+    - topic: "同规格价格差近三倍"
+      why: "一边是旗舰店日常牌价，一边是自营促销爆料，且爆料已过一年"
+      confidence: medium
+      sides:
+        - platform: "苏宁易购"
+          claim: "日常价 ¥28.00 / 60 只"
+          basis: "商品页直显价格"
+        - platform: "京东（经什么值得买）"
+          claim: "2025-11-06 活动价 ¥9.9，叠券后低至 ¥2.9"
+          basis: "爆料原文与订单截图"
+    - topic: "评价口径不一致"
+      why: "好评率、星级分、印象计数是三种不同度量，不能相加"
+      confidence: high
+      sides:
+        - platform: "苏宁易购"
+          claim: "100% 好评，100+ 评价"
+          basis: "商品页评价栏"
+        - platform: "淘宝"
+          claim: "4.9 分，5000+ 评价（多规格合并）"
+          basis: "列表页"
+countries:
+  - { country: "中国", channel: "苏宁易购、京东、淘宝/天猫在售", as_of: "2026-11" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-06
+  score: 72
+  score_breakdown:
+    price_value:
+      score: 13
+      basis: "苏宁 ¥28/60 只折 ¥0.47/只；同页 24 只装 ¥5.5 折 ¥0.23/只，京东 45×50cm 150 只约 ¥13.9 折 ¥0.09/只，本条单价偏高"
+    durability:
+      score: 20
+      basis: "京东买家印象『结实耐用』130 条、『材质厚实』108 条；苏宁同规格 100% 好评，但两处都未给样本总量"
+    repurchase:
+      score: 22
+      basis: "每日更换的耗材，按 60 只估算可用约两个月；评论里多次出现『回购多年』的表述"
+    evidence:
+      score: 17
+      basis: "三个独立运营方都有正面信号，但只有苏宁是价格与评价同规格同源，另两个为产品线旁证"
+  reasons:
+    - "唯一能同时对上价格与评价的同规格条目：50×60cm 60 只"
+    - "厚度与尺寸是三条来源共同的正面点"
+  caveats:
+    - "头条价 ¥28 是旗舰店日常牌价，明显高于自营促销价，买前需比价"
+updated_at: 2026-11-06
+
+aliases: [垃圾袋, 塑料袋, 垃圾袋加厚, 平口垃圾袋, 厨房垃圾袋, 家用垃圾袋, 妙洁垃圾袋]
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成，价格为苏宁当前牌价，口碑取自三个平台，未实测

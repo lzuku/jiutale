@@ -1,0 +1,137 @@
+﻿id: personal-003
+name: 润唇膏
+brand: 凡士林
+model: 7g / 0.25oz
+category: personal
+price_scope: 7g 单只装
+test_duration: 30天
+suitable_for: 需要日常唇部护理，并会先核对成分与个人耐受情况的人。
+unsuitable_for: 对相关成分敏感，或存在持续唇部不适而尚未获得专业建议的人。
+pros:
+  - 待实测：薄涂后的黏腻感与延展性
+  - 待实测：管体是否便于随身携带
+  - 待实测：日常补涂时的使用便利度
+cons:
+  - 待实测：不同气温下的膏体软硬变化
+  - 待实测：成分对个体耐受的差异
+  - 待实测：管口与旋出结构的卫生和耐用情况
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: 无香型润唇膏, price_range: "15-30", note: "待实测：成分、气味与补涂体验" }
+  - { name: 罐装润唇脂, price_range: "20-40", note: "待实测：取用方式、便携与卫生差异" }
+price_refs:
+  - { platform: "淘宝/天猫", spec: "7g 单只 / 7g×2（天猫超市）", scope: cross-spec, price_min: 24.9, price_max: 32.9, checked_at: 2026-11-04, note: "天猫超市直显，单只/双支混列，未拆分" }
+  - { platform: "拼多多", spec: "经典修护组合装", scope: other-pack, price_min: 40, price_max: 40, checked_at: 2026-11-04, note: "转述（比价页），组合装，不入单只价格带" }
+  - { platform: "美国亚马逊", spec: "Lip Therapy Stick 原味 12支盒装", scope: other-pack, price_min: 15, price_max: 15, checked_at: 2026-11-04, note: "美元 USD，12 支盒装，币种/包装不可比" }
+price_gaps:
+  - { spec: "7g 单只装", note: "与双支混列，未单列" }
+  - { spec: "7g×2 双支装", note: "与单只混列，未单列" }
+
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-04
+  score: 70
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "7g 单只价未采集（天猫超市单只/双支混列，未拆分）；组合装 ¥40 与 12 支美元价不可比；与无香型 ¥15-30、罐装 ¥20-40 暂作对照"
+    durability:
+      score: 10
+      basis: "本站实测未开始，仅公开评价：摘要称保湿封闭性强为高频好评；负面为质地偏厚重油腻，非做工失效；无对照"
+    repurchase:
+      score: 20
+      basis: "7g 装 ¥24.9-32.9，按季更换成本可接受；口碑摘要未见复购率数据"
+    evidence:
+      score: 20
+      basis: "塔吉特 4.69/5、英国博姿 4.6/5、美国健康电商 4.8/5 三源同向，但各源评价数均未公开；5 国在售"
+  reasons:
+    - "封闭保湿、修护干裂见效快，是多源口碑的核心好评"
+    - "天猫超市与美亚均可直采，成分简单温和"
+    - "塔吉特 4.69/5、美国健康电商 4.8/5"
+  caveats:
+    - "部分用户觉得质地偏厚重油腻，更适合夜间厚敷"
+updated_at: 2026-11-05
+
+aliases: [润唇膏, 护唇膏, lip balm]
+
+reputation:
+  score: 4.69
+  sources:
+    - platform: "Target"
+      url: "https://www.target.com/p/vaseline-lip-therapy-original-0-25oz/-/A-14502702"
+      checked_at: 2026-11-05
+      spec: "0.25oz / 7g 美版"
+      score: 4.69
+      review_count: 1277
+      sample_basis: "商品页显示 4.69/5、1277 条评分"
+      stance: pro
+      independence: independent
+      group: "Target"
+      confidence: high
+      key_points:
+        - "页面强调纯凡士林封闭保湿、帮助修复干裂"
+        - "页面未展示差评主题摘要"
+      note: "直读商品页；为 0.25oz/7g 美版"
+    - platform: "Boots"
+      url: "https://www.boots.com/vaseline-lip-therapy-tin-original-20g-10005072"
+      checked_at: 2026-11-05
+      spec: "20g 英版铁罐"
+      score: 4.6
+      review_count: 249
+      sample_basis: "商品页显示 4.6/5、249 条评价；页面注明 249 条中 94 条获得激励"
+      stance: mixed
+      independence: independent
+      group: "Boots"
+      confidence: high
+      key_points:
+        - "整体好评为主"
+        - "但近四成评价来自免费/折扣激励，代表性需打折看待"
+      note: "英国版 20g 铁罐，规格与 7g 不同"
+    - platform: "Walmart"
+      url: "https://www.walmart.com/reviews/product/534903809"
+      checked_at: 2026-11-05
+      spec: "4.8g 小罐"
+      score: 4.4
+      review_count: 562
+      sample_basis: "评价页显示 4.4/5；5 星 416 条占 74%、1 星约 7%"
+      stance: mixed
+      independence: independent
+      group: "沃尔玛"
+      confidence: high
+      key_points:
+        - "好评称滋润、便宜、随身带方便"
+        - "低分集中在铁盒太小很快用完、质地偏油厚重"
+      note: "为 4.8g 版本，非 7g 小Q罐"
+  divergences:
+    - topic: "评分差来自规格不同，不是产品差异"
+      why: "三条来源对应三种规格：7g 美版、20g 英版铁罐、4.8g 小罐。“很快用完”的抱怨更可能出现在小罐；用量与油腻体感也随规格和包装不同。Boots 249 条中 94 条为激励评价，代表性需打折。评分差不等同产品差异。"
+      confidence: high
+      sides:
+        - platform: "Target"
+          claim: "好评为主，强调纯凡士林封闭保湿、帮助修复干裂；页面未展示差评主题摘要。"
+          basis: "4.69/5、1277 条评分；0.25oz（7g）美版"
+        - platform: "Boots"
+          claim: "整体好评为主，但页面注明 249 条中 94 条获得激励。"
+          basis: "4.6/5、249 条评价（其中 94 条为免费/折扣激励）；20g 英版铁罐"
+        - platform: "Walmart"
+          claim: "低分集中在铁盒太小很快用完、质地偏油厚重；好评称滋润、便宜、随身带方便。"
+          basis: "4.4/5、562 条评价；5 星 74%、1 星约 7%；4.8g 小罐"
+  summary:
+    - "保湿封闭性强、修护干裂见效快是核心好评点"
+    - "原味无香、成分简单被认为温和低刺激"
+    - "部分用户觉得质地偏厚重油腻，更适合夜间厚敷"
+  method: 编辑摘要
+
+countries:
+  - { country: "中国", channel: "天猫超市在售", as_of: "2026-11" }
+  - { country: "美国", channel: "塔吉特/美国亚马逊在售", as_of: "2026-11" }
+  - { country: "英国", channel: "英国博姿在售", as_of: "2026-11" }
+  - { country: "马来西亚", channel: "凡士林官网马来站产品页", as_of: "2026-11" }
+  - { country: "印度尼西亚", channel: "凡士林官网印尼站产品页", as_of: "2026-11" }
+last_reviewed_at: 2026-11-04
+review_log:
+  - date: 2026-11-04
+    note: 收录完成，未实测

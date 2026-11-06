@@ -1,0 +1,63 @@
+id: utility-001
+name: 5m 自锁钢卷尺
+brand: 得力
+model: TT304 5m 自锁钢卷尺，灰色
+model_note: 本页只锁 TT304 5m；TT203 5m、H8005B 5m、10m 款均不入头条。
+category: utility
+price_scope: TT304 5m
+test_duration: 30天
+suitable_for: 量家具、量墙面、买收纳盒前复核尺寸的家庭。
+unsuitable_for: 需要激光测距、长距离户外测量的人。
+pros:
+  - 5m 量程覆盖大多数家具与房间局部尺寸
+  - 自锁按钮按住固定尺带，一个人也能量长边
+  - 16.65 元，试错成本低，丢了不心疼
+cons:
+  - 尺带 16mm 偏窄，量超过 3m 时容易下垂
+  - 无激光功能，量高处或远距离要两个人配合
+  - 只采到一条同型号价格记录，暂无多平台比价
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "得力 TT203 5m 钢卷尺", price_range: "12.51", note: "京东中采云 12.51 元；同为 5m，型号不同，不入头条" }
+  - { name: "世达 5m 卷尺", price_range: "未采集", note: "同类五金品牌，未采到同规格公开价，只作方向对照" }
+aliases: [卷尺, 钢卷尺, 盒尺, 米尺, 得力卷尺, 5米卷尺]
+countries:
+  - { country: "中国", channel: "京东 / 天猫 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东中采云", spec: "得力 TT304 5m 自锁钢卷尺 灰色", scope: headline, price_min: 16.65, price_max: 16.65, checked_at: 2026-11-06, note: "商品页显示 16.65 元；页面未标采集日期，按本次检索日记录" }
+  - { platform: "京东中采云", spec: "得力 TT203 钢卷尺 5m 黄色", scope: other-model, price_min: 12.51, price_max: 12.51, checked_at: 2026-11-06, note: "同为 5m，型号不同，不入头条" }
+  - { platform: "京东", spec: "得力 H8005B 5m 钢卷尺", scope: other-model, price_min: 16.9, price_max: 16.9, checked_at: 2026-11-06, note: "居家款，型号不同，仅作旁证" }
+price_gaps:
+  - { spec: "TT304 尺带宽度", note: "检索结果未给出 TT304 尺带宽度，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-06
+  score: 72
+  score_breakdown:
+    price_value:
+      score: 23
+      basis: "TT304 5m 16.65 元；同品牌 TT203 5m 12.51 元，价差主要在自锁结构"
+    durability:
+      score: 20
+      basis: "钢尺带 + 自锁结构，五金件可长期使用；无本站实测，按结构与品牌售后给中上"
+    repurchase:
+      score: 12
+      basis: "卷尺属低频耐用品，复购周期长，复购分主要看丢失/换新而非耗材"
+    evidence:
+      score: 12
+      basis: "只有一条 TT304 同型号价格记录，TT203/H8005B 为异型号旁证；证据 C 级"
+  reasons:
+    - "5m 量程覆盖大多数家具与房间局部尺寸"
+    - "自锁按钮按住固定尺带，一个人也能量"
+    - "16.65 元，试错成本低"
+  caveats:
+    - "尺带宽度未采集"
+    - "无激光功能，高处测量要两个人配合"
+updated_at: 2026-11-06
+
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

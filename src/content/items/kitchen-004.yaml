@@ -1,0 +1,102 @@
+id: kitchen-004
+name: SELECT100 削皮刀
+brand: 贝印
+model: KAI SELECT100 削皮刀 DH-3000（不锈钢）
+model_note: 本页只锁 DH-3000 单把；T 型削皮器、DH-8009 刨丝款与木鞘水果刀均不入头条。
+seo_title: 贝印 SELECT100 削皮刀 DH-3000：全钢可水洗
+seo_description: 贝印 KAI SELECT100 削皮刀 DH-3000，全不锈钢、带 U 型去芽眼，可进洗碗机。淘宝 64–72 元，日本官网定价 1300 日元；编辑列为厨房小工具备选（67 分），国内多为代购。
+category: kitchen
+price_scope: DH-3000 单把
+test_duration: 30天
+suitable_for: 经常削土豆、苹果，想要一把可整体水洗、不发霉的削皮刀的人。
+unsuitable_for: 只削一次就收起来、或预算在十元档的人。
+pros:
+  - 全不锈钢刀身，削完直接冲水，不藏污
+  - U 型去芽眼，转一下就能挖土豆眼
+  - 日本官网定价 1300 日元，淘宝 64–72 元属正常代购区间
+cons:
+  - 国内无官方国行定价，价格随代购波动
+  - 淘宝 5.0 分只有 12 条评价，样本小
+  - 刀片与刀身一体，钝了不能换刀片
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "贝印 DH-8009 刨丝削皮刀", price_range: "未采集", note: "带刨丝功能，结构与用途不同，不入头条" }
+  - { name: "贝印 木鞘水果刀", price_range: "59", note: "淘宝 59 元，是刀不是削皮器，仅作同品牌价格参照" }
+aliases: [削皮刀, 刨皮刀, 削皮器, 贝印削皮刀, SELECT100, DH3000]
+countries:
+  - { country: "中国", channel: "淘宝代购在售", as_of: "2026-11" }
+  - { country: "日本", channel: "KAI 官网在售 1,300 日元", as_of: "2026-11" }
+price_refs:
+  - { platform: "淘宝", spec: "KAI 贝印 SELECT100 削皮刀 DH-3000", scope: headline, price_min: 72.0, price_max: 72.0, checked_at: 2026-11-06, note: "淘宝列表页 72 元，5.0 分、12 条评价" }
+  - { platform: "淘宝", spec: "日本原装 KAI 贝印削皮刀 刨刀", scope: same-spec, price_min: 64.0, price_max: 64.0, checked_at: 2026-11-06, note: "另一链接 64 元、46 人付款，未锁 DH-3000 型号" }
+  - { platform: "贝印官网", spec: "SELECT100 t-peeler DH-3000", scope: same-spec, price_min: 1300, price_max: 1300, checked_at: 2026-11-06, note: "日本官网定价 1,300 日元（含税 1,430），非人民币，不入头条" }
+price_gaps:
+  - { spec: "中国官方建议零售价", note: "未采集，国内以代购为主" }
+  - { spec: "刀片硬度与锋利保持", note: "官网未给出硬度，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-06
+  score: 67
+  score_breakdown:
+    price_value:
+      score: 17
+      basis: "淘宝 64–72 元，比十元档削皮刀贵 6 倍；价值在全钢可水洗与去芽眼"
+    durability:
+      score: 20
+      basis: "全不锈钢、一体结构、可进洗碗机，锈蚀风险低；刀片不可换"
+    repurchase:
+      score: 15
+      basis: "削皮刀属长期用品，复购频率低"
+    evidence:
+      score: 15
+      basis: "淘宝 5.0 分 12 条 + 两条同规格价 + 日本官网定价；证据 B 级，样本小"
+  reasons:
+    - "淘宝 64–72 元，日本官网 1,300 日元"
+    - "全钢可水洗，带 U 型去芽眼"
+    - "5.0 分但仅 12 条评价"
+  caveats:
+    - "国内无国行定价，代购波动"
+    - "刀片不可更换"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "淘宝"
+      url: "https://www.taobao.com/list/product/%E6%97%A5%E6%9C%AC%E8%B4%9D%E5%8D%B0%E5%89%8A%E7%9A%AE%E5%88%80.htm"
+      checked_at: 2026-11-06
+      spec: "KAI 贝印 SELECT100 削皮刀 DH-3000"
+      sample_basis: "列表页显示 72 元、5.0 分、12 条评价"
+      stance: pro
+      independence: independent
+      group: "阿里巴巴"
+      confidence: medium
+      key_points:
+        - "5.0 分"
+        - "12 条评价"
+      note: "评价量小，只作方向参考"
+    - platform: "KAI 官网"
+      url: "https://www.kai-group.com/products/brand/select100/en/products/dh3000.html"
+      checked_at: 2026-11-06
+      spec: "SELECT100 t-peeler DH-3000"
+      sample_basis: "官网列出波浪手柄防滑、U 型去芽眼、全不锈钢可洗碗机；定价 1,300 日元（含税 1,430）"
+      stance: unclear
+      independence: same-group
+      group: "贝印"
+      confidence: medium
+      key_points:
+        - "全不锈钢"
+        - "可洗碗机"
+      note: "官方参数，不计入口碑方向"
+  summary:
+    - "淘宝 72 元、64 元两条链接；日本官网 1,300 日元"
+    - "全钢可水洗，带 U 型去芽眼"
+    - "只有 12 条评价，样本小"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-06
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

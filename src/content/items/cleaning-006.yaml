@@ -1,0 +1,83 @@
+id: cleaning-006
+name: 洁厕液 500g × 2
+brand: 威猛先生
+model: 洁厕液 500g × 2 瓶（清香型）
+model_note: 本页只锁 500g×2 双瓶装；500g 单瓶、24 瓶整箱价不入头条。
+category: cleaning
+price_scope: 500g × 2 瓶
+test_duration: 30天
+suitable_for: 马桶内壁有水垢、尿垢，想用液体清洁剂定期刷洗的人。
+unsuitable_for: 马桶釉面已破损、或希望完全不接触刷洗的人。
+pros:
+  - 液体能挂在马桶内壁，静置后刷洗比喷剂省力
+  - 双瓶装单价低，按两条价格记录折算约 5–6.7 元/瓶
+  - 清香型气味比强酸型温和，日常刷洗不刺鼻
+cons:
+  - 强酸配方不能与含氯洁厕块混用，混用会产生刺激性气体
+  - 对顽固陈年水垢仍需配合刷子反复刷
+  - 瓶口倾倒量不好控制，容易倒多
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "花王 洁厕液 500g", price_range: "未采集", note: "同类液体洁厕剂，未采到同规格公开价，暂不并入价格对比" }
+  - { name: "蓝月亮 洁厕液", price_range: "未采集", note: "同类产品，规格与香型不同，只作方向对照" }
+aliases: [洁厕液, 洁厕灵, 马桶清洁剂, 威猛先生, 除垢剂]
+countries:
+  - { country: "中国", channel: "京东 / 苏宁 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东（经慢慢买）", spec: "威猛先生 洁厕液 500g*2 清香型", scope: headline, price_min: 9.95, price_max: 9.95, checked_at: 2026-11-04, note: "慢慢买记录 11-04 09:26 京东价 9.95 元" }
+  - { platform: "苏宁易购", spec: "威猛先生 洁厕 500g*2 瓶", scope: headline, price_min: 13.3, price_max: 13.3, checked_at: 2026-11-06, note: "苏宁商品页显示 13.30 元，混合香型" }
+  - { platform: "淘宝", spec: "威猛先生 洁厕液 500g 单瓶", scope: other-pack, price_min: 7.9, price_max: 7.9, checked_at: 2026-11-06, note: "单瓶价，包装不同，不并入双瓶头条价" }
+price_gaps:
+  - { spec: "24 瓶整箱批发价", note: "只采到 1688 批发页 3.66 元/瓶，非零售口径，不采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-06
+  score: 70
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "500g×2 在 9.95–13.30 元，折合 5–6.7 元/瓶；同规格两个平台可核"
+    durability:
+      score: 17
+      basis: "液体清洁剂无耐久概念；按单瓶可用次数与挂壁效果给分，缺实测用量记录"
+    repurchase:
+      score: 18
+      basis: "洁厕液属定期复购，但双瓶装本身已覆盖较长周期，复购频率低于单瓶"
+    evidence:
+      score: 13
+      basis: "京东与苏宁两条同规格价格记录可核；暂无用户评分样本，证据停在 B 级"
+  reasons:
+    - "500g×2 在 9.95–13.30 元，两个平台同规格可核"
+    - "液体挂壁，静置后刷洗比喷剂省力"
+    - "清香型日常使用不刺鼻"
+  caveats:
+    - "强酸配方不能与含氯洁厕块混用"
+    - "暂无用户评分样本"
+updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0000000000/12410458576.html"
+      checked_at: 2026-11-06
+      spec: "威猛先生 洁厕液 500g*2 瓶"
+      sample_basis: "苏宁商品页：标价 13.30 元，参数为液体、混合香、盒装；检索结果未显示评价条数"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: medium
+      key_points:
+        - "500g×2 双瓶装"
+        - "液体形态，混合香型"
+      note: "仅商品参数，不计入口碑方向"
+  summary:
+    - "两条同规格价格记录：京东 9.95 元、苏宁 13.30 元"
+    - "暂无用户评分样本，口碑方向待补"
+  method: 编辑摘要
+
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测

@@ -1,0 +1,13 @@
+# Cloudflare Pages 项目配置
+# 建立 KV 后，只需把下面的 id 换成真实值（命令见 launch/上线操作单.md 第 3-4 步）
+name = "jiutale"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+[[kv_namespaces]]
+binding = "VOTES"
+id = "REPLACE_WITH_KV_ID"
+
+[vars]
+# 生产同域时可不设；绑自定义域名后填 https://jiutale.com
+VOTE_ORIGIN = "https://jiutale.com"

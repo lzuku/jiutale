@@ -1,0 +1,63 @@
+id: waste-001
+name: 脚踏带盖垃圾桶 7.3L
+brand: 佳帮手
+model: 脚踏带盖垃圾桶 7.3L
+model_note: 本页只锁 7.3L 脚踏款；12.3L、13.2L、16.5L 与气压款均不入头条。
+category: waste
+price_scope: 7.3L 脚踏带盖
+test_duration: 30天
+suitable_for: 卧室、书房或卫生间放一个小桶，想用脚踏开盖避免手碰桶盖的人。
+unsuitable_for: 厨房大量湿垃圾，或需要分类双桶的人。
+pros:
+  - 7.3L 体积小，床边、书桌旁不占地方
+  - 脚踏开盖，手上拿东西时不用弯腰掀盖
+  - 带盖能压住异味，卧室放果皮不至于满屋味
+cons:
+  - 7.3L 容量小，厨房用一天就满
+  - 脚踏机构是塑料件，长期踩可能变涩
+  - 只采到一条同规格价格记录，暂无多平台比价
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "佳帮手 12.3L 带盖垃圾桶", price_range: "46.97", note: "京东自营 46.97 元；容量不同，不入头条" }
+  - { name: "妙洁 垃圾桶", price_range: "未采集", note: "同类产品，未采到同规格公开价，只作方向对照" }
+aliases: [垃圾桶, 脚踏垃圾桶, 带盖垃圾桶, 佳帮手, 卧室垃圾桶]
+countries:
+  - { country: "中国", channel: "京东 / 天猫 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东（经什么值得买）", spec: "佳帮手 垃圾桶 脚踏带盖 7.3L", scope: headline, price_min: 19.9, price_max: 19.9, checked_at: 2026-11-04, note: "什么值得买记录 11-04 京东价 19.9 元（需用券）" }
+  - { platform: "京东自营（经慢慢买）", spec: "佳帮手 12.3L 带盖气压桶", scope: cross-spec, price_min: 46.97, price_max: 46.97, checked_at: 2026-11-04, note: "12.3L 气压款 46.97 元，容量与开盖方式不同，不入头条" }
+  - { platform: "京东中采云", spec: "佳帮手 厨房垃圾桶 16.5L 脚踏", scope: cross-spec, price_min: 34.1, price_max: 34.1, checked_at: 2026-11-06, note: "16.5L 脚踏款 34.10 元，容量不同，仅作旁证" }
+price_gaps:
+  - { spec: "7.3L 桶身尺寸与内桶配置", note: "检索结果未给出长宽高与是否带内桶，未采集" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-06
+  score: 74
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "7.3L 脚踏款 19.9 元；同品牌 16.5L 脚踏 34.10 元，按容量折算小桶单价略高"
+    durability:
+      score: 18
+      basis: "桶体与脚踏为塑料件，无本站实测；按脚踏结构复杂度与品牌售后给中位"
+    repurchase:
+      score: 16
+      basis: "垃圾桶属耐用品，复购周期长；脚踏件磨损是主要换新原因"
+    evidence:
+      score: 18
+      basis: "只有一条 7.3L 同规格价格记录，12.3L/16.5L 为跨规格旁证；证据 C 级"
+  reasons:
+    - "7.3L 体积小，床边、书桌旁不占地方"
+    - "脚踏开盖，手上拿东西时不用弯腰"
+    - "带盖压住异味，卧室放果皮合适"
+  caveats:
+    - "7.3L 容量小，厨房用一天就满"
+    - "桶身尺寸与内桶配置未采集"
+updated_at: 2026-11-06
+
+review_log:
+  - date: 2026-11-06
+    note: 收录完成；价格为公开页面快照，未实测
