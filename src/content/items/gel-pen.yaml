@@ -28,7 +28,7 @@ price_gaps:
 
 editor_pick:
   tier: alternative
-  category_rank: 3
+  category_rank: 4
   decided_at: 2026-11-04
   score: 70
   score_breakdown:
@@ -117,7 +117,9 @@ countries:
   - { country: "新加坡", channel: "Lazada SG 在售 6/12支装", as_of: "2026-11" }
   - { country: "印度尼西亚", channel: "Tokopedia 在售", as_of: "2026-11" }
   - { country: "泰国", channel: "Kaceebest 在售 2支装", as_of: "2026-11" }
-last_reviewed_at: 2026-11-04
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-04
     note: 收录完成，未实测
+  - date: 2026-11-12
+    note: 补第二运营方复核：京东 K35 为 K3507 十二支整盒装，与本页单支价不同规格；已检索未找到单支同规格第二运营方，维持 C 级

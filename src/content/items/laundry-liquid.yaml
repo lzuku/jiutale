@@ -1,4 +1,4 @@
-﻿id: cleaning-003
+﻿id: laundry-liquid
 name: 除菌洗衣液 3kg
 brand: ARIEL 碧浪
 model: 3kg 单瓶（草本清新）
@@ -129,7 +129,9 @@ updated_at: 2026-11-06
 
 aliases: [洗衣液, 碧浪, 除菌洗衣液, 除螨洗衣液, 抗菌洗衣液, 机洗洗衣液]
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-06
     note: 收录完成，价格与口碑均来自公开页面采集，未实测
+  - date: 2026-11-12
+    note: 已检索未找到同规格：苏宁 3kg 页面 100.59 元但香型标「无香型」，京东中采云 35.50 元属政采渠道不计运营方，天猫超市 39.90 元标题写「多规格」未锁 3kg 单瓶，维持 A 级不动

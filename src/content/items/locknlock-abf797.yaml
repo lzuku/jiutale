@@ -1,0 +1,103 @@
+id: drink-006
+name: ABF797 运动水杯 700ml
+brand: 乐扣乐扣
+model: ABF797GRY Tritan 运动水杯 700ml
+model_note: 本页只锁 ABF797 700ml；同厂 HPP722 700ml 为 PC 材质，500ml 款容量不同，均不作同款比价。
+seo_title: 乐扣乐扣 ABF797 700ml 水杯：69 元起
+seo_description: 乐扣乐扣 ABF797GRY Tritan 运动水杯 700ml，带刻度、一键弹盖带锁扣。京东 69 元、苏宁 90.59 元、淘宝 95 元，京东好评率 98%。适合通勤健身随手带水的人，编辑给 71 分。
+category: drink
+price_scope: ABF797 700ml
+test_duration: 30天
+suitable_for: 想用百元以内买一只轻便、带刻度、能单手弹盖的随身水杯的人。
+unsuitable_for: 要保温、要装刚烧开的水，或习惯小口慢饮的人。
+pros:
+  - Tritan 材质，页面标明不含双酚 A，买家印象中无异味被提到 4 次
+  - 700ml 带刻度，一键弹盖加锁扣，倒置不漏
+  - 京东 69 元、苏宁 90.59 元、淘宝 95 元，三渠道同规格有价
+cons:
+  - 塑料单层不保温，不适合装刚烧开的水
+  - 出水口较大，不适合小口慢饮
+  - 透明杯身久用易显水垢与划痕
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "乐扣乐扣 HPP722 运动水杯 700ml", price_range: "29.9", note: "同为 700ml 同厂杯，PC 材质，便宜约 39 元，耐温与异味表现不如 Tritan" }
+  - { name: "特百惠 乐活水杯 750ml", price_range: "87.91", note: "同为塑料随行杯，容量接近，价格高约 19 元" }
+aliases: [运动水杯, 塑料水杯, Tritan水杯, 乐扣水杯, 700ml水杯, ABF797]
+countries:
+  - { country: "中国", channel: "京东 / 苏宁 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "乐扣乐扣 ABF797 700ml", scope: headline, price_min: 69.0, price_max: 69.0, checked_at: 2026-11-09, note: "什么值得买快照 10 月 20 日记录京东自营 69 元；同页记录历史最高 79 元、最低 39.12 元" }
+  - { platform: "苏宁易购", spec: "乐扣乐扣 ABF797 700ml", scope: headline, price_min: 90.59, price_max: 90.59, checked_at: 2026-11-09, note: "苏宁商品页标 90.59 元" }
+  - { platform: "淘宝", spec: "乐扣乐扣 ABF797 700ml", scope: headline, price_min: 95.0, price_max: 95.0, checked_at: 2026-11-09, note: "淘宝旗舰店标 95 元，页面显示 600+ 条评价" }
+price_gaps:
+  - { spec: "京东实时到手价", note: "商品页价格由脚本渲染，未直读，按比价站快照记录" }
+  - { spec: "杯身耐温上限", note: "商品标题与参数页未统一标注，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-09
+  score: 71
+  score_breakdown:
+    price_value:
+      score: 17
+      basis: "京东 69 元，比同厂 HPP722 700ml 的 29.9 元贵一倍多，但低于特百惠 750ml 的 87.91 元"
+    durability:
+      score: 17
+      basis: "Tritan 抗摔不易发脆，但透明杯身久用易显水垢与划痕，通常 1–2 年更换"
+    repurchase:
+      score: 16
+      basis: "水杯属耐用品，复购多因换色或丢失，不是高频消耗品"
+    evidence:
+      score: 21
+      basis: "京东、苏宁、淘宝三个平台同规格有价，淘宝 600+ 评价与京东 98% 好评率可核"
+  reasons:
+    - "京东 69 元"
+    - "Tritan 材质无异味"
+    - "700ml 带刻度，一键弹盖"
+  caveats:
+    - "塑料单层不保温"
+    - "价格波动大，历史最低 39.12 元"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "淘宝"
+      url: "https://www.taobao.com/list/item/770411342045.htm"
+      checked_at: 2026-11-09
+      spec: "乐扣乐扣 ABF797 700ml"
+      sample_basis: "商品页显示 600+ 条评价；买家印象：整体感受不错 16、做工细节不错 11、时尚设计 7、容量大 4、无异味 4，出水口较大 4、气味有点味道 1"
+      stance: pro
+      independence: independent
+      group: "淘宝"
+      confidence: medium
+      key_points:
+        - "600+ 条评价，正面印象占多数"
+        - "无异味被提到 4 次"
+        - "出水口较大为少数负面"
+      note: "按买家印象正负条数判方向，页面无单品星级"
+    - platform: "什么值得买"
+      url: "https://www.smzdm.com/p/184292940/"
+      checked_at: 2026-11-09
+      spec: "乐扣乐扣 ABF797 700ml"
+      sample_basis: "快照页记录京东自营 69 元与 98% 好评率，并记录历史最高 79 元、最低 39.12 元"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "京东自营 69 元"
+        - "好评率 98%"
+        - "历史价格区间 39.12–79 元"
+      note: "价格与好评率转自京东商品页，按同一运营方计入"
+  summary:
+    - "京东 69 元、苏宁 90.59 元、淘宝 95 元"
+    - "淘宝 600+ 评价，正面印象为主"
+    - "塑料单层不保温，耐温上限未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面与比价快照记录，未实测耐温、漏水与杯身耐刮

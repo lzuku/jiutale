@@ -1,0 +1,99 @@
+id: cookware-006
+name: 双面竹砧板 38×28cm
+brand: 唐宗筷
+model: ZC11-3452 天然双面竹砧板 38×28×1.7cm
+model_note: 本页只锁 ZC11-3452 38×28×1.7cm；同厂 40×30cm 与组合装不入头条。
+seo_title: 唐宗筷竹砧板 38×28：53 元起
+seo_description: 唐宗筷 ZC11-3452 天然双面竹砧板，38×28×1.7cm，双面可用。京东旗舰店 149 元、什么值得买记录全网底价 53.01 元，价差近三倍。适合只要一块薄板日常切菜的人，编辑给 65 分。
+category: cookware
+price_scope: ZC11-3452 38×28×1.7cm
+test_duration: 30天
+suitable_for: 预算有限、只要一块薄竹板切菜切水果的人。
+unsuitable_for: 需要剁骨、要厚板，或介意薄板易变形的人。
+pros:
+  - 京东旗舰店 149 元，什么值得买记录底价 53.01 元
+  - 38×28×1.7cm 尺寸明确，双面可用
+  - 竹质整板，页面未标涂漆
+cons:
+  - 同规格价差 53.01–149 元，接近三倍
+  - 1.7cm 属薄板，不适合剁骨
+  - 无产品级评分与销量数据
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "京东京造 竹板 38×28×1.7cm", price_range: "14–19", note: "同尺寸竹板，价格不到唐宗筷京东价八分之一" }
+  - { name: "唐宗筷 竹砧板组合装 450×300×20mm", price_range: "39.9", note: "同品牌更大更厚，天猫超市 39.9 元，规格与本页不同" }
+aliases: [砧板, 菜板, 竹砧板, 切菜板, 唐宗筷, 双面砧板]
+countries:
+  - { country: "中国", channel: "京东 / 天猫超市在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "唐宗筷 ZC11-3452 38×28×1.7cm", scope: headline, price_min: 149.0, price_max: 149.0, checked_at: 2026-11-09, note: "京东旗舰店 149 元" }
+  - { platform: "什么值得买", spec: "唐宗筷 ZC11-3452 38×28×1.7cm", scope: headline, price_min: 53.01, price_max: 149.0, checked_at: 2026-11-09, note: "百科页记录常卖 149 元、全网底价 53.01 元" }
+price_gaps:
+  - { spec: "是否有漆或蜡", note: "本型号页面未写，未采集" }
+  - { spec: "含水率与防霉处理", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 7
+  decided_at: 2026-11-09
+  score: 65
+  score_breakdown:
+    price_value:
+      score: 14
+      basis: "京东 149 元明显高于京造同尺寸 14–19 元；底价 53.01 元也仍贵"
+    durability:
+      score: 16
+      basis: "1.7cm 薄竹板，日常切菜够用，剁骨与长期泡水易开裂"
+    repurchase:
+      score: 18
+      basis: "竹板 1–2 年更换一次，属可预期复购的耗材型厨具"
+    evidence:
+      score: 17
+      basis: "京东与什么值得买两处有价，但价差近三倍，无评分与销量佐证"
+  reasons:
+    - "38×28×1.7cm 双面可用"
+    - "什么值得买记录底价 53.01 元"
+    - "京东旗舰店在售"
+  caveats:
+    - "价格跨度近三倍"
+    - "1.7cm 薄板不适合剁骨"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "什么值得买"
+      url: "https://wiki.m.smzdm.com/p/pr669w1/"
+      checked_at: 2026-11-09
+      spec: "唐宗筷 ZC11-3452 38×28×1.7cm"
+      sample_basis: "百科页记录常卖 149 元、全网底价 53.01 元与尺寸；买家印象「大小合适三口之家刚刚好」「材质光滑」"
+      stance: pro
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "尺寸确认"
+        - "买家印象集中在尺寸与表面光滑"
+      note: "价格、规格与买家印象同页，方向按买家短评判定"
+    - platform: "买购网"
+      url: "https://www.maigoo.com/webshop/297072.html"
+      checked_at: 2026-11-09
+      spec: "唐宗筷 ZC11-3452"
+      sample_basis: "页面转京东旗舰店 149 元报价"
+      stance: unclear
+      independence: same-group
+      group: "京东"
+      confidence: low
+      key_points:
+        - "京东旗舰店 149 元"
+      note: "转述京东报价，按同组计"
+  summary:
+    - "京东 149 元、底价记录 53.01 元"
+    - "38×28×1.7cm，双面可用"
+    - "涂漆与防霉处理未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测开裂与霉变

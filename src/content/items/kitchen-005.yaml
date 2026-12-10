@@ -36,8 +36,8 @@ price_gaps:
   - { spec: "DH3313 刃材标号与硬度", note: "检索结果未给出，未采集" }
   - { spec: "官方建议零售价（人民币）", note: "未采集" }
 editor_pick:
-  tier: primary
-  category_rank: 1
+  tier: alternative
+  category_rank: 2
   decided_at: 2026-11-06
   score: 72
   score_breakdown:

@@ -27,15 +27,17 @@ countries:
   - { country: "中国", channel: "京东 / 苏宁 / 天猫在售", as_of: "2026-11" }
 price_refs:
   - { platform: "京东自营（经什么值得买）", spec: "X4 平板拖 26cm 杆长 115cm 共 42 片", scope: headline, price_min: 94.05, price_max: 94.05, checked_at: 2026-10-06, note: "京东活动价 99 元，PLUS 95 折后 94.05 元；什么值得买 10-06 23:28 记录，标注 117 天新低" }
-  - { platform: "京东（经什么值得买）", spec: "静电除尘干纸 30 张/包", scope: other-model, price_min: 16.9, price_max: 16.9, checked_at: 2024-05-25, note: "耗材价，2024-05-25 记录；仅用于折算 0.56 元/片，2026 年当前价未复核" }
+  - { platform: "淘宝", spec: "3M 思高 可抛式除尘纸 平板拖把 X4/X5 30 张替换装", scope: other-model, price_min: 18.9, price_max: 18.9, checked_at: 2026-11-09, note: "淘宝商品页 18.90 元，第三方店铺（南京，1 人付款）；页面更新日 2026-11-09，同规格只此一家" }
+  - { platform: "京东（经慢慢买）", spec: "3M 思高 X4 可抛式静电除尘纸 平板拖把替换装 90 片", scope: other-pack, price_min: 53.68, price_max: 53.68, checked_at: 2026-10-13, note: "慢慢买记录京东 53.68 元，低于 60 天均价；90 片装，折合 0.596 元/片，包装不同不入头条" }
   - { platform: "1688", spec: "X4 带 5 包干纸（批发）", scope: other-model, price_min: 95, price_max: 95, checked_at: 2026-11-06, note: "批发渠道，非零售可比价，仅作旁证" }
 price_gaps:
   - { spec: "苏宁 X4 裸装拖把", note: "商品页显示「暂无报价」，未采集" }
-  - { spec: "静电除尘干纸 30 张/包 2026 年当前价", note: "只采到 2024-05-25 记录，未复核" }
+  - { spec: "静电除尘干纸 30 张/包 多平台比价", note: "2024-05-25 的 16.9 元记录已超 90 天，移出价格表；2026-11-09 只采到淘宝第三方 18.90 元一家，京东/苏宁同规格当前价未采集" }
+  - { spec: "X4 42 片套装第二家零售价", note: "2026-11-12 复核：苏宁该 SKU 仍「暂无报价」；天猫 3M 官方旗舰店 96.50 / 115 元两条标题未锁 X4 与 42 片，未采信；同规格仍只有京东头条" }
 
 editor_pick:
-  tier: primary
-  category_rank: 1
+  tier: alternative
+  category_rank: 2
   decided_at: 2026-11-06
   score: 70
   score_breakdown:
@@ -127,7 +129,9 @@ reputation:
     - "口碑样本集中在京东，苏宁无评价，第三方独立样本偏少"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格、口碑、耗材价均来自公开页面，未实测
+  - date: 2026-11-12
+    note: 已检索未找到同规格：苏宁暂无报价，天猫 3M 旗舰店 96.50/115 元未锁 X4 与 42 片；1688 84 元属批发只作旁证，维持 B 级

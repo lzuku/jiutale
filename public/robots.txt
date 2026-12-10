@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://jiutale.com/sitemap.xml
+Sitemap: https://jiutale.net/sitemap.xml

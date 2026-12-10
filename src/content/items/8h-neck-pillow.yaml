@@ -1,0 +1,112 @@
+id: travel-003
+name: 记忆绵 U 型护颈枕
+brand: 8H
+model: 记忆绵 U 形护颈枕（混灰色/混米色）
+model_note: 本页只锁 8H 记忆绵 U 型枕；充气款与可调高度款不入头条。
+seo_title: 8H 记忆绵 U 型枕：49 元
+seo_description: 8H 记忆绵 U 形护颈枕，慢回弹记忆绵加天竺棉面料。8H 官网与小米有品同为 49 元，淘宝旗舰店 64.27 元。适合高铁、飞机与午睡，编辑给 73 分。
+category: travel
+price_scope: U 型枕单只
+test_duration: 30天
+suitable_for: 坐高铁、飞机或办公室午睡需要颈部支撑的人。
+unsuitable_for: 想收进小袋、要求充气可压缩，或需要可调高度的人。
+pros:
+  - 8H 官网 49 元、小米有品 49 元
+  - 慢回弹记忆绵，外层面料标天竺棉
+  - 同系列标 0.6kg、枕芯高 8cm、U 型结构
+cons:
+  - 小米有品该配色显示无货
+  - 淘宝旗舰店 64.27 元，比官网贵 15.27 元
+  - 京东无自营，第三方 59 元需凑单
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "名创优品 记忆棉 U 型枕（送收纳盒）", price_range: "49.9", note: "价格相近，带收纳盒，适合看重便携的人" }
+  - { name: "勋阳宇乐 记忆棉 U 型枕", price_range: "36.2", note: "需用券 36.2 元，价格低 13 元，品牌与填充未明" }
+aliases: [U型枕, 颈枕, 护颈枕, 旅行枕, 记忆棉枕, 8H颈枕]
+countries:
+  - { country: "中国", channel: "8H 官网 / 小米有品 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "8H 官网", spec: "8H 记忆绵 U 形护颈枕", scope: headline, price_min: 49.0, price_max: 49.0, checked_at: 2026-11-09, note: "8H 官网 49 元" }
+  - { platform: "小米有品", spec: "8H 记忆绵 U 形护颈枕", scope: headline, price_min: 49.0, price_max: 49.0, checked_at: 2026-11-09, note: "小米有品 49 元，该配色显示无货" }
+price_gaps:
+  - { spec: "枕芯密度与回弹时间", note: "页面未标注，未采集" }
+  - { spec: "外套是否可拆洗", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-09
+  score: 73
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "官网与有品同为 49 元，低于淘宝旗舰店 64.27 元，属记忆绵颈枕中位价"
+    durability:
+      score: 18
+      basis: "记忆绵会随压缩与汗水老化，外套可拆与否未标，寿命按 2 年估"
+    repurchase:
+      score: 15
+      basis: "颈枕属低频更换的出行物件，复购频率低"
+    evidence:
+      score: 19
+      basis: "官网与有品两处同价可核，京东优评为非同型号，缺独立评分"
+  reasons:
+    - "官网与有品同为 49 元"
+    - "慢回弹记忆绵，天竺棉面料"
+    - "0.6kg、枕芯高 8cm"
+  caveats:
+    - "有品配色无货"
+    - "外套可拆洗未标"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "8H 官网"
+      url: "http://www.8hsleep.com/product.html?id=37"
+      checked_at: 2026-11-09
+      spec: "8H 记忆绵 U 形护颈枕"
+      sample_basis: "官网列出 49 元、慢回弹记忆绵与天竺棉面料"
+      stance: unclear
+      independence: independent
+      group: "8H"
+      confidence: high
+      key_points:
+        - "49 元"
+        - "记忆绵材质"
+      note: "官方参数与价格，不作口碑方向判定"
+    - platform: "京东优评"
+      url: "https://yp.jd.com/15248f38d4ab8e157ade4.html"
+      checked_at: 2026-11-09
+      spec: "8H 小爱物 U 型枕（非同型号）"
+      sample_basis: "优评页显示 98% 好评度"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "98% 好评度"
+      note: "非同型号，只作品牌旁证"
+    - platform: "京东优评"
+      url: "https://yp.m.jd.com/67284c9ac0022b138e1e.html"
+      checked_at: 2026-11-09
+      spec: "8H 记忆绵 U 型护颈枕"
+      sample_basis: "京东优评页显示 20000 条评价、99% 好评度，原句「出门使用舒服」"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: high
+      key_points:
+        - "同款 U 型枕 99% 好评度"
+        - "评价认可出门使用舒适"
+      note: "评价数与型号均与页面一致"
+  summary:
+    - "8H 官网与小米有品同为 49 元"
+    - "记忆绵、天竺棉面料、0.6kg"
+    - "枕芯密度与外套可拆洗未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测支撑高度与闷热感

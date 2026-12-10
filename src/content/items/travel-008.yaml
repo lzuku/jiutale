@@ -1,0 +1,116 @@
+id: travel-008
+name: 多彩旅行箱 20 英寸
+brand: 米家
+model: MJLXXPPRM 20 英寸
+model_note: 本页只锁 20 英寸 PP 多彩款；24 英寸、金属箱与探界者系列不入头条。
+seo_title: 米家多彩旅行箱 20 英寸：199 元的登机箱
+seo_description: 米家多彩旅行箱 20 英寸，PP 箱体、约 40L、2.7kg，万向轮与密码锁。小米商城 199 元、京东 199 元（券后）、天猫 199 元（需 88VIP）。编辑列出行备选（74 分）。
+category: travel
+price_scope: 20 英寸 PP 多彩款
+test_duration: 30天
+suitable_for: 一周内短途出行、需要登机箱、预算两百元的人。
+unsuitable_for: 需要 24 英寸以上托运、或要铝框金属箱的人。
+pros:
+  - 三个渠道同为 199 元，价格高度一致
+  - 约 40L、2.7kg，20 英寸可登机
+  - 小米商城官方页可直接核对规格
+cons:
+  - 京东 199 元需满 200 减 10 券
+  - 天猫 199 元需 88VIP
+  - PP 箱体抗压不如铝框，重摔易划伤
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "米家旅行箱 20 英寸 黑色", price_range: "299.00", note: "小米有品 299 元，属另一系列，箱体与定位不同" }
+  - { name: "探界者 运动先锋拉杆箱 20 英寸", price_range: "249.00", note: "小米有品 249 元，3:7 加深箱体，非米家多彩款" }
+aliases: [行李箱, 登机箱, 拉杆箱, 米家行李箱, 20寸行李箱, 旅行箱]
+countries:
+  - { country: "中国", channel: "小米商城 / 京东 / 天猫在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "小米商城", spec: "MJLXXPPRM 20 英寸", scope: headline, price_min: 199, price_max: 199, checked_at: 2026-11-11, note: "小米商城商品页 199 元，划线价 269 元" }
+  - { platform: "京东", spec: "MJLXXPPRM 20 英寸", scope: headline, price_min: 199, price_max: 209, checked_at: 2026-11-11, note: "京东活动价 209 元，满 200 减 10 后 199 元" }
+  - { platform: "天猫", spec: "MJLXXPPRM 20 英寸", scope: headline, price_min: 199, price_max: 199, checked_at: 2026-11-11, note: "天猫 199 元需 88VIP，规格标注 20 英寸蓝色" }
+price_gaps:
+  - { spec: "箱体抗压实测", note: "未见同型号第三方跌落与抗压测试，未采集" }
+  - { spec: "轮组耐磨", note: "万向轮材质与耐磨数据未公开，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-11
+  score: 74
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "三渠道同为 199 元，处 20 英寸登机箱低位，给 21 分"
+    durability:
+      score: 19
+      basis: "PP 箱体加万向轮，官方未给抗压数据，按规则给 19 分"
+    repurchase:
+      score: 15
+      basis: "行李箱通常用三到五年，属低频复购，给 15 分"
+    evidence:
+      score: 19
+      basis: "小米商城、京东、天猫三个运营方同价可核，仅缺第三方实测，给 19 分"
+  reasons:
+    - "三个渠道同为 199 元"
+    - "20 英寸可登机，约 2.7kg"
+  caveats:
+    - "京东需凑单用券、天猫需 88VIP"
+    - "PP 箱体抗压一般"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "小米商城"
+      url: "https://m.mi.com/commodity/detail/18580"
+      checked_at: 2026-11-11
+      spec: "MJLXXPPRM 20 英寸"
+      sample_basis: "小米商城商品页 199 元、划线价 269 元，容量约 40L、重 2.7kg"
+      sample_note: "官方商城页，未取得评价样本方向"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "小米"
+      confidence: high
+      key_points:
+        - "199 元"
+        - "约 40L / 2.7kg"
+      note: "官方渠道价格与规格，不构成口碑证据"
+    - platform: "京东"
+      url: "https://zhekou.manmanbuy.com/m/pinpai/xiaomixinglixiang"
+      checked_at: 2026-11-11
+      spec: "MJLXXPPRM 20 英寸"
+      sample_basis: "慢慢买记录京东 199 元，活动价 209 元满 200 减 10"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "券后 199 元"
+      note: "比价页转述，未进入商详核对"
+    - platform: "天猫"
+      url: "https://www.smzdm.com/sou/56234/p1/"
+      checked_at: 2026-11-11
+      spec: "MJLXXPPRM 20 英寸"
+      sample_basis: "什么值得买记录天猫 199 元需 88VIP，规格标注 20 英寸蓝色"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "淘宝天猫"
+      confidence: medium
+      key_points:
+        - "199 元需 88VIP"
+      note: "比价页转述，未进入商详核对"
+  summary:
+    - "小米商城 199 元"
+    - "京东券后 199 元"
+    - "天猫 199 元需 88VIP"
+    - "独立运营方 3 个，证据等级 A"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自小米商城商品页与两处比价页，未做抗压与滚轮实测

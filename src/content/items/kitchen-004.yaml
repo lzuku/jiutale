@@ -37,7 +37,7 @@ price_gaps:
   - { spec: "刀片硬度与锋利保持", note: "官网未给出硬度，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 3
+  category_rank: 5
   decided_at: 2026-11-06
   score: 67
   score_breakdown:
@@ -96,7 +96,9 @@ reputation:
     - "只有 12 条评价，样本小"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-11-12
+    note: 补第二运营方复核：京东类目页有贝印削皮刀但未锁 DH-3000，Biggo 为台湾市场报价；已检索未找到大陆同型号第二运营方，维持 C 级

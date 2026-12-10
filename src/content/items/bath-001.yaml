@@ -1,0 +1,120 @@
+id: bath-001
+name: 三功能淋浴花洒套装
+brand: 箭牌
+model: AE3376MS 三功能 挂墙式 全铜
+model_note: 本页只锁 AE3376MS 三功能挂墙式（明装）；同系列四功能 F 款 3493 与枪灰钢琴键款不入头条。
+seo_title: 箭牌 AE3376MS 花洒：491 元的三出水明装套装
+seo_description: 箭牌 AE3376MS 明装三功能花洒套装，全铜阀体、镀铬、水效 2 级、单把双控、可升降支架，苏宁详情页标 5 年质保。什么值得买记录 491 元，苏宁同型号暂无报价。编辑列为卫浴备选（55 分）。
+category: bath
+price_scope: AE3376MS 三功能 挂墙式
+test_duration: 30天
+suitable_for: 想换掉老式单花洒、需要顶喷+手持+下出水三路，且卫生间已有明装预留位的人。
+unsuitable_for: 只能走暗装管路的卫生间，以及想要恒温阀的人。
+pros:
+  - 什么值得买记录 491 元，属入门明装套装价位
+  - 全铜阀体 + 不锈钢/ABS 件，水效 2 级
+  - 三出水：顶喷、手持、下出水；支架可旋转带升降
+cons:
+  - 苏宁同型号页面标「暂无报价」，只有一条可核价格
+  - 没有公开评分与评价数，口碑无法交叉核对
+  - 明装结构，层高低的卫生间视觉上更占空间
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "九牧 36488-669 方形顶喷套装", price_range: "1389", note: "同为明装套装，苏宁页面 1389 元，单出水+固定支座，功能少于本条" }
+  - { name: "恒洁 HMF2000-88 恒温大花洒", price_range: "未采集", note: "带恒温阀与置物台，苏宁页面暂无报价，价位通常高于本条" }
+aliases: [花洒, 淋浴花洒, 花洒套装, 明装花洒, 箭牌花洒, 三功能花洒]
+countries:
+  - { country: "中国", channel: "苏宁 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "什么值得买", spec: "箭牌 AE3376MS 三功能 花洒套装", scope: headline, price_min: 491, price_max: 491, checked_at: 2026-11-10, note: "商品页记录 491 元，材质标铜，出水方式为龙头+手持+顶喷" }
+price_gaps:
+  - { spec: "苏宁同型号 AE3376MS 价格", note: "苏宁商品页显示「暂无报价」，未采集到可核价格" }
+  - { spec: "京东自营同型号价格", note: "2026-11-12 复核：京东只见到 2024-01-24 爆料记录 749 元、券后 619 元，已超 90 天，未作当前价" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-10
+  score: 55
+  score_breakdown:
+    price_value:
+      score: 15
+      basis: "491 元的明装三出水套装落在入门价位，但只有一条价格记录、没有第二平台同规格价对照，按「有额外价值但证据单薄」给 15 分"
+    durability:
+      score: 10
+      basis: "全铜阀体与 5 年质保来自页面描述，本站未实测，按规则封顶 10 分"
+    repurchase:
+      score: 20
+      basis: "花洒属耐用品，无固定耗材；软管与喷头损坏才需更换，长期成本可接受"
+    evidence:
+      score: 10
+      basis: "苏宁参数页 + 一条价格记录，无公开评分与评价数，按量表只给 10 分"
+  reasons:
+    - "491 元，明装三出水里价位低"
+    - "全铜阀体、水效 2 级"
+    - "支架可旋转升降，能调高度"
+  caveats:
+    - "苏宁同型号暂无报价，只有一条价格"
+    - "无公开评分，口碑未交叉核对"
+updated_at: 2026-11-10
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/itemcanshu/0000000000/000000012409412309.html"
+      checked_at: 2026-11-10
+      spec: "AE3376MS 三功能 挂墙式"
+      sample_basis: "参数页列出型号、挂墙式安装、三出水、水效 2 级、净重 4 千克，价格栏为「暂无报价」"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "挂墙式（明装）"
+        - "三出水，水效 2 级"
+      note: "官方渠道参数，不作口碑方向判定"
+    - platform: "什么值得买"
+      url: "https://wiki.m.smzdm.com/p/g87mxod/"
+      checked_at: 2026-11-10
+      spec: "AE3376MS 三功能"
+      sample_basis: "商品页记录 491 元，规格栏写铜材质、出水方式为龙头/手持/顶喷"
+      sample_note: "百科页 0 条商品口碑，只有价格与参数"
+      tier: "T4"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "491 元"
+      note: "价格旁证，非评分；内容为百科聚合，按 T4 计"
+    - platform: "淘宝"
+      url: "https://www.taobao.com/list/item/569565414652.htm"
+      checked_at: 2026-11-10
+      spec: "AE3376（同系列，非 MS 版）"
+      sample_basis: "列表页累计评价 100+，店铺 4.8/4.9；标签「品质很好 14 / 外观很好看 7 / 质量不好 2」"
+      sample_note: "多 SKU 合并列表页，型号为 AE3376，不是本页 AE3376MS；只有店铺级评分"
+      incentivized: unknown
+      stance: mixed
+      independence: independent
+      group: "淘宝"
+      confidence: low
+      key_points:
+        - "好评集中在出水大、安装服务与性价比"
+        - "1 条追评反映使用两次出问题、两次发错货"
+      note: "同系列参考，不能当作本页型号的实测或评分"
+  summary:
+    - "什么值得买记录 491 元"
+    - "苏宁同型号暂无报价"
+    - "同系列淘宝 100+ 评价，含一条强负面追评"
+    - "无公开评分；截至 2026-11-10 未找到 T3 专业评测，独立运营方仅 3 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-10
+    note: 新增收录；价格取自什么值得买商品页记录，苏宁只提供参数，未实测水压与出水均匀度
+  - date: 2026-11-10
+    note: 补同系列淘宝评价页（100+ 评价，型号 AE3376 非 MS）；值得买百科 0 口碑，层级覆盖为 T4；未找到 T3 评测
+  - date: 2026-11-12
+    note: 已检索未找到同规格：苏宁 AE3376MS 页仍为「暂无报价」，京东只有 2024-01-24 的 749/619 元旧记录，天猫未见 AE3376MS 明码，维持 B 级

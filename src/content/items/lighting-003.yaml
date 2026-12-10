@@ -1,0 +1,117 @@
+id: lighting-003
+name: 护眼台灯 2 Lite
+brand: 米家
+model: 台灯 2 Lite 国标 AA 级 Ra90
+model_note: 本页只锁台灯 2 Lite；台灯 2、清视版与桌面学习灯不入头条。
+seo_title: 米家台灯 2 Lite：79 元的国标 AA 级台灯
+seo_description: 米家台灯 2 Lite，国标 AA 级照度、Ra90 高显色、三轴调节、CQC 读写作业台灯认证。小米商城 79 元、小米有品 79 元，京东 10-22 记录 78 元（8.5 折后 66.3 元）。编辑列为照明备选（55 分）。
+category: lighting
+price_scope: 台灯 2 Lite 白色
+test_duration: 30天
+suitable_for: 学生书桌或办公桌，想用百元以内解决读写照明的人。
+unsuitable_for: 需要覆盖整张大桌、或需要落地灯的人。
+pros:
+  - 79 元，国标 AA 级 + Ra90 高显色
+  - 三轴调节，CQC 读写作业台灯认证
+  - 京东自营好评率 99%，京东价低至 78 元
+cons:
+  - 京东 78 元是 10-22 促销记录，未复核当前价
+  - 灯头较短，覆盖单人桌面
+  - 没有商品评分，只有好评率
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "米家台灯 2", price_range: "199", note: "60cm 长灯头，AA 级，价格约为本条两倍" }
+  - { name: "米家桌面学习灯", price_range: "294", note: "全光谱、入座感应，定位高于本条" }
+aliases: [台灯, 护眼台灯, 读写台灯, 米家台灯, 学生台灯, 书桌灯]
+countries:
+  - { country: "中国", channel: "小米商城 / 小米有品 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "小米商城", spec: "米家台灯 2 Lite 白色", scope: headline, price_min: 79, price_max: 79, checked_at: 2026-11-11, note: "小米商城 79 元，页面未标原价" }
+  - { platform: "小米有品", spec: "米家台灯 2 Lite 白色", scope: headline, price_min: 79, price_max: 79, checked_at: 2026-11-11, note: "有品页面 79 元，标注国标 AA 级、Ra90" }
+  - { platform: "京东", spec: "米家台灯 2 Lite 白色", scope: headline, price_min: 78, price_max: 78, checked_at: 2026-10-22, note: "什么值得买爆料页记录京东自营 78 元，1 件 8.5 折后 66.3 元；未在京东页面复核" }
+price_gaps:
+  - { spec: "京东当前价", note: "只有 2026-10-22 的促销记录，未复核 11-11 当天价格" }
+  - { spec: "照度均匀度与频闪实测", note: "页面只给认证与标称，未采集实测数据" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-11
+  score: 55
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "78–79 元落在入门护眼台灯低价位，按「有额外价值」给 20 分"
+    durability:
+      score: 10
+      basis: "无本站实测，只有页面认证与参数，按规则给 10 分"
+    repurchase:
+      score: 15
+      basis: "LED 光源寿命长、无固定耗材，按耐用品给 15 分"
+    evidence:
+      score: 10
+      basis: "京东只有好评率 99%、没有评价数，小米渠道无评分，按量表给 10 分"
+  reasons:
+    - "79 元，AA 级"
+    - "Ra90 + CQC 认证"
+    - "三轴调节"
+  caveats:
+    - "京东价为 10-22 记录"
+    - "灯头只覆盖单人桌面"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "小米商城"
+      url: "https://m.mi.com/commodity/detail/19927"
+      checked_at: 2026-11-11
+      spec: "米家台灯 2 Lite"
+      sample_basis: "官方商城 79 元，页面列国标 AA 级、Ra90、CQC 认证，未展示评分"
+      tier: "T1"
+      stance: unclear
+      independence: independent
+      group: "小米"
+      confidence: high
+      key_points:
+        - "79 元"
+        - "AA 级 / Ra90"
+      note: "官方渠道价格与参数，不作口碑方向判定"
+    - platform: "小米有品"
+      url: "https://m.xiaomiyoupin.com/detail?gid=166475"
+      checked_at: 2026-11-11
+      spec: "米家台灯 2 Lite"
+      sample_basis: "有品页面 79 元，标注国标 AA 级、Ra90、三轴调节，未展示评分"
+      tier: "T2"
+      stance: unclear
+      independence: same-group
+      group: "小米"
+      confidence: medium
+      key_points:
+        - "79 元"
+      note: "与小米商城同属小米，独立来源计数不重复"
+    - platform: "什么值得买"
+      url: "https://www.smzdm.com/p/184515650/"
+      checked_at: 2026-10-22
+      spec: "米家台灯 2 Lite"
+      sample_basis: "爆料页记录京东自营 78 元、8.5 折后 66.3 元，并转述京东好评率 99%"
+      tier: "T3"
+      stance: pro
+      independence: same-group
+      group: "京东"
+      confidence: low
+      key_points:
+        - "京东 78 元"
+        - "好评率 99%"
+      note: "好评率属于京东自营数据，由爆料页转述，不构成独立评测"
+  summary:
+    - "小米商城 79 元、有品 79 元、京东 78 元"
+    - "国标 AA 级、Ra90、CQC 认证"
+    - "京东好评率 99%，无评价数"
+    - "独立运营方 2 个（小米、京东）"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自小米商城与有品页面，京东价取 10-22 爆料记录并标注日期，未实测照度与频闪

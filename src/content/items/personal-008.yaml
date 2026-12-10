@@ -1,0 +1,91 @@
+id: personal-008
+name: 芦荟抑菌洗手液 300g
+brand: 蓝月亮
+model: 芦荟抑菌 300g 按压瓶
+model_note: 本页只锁 300g 单瓶按压装；500g 单瓶与 500g×2 套装仅在比价表出现，不入头条。
+seo_title: 蓝月亮芦荟抑菌洗手液 300g：11.9 元的日常装
+seo_description: 蓝月亮芦荟抑菌洗手液 300g 按压瓶，抑菌率 99.9%，苏宁旗舰店 11.90 元；500g 单瓶约 9.40 元、500g×2 套装 17.90 元可交叉参考。编辑列个护备选（66 分）。
+category: personal
+price_scope: 300g 单瓶
+test_duration: 30天
+suitable_for: 厨房、卫生间洗手台日常按压使用，想要小瓶装先试的人。
+unsuitable_for: 需要大容量补充装、或指定泡沫型/免洗型的人。
+pros:
+  - 苏宁旗舰店 300g 明码 11.90 元，容量小、换新快
+  - 标注抑菌率 99.9%，按压瓶直接使用
+  - 同系列 500g 单瓶约 9.40 元，按克单价更低
+cons:
+  - 300g 只有苏宁一处可核价，京东、天猫同规格未采到明码价
+  - 抑菌率来自页面标注，本站未做微生物实测
+  - 香型固定为芦荟，不喜欢香味的人需另选
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "蓝月亮 芦荟抑菌洗手液 500g 单瓶", price_range: "9.40", note: "淘宝列表页 9.40 元，规格更大、按克单价更低，不入 300g 头条" }
+  - { name: "蓝月亮 芦荟抑菌洗手液 500g+500g 套装", price_range: "17.90", note: "京东自营 17.90 元两瓶，属组合装，与单瓶不可直接比价" }
+aliases: [洗手液, 抑菌洗手液, 芦荟洗手液, 蓝月亮洗手液, 按压洗手液, 家用洗手液]
+countries:
+  - { country: "中国", channel: "苏宁 / 京东 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "300g 单瓶", scope: headline, price_min: 11.9, price_max: 11.9, checked_at: 2026-11-11, note: "蓝月亮旗舰店 300g 瓶装 11.90 元，明码单瓶" }
+  - { platform: "京东", spec: "300g 单瓶", scope: headline, price_min: 7.89, price_max: 9.9, checked_at: 2026-11-12, note: "慢慢买记录京东商城 300g 单瓶 7.89 元（2026-11-11 抓取），页面面价 9.90 元、可领 6.9 减 6 券" }
+  - { platform: "京东", spec: "500g+500g 套装", scope: other-pack, price_min: 17.9, price_max: 17.9, checked_at: 2026-11-11, note: "京东自营两瓶套装 17.90 元，折合单瓶约 8.95 元" }
+  - { platform: "淘宝", spec: "500g 单瓶", scope: cross-spec, price_min: 9.4, price_max: 13.9, checked_at: 2026-11-11, note: "淘宝列表页 500g 单瓶 9.40–13.90 元，容量与本条不同" }
+price_gaps:
+  - { spec: "300g 天猫同规格", note: "天猫未找到 300g 单瓶明码价；京东已补 7.89–9.90 元" }
+  - { spec: "抑菌率实测", note: "99.9% 为页面宣称，本站未做微生物检测" }
+editor_pick:
+  tier: alternative
+  category_rank: 8
+  decided_at: 2026-11-11
+  score: 66
+  score_breakdown:
+    price_value:
+      score: 17
+      basis: "11.90 元属小瓶装正常价，按克单价高于 500g 单瓶，给 17 分"
+    durability:
+      score: 13
+      basis: "按压瓶可反复使用，泵头寿命与液体消耗相关，无拆解数据，给 13 分"
+    repurchase:
+      score: 22
+      basis: "洗手液属高频消耗品，一到两个月用完一瓶，复购频率高"
+    evidence:
+      score: 14
+      basis: "只有苏宁一处明码单瓶价，京东与淘宝仅组合装或跨规格，给 14 分"
+  reasons:
+    - "300g 小瓶，11.90 元试用成本低"
+    - "抑菌率 99.9%，按压即用"
+  caveats:
+    - "300g 仅苏宁单源"
+    - "抑菌率为页面宣称"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://shop.m.suning.com/70633212/all.html"
+      checked_at: 2026-11-11
+      spec: "300g 单瓶"
+      sample_basis: "蓝月亮旗舰店列表页显示 300g 瓶装 11.90 元，未显示评价数"
+      sample_note: "旗舰店列表页，无有效评价样本，不作口碑方向判定"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: medium
+      key_points:
+        - "300g 11.90 元"
+        - "抑菌率 99.9%"
+      note: "店铺列表价格，属渠道价旁证，不构成口碑证据"
+  summary:
+    - "苏宁旗舰店 300g 11.90 元"
+    - "京东 500g×2 套装 17.90 元"
+    - "300g 同规格仅一个运营方，证据等级 C"
+    - "未找到第三方实测"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁蓝月亮旗舰店列表页，未实测抑菌效果与泵头寿命

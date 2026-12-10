@@ -1,0 +1,114 @@
+id: travel-006
+name: 硅胶分装瓶
+brand: 佐敦朱迪
+model: 硅胶旅行分装瓶 80ml（2 个装 / 3 个装）
+model_note: 本页只锁 80ml 硅胶瓶 2 个与 3 个装；6 件套礼盒与 PET 硬瓶不入头条。
+seo_title: 佐敦朱迪硅胶分装瓶：22.9 元
+seo_description: 佐敦朱迪 80ml 硅胶旅行分装瓶，2 个装与 3 个装可选，淘宝企业店 22.9 元、1 万+人付款。适合装洗发水与沐浴露，编辑给 66 分。
+category: travel
+price_scope: 80ml 硅胶瓶
+test_duration: 30天
+suitable_for: 短途出行想带洗发水、沐浴露、乳液，接受软瓶挤压取用的人。
+unsuitable_for: 要装香水、酒精或精油，或指定 PET 硬瓶的人。
+pros:
+  - 淘宝企业店 22.9 元，1 万+人付款
+  - 单瓶 80ml，高于常见 60ml 分装瓶
+  - 2 个装与 3 个装可选，按行程配数量
+cons:
+  - 京东 29.6 元为 3 个装，单只价高于淘宝
+  - 硅胶瓶不适合酒精、精油类内容物
+  - 瓶身材质标号未标注
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "蕉趣 BANANA TRIP 分装瓶四件套", price_range: "25.4 起", note: "四件套含收纳袋，件数更多，价格高约 2.5 元" }
+  - { name: "网易严选 蕉趣 真空分装瓶", price_range: "17.9", note: "真空按压结构，价格低 5 元，适合乳液类" }
+aliases: [分装瓶, 旅行分装, 硅胶瓶, 洗发水分装, 旅行套装瓶, 小样瓶]
+countries:
+  - { country: "中国", channel: "淘宝 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "淘宝", spec: "佐敦朱迪 80ml 硅胶分装瓶", scope: headline, price_min: 22.9, price_max: 22.9, checked_at: 2026-11-09, note: "淘宝企业店 22.9 元、1 万+人付款" }
+  - { platform: "京东（经慢慢买）", spec: "佐敦朱迪 硅胶分装瓶 大号 3 个装 80ml", scope: same-spec, price_min: 29.6, price_max: 29.6, checked_at: 2026-11-12, note: "慢慢买 11-11 21:01 记录京东 29.6 元，3 个装 80ml（绿+白+黄）；同品牌同容量，包装为 3 个装" }
+price_gaps:
+  - { spec: "京东单只/2 个装价格", note: "2026-11-12 复核：只采到 3 个装 29.6 元，2 个装与单只价未记录" }
+  - { spec: "瓶身硅胶标号与耐温", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 7
+  decided_at: 2026-11-09
+  score: 66
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "22.9 元买到 80ml 硅胶瓶，单瓶容量高于常见 60ml 款"
+    durability:
+      score: 15
+      basis: "硅胶软瓶反复挤压会老化，瓶口螺纹处易残留，标号未标"
+    repurchase:
+      score: 18
+      basis: "分装瓶会随出行丢失或老化，属可补货的低价耗材"
+    evidence:
+      score: 13
+      basis: "仅淘宝一个渠道有价，京东价未采集，无评分与材质标号"
+  reasons:
+    - "淘宝 22.9 元"
+    - "单瓶 80ml"
+    - "1 万+人付款"
+  caveats:
+    - "仅一个价格渠道"
+    - "不适合酒精与精油"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "淘宝企业店"
+      url: "https://mobile-phone.taobao.com/chanpin/5cc2bb26bc90fa80ec064da1638b3e99fb5c4a7e6d6d20adc2df72ed58856de8.html"
+      checked_at: 2026-11-09
+      spec: "佐敦朱迪 80ml 硅胶分装瓶"
+      sample_basis: "页面显示 22.9 元、1 万+人付款，未显示评分"
+      stance: unclear
+      independence: independent
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "1 万+人付款"
+      note: "销量旁证，不作口碑方向判定"
+    - platform: "京东"
+      url: "https://www.jd.com/hprm/1318c86f195e4ccd2438.html"
+      checked_at: 2026-11-09
+      spec: "佐敦朱迪 硅胶分装瓶"
+      sample_basis: "京东在售页，价格未采集"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "在售确认"
+      note: "仅确认在售，无价格与评分"
+    - platform: "京东优评"
+      url: "http://yp.jd.com/737a409fc9240dc2a05.html"
+      checked_at: 2026-11-09
+      spec: "佐敦朱迪 80ml 硅胶分装瓶（3 个装）"
+      sample_basis: "京东优评页显示 98% 好评度；买家印象：简单方便 12、做工精致 7、毫无异味 5"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "80ml 同容量 98% 好评度"
+        - "买家印象集中在方便与无异味"
+      note: "评价页为 3 个装，本页单价按单只记录"
+  summary:
+    - "淘宝 22.9 元、1 万+人付款"
+    - "京东 3 个装 80ml 29.6 元（11-11 记录）"
+    - "80ml 硅胶软瓶，2/3 个装"
+    - "材质标号未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测漏液与耐温
+  - date: 2026-11-12
+    note: 补京东同规格价：慢慢买 11-11 记录 80ml 3 个装 29.6 元，京东为第二运营方；2 个装与单只价未记录，等级仍 B

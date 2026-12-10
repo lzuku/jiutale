@@ -1,29 +1,33 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import VotePanel from '../../components/VotePanel.astro';
-import ItemPlaceholder from '../../components/ItemPlaceholder.astro';
-import EvidenceBar from '../../components/EvidenceBar.astro';
-import TestStatusBadge from '../../components/TestStatusBadge.astro';
+import ItemHero from '../../components/item/ItemHero.astro';
+import ItemBasicsSections from '../../components/item/ItemBasicsSections.astro';
+import ItemReviewsSection from '../../components/item/ItemReviewsSection.astro';
+import ItemRadarSection from '../../components/item/ItemRadarSection.astro';
+import ItemReputationSection from '../../components/item/ItemReputationSection.astro';
+import ItemPriceRefsSection from '../../components/item/ItemPriceRefsSection.astro';
+import ItemCompareSection from '../../components/item/ItemCompareSection.astro';
+import ItemQa from '../../components/item/ItemQa.astro';
+import { buildItemQa } from '../../lib/item-qa';
 import {
   REVIEW_MIN_SAMPLE,
-  REVIEW_RATE_BELOW,
   categoryLabels,
-  formatDate,
-  formatMonthDay,
-  formatVoteCounts,
   getEndorsementBadge,
   getItems,
+  getModelLabel,
   getPriceHeadline,
+  getPriceSourceLinks,
   getTestStatus,
+  isPriceStale,
   needsReview,
   priceScopeLabels,
-  sourceDescriptions,
-  sourceLabels,
   type ItemEntry,
 } from '../../lib/items';
 import { siteConfig } from '../../config';
 import { getSeedVotes } from '../../data/seed-votes';
-import { getEvidenceTier, getReputationAggregate } from '../../lib/reputation';
+import { brandmarks } from '../../data/brandmarks';
+import { getEvidenceTier, getReputationAggregate, TIER_LABELS } from '../../lib/reputation';
+import { scenes } from '../../data/scenes';
 
 interface Props {
   entry: ItemEntry;
@@ -41,7 +45,18 @@ const { entry } = Astro.props;
 const item = entry.data;
 const rep = getReputationAggregate(item);
 const evidence = getEvidenceTier(item);
+// 来源矩阵按层级分组：T1 官方与标准 → T2 零售评价 → T3 方法透明的评测 → T4 社区分享
+const stanceLabels = { pro: '正面', con: '反面', mixed: '正反都有', unclear: '仅旁证' } as const;
+const sourceGroups = (['T1', 'T2', 'T3', 'T4'] as const)
+  .map((tier) => ({ tier, label: TIER_LABELS[tier], items: rep.sources.filter((s) => s.tier === tier) }))
+  .filter((group) => group.items.length > 0);
 const price = getPriceHeadline(item);
+const priceStale = price ? isPriceStale(price.date) : false;
+// 价格来源页：用已登记的公开页面按平台配到每行价格；配不到就显示「暂无价格来源链接」
+const priceSources = getPriceSourceLinks(item);
+const brandmark = brandmarks[entry.id];
+const modelLabel = getModelLabel(item);
+const scenesForItem = scenes.filter((scene) => scene.slugs.includes(entry.id));
 
 // 转述/快照/比价/爆料来源的价格行需要视觉区分，不能与直采价混同
 const isRumorRef = (r: { note?: string }) => /转述|快照|比价|爆料/.test(r.note ?? '');
@@ -59,8 +74,8 @@ const tierLabel = pick
     ? `编辑推荐 · 本月首选（品类第 ${pick.category_rank}）`
     : pick.tier === 'alternative'
       ? `编辑备选 · 品类第 ${pick.category_rank}`
-      : '未入选本月推荐'
-  : '未入选本月推荐';
+      : '未入选本月首选'
+  : '未入选本月首选';
 const staticReview = needsReview(item.votes);
 const rated = item.votes.up + item.votes.down;
 const hasVotes = item.votes.sample > 0;
@@ -81,7 +96,7 @@ const altPeers = peers.filter((e) => e.data.editor_pick?.tier === 'alternative')
 const peerScore = (e: ItemEntry) => e.data.editor_pick?.score ?? '—';
 const peerTier = (e: ItemEntry) => {
   const p = e.data.editor_pick;
-  if (!p || p.tier === 'none') return '未入选本月推荐';
+  if (!p || p.tier === 'none') return '未入选本月首选';
   return p.tier === 'primary' ? `品类第 ${p.category_rank} · 本月首选` : `品类第 ${p.category_rank} · 备选`;
 };
 const peerDiff = (e: ItemEntry) => e.data.editor_pick?.caveats[0] ?? e.data.suitable_for;
@@ -97,27 +112,275 @@ const tierShort = pick
     ? '本月首选'
     : pick.tier === 'alternative'
       ? '编辑备选'
-      : '未入选本月推荐'
-  : '未入选本月推荐';
-// 标题控制在 30 字内：优先「品牌+商品名｜品类 · 就它了」，超长则去掉品类，再超长则截断商品名
+      : '未入选本月首选'
+  : '未入选本月首选';
+// ---- 分项雷达：只比较同品类、且本页与对比对象都有四维打分的条目 ----
+type Breakdown = NonNullable<ItemEntry['data']['editor_pick']>['score_breakdown'];
+type ScoreKey = keyof Breakdown;
+type ScoreAxis = { key: ScoreKey; label: string; plain: string; caution?: string; computed?: boolean };
+type PriceAxis = { key: 'price_rank'; label: string; plain: string; computed: true };
+const SCORE_AXES: ScoreAxis[] = [
+  { key: 'price_value' as const, label: '价格与规格', plain: '同价位里给到多少规格与配件。' },
+  { key: 'durability' as const, label: '耐用与做工', plain: '能用多久、细节扎不扎实。' },
+  { key: 'repurchase' as const, label: '复购与耗材', plain: '后续耗材贵不贵、愿不愿意再买。' },
+  { key: 'evidence' as const, label: '公开证据', plain: '本页证据够不够，不代表产品好坏。', caution: '本页证据充分度，不代表产品性能' },
+];
+const PRICE_AXIS: PriceAxis = {
+  key: 'price_rank' as const,
+  label: '价格位次',
+  plain: '同类里更便宜还是更贵，不是好坏判断。',
+  computed: true,
+};
+// 五轴顺序对应角度：上 / 右上 / 右下 / 左下 / 左上
+const RADAR_AXES: (ScoreAxis | PriceAxis)[] = [SCORE_AXES[0], PRICE_AXIS, SCORE_AXES[1], SCORE_AXES[2], SCORE_AXES[3]];
+const RADAR_CX = 340;
+const RADAR_CY = 250;
+const RADAR_R = 150;
+const RADAR_ANGLES = [-90, -18, 54, 126, 198];
+const round1 = (n: number) => Math.round(n * 10) / 10;
+const radarPoint = (i: number, value: number) => {
+  const angle = (RADAR_ANGLES[i] * Math.PI) / 180;
+  const r = (RADAR_R * Math.max(0, Math.min(25, value))) / 25;
+  return { x: round1(RADAR_CX + r * Math.cos(angle)), y: round1(RADAR_CY + r * Math.sin(angle)) };
+};
+const radarRing = (value: number) =>
+  RADAR_AXES.map((_, i) => {
+    const p = radarPoint(i, value);
+    return `${p.x},${p.y}`;
+  }).join(' ');
+// 标签放在顶点外侧 34px 处，引线从顶点引出 4–20px，避免压线
+const radarLabelPos = RADAR_ANGLES.map((angleDeg, i) => {
+  const rad = (angleDeg * Math.PI) / 180;
+  const cos = Math.cos(rad);
+  const sin = Math.sin(rad);
+  const vx = RADAR_CX + RADAR_R * cos;
+  const vy = RADAR_CY + RADAR_R * sin;
+  const isTop = i === 0;
+  return {
+    nameX: round1(vx + 34 * cos),
+    nameY: isTop ? round1(vy - 60) : round1(vy + 34 * sin - 4),
+    valueX: round1(vx + 34 * cos),
+    valueY: isTop ? round1(vy - 30) : round1(vy + 34 * sin + 24),
+    missingY: isTop ? round1(vy - 82) : round1(vy + 34 * sin + 47),
+    anchor: (isTop ? 'middle' : cos > 0 ? 'start' : 'end') as 'middle' | 'start' | 'end',
+    leader: {
+      x1: round1(vx + 4 * cos),
+      y1: round1(vy + 4 * sin),
+      x2: round1(vx + 20 * cos),
+      y2: round1(vy + 20 * sin),
+    },
+  };
+});
+const scoreOf = (target: ItemEntry, key: ScoreKey) => {
+  const cell = target.data.editor_pick?.score_breakdown[key];
+  return typeof cell?.score === 'number' ? cell.score : null;
+};
+const scoreBasis = (target: ItemEntry, key: ScoreKey) => target.data.editor_pick?.score_breakdown[key]?.basis ?? '未采集';
+// 价格位次：同类内按同规格价区间中位值升序（第 1 位最便宜），折算到 0–25 只用于同图展示，不是评分
+const categoryPriced = allItems
+  .filter((e) => e.data.category === item.category)
+  .map((e) => {
+    const p = getPriceHeadline(e.data);
+    return p ? { id: e.id, mid: (p.min + p.max) / 2 } : null;
+  })
+  .filter((x): x is { id: string; mid: number } => Boolean(x))
+  .sort((a, b) => a.mid - b.mid || a.id.localeCompare(b.id));
+const priceRankMap = new Map<string, { rank: number; total: number }>();
+categoryPriced.forEach((x, i) => priceRankMap.set(x.id, { rank: i + 1, total: categoryPriced.length }));
+const priceRankOf = (id: string) => {
+  const info = priceRankMap.get(id);
+  return info && info.total >= 2 ? info : null;
+};
+const priceRankValue = (id: string) => {
+  const info = priceRankOf(id);
+  return info ? ((info.total - info.rank) / (info.total - 1)) * 25 : null;
+};
+const radarAxisValue = (target: ItemEntry, axis: (typeof RADAR_AXES)[number]) =>
+  axis.key === 'price_rank' ? priceRankValue(target.id) : scoreOf(target, axis.key);
+const radarAxisDisplay = (target: ItemEntry, axis: (typeof RADAR_AXES)[number]) => {
+  if (axis.key === 'price_rank') {
+    const info = priceRankOf(target.id);
+    return info ? `${info.rank}/${info.total}` : '未采集';
+  }
+  const v = scoreOf(target, axis.key);
+  return typeof v === 'number' ? `${v}/25` : '未采集';
+};
+const radarSeries = (target: ItemEntry) => {
+  const pts = RADAR_AXES.map((axis, i) => {
+    const v = radarAxisValue(target, axis);
+    return typeof v === 'number' ? { ...radarPoint(i, v), v } : null;
+  });
+  // 缺失分项不补 0：只连接相邻且都有值的轴，断开的轴用虚线线段表示
+  const segments: { x1: number; y1: number; x2: number; y2: number }[] = [];
+  for (let i = 0; i < RADAR_AXES.length; i++) {
+    const a = pts[i];
+    const b = pts[(i + 1) % RADAR_AXES.length];
+    if (a && b) segments.push({ x1: a.x, y1: a.y, x2: b.x, y2: b.y });
+  }
+  const complete = pts.every(Boolean);
+  return { pts, segments, complete, points: complete ? pts.map((p) => `${p!.x},${p!.y}`).join(' ') : '' };
+};
+interface RadarRow {
+  label: string;
+  plain: string;
+  caution?: string;
+  computed?: boolean;
+  mine: string;
+  theirs: string;
+  diff: string;
+  mineBasis: string;
+  theirsBasis: string;
+  mineShort: string;
+  theirsShort: string;
+  diffNumber: number | null;
+  barLeft: number | null;
+  barWidth: number | null;
+  barDir: 'right' | 'left' | 'none';
+}
+const radarRows = (cur: ItemEntry, peer: ItemEntry): RadarRow[] =>
+  RADAR_AXES.map((axis) => {
+    if (axis.key === 'price_rank') {
+      const a = priceRankOf(cur.id);
+      const b = priceRankOf(peer.id);
+      const d = a && b ? a.rank - b.rank : null;
+      const span = a && a.total > 1 ? a.total - 1 : null;
+      return {
+        label: axis.label,
+        plain: axis.plain,
+        computed: true,
+        mine: a ? `第 ${a.rank} 便宜` : '未采集',
+        theirs: b ? `第 ${b.rank} 便宜` : '未采集',
+        diff: d === null ? '—' : d === 0 ? '0' : d < 0 ? `−${-d} 位` : `+${d} 位`,
+        mineShort: a ? `${a.rank}/${a.total}` : '未采集',
+        theirsShort: b ? `${b.rank}/${b.total}` : '未采集',
+        diffNumber: d,
+        barLeft: d === null || span === null ? null : d < 0 ? 50 - (Math.abs(d) / span) * 50 : 50,
+        barWidth: d === null || span === null ? null : (Math.abs(d) / span) * 50,
+        barDir: d === null || d === 0 ? 'none' : d < 0 ? 'right' : 'left',
+        mineBasis: a
+          ? `同类 ${a.total} 件有同规格价，按区间中位值升序排列；第 1 位最便宜。`
+          : '同类不足 2 件可比的同规格价，未采集。',
+        theirsBasis: a && b && a.total === b.total ? '同上' : (b
+          ? `同类 ${b.total} 件有同规格价，按区间中位值升序排列；第 1 位最便宜。`
+          : '同类不足 2 件可比的同规格价，未采集。'),
+      };
+    }
+    const a = scoreOf(cur, axis.key);
+    const b = scoreOf(peer, axis.key);
+    const d = a !== null && b !== null ? a - b : null;
+    return {
+      label: axis.label,
+      plain: axis.plain,
+      caution: 'caution' in axis ? axis.caution : undefined,
+      computed: false,
+      mine: a !== null ? `${a} / 25` : '未采集',
+      theirs: b !== null ? `${b} / 25` : '未采集',
+      diff: d === null ? '—' : d === 0 ? '0' : d > 0 ? `+${d}` : `−${Math.abs(d)}`,
+      mineShort: a !== null ? `${a}/25` : '未采集',
+      theirsShort: b !== null ? `${b}/25` : '未采集',
+      diffNumber: d,
+      barLeft: d === null ? null : d < 0 ? 50 - (Math.abs(d) / 25) * 50 : 50,
+      barWidth: d === null ? null : (Math.abs(d) / 25) * 50,
+      barDir: d === null || d === 0 ? 'none' : d < 0 ? 'left' : 'right',
+      mineBasis: scoreBasis(cur, axis.key),
+      theirsBasis: scoreBasis(peer, axis.key),
+    };
+  });
+const radarSummary = (cur: ItemEntry, peer: ItemEntry) => {
+  const notable: string[] = [];
+  let near = 0;
+  let missing = 0;
+  for (const axis of SCORE_AXES) {
+    const a = scoreOf(cur, axis.key);
+    const b = scoreOf(peer, axis.key);
+    if (a === null || b === null) {
+      missing++;
+      continue;
+    }
+    const d = a - b;
+    if (Math.abs(d) < 2) near++;
+    else notable.push(`${axis.label}${d > 0 ? '高' : '低'} ${Math.abs(d)} 分`);
+  }
+  const ra = priceRankOf(cur.id);
+  const rb = priceRankOf(peer.id);
+  if (ra && rb) {
+    const d = ra.rank - rb.rank;
+    if (Math.abs(d) < 2) near++;
+    else notable.push(`价格位次${d < 0 ? '靠前' : '靠后'} ${Math.abs(d)} 位（${d < 0 ? '更便宜' : '更贵'}）`);
+  } else {
+    missing++;
+  }
+  if (!notable.length) {
+    if (missing) return `${5 - missing} 项接近，${missing} 项未采集。`;
+    return '五项都接近（各维差值均小于 2 分，位次差小于 2）。';
+  }
+  const tail: string[] = [];
+  if (near) tail.push(`其余 ${near} 项接近`);
+  if (missing) tail.push(`${missing} 项未采集`);
+  return `${notable.join('、')}${tail.length ? `；${tail.join('，')}` : ''}。`;
+};
+const truncateText = (text: string, max = 42) => {
+  const chars = [...text];
+  return chars.length <= max ? text : `${chars.slice(0, max).join('')}…`;
+};
+const radarOptions = pick?.score_breakdown
+  ? peers
+      .filter((e) => e.data.editor_pick?.score_breakdown)
+      .sort((a, b) => a.data.editor_pick!.category_rank - b.data.editor_pick!.category_rank)
+  : [];
+const radarDefault = radarOptions.find((e) => e.data.editor_pick?.tier === 'primary') ?? radarOptions[0];
+const radarCurrent = pick?.score_breakdown ? radarSeries(entry) : null;
+const radarPeers = radarOptions.map((e) => ({
+  entry: e,
+  series: radarSeries(e),
+  summary: radarSummary(entry, e),
+  rows: radarRows(entry, e),
+}));
+const radarEnabled = Boolean(radarCurrent && radarDefault);
+const radarOptionLabel = (e: ItemEntry) => {
+  const p = e.data.editor_pick!;
+  const tier = p.tier === 'primary' ? '本月首选' : p.tier === 'alternative' ? '备选' : '未入选';
+  return `${e.data.brand} ${e.data.name}（品类第 ${p.category_rank} · ${tier}）`;
+};
+const radarAria = radarDefault
+  ? `五轴雷达图：本页 ${item.brand} ${item.name} 与 ${radarDefault.data.brand} ${radarDefault.data.name} 对比。四个评分轴各 0 到 25 分；价格位次是按同类同规格价计算的结果，不是评分项，越靠外越便宜。公开证据表示本页证据充分度，不代表产品性能。具体数值与差值见图中下方表格。`
+  : '';
+
+// 全站单品标题统一为「品牌 商品名｜品类 · 就它了」。
+// 旧条目手写的 seo_title 常带「：价格 / 卖点」，保留原前半段，只替换统一后缀，不挤掉价格信息。
 const titleSuffix = `｜${categoryLabels[item.category]} · 就它了`;
-const shortSuffix = ' · 就它了';
-const brandName = `${item.brand} ${item.name}`.replace(/\s+/g, ' ');
-const computedTitle =
-  brandName.length + titleSuffix.length <= 30
-    ? `${brandName}${titleSuffix}`
-    : brandName.length + shortSuffix.length <= 30
-      ? `${brandName}${shortSuffix}`
-      : `${brief(brandName, 30 - shortSuffix.length - 1)}${shortSuffix}`;
-// 新条目可逐页手写 SEO 标题/描述；旧条目继续用条目字段拼装
-const pageTitle = item.seo_title ?? computedTitle;
+const shortSuffix = '｜就它了';
+const stripSuffix = (s) =>
+  s
+    .replace(/\s*[｜|][^｜|]{0,24}·\s*就它了\s*$/, '')
+    .replace(/\s*[·｜|]\s*就它了\s*$/, '')
+    .trim();
+const baseTitle = stripSuffix((item.seo_title ?? `${item.brand} ${item.name}`).replace(/\s+/g, ' '));
+const fullTitle = `${baseTitle}${titleSuffix}`;
+// 上限保持 60 字符（闸门要求）；只有确实超长才退到极短后缀并截断
+const pageTitle =
+  fullTitle.length <= 60 ? fullTitle : `${brief(baseTitle, 60 - shortSuffix.length - 1)}${shortSuffix}`;
 const composeDescription = (suitableMax: number) =>
   `${item.name}（${item.brand}）适合${brief(item.suitable_for, suitableMax)}${price ? `；同规格参考价 ¥${price.text}` : '；同规格价格未采集'}。编辑结论：${tierShort}${pick ? `（${pick.score}/100）` : ''}。`;
 let pageDescription = item.seo_description ?? composeDescription(20);
 // 旧条目适用人群描述本身很短时，放宽截断上限补足 60 字下限
 if (!item.seo_description && [...pageDescription].length < 60) pageDescription = composeDescription(26);
 const base = siteConfig.url.replace(/\/$/, '');
-const itemUrl = `${base}/items/${entry.id}`;
+const qa = buildItemQa({ entry, price, evidence, peerTotal, radarEnabled });
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: qa.map((row) => ({
+    '@type': 'Question',
+    name: row.q,
+    acceptedAnswer: { '@type': 'Answer', text: row.a },
+  })),
+};
+const itemUrl = `${base}/items/${entry.id}/`;
+const testStatus = getTestStatus(item);
+const dateOnly = (value: Date | string) =>
+  value instanceof Date ? value.toISOString().slice(0, 10) : String(value).slice(0, 10);
+const priceScopes = [...new Set(item.price_refs.filter((r) => r.scope === 'headline').map((r) => priceScopeLabels[r.scope]))];
 const itemSchema = {
   '@context': 'https://schema.org',
   '@type': 'Product',
@@ -127,6 +390,14 @@ const itemSchema = {
   category: categoryLabels[item.category],
   description: pageDescription,
   url: itemUrl,
+  additionalProperty: [
+    { '@type': 'PropertyValue', name: '同规格价', value: price ? `¥${price.text}` : '未采集' },
+    { '@type': 'PropertyValue', name: '价格口径', value: priceScopes.join(' / ') || '未采集' },
+    { '@type': 'PropertyValue', name: '证据等级', value: evidence.label },
+    { '@type': 'PropertyValue', name: '独立来源数', value: String(evidence.sourceCount) },
+    ...(price ? [{ '@type': 'PropertyValue', name: '价格采集日', value: dateOnly(price.date) }] : []),
+    { '@type': 'PropertyValue', name: '实测状态', value: testStatus.label },
+  ],
   ...(price
     ? {
         offers: {
@@ -144,93 +415,125 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: '首页', item: `${base}/` },
-    { '@type': 'ListItem', position: 2, name: '编辑推荐榜', item: `${base}/rankings` },
-    { '@type': 'ListItem', position: 3, name: categoryLabels[item.category], item: `${base}/items/c/${item.category}` },
+    { '@type': 'ListItem', position: 2, name: '全部商品', item: `${base}/items/` },
+    { '@type': 'ListItem', position: 3, name: categoryLabels[item.category], item: `${base}/items/c/${item.category}/` },
     { '@type': 'ListItem', position: 4, name: `${item.brand}${item.name}`, item: itemUrl },
   ],
 };
+// 章节导航：编号 + 短标题，锚点复用各区块 h2 的 id；长标题在这里给短标签
+const tocItems = [
+  { id: 'price-title', num: '01', label: '采集价' },
+  { id: 'audience-title', num: '02', label: '适合谁' },
+  { id: 'duration-title', num: '03', label: '实测状态' },
+  { id: 'pros-cons-title', num: '04', label: '优缺点' },
+  { id: 'votes-title', num: '05', label: '用户印证' },
+  { id: 'negative-title', num: '06', label: '不认可' },
+  { id: 'radar-title', num: '07', label: '五项对比' },
+  { id: 'reputation-title', num: '08', label: rep.sourceCount <= 1 ? '来源记录' : '口碑来源' },
+  { id: 'price-refs-title', num: '09', label: '参考价' },
+  { id: 'source-title', num: '10', label: '来源披露' },
+  { id: 'why-this-one-title', num: '11', label: '为什么是它' },
+  { id: 'comparison-title', num: '12', label: '同价位' },
+  { id: 'countries-title', num: '13', label: '多国在售' },
+].filter((t) => t.id !== 'radar-title' || radarEnabled);
 ---
 
 <BaseLayout
   fullTitle={pageTitle}
   description={pageDescription}
-  schema={[itemSchema, breadcrumbSchema]}
+  schema={[itemSchema, breadcrumbSchema, faqSchema]}
 >
-  <div class="container">
-    <header class="item-hero">
-      <nav class="breadcrumbs" aria-label="面包屑">
-        <a href="/">首页</a><span>/</span><a href="/rankings">编辑推荐榜</a><span>/</span><a href={`/items/c/${item.category}`}>{categoryLabels[item.category]}</a><span>/</span><span>{item.name}</span>
-      </nav>
-      <div class="item-hud corner-frame corner-marks" data-hud data-slug={entry.id} data-api={siteConfig.voteApiBase} data-review-min={REVIEW_MIN_SAMPLE} data-review-below={REVIEW_RATE_BELOW} data-seed-disabled={siteConfig.seedSample ? 'false' : 'true'}>
-        <div class="hud-main">
-          <div class="hud-top">
-          <span class="hud-cat">// {categoryLabels[item.category]} · {item.id}</span>
-          {pick && pick.tier !== 'none' && <span class="status-badge">{pick.tier === 'primary' ? '本月首选' : '编辑备选'}</span>}
-          <button type="button" class="fav-btn fav-btn-dark" data-fav={entry.id} aria-pressed="false" aria-label={`收藏 ${item.name}`}>
-            <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M8 1.8l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.7 4.2 13.6l.7-4.3-3.1-3 4.3-.6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
-            <span>收藏</span>
-          </button>
-          <button type="button" class="fav-btn fav-btn-dark" data-copy-link aria-label={`复制 ${item.name} 的本页链接`}>
-            <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M6.2 9.8a2.4 2.4 0 0 0 3.4 0l2.1-2.1a2.4 2.4 0 0 0-3.4-3.4l-.9.9M9.8 6.2a2.4 2.4 0 0 0-3.4 0L4.3 8.3a2.4 2.4 0 0 0 3.4 3.4l.9-.9" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
-            <span>复制链接</span>
-          </button>
-          </div>
-        <h1><span class="title-group"><b>{item.brand}</b> <span class="tt-name">{item.name}</span></span></h1>
-        <p class="item-spec-line"><span class="item-model">{item.model}</span>{item.model_note && <span class="item-model-note">{item.model_note}</span>}</p>
-        <p class="item-subline">条目编号 {item.id}</p>
-        <div class="hud-grid">
-          <div class="hud-cell hud-rate"><span>认可率</span><strong data-hud-rate>{hasVotes ? rateText : notCounted}</strong></div>
-          <div class="hud-cell"><span>样本 N</span><strong data-hud-sample>{hasVotes ? item.votes.sample : notCounted}</strong></div>
-          <div class="hud-cell"><span>认可 / 不认可</span><strong class="hud-plain"><em data-hud-up>{hasVotes ? item.votes.up : notCounted}</em> / <em data-hud-down>{hasVotes ? item.votes.down : notCounted}</em></strong></div>
-          <div class="hud-cell"><span>没用过</span><strong data-hud-skip>{hasVotes ? seedSkip : notCounted}</strong></div>
-        </div>
-        <p class="hud-zero" data-hud-zero hidden={hasVotes}>样本同步中</p>
-        <div class="hud-bar"><span data-hud-bar style={`width: ${hasVotes ? Math.min(Math.round((item.votes.sample / REVIEW_MIN_SAMPLE) * 100), 100) + '%' : '0px'}`}></span></div>
-        <div class="hud-evidence"><EvidenceBar entry={entry} /></div>
-        <div class="hud-meta">
-          <span class="vote-stage vote-stage-hud" data-hud-endorse data-stage={stage.stage}>{stage.label}</span>
-          <span>投票用于印证与复核，不改变推荐排序</span>
-          <span>投票数据截至 {formatDate(item.updated_at)}（页面展示为实时计数）</span>
-        </div>
-        {siteConfig.seedSample && <p class="seed-note">{siteConfig.seedLabel}</p>}
-        <p class="review-flag" data-review-flag hidden={!staticReview}>用户反馈与编辑推荐不一致，已进入复核；复核结果将公开，见 <a href="/standards#editor-pick">方法论</a>。</p>
-        <dl class="decision-card">
-          <div class="dc-row dc-brand-row"><dt>品牌 · 型号</dt><dd><strong>{item.brand} · {item.model}</strong><p class="dc-brand-hint">{item.model === '无型号标注' ? '买这个牌子时认准：包装上标注的型号（本条暂未采集到具体型号）' : `买这个牌子时认准：${item.model}`}</p><span class="dc-updated">更新于 {formatDate(item.updated_at)}</span></dd></div>
-          <div class="dc-row dc-status"><dt>实测状态</dt><dd>{item.test_status === 'pending' ? '未开始实测；分数基于公开证据与用户口碑，与实测结论分开呈现。' : <TestStatusBadge item={item} />}</dd></div>
-          <div class="dc-row dc-conclusion"><dt>推荐级别</dt><dd>{tierLabel}{pick ? ` · 评定于 ${formatDate(pick.decided_at)}` : ''} <a class="how-link dc-correct" href="/corrections">发现问题？纠错</a></dd></div>
-          <div class="dc-row dc-evidence-row"><dt>证据等级</dt><dd><span class:list={['evidence-badge', `evidence-badge--${evidence.tier.toLowerCase()}`]}>{evidence.label}</span>{evidence.note && <span class="dc-evidence-note">{evidence.note}</span>}</dd></div>
-          {pick && pick.reasons.length > 0 && (
-            <div class="dc-row"><dt>推荐理由</dt><dd>{pick.reasons[0]}</dd></div>
-          )}
-          {pick && (
-            <div class="dc-row"><dt>编辑打分</dt><dd>{pick.score} / 100<a class="how-link" href="/standards#score-scale">这是怎么算的</a>
-              <details class="pick-breakdown">
-                <summary>打分拆解（每维含打分依据）</summary>
-                <dl>
-                  <div class="bd-row"><dt>价格与规格 <strong>{pick.score_breakdown.price_value.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.price_value.basis}</dd></div>
-                  <div class="bd-row"><dt>耐用与做工 <strong>{pick.score_breakdown.durability.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.durability.basis}</dd></div>
-                  <div class="bd-row"><dt>复购与耗材 <strong>{pick.score_breakdown.repurchase.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.repurchase.basis}</dd></div>
-                  <div class="bd-row"><dt>公开证据 <strong>{pick.score_breakdown.evidence.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.evidence.basis}</dd></div>
-                </dl>
-                <p class="bd-note">依据仅来自本页已展示的价格采集、口碑摘要与在售记录；分数只用于同品类内排序。</p>
-              </details>
-            </dd></div>
-          )}
-          {pick && pick.caveats.length > 0 && (
-            <div class="dc-row"><dt>慎入点</dt><dd>{pick.caveats.join('；')}</dd></div>
-          )}
-          <div class="dc-row"><dt>用户印证</dt><dd data-dc-endorse>{formatVoteCounts(item.votes)}</dd></div>
-          <div class="dc-row"><dt>适合谁</dt><dd>{item.suitable_for}</dd></div>
-          <div class="dc-row"><dt>不适合谁</dt><dd>{item.unsuitable_for}</dd></div>
-          <div class="dc-row"><dt>价格带</dt><dd>{price ? `¥${price.text} · ${price.scope} · 采集于 ${formatDate(price.date)}` : `未采集 · ${item.price_scope ?? item.model}`}</dd></div>
-        </dl>
-        </div>
-        <div class="hud-side">
-          <ItemPlaceholder brand={item.brand} model={item.model} name={item.name} categoryLabel={categoryLabels[item.category]} image={item.image} />
-          <p class="item-ph-note">{item.image ? '图片来源与许可记录见' : '本条图片由本站自购拍摄后替换；图片来源与许可记录见'} <a href="/standards#images">/standards#images</a>。</p>
-        </div>
-      </div>
-    </header>
+  <div class="container item-page">
+    <ItemHero
+      entry={entry}
+      item={item}
+      pick={pick}
+      price={price}
+      tierLabel={tierLabel}
+      evidence={evidence}
+      modelLabel={modelLabel}
+      brandmark={brandmark}
+      hasVotes={hasVotes}
+      rateText={rateText}
+      notCounted={notCounted}
+      seedSkip={seedSkip}
+      stage={stage}
+      staticReview={staticReview}
+      tocItems={tocItems}
+      peerTotal={peerTotal}
+    />
+    <script>
+      (() => {
+        const nav = document.querySelector('[data-item-toc]');
+        if (!nav) return;
+        const list = nav.querySelector('.item-toc-list');
+        const links = Array.from(nav.querySelectorAll('[data-toc-link]'));
+        const items = links
+          .map((link) => {
+            const id = link.getAttribute('data-toc-link') || '';
+            const heading = id ? document.getElementById(id) : null;
+            const section = heading ? heading.closest('.item-section') : null;
+            return section ? { id, section, link } : null;
+          })
+          .filter((item) => item !== null);
+        if (!items.length) return;
+
+        const syncFade = () => {
+          if (!list) return;
+          const canScroll = list.scrollWidth > list.clientWidth + 1;
+          list.classList.toggle('is-scrollable', canScroll);
+          if (!canScroll) list.classList.remove('is-scrolled');
+          else list.classList.toggle('is-scrolled', list.scrollLeft > 2);
+        };
+        syncFade();
+        if (list) list.addEventListener('scroll', syncFade, { passive: true });
+        window.addEventListener('resize', syncFade);
+        window.addEventListener('load', syncFade);
+
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+        let activeId = '';
+        const setActive = (id, force = false) => {
+          if (id === activeId && !force) return;
+          activeId = id;
+          items.forEach((item) => {
+            if (item.id === id) item.link.setAttribute('aria-current', 'true');
+            else item.link.removeAttribute('aria-current');
+          });
+          const current = items.find((item) => item.id === id);
+          if (!current || !list || list.scrollWidth <= list.clientWidth) return;
+          const left = current.link.offsetLeft - (list.clientWidth - current.link.offsetWidth) / 2;
+          list.scrollTo({ left: Math.max(0, left), behavior: reduce.matches ? 'auto' : 'smooth' });
+        };
+
+        if (!('IntersectionObserver' in window)) return;
+        // 页面顶部尚未进入任何区块时，先高亮第一章，避免导航看起来没有状态
+        setActive(items[0].id);
+        // 点击后立即置高亮：平滑滚动期间观察器仍停留在上一个区块，先锁住，滚动结束后再交还
+        let lockUntil = 0;
+        links.forEach((link) => {
+          link.addEventListener('click', () => {
+            const id = link.getAttribute('data-toc-link') || '';
+            if (!id) return;
+            lockUntil = performance.now() + 1400;
+            setActive(id, true);
+          });
+        });
+        const visible = new Set();
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) visible.add(entry.target);
+              else visible.delete(entry.target);
+            });
+            if (performance.now() < lockUntil) return;
+            const current = items.find((item) => visible.has(item.section));
+            if (current) setActive(current.id);
+          },
+          { rootMargin: '-72px 0px -62% 0px', threshold: 0 }
+        );
+        items.forEach((item) => observer.observe(item.section));
+      })();
+    </script>
     <script>
       const hud = document.querySelector('[data-hud]');
       if (hud) {
@@ -294,318 +597,46 @@ const breadcrumbSchema = {
       }
     </script>
 
-    <section class="item-section" aria-labelledby="price-title">
-      <div class="item-section-heading"><span class="section-number">01</span><h2 id="price-title">同规格采集价与采集日期</h2><a class="how-link" href="/standards#price">这是怎么算的</a></div>
-      <div class="item-section-content">
-        <div class="definition-grid">
-          <div class="definition-card"><span>同规格采集价</span><strong>{price ? `¥${price.text}` : '未采集'}</strong></div>
-          <div class="definition-card"><span>采集日期</span><strong>{price ? formatDate(price.date) : '未采集'}</strong></div>
-        </div>
-        <p class="price-scope-note">{price ? `按「${price.scope}」采集 · ${formatDate(price.date)} · 不含其它规格${price.rumor ? ' · 含转述' : ''}。` : `按「${item.price_scope ?? item.model}」未采集到同规格公开价，不作估计。`}</p>
-      </div>
-    </section>
+    <ItemQa qa={qa} />
 
-    <section class="item-section" aria-labelledby="audience-title">
-      <div class="item-section-heading"><span class="section-number">02</span><h2 id="audience-title">适合谁 / 不适合谁</h2></div>
-      <div class="item-section-content">
-        <div class="definition-grid">
-          <div class="definition-card"><span>可能适合</span><p>{item.suitable_for}</p></div>
-          <div class="definition-card"><span>可能不适合</span><p>{item.unsuitable_for}</p></div>
-        </div>
-      </div>
-    </section>
+    <ItemBasicsSections item={item} entry={entry} price={price} priceStale={priceStale} />
 
-    <section class="item-section" aria-labelledby="duration-title">
-      <div class="item-section-heading"><span class="section-number">03</span><h2 id="duration-title">实测状态与计划</h2></div>
-      <div class="item-section-content">
-        <p><strong>计划实测 {item.test_duration}</strong></p>
-        <p>{item.source === 'pending' ? '本条处于收录阶段，使用记录将在统一场景下补齐，并按使用频率与阶段更新。' : '实测记录按实际使用场景与阶段更新归档。'}</p>
-      </div>
-    </section>
+    <ItemReviewsSection item={item} negSummary={negSummary} />
 
-    <section class="item-section" aria-labelledby="pros-cons-title">
-      <div class="item-section-heading"><span class="section-number">04</span><h2 id="pros-cons-title">3 个优点 / 3 个缺点</h2></div>
-      <div class="item-section-content">
-        <p>以下均为待验证观察点，不是实测结论。</p>
-        <div class="pro-con-grid">
-          <div><h3>优点观察点</h3><ul>{item.pros.map((point) => <li>{point}</li>)}</ul></div>
-          <div><h3>缺点观察点</h3><ul>{item.cons.map((point) => <li>{point}</li>)}</ul></div>
-        </div>
-      </div>
-    </section>
+    {radarEnabled && (
+      <ItemRadarSection
+        item={item}
+        entry={entry}
+        pick={pick!}
+        radarPeers={radarPeers}
+        radarDefault={radarDefault!}
+        radarCurrent={radarCurrent!}
+        radarAria={radarAria}
+        radarOptionLabel={radarOptionLabel}
+        radarRing={radarRing}
+        radarPoint={radarPoint}
+        radarLabelPos={radarLabelPos}
+        radarAxisDisplay={radarAxisDisplay}
+        truncateText={truncateText}
+        RADAR_AXES={RADAR_AXES}
+        RADAR_CX={RADAR_CX}
+        RADAR_CY={RADAR_CY}
+      />
+    )}
 
-    <section class="item-section" aria-labelledby="votes-title">
-      <div class="item-section-heading"><span class="section-number">05</span><h2 id="votes-title">用户印证：认可率与表态人数</h2><a class="how-link" href="/standards#vote-rule">这是怎么算的</a></div>
-      <div class="item-section-content"><VotePanel item={item} slug={entry.id} /></div>
-    </section>
+    <ItemReputationSection item={item} rep={rep} sourceGroups={sourceGroups} stanceLabels={stanceLabels} />
 
-    <section class="item-section" aria-labelledby="negative-title">
-      <div class="item-section-heading"><span class="section-number">06</span><h2 id="negative-title">不认可的人在意什么</h2></div>
-      <div class="item-section-content">
-        <p data-neg-zero hidden={item.votes.sample > 0}>暂无读者负面反馈。用过的话，欢迎分享你的感受。</p>
-        <p>反面证据直接呈现，不做辩解。以下为收录缺点观察点{negSummary.length > 0 ? '与公开口碑中的负面反馈' : ''}。</p>
-        <ul class="neg-tags">
-          {item.cons.map((point) => <li class="neg-tag">{point}</li>)}
-          {negSummary.map((point) => <li class="neg-tag neg-tag-source">{point}（来自口碑摘要）</li>)}
-        </ul>
-      </div>
-    </section>
+    <ItemPriceRefsSection item={item} priceSources={priceSources} isRumorRef={isRumorRef} refCurrency={refCurrency} hasRumorRef={hasRumorRef} />
 
-    <section class="item-section" aria-labelledby="reputation-title">
-      <div class="item-section-heading"><span class="section-number">07</span><h2 id="reputation-title">{rep.sourceCount <= 1 ? '来源记录' : rep.independentCount <= 1 ? '来源对照（同方）' : '口碑与多源对照'}</h2></div>
-      <div class="item-section-content">
-        {item.reputation ? (
-          <>
-            {rep.sourceCount > 0 ? (
-              <>
-                <div class="rep-block">
-                  <h3 id="source-consensus">多源一致</h3>
-                  <p class="rep-headline">来源 {rep.sourceCount} 个（独立 {rep.independentCount} 个，按运营方/生态去重）· 覆盖 {rep.platformCount} 个平台。</p>
-                  {rep.hasConsensus ? (
-                    <>
-                      <p>{rep.proCount} 个来源同向正面{rep.ratingMin !== null && rep.ratingMax !== null ? `，可读评分 ${rep.ratingMin}–${rep.ratingMax}/5（逐条口径，不做跨平台或跨规格加权）` : ''}。</p>
-                      {rep.independentCount === 1 && (
-                        <p class="fine-print">这 {rep.sourceCount} 个来源同属一个运营方/生态（独立来源 1 个），只能视为同方口径一致，不构成跨运营方共识。</p>
-                      )}
-                      <ul class="rep-source-list">
-                        {rep.proSources.map((s) => (
-                          <li>
-                            {s.url ? <a class="source-link" href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.platform}</a> : <span>{s.platform}</span>}
-                            <span class="rep-source-meta">
-                              {s.spec && s.spec !== '未标注' ? `${s.spec} · ` : ''}
-                              {s.score !== undefined ? `${s.score}/5` : '评分未提供'} ·
-                              {s.reviewCount !== undefined ? `${s.reviewCount.toLocaleString('en-US')} 条评价` : '评价数未公开'} ·
-                              采集 {s.checkedAt ? formatMonthDay(s.checkedAt) : '日期未标注'}
-                            </span>
-                          </li>
-                        ))}
-                      </ul>
-                      {item.reputation.summary.length > 0 && (
-                        <>
-                          <p class="fine-print">编辑归纳要点（来自上述来源的公开评价，未逐条归属到单一来源）：</p>
-                          <ul>{item.reputation.summary.map((point) => <li>{point}</li>)}</ul>
-                        </>
-                      )}
-                    </>
-                  ) : rep.sourceCount === 1 ? (
-                    <p>仅 1 个来源，无法形成跨来源一致；单源信息只作参考，本页不按“多方整合”表述。</p>
-                  ) : (
-                    <p>{rep.sourceCount} 个来源中仅 {rep.proCount} 个可据评分判定方向，暂不构成跨来源一致；未提供评分或型号不对应的来源不做方向推断。</p>
-                  )}
-                </div>
+    {scenesForItem.length > 0 && (
+      <p class="fine-print item-scenes">
+        它出现在这些场景里：
+        {scenesForItem.map((scene, index) => (
+          <>{index > 0 && ' · '}<a class="text-link" href={`/scenes/${scene.slug}/`}>{scene.title}</a></>
+        ))}
+      </p>
+    )}
 
-                <div class="rep-block">
-                  <h3 id="source-divergence">来源分歧</h3>
-                  {rep.divergences.length > 0 ? (
-                    <>
-                      <p class="fine-print">以下逐条列出谁说什么、依据是什么；只呈现分歧，不判定谁对。</p>
-                      <ul class="rep-divergence-list">
-                        {rep.divergences.map((d) => (
-                          <li>
-                            <h4>
-                              {d.topic}
-                              {d.confidence && <span class:list={['conf-tag', `conf-${d.confidence}`]}>置信度 {d.confidence === 'high' ? '高' : d.confidence === 'medium' ? '中' : '低'}</span>}
-                            </h4>
-                            <ul class="rep-side-list">
-                              {d.sides.map((side) => (
-                                <li>
-                                  <strong>{side.platform}</strong>
-                                  <span>{side.claim}</span>
-                                  <span class="rep-source-meta">依据：{side.basis}</span>
-                                </li>
-                              ))}
-                            </ul>
-                            <p class="fine-print">为什么可能不一致：{d.why}</p>
-                          </li>
-                        ))}
-                      </ul>
-                    </>
-                  ) : rep.hasDisagreement ? (
-                    rep.divergencePoints.length > 0 ? (
-                      <ul>
-                        {rep.divergencePoints.map((d) => (
-                          <li>{d.point}：正面来源 {d.pro.map((s) => s.platform).join('、')}；反面来源 {d.con.map((s) => s.platform).join('、')}。</li>
-                        ))}
-                      </ul>
-                    ) : (
-                      <p>来源方向出现正面与反面（{rep.proCount} 正面 / {rep.conCount} 反面），但尚未采集到可逐条对照的要点，不补写结论。</p>
-                    )
-                  ) : (
-                    <p>
-                      当前来源未出现相反结论。
-                      {rep.ratingSpread !== null && rep.ratingSpread >= 0.2 && rep.ratingMinSource && rep.ratingMaxSource && (
-                        ` 可观察到评分口径差异 ${rep.ratingSpread} 分（${rep.ratingMinSource.platform}${rep.ratingMinSource.spec ? ` ${rep.ratingMinSource.spec}` : ''} ${rep.ratingMinSource.score} vs ${rep.ratingMaxSource.platform}${rep.ratingMaxSource.spec ? ` ${rep.ratingMaxSource.spec}` : ''} ${rep.ratingMaxSource.score}），方向一致，不构成相反结论。`
-                      )}
-                    </p>
-                  )}
-                </div>
-
-                <div class="rep-block">
-                  <h3 id="source-matrix">来源矩阵</h3>
-                  <p class="fine-print">评分与评价数均为对应平台公开页面显示值；未提供的字段写“未提供”，不做估算或补齐。“同方”表示同一运营方/生态，摘要不按站点数放大独立来源。采集日逐行标注。</p>
-                  {item.last_reviewed_at && <p class="fine-print">上次复评：{formatDate(item.last_reviewed_at)}</p>}
-                  <div class="table-wrap">
-                    <table>
-                      <thead><tr><th scope="col">平台</th><th scope="col">规格</th><th scope="col">评分</th><th scope="col">评价数</th><th scope="col">独立性</th><th scope="col">样本依据</th><th scope="col">采集日</th><th scope="col">查看来源</th></tr></thead>
-                      <tbody>
-                        {rep.sources.map((s) => (
-                          <tr>
-                            <td>{s.platform}</td>
-                            <td>{s.spec ?? '未标注'}</td>
-                            <td>{s.score !== undefined ? s.score : '未提供'}</td>
-                            <td>{s.reviewCount !== undefined ? s.reviewCount.toLocaleString('en-US') : '未公开'}</td>
-                            <td>{s.independence === 'same-group' ? `同方${s.group ? `（${s.group}）` : ''}` : s.independence === 'independent' ? '独立' : '未标注'}</td>
-                            <td>{s.sampleBasis}</td>
-                            <td>{s.checkedAt ? formatDate(s.checkedAt) : '未标注'}</td>
-                            <td>{s.url ? <a class="source-link" href={s.url} target="_blank" rel="noopener noreferrer nofollow">查看</a> : <span class="source-missing">未提供链接</span>}</td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </>
-            ) : (
-              <p>暂无来源记录。仅展示已实际采集并核对过的平台页面，不补写来源。</p>
-            )}
-            <p class="fine-print">
-              {item.reputation.method === '编辑摘要' && '以上为基于公开信息的编辑摘要，非原文转载；来源与采集时间见上。'}
-              {item.reputation.method === '读者反馈' && `来自本站读者投票与留言，样本 N=${item.votes.sample}。`}
-              {item.reputation.method === '官方接口' && `数据来自 ${item.reputation.sources[0]?.platform ?? '来源平台'} 平台开放接口。`}
-            </p>
-          </>
-        ) : (
-          <p>口碑数据收集中。我们会通过合规渠道（平台开放接口、可核验的公开页面记录或读者反馈）收集后再展示，不引用无法溯源的评价。</p>
-        )}
-      </div>
-    </section>
-
-    <section class="item-section" aria-labelledby="price-refs-title">
-      <div class="item-section-heading"><span class="section-number">08</span><h2 id="price-refs-title">各平台参考价（按规格分行）</h2><a class="how-link" href="/standards#price">这是怎么算的</a></div>
-      <div class="item-section-content">
-        {item.price_refs.length > 0 ? (
-          <div class="table-wrap">
-            <table class="price-refs-table">
-              <thead><tr><th scope="col">平台</th><th scope="col">规格</th><th scope="col">口径</th><th scope="col">参考价区间</th><th scope="col">查询日期</th><th scope="col">备注</th></tr></thead>
-              <tbody>
-                {item.price_refs.map((r) => (
-                  <tr class:list={[{ 'price-ref-rumor': isRumorRef(r) }]}>
-                    <td class="price-ref-platform">{r.platform}</td>
-                    <td>{r.spec}</td>
-                    <td class="price-scope-cell">{priceScopeLabels[r.scope]}</td>
-                    <td class="price-ref-price">{r.scope === 'cross-spec' ? '不单列' : `${refCurrency(r)}${r.price_min} ~ ${refCurrency(r)}${r.price_max}`}</td>
-                    <td class="price-ref-date">{formatDate(r.checked_at)}</td>
-                    <td class="price-ref-note">{r.note ?? '未标注'}</td>
-                  </tr>
-                ))}
-                {item.price_gaps.map((gap) => (
-                  <tr class="price-gap-row">
-                    <td>—</td>
-                    <td>{gap.spec}</td>
-                    <td class="price-scope-cell">未采集 · 不参与</td>
-                    <td class="price-ref-price">未采集</td>
-                    <td>—</td>
-                    <td class="price-ref-note">{gap.note ?? '未采集到公开价，留空不猜'}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        ) : (
-          <p>平台参考价收集中，等待可核验的价格记录。同规格采集价见上方「同规格采集价与采集日期」。</p>
-        )}
-        <p class="fine-print">每行只对应一个规格；「跨规格混合」行是采集页把多个规格放在同一条区间，无法拆分，因此不参与头条价格带，也不据此合成新区间。「未采集」表示该规格没有可核验的公开价，不估价、不留空。价格为采集日快照，随活动与会员权益变动，仅供比较参考。本站不提供跳转链接，也不参与交易。{hasRumorRef && '标注"转述"的价格来自第三方比价/爆料页面，非本站直采，请以平台页面为准。'}</p>
-      </div>
-    </section>
-
-    <section class="item-section" aria-labelledby="source-title">
-      <div class="item-section-heading"><span class="section-number">09</span><h2 id="source-title">来源披露</h2></div>
-      <div class="item-section-content">
-        <p><strong>来源：{sourceLabels[item.source]}</strong></p>
-        <p>{sourceDescriptions[item.source]}</p>
-        <p class="fine-print">本站不提供购物链接，也不参与交易；价格带仅供核对。</p>
-        <p class="fine-print">价格为采集日快照，随活动与会员权益变动，仅供比较参考。</p>
-      </div>
-    </section>
-
-    <section class="item-section" aria-labelledby="why-this-one-title">
-      <div class="item-section-heading"><span class="section-number">10</span><h2 id="why-this-one-title">同品类里为什么是它</h2></div>
-      <div class="item-section-content">
-        <p>以下只做站内已收录条目的同类对照，不引用站外候选池。</p>
-        {peers.length > 0 ? (
-          <div class="table-wrap">
-            <table>
-              <thead><tr><th scope="col">同品类其它条目</th><th scope="col">编辑打分</th><th scope="col">一句话差异</th></tr></thead>
-              <tbody>
-                {peers.map((peer) => (
-                  <tr>
-                    <td><a class="source-link" href={`/items/${peer.id}`}>{peer.data.name}</a>（{peerTier(peer)}）</td>
-                    <td>{peerScore(peer)} / 100</td>
-                    <td>{peerDiff(peer)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        ) : (
-          <p>本品类站内暂无其它已收录条目。</p>
-        )}
-        <p><strong>本件排位：</strong>{pick ? `本件排第 ${pick.category_rank} 位，理由：${pick.reasons[0]}` : '本件暂未进入本月推荐，排序依据见方法论。'}</p>
-        <p><strong>同品类备选更适合谁：</strong>{altPeers.length > 0 ? altPeers.map((peer) => `${peer.data.name}（${peer.data.suitable_for}）`).join('；') : '本品类站内暂无备选记录。'}</p>
-        <p class="fine-print">本页对比基于站内已收录的 {peerTotal} 件；未收录的候选池暂无记录。</p>
-        <nav class="related-cats" aria-label="相关品类">
-          <span>相关品类：</span>
-          <a class="text-link" href={`/items/c/${item.category}`}>{categoryLabels[item.category]}全部收录</a>
-          {Object.keys(categoryLabels)
-            .filter((key) => key !== item.category)
-            .slice(0, 3)
-            .map((key) => (
-              <a class="text-link" href={`/items/c/${key}`}>{categoryLabels[key]}</a>
-            ))}
-        </nav>
-      </div>
-    </section>
-
-    <section class="item-section" aria-labelledby="comparison-title">
-      <div class="item-section-heading"><span class="section-number">11</span><h2 id="comparison-title">同价位对比表</h2></div>
-      <div class="item-section-content">
-        <p>以下用于确定后续横向核对方向，不代表已完成横评。</p>
-        <div class="table-wrap">
-          <table>
-
-            <thead><tr><th scope="col">对比对象</th><th scope="col">参考价格带</th><th scope="col">待核对事项</th></tr></thead>
-            <tbody>
-              <tr><td>{item.name}（本条）</td><td>{price ? `¥${price.text}（${price.scope}）` : '未采集'}</td><td>观察点：建立统一场景下的使用记录</td></tr>
-              {item.comparisons.map((comparison) => (
-                <tr><td>{comparison.name}</td><td>¥{comparison.price_range}</td><td>{comparison.note}</td></tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section class="item-section" aria-labelledby="countries-title">
-      <div class="item-section-heading"><span class="section-number">12</span><h2 id="countries-title">多国在售与推荐依据</h2></div>
-      <div class="item-section-content">
-        {item.countries.length > 0 ? (
-          <>
-            <p>以下为可核验的在售/陈列记录，按采集时间标注，不构成推荐结论。</p>
-            <div class="table-wrap">
-              <table>
-                <thead><tr><th scope="col">国家/地区</th><th scope="col">渠道与依据</th><th scope="col">采集时间</th></tr></thead>
-                <tbody>
-                  {item.countries.map((c) => <tr><td>{c.country}</td><td>{c.channel}</td><td>{c.as_of}</td></tr>)}
-                </tbody>
-              </table>
-            </div>
-          </>
-        ) : (
-          <p>在售来源核对中。我们正在核对这件商品在不同市场的上架情况。</p>
-        )}
-      </div>
-    </section>
-
-    <p class="fine-print item-signoff">编辑：本站编辑组 · 数据核对：{formatDate(item.updated_at)} · 信息有误？<a href="/corrections">提交纠错</a>，48 小时内核查并公开结果。</p>
+    <ItemCompareSection item={item} price={price} pick={pick} peers={peers} peerTotal={peerTotal} altPeers={altPeers} peerScore={peerScore} peerTier={peerTier} peerDiff={peerDiff} />
   </div>
 </BaseLayout>

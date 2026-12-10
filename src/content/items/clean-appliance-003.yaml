@@ -1,0 +1,116 @@
+id: clean-appliance-003
+name: 无线吸尘器 2 Lite
+brand: 米家
+model: 2 Lite 50AW 1.1kg
+model_note: 本页只锁 2 Lite 标准套装；2 Pro 与 G20 系列不入头条。
+seo_title: 米家无线吸尘器 2 Lite：399 元的轻量款
+seo_description: 米家无线吸尘器 2 Lite，主机 1.1kg、50AW 吸力、旋风尘气分离与 5 重过滤，配二合一刷头。苏宁小米旗舰店 399 元，小米商城 399 元（原价 499 元），小米有品到手 379 元。编辑列为清洁电器备选（60 分）。
+category: clean-appliance
+price_scope: 2 Lite 标准套装
+test_duration: 30天
+suitable_for: 租房或小户型，想用四百元以内解决地面浮灰与边角灰尘的人。
+unsuitable_for: 需要深度除螨、长续航或大户型一次清洁的人。
+pros:
+  - 苏宁与小米商城同为 399 元，两处可核
+  - 主机 1.1kg，枪式握持，举高清洁不费力
+  - 50AW 吸力 + 5 重过滤，旋风尘气分离
+cons:
+  - 50AW 属入门吸力，地毯深层灰尘吃力
+  - 页面未标续航分钟数，未采集
+  - 滤芯与电池为耗材，更换成本未采集
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "米家无线吸尘器 2", price_range: "未采集", note: "标准版吸力高于 2 Lite，当前价格未采集" }
+  - { name: "米家扫拖机器人 3C 增强版", price_range: "1089", note: "不同形态：扫拖机器人自动跑，本条为手持吸尘器" }
+aliases: [吸尘器, 无线吸尘器, 手持吸尘器, 米家吸尘器, 车载吸尘器, 轻量吸尘器]
+countries:
+  - { country: "中国", channel: "苏宁 / 小米商城 / 小米有品在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "米家无线吸尘器 2 Lite 标准套装", scope: headline, price_min: 399, price_max: 399, checked_at: 2026-11-11, note: "小米旗舰店商品页 399.00 元，好评率 100%，未给评价数" }
+  - { platform: "小米商城", spec: "米家无线吸尘器 2 Lite 标准套装", scope: headline, price_min: 399, price_max: 399, checked_at: 2026-11-11, note: "小米商城 399 元，页面标原价 499 元" }
+  - { platform: "小米有品", spec: "米家无线吸尘器 2 Lite 标准套装", scope: headline, price_min: 379, price_max: 399, checked_at: 2026-11-11, note: "有品页面标价 399 元、到手价 379 元，划线价 499 元" }
+price_gaps:
+  - { spec: "续航分钟数与档位", note: "三处页面均未标具体续航数值，未采集" }
+  - { spec: "滤芯与电池更换价格", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-11
+  score: 60
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "379–399 元落在入门无线吸尘器价位，与同类持平，按「持平」给 20 分"
+    durability:
+      score: 10
+      basis: "无本站实测，只有页面参数，按规则给 10 分"
+    repurchase:
+      score: 15
+      basis: "滤芯、刷头与电池需定期更换，属需定期更换、成本一般"
+    evidence:
+      score: 15
+      basis: "苏宁有 100% 好评率、小米商城有价格，但都没有评分与评价数，按量表给 15 分"
+  reasons:
+    - "399 元，两平台同价"
+    - "主机 1.1kg，轻量"
+    - "50AW + 5 重过滤"
+  caveats:
+    - "入门吸力，地毯吃力"
+    - "续航数值未采集"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0010328335/12395741076.html"
+      checked_at: 2026-11-11
+      spec: "米家无线吸尘器 2 Lite"
+      sample_basis: "小米旗舰店商品页 399.00 元，好评率 100%，未给评价数"
+      tier: "T2"
+      stance: pro
+      independence: independent
+      group: "苏宁"
+      confidence: low
+      key_points:
+        - "399.00 元"
+        - "好评率 100%"
+      note: "只有好评率比例，没有评价数，按低置信记录"
+    - platform: "小米商城"
+      url: "https://m.mi.com/commodity/detail/16594"
+      checked_at: 2026-11-11
+      spec: "米家无线吸尘器 2 Lite"
+      sample_basis: "官方商城 399 元，原价 499 元，页面未展示评分与评价方向"
+      tier: "T1"
+      stance: unclear
+      independence: independent
+      group: "小米"
+      confidence: high
+      key_points:
+        - "399 元"
+      note: "官方渠道价格，不作口碑方向判定"
+    - platform: "小米有品"
+      url: "https://youpin.mi.com/detail?gid=156539"
+      checked_at: 2026-11-11
+      spec: "米家无线吸尘器 2 Lite"
+      sample_basis: "有品页面标价 399 元、到手价 379 元，未展示评分"
+      tier: "T2"
+      stance: unclear
+      independence: same-group
+      group: "小米"
+      confidence: medium
+      key_points:
+        - "到手价 379 元"
+      note: "与小米商城同属小米，独立来源计数不重复"
+  summary:
+    - "苏宁 399 元、小米商城 399 元、有品到手 379 元"
+    - "主机 1.1kg、50AW、5 重过滤"
+    - "续航与耗材价格未采集"
+    - "苏宁只有好评率 100%、无评价数；独立运营方 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁、小米商城与有品页面，未实测吸力、续航与过滤效果

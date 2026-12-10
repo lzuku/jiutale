@@ -1,0 +1,137 @@
+id: bath-005
+name: 不锈钢防臭地漏 GK50-10
+brand: 潜水艇
+model: GK50-10 10×10cm 可接 50/75 管
+model_note: 本页只锁 GK50-10 不锈钢 10×10cm 款；黄铜 TK50-10 与洗衣机两用款不入头条。
+seo_title: 潜水艇 GK50-10 地漏：79.9 元的不锈钢款
+seo_description: 潜水艇 GK50-10 不锈钢拉丝防臭地漏，10×10cm 方形、可接 50/75 管、304 不锈钢、防臭式下水。京东券后 79.9 元（原价 209.9 元，需满 200 减 130 券），淘宝同型号 89 元起，苏宁自营同款页面未标价。编辑列为卫浴备选（50 分）。
+category: bath
+price_scope: GK50-10 10×10cm 不锈钢
+test_duration: 30天
+suitable_for: 卫生间淋浴区或阳台，排水管径 50/75 的方形地漏位。
+unsuitable_for: 需要长条隐形地漏，或管径 40 的老房排水口。
+pros:
+  - 304 不锈钢 + 防臭式下水，可拦发
+  - 10×10cm 方形，标可接 50/75 管
+  - 京东券后 79.9 元、淘宝 89 元起，属入门价位
+cons:
+  - 79.9 元需凑单用券，页面原价 209.9 元
+  - 苏宁自营同款未标价，可核价格只有京东与淘宝
+  - 无评分，苏宁页面 0 条评价
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "潜水艇 TK50-10 黄铜地漏", price_range: "97.19", note: "什么值得买列表 97.19 元起，黄铜镀铬，材质高于本条" }
+  - { name: "潜水艇 GF40-10BX 不锈钢地漏", price_range: "未采集", note: "同店另一规格，价格未采集" }
+aliases: [地漏, 防臭地漏, 淋浴地漏, 不锈钢地漏, 潜水艇地漏, 卫生间地漏]
+countries:
+  - { country: "中国", channel: "京东 / 苏宁在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "潜水艇 GK50-10 10×10cm", scope: headline, price_min: 79.9, price_max: 79.9, checked_at: 2026-11-10, note: "慢慢买记录京东商城 79.9 元，需满 200 减 130 券，页面原价 209.9 元" }
+  - { platform: "淘宝", spec: "潜水艇 GK50-10 10×10cm 不锈钢", scope: headline, price_min: 89, price_max: 98.75, checked_at: 2026-11-12, note: "淘宝列表页多条 GK50-10 不锈钢款报价 89 元，其中一条拉丝面款 98.75 元；未点进单品页核对券后价" }
+price_gaps:
+  - { spec: "苏宁自营同款价格", note: "苏宁商品页未标价，未采集" }
+  - { spec: "淘宝单品页当前价", note: "列表页显示 89 元起，未点进单品页核对最终到手价与具体规格" }
+  - { spec: "京东券前日常价", note: "页面原价 209.9 元；未把券前价当作成交价" }
+  - { spec: "商品评分", note: "苏宁该商品 0 条评价；淘宝列表页仅 8 条评价的小样本，未作为充分样本" }
+editor_pick:
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-11-11
+  score: 50
+  score_breakdown:
+    price_value:
+      score: 15
+      basis: "券后 79.9 元便宜，但需凑单满 200 元，券前 209.9 元，按「有条件低价」给 15 分"
+    durability:
+      score: 10
+      basis: "304 不锈钢与防臭结构来自页面，本站未实测，按规则封顶 10 分"
+    repurchase:
+      score: 15
+      basis: "地漏属耐用品，内芯可单独更换，长期成本一般"
+    evidence:
+      score: 10
+      basis: "京东券后 79.9 元与淘宝 89 元起两条同型号价，但只有 8 条评价的小样本，无充分评分，按量表给 10 分"
+  reasons:
+    - "券后 79.9 元"
+    - "304 不锈钢，防臭下水"
+    - "10×10cm 常见尺寸"
+  caveats:
+    - "需凑单用券"
+    - "苏宁同款未标价"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0000000000/621632210.html"
+      checked_at: 2026-11-11
+      spec: "不锈钢地漏套装 3 英寸"
+      sample_basis: "商品页列出 304 不锈钢、方形、3 英寸、防臭式下水，评价 0 条，未标价格"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "304 不锈钢"
+        - "评价 0 条"
+      note: "官方渠道参数，不作口碑方向判定"
+    - platform: "慢慢买"
+      url: "https://zhekou.manmanbuy.com/m/tag/buxiugangdilou"
+      checked_at: 2026-11-10
+      spec: "GK50-10 可接 50/75 管"
+      sample_basis: "比价页记录京东商城 79.9 元，时间 2026/11/10 16:10，注明需用券"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "慢慢买"
+      confidence: medium
+      key_points:
+        - "79.9 元"
+      note: "比价记录只用于价格旁证，不作口碑方向判定"
+    - platform: "什么值得买"
+      url: "https://www.smzdm.com/p/185553450/"
+      checked_at: 2026-11-10
+      spec: "gK50-10 50 管径"
+      sample_basis: "爆料页记录 79.9 元，需满 200 减 130 券，原价 209.9 元"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: low
+      key_points:
+        - "券后 79.9 元"
+      note: "价格爆料，无使用评测与评分"
+    - platform: "淘宝"
+      url: "https://www.taobao.com/list/product/%E6%BD%9C%E6%B0%B4%E8%89%87gk50.htm"
+      checked_at: 2026-11-12
+      spec: "GK50-10 304 不锈钢 10×10cm"
+      sample_basis: "列表页显示 GK50-10 加厚不锈钢款 5.0 分、8 条评价；另一条 89 元 GK50-10 款 5.0 分、2 条评价，均为小样本"
+      sample_note: "列表页聚合评分，未点进单品页核对评价归属与样本量口径"
+      score: 5
+      review_count: 8
+      tier: "T2"
+      stance: pro
+      independence: independent
+      group: "淘宝天猫"
+      confidence: low
+      key_points:
+        - "89 元起"
+        - "5.0 分 / 8 条评价"
+      note: "小样本好评，只作方向性参考，不单独支撑结论"
+  summary:
+    - "京东券后 79.9 元，原价 209.9 元"
+    - "淘宝同型号 89 元起，列表页 5.0 分 / 8 条评价（小样本）"
+    - "苏宁自营同款未标价，0 条评价"
+    - "304 不锈钢、防臭式下水、可接 50/75 管"
+    - "截至 2026-11-12 未找到带测试条件的 T3 评测，可核运营方 2 个（京东、淘宝）"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自慢慢买京东记录，苏宁只提供参数与 0 条评价，未实测排水与防臭效果
+  - date: 2026-11-12
+    note: 补第二运营方：淘宝列表页多条 GK50-10 不锈钢款 89 元起，并登记 5.0 分 / 8 条评价的小样本；未点进单品页核对

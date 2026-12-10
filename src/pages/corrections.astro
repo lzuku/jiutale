@@ -3,8 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { siteConfig } from '../config';
 
 // 「本期处理进度」是纯人工维护的两个数字：目前没有后台，也没有读取提名队列的接口，
-// 所以不写「自动统计」。每周导出提名后，手动把下面的值改成当前周的实际数。
-// 0 表示本周尚未收到 / 尚未处理。
+// 所以不写「自动统计」。按批次导出提名后，手动把下面的值改成当前批次的处理数。
+// 0 表示本批次尚未收到 / 尚未处理。
 const weekReceived = 0;
 const weekHandled = 0;
 ---
@@ -44,8 +44,8 @@ const weekHandled = 0;
         <p>在单品页选择「不认可」后，可以在面板下方提交你认为更值得买的商品。提名只进入编辑核对队列，不会直接公开，也不会改变现有推荐排序。</p>
         <p>处理流程与纠错一致：工作日 48 小时内核对商品是否真实存在、品牌与型号是否对应、理由是否有可核验依据，再决定是否收录；结论公布在本页。</p>
         <div class="disclosure-box progress-box">
-          <p><strong>本期处理进度：</strong>本周收到 {weekReceived} 条 / 已处理 {weekHandled} 条。</p>
-          <p class="fine-print">这两个数字由编辑每周手动填写，不是系统自动统计；目前没有后台，也没有实时计数接口。</p>
+          <p><strong>本期处理进度：</strong>本批次收到 {weekReceived} 条 / 已处理 {weekHandled} 条。</p>
+          <p class="fine-print">这两个数字由编辑按批次手动填写，不是系统自动统计；目前没有后台，也没有实时计数接口。</p>
         </div>
         <p class="fine-print">当前暂无已处理提名。本表只登记编辑已完成核对的提名，不预填、不编造。</p>
         <div class="table-wrap">

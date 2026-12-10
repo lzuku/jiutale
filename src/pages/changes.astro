@@ -1,0 +1,156 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getItems, priceScopeLabels } from '../lib/items';
+
+const entries = await getItems();
+type Event = { date: string; slug: string; name: string; kind: 'review' | 'price'; text: string };
+const events: Event[] = [];
+const dateOnly = (value: Date | string) =>
+  value instanceof Date ? value.toISOString().slice(0, 10) : String(value).slice(0, 10);
+
+for (const entry of entries) {
+  const item = entry.data;
+  const name = `${item.brand} ${item.name}`;
+  for (const log of item.review_log ?? []) {
+    events.push({ date: dateOnly(log.date), slug: entry.id, name, kind: 'review', text: log.note });
+  }
+  for (const ref of item.price_refs ?? []) {
+    if (ref.scope !== 'headline' && ref.scope !== 'same-spec') continue;
+    const range = ref.price_min === ref.price_max ? `${ref.price_min}` : `${ref.price_min}–${ref.price_max}`;
+    events.push({
+      date: dateOnly(ref.checked_at),
+      slug: entry.id,
+      name,
+      kind: 'price',
+      text: `记录${priceScopeLabels[ref.scope]} ¥${range}（${ref.platform}）`,
+    });
+  }
+}
+
+events.sort((a, b) => (a.date === b.date ? a.name.localeCompare(b.name) : b.date.localeCompare(a.date)));
+
+const months: { key: string; label: string; rows: Event[] }[] = [];
+for (const event of events) {
+  const key = event.date.slice(0, 7);
+  let month = months.find((entry) => entry.key === key);
+  if (!month) {
+    const [year, monthNumber] = key.split('-');
+    month = { key, label: `${year} 年 ${Number(monthNumber)} 月`, rows: [] };
+    months.push(month);
+  }
+  month.rows.push(event);
+}
+---
+
+<BaseLayout
+  fullTitle="本月变动｜就它了"
+  description="就它了的复评与价格记录：按月份列出每件商品的复评结论与同规格价采集时间，没有变化的月份不设区块。"
+>
+  <div class="container narrow">
+    <p class="page-kicker">// 变更记录</p>
+    <h1>本月变动</h1>
+    <p class="lead">哪些条目被复评、结论怎么变、同规格价什么时候采的，都按月份列在这里。页面从条目源文件自动汇总，不做人工挑选。</p>
+    <p class="note">价格只保留采集快照，本站没有历史价曲线，所以不写「从 A 降到 B」这类推断；要看当时结论，请点进单品页。</p>
+
+    <div class="filters" data-filters>
+      <div class="filter-buttons" role="group" aria-label="按类型筛选">
+        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" class="filter-btn" data-filter="review" aria-pressed="false">只看复评</button>
+        <button type="button" class="filter-btn" data-filter="price" aria-pressed="false">只看价格</button>
+      </div>
+      <p class="filter-count" data-filter-count aria-live="polite">共 {events.length} 条</p>
+    </div>
+
+    {months.map((month) => (
+      <section class="month" data-month>
+        <h2>{month.label}<span class="count" data-month-count>{month.rows.length} 条</span></h2>
+        <ol class="rows">
+          {month.rows.map((row) => (
+            <li data-kind={row.kind}>
+              <time datetime={row.date}>{row.date.slice(5)}</time>
+              <span class:list={['tag', `tag-${row.kind}`]}>{row.kind === 'review' ? '复评' : '价格'}</span>
+              <a class="who" href={`/items/${row.slug}/`}>{row.name}</a>
+              <span class="what">{row.text}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+  </div>
+  <script>
+    type FilterKind = 'all' | 'review' | 'price';
+    const allowed: FilterKind[] = ['all', 'review', 'price'];
+    const params = new URLSearchParams(window.location.search);
+    const initial = params.get('type') as FilterKind | null;
+    const rows = Array.from(document.querySelectorAll<HTMLElement>('[data-kind]'));
+    const months = Array.from(document.querySelectorAll<HTMLElement>('[data-month]'));
+    const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-filter]'));
+    const countEl = document.querySelector<HTMLElement>('[data-filter-count]');
+    const total = rows.length;
+
+    function apply(kind: FilterKind) {
+      let shown = 0;
+      for (const row of rows) {
+        const visible = kind === 'all' || row.dataset.kind === kind;
+        row.hidden = !visible;
+        if (visible) shown += 1;
+      }
+      for (const month of months) {
+        const monthRows = Array.from(month.querySelectorAll<HTMLElement>('[data-kind]'));
+        const visible = monthRows.filter((row) => !row.hidden).length;
+        month.hidden = visible === 0;
+        const label = month.querySelector<HTMLElement>('[data-month-count]');
+        if (label) label.textContent = `${visible} 条`;
+      }
+      for (const button of buttons) {
+        const on = button.dataset.filter === kind;
+        button.classList.toggle('is-active', on);
+        button.setAttribute('aria-pressed', String(on));
+      }
+      if (countEl) countEl.textContent = `显示 ${shown} / ${total} 条`;
+    }
+
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        const kind = (button.dataset.filter ?? 'all') as FilterKind;
+        apply(kind);
+        const url = new URL(window.location.href);
+        if (kind === 'all') url.searchParams.delete('type');
+        else url.searchParams.set('type', kind);
+        window.history.replaceState(null, '', url);
+      });
+    }
+
+    apply(initial && allowed.includes(initial) ? initial : 'all');
+  </script>
+</BaseLayout>
+
+<style>
+  .narrow { max-width: 940px; }
+  .page-kicker { margin: 24px 0 6px; font-size: 11px; letter-spacing: .18em; font-weight: 700; opacity: .7; }
+  h1 { margin: 0 0 10px; font-size: clamp(30px, 4vw, 44px); }
+  .lead { margin: 0 0 8px; font-size: 16px; line-height: 1.8; opacity: .88; }
+  .note { margin: 0 0 18px; font-size: 13px; line-height: 1.7; opacity: .66; }
+  .filters { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin: 0 0 18px; padding: 10px 12px; border: 1px solid rgba(127, 127, 127, .3); }
+  .filter-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+  .filter-btn { font: inherit; font-size: 13px; line-height: 1; padding: 8px 12px; border: 1px solid rgba(127, 127, 127, .45); background: transparent; color: inherit; cursor: pointer; }
+  .filter-btn:hover { border-color: rgba(127, 127, 127, .8); }
+  .filter-btn.is-active { border-color: var(--c-accent); box-shadow: inset 0 0 0 1px var(--c-accent); }
+  .filter-count { margin: 0; font-size: 12.5px; opacity: .72; font-variant-numeric: tabular-nums; }
+  .month[hidden], .rows li[hidden] { display: none; }
+  .month { margin: 26px 0 8px; }
+  .month h2 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 10px; font-size: 18px; }
+  .count { font-size: 12px; font-weight: 400; opacity: .6; }
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .rows li { display: grid; grid-template-columns: 52px 42px minmax(150px, 220px) 1fr; gap: 8px 12px; padding: 9px 0; border-top: 1px solid rgba(127, 127, 127, .22); font-size: 13.5px; line-height: 1.7; align-items: start; }
+  time { font-variant-numeric: tabular-nums; opacity: .7; }
+  .tag { font-size: 11px; text-align: center; border: 1px solid rgba(127, 127, 127, .4); padding: 1px 0; }
+  .tag-review { border-color: rgba(143, 192, 234, .6); }
+  .tag-price { border-color: rgba(232, 200, 0, .6); }
+  .who { font-weight: 600; }
+  .what { opacity: .9; }
+  @media (max-width: 620px) {
+    .rows li { grid-template-columns: 46px 40px 1fr; }
+    .what { grid-column: 1 / -1; }
+  }
+</style>

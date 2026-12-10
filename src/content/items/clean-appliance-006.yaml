@@ -1,0 +1,117 @@
+id: clean-appliance-006
+name: 空气净化器 4 Lite
+brand: 米家
+model: 4 Lite 适用 26–45㎡
+model_note: 本页只锁 4 Lite；5S 与 4 Pro 不入头条。
+seo_title: 米家空气净化器 4 Lite：539 元起的除甲醛款
+seo_description: 米家空气净化器 4 Lite，甲醛 CADR 120m³/h、适用 26–45㎡、99.99% 抗菌率、PM2.5 数显与滤网更换提醒。苏宁小米旗舰店 569 元，小米商城 599 元，小米有品到手 539.1 元。编辑列为清洁电器备选（55 分）。
+category: clean-appliance
+price_scope: 4 Lite 单机
+test_duration: 30天
+suitable_for: 卧室或书房 26–45㎡，想用六百元以内压 PM2.5 与异味的人。
+unsuitable_for: 大客厅或新装修全屋除甲醛，需要更大 CADR 的人。
+pros:
+  - 三处价格可核：539.1–599 元
+  - 甲醛 CADR 120m³/h，适用 26–45㎡
+  - PM2.5 数显 + 滤网更换提醒，机身占地小
+cons:
+  - 适用面积上限 45㎡，大空间不够
+  - 滤芯是长期耗材，年成本未采集
+  - 三处价格都属小米系渠道，没有跨品牌对照
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "米家空气净化器 5S", price_range: "860.51", note: "有品到手价 860.51 元，适用面积更大" }
+  - { name: "米家空气净化器 4", price_range: "未采集", note: "上一代，当前价格未采集" }
+aliases: [空气净化器, 除甲醛, 除霾, PM2.5, 米家净化器, 卧室净化器]
+countries:
+  - { country: "中国", channel: "苏宁 / 小米商城 / 小米有品在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "小米有品", spec: "米家空气净化器 4 Lite 单机", scope: headline, price_min: 539.1, price_max: 539.1, checked_at: 2026-11-11, note: "有品活动页到手价 539.1 元，划线价 699 元" }
+  - { platform: "苏宁易购", spec: "米家空气净化器 4 Lite 单机", scope: headline, price_min: 569, price_max: 569, checked_at: 2026-11-11, note: "小米旗舰店 569.00 元，好评率 100%，评价 0 条" }
+  - { platform: "小米商城", spec: "米家空气净化器 4 Lite 单机", scope: headline, price_min: 599, price_max: 599, checked_at: 2026-11-11, note: "小米商城 599 元，原价 699 元" }
+price_gaps:
+  - { spec: "滤芯年成本", note: "未采集" }
+  - { spec: "实测 CADR 与噪音", note: "页面只给厂商标称，未找到带测试条件的数据" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-11
+  score: 55
+  score_breakdown:
+    price_value:
+      score: 15
+      basis: "539–599 元属入门净化器价位，但三处都属小米系渠道，无法跨品牌对照，给 15 分"
+    durability:
+      score: 10
+      basis: "无本站实测，只有页面参数，按规则给 10 分"
+    repurchase:
+      score: 15
+      basis: "滤芯需按周期更换，属需定期更换、成本一般"
+    evidence:
+      score: 15
+      basis: "三处价格可核、苏宁有 100% 好评率，但无评分与评价数，按量表给 15 分"
+  reasons:
+    - "539.1 元起"
+    - "甲醛 CADR 120m³/h"
+    - "PM2.5 数显与滤网提醒"
+  caveats:
+    - "适用面积上限 45㎡"
+    - "滤芯年成本未采集"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0070977076/12334448576.html"
+      checked_at: 2026-11-11
+      spec: "米家空气净化器 4 Lite"
+      sample_basis: "小米旗舰店 569.00 元，好评率 100%、评价 0 条；参数列甲醛 CADR 120m³/h、适用 26–45㎡"
+      tier: "T2"
+      stance: pro
+      independence: independent
+      group: "苏宁"
+      confidence: low
+      key_points:
+        - "569.00 元"
+        - "好评率 100%"
+      note: "好评率没有评价数支撑，按低置信记录"
+    - platform: "小米有品"
+      url: "https://m.xiaomiyoupin.com/w/universal_1?pageid=14717"
+      checked_at: 2026-11-11
+      spec: "米家空气净化器 4 Lite"
+      sample_basis: "活动页到手价 539.1 元，划线价 699 元，未展示评分"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "小米"
+      confidence: medium
+      key_points:
+        - "到手价 539.1 元"
+      note: "官方渠道价格，不作口碑方向判定"
+    - platform: "小米商城"
+      url: "https://m.mi.com/search/list?key=%E7%A9%BA%E6%B0%94%E5%87%80%E5%8C%96%E5%99%A8"
+      checked_at: 2026-11-11
+      spec: "米家空气净化器 4 Lite"
+      sample_basis: "搜索结果页展示 4 Lite 599 元、原价 699 元与 26–45㎡ 适用面积"
+      tier: "T1"
+      stance: unclear
+      independence: same-group
+      group: "小米"
+      confidence: medium
+      key_points:
+        - "599 元"
+        - "适用 26–45㎡"
+      note: "与小米有品同属小米，独立来源计数不重复；页面为搜索结果页，只作价格与规格旁证"
+  summary:
+    - "有品 539.1 元、苏宁 569 元、小米商城 599 元"
+    - "甲醛 CADR 120m³/h，适用 26–45㎡"
+    - "滤芯年成本与实测噪音未采集"
+    - "三处均属小米系渠道，独立运营方 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁、小米商城与有品页面，未实测净化速度与噪音

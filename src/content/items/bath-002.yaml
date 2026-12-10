@@ -1,0 +1,132 @@
+id: bath-002
+name: 轻智能马桶 ES20-Q
+brand: 惠达
+model: ES20-Q 坑距 400mm 内置水箱
+model_note: 本页只锁 ES20-Q 坑距 400mm 版本；坑距 305mm 版本与 ES20N-Q1 不入头条。
+seo_title: 惠达 ES20-Q 轻智能马桶：1529 元的入门档
+seo_description: 惠达 ES20-Q 连体式轻智能马桶，内置水箱不受水压限制，旋涡虹吸、停电可冲、座圈加热，水效 2 级，坑距 400mm。苏宁自营 1529 元，淘宝同型号 1152.94 元（未标坑距）。编辑列为卫浴首选（65 分）。
+category: bath
+price_scope: ES20-Q 坑距 400mm
+test_duration: 30天
+suitable_for: 想用两千元以内换掉普通马桶、需要座圈加热和低水压可用的人。
+unsuitable_for: 想要冲洗烘干全功能、或坑距不是 305/400mm 的老房。
+pros:
+  - 苏宁自营 1529 元，属轻智能入门价位
+  - 内置水箱，页面标「无水压限制」，停电也能冲
+  - 旋涡虹吸 + 座圈加热，水效 2 级，冲水量 3.0–6.0L
+cons:
+  - 淘宝同型号 1152.94 元未标坑距，无法确认是否同规格
+  - 只有座圈加热，不含冲洗与烘干
+  - 净重 60 千克、连体式，安装需两人以上
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "九牧 Z1S390-305 智能一体机", price_range: "3066", note: "苏宁自营 3066 元，全功能智能一体机，价格约为本条两倍" }
+  - { name: "惠达 ES20-Q 坑距 305mm", price_range: "未采集", note: "同型号另一坑距，苏宁惠达卫浴旗舰店页面暂无报价" }
+aliases: [智能马桶, 轻智能马桶, 马桶, 坐便器, 惠达马桶, 座圈加热马桶]
+countries:
+  - { country: "中国", channel: "苏宁 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "惠达 ES20-Q 坑距 400mm", scope: headline, price_min: 1529, price_max: 1529, checked_at: 2026-11-10, note: "苏宁自营页面 1529.00 元，标注遥控冲水、低水压限制、坑距 400mm" }
+  - { platform: "淘宝", spec: "惠达 ES20-Q 轻智能马桶", scope: same-spec, price_min: 1152.94, price_max: 1152.94, checked_at: 2026-11-10, note: "淘宝页面 1152.94 元，未标坑距，按同型号记录但不计入头条" }
+price_gaps:
+  - { spec: "ES20-Q 坑距 305mm 价格", note: "苏宁惠达卫浴旗舰店页面暂无报价，未采集" }
+  - { spec: "坑距 400mm 的第二个平台价格", note: "2026-11-12 复核：京东链接标题混标 ES20-Q1/ES20-Q 且价格未显示；苏宁 1099 元页为 ES20N-Q1/ES20-Q 混合 SKU，与头条同属苏宁，未计第二运营方" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-10
+  score: 65
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "1529 元落在轻智能马桶入门价位，淘宝同型号更低但坑距未标，按「持平」给 20 分"
+    durability:
+      score: 10
+      basis: "陶瓷体 + PP 盖板，页面标缓冲与停电冲水，本站未实测，按规则封顶 10 分"
+    repurchase:
+      score: 20
+      basis: "坐便器属耐用品，无固定耗材；座圈与阀件故障才需维修，长期成本可接受"
+    evidence:
+      score: 15
+      basis: "苏宁参数页与淘宝价格两个来源，但两平台都没有公开评分，按「单一来源评分/好评率」档给 15 分"
+  reasons:
+    - "1529 元，轻智能入门档"
+    - "内置水箱，低水压也能用"
+    - "停电可冲，水效 2 级"
+  caveats:
+    - "淘宝 1152.94 元未标坑距"
+    - "不含冲洗烘干"
+updated_at: 2026-11-10
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/itemcanshu/0071093906/000000012420720767.html"
+      checked_at: 2026-11-10
+      spec: "ES20-Q 坑距 305mm"
+      sample_basis: "参数页列出连体式、坑距 305mm、超漩式、水效 2 级、座圈加热、冲水量 3.0–6.0L"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "连体式，坑距 305mm（另有 400mm 在售）"
+        - "超漩式冲水，水效 2 级"
+      note: "官方渠道参数，不作口碑方向判定"
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/itemcanshu/0000000000/000000012445546571.html"
+      checked_at: 2026-11-11
+      spec: "ES20-Q 坑距 400mm"
+      sample_basis: "苏宁自营商品页标价 1529.00 元，页面写遥控冲水、低水压限制"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "1529.00 元 / 坑距 400mm"
+      note: "同一运营方的价格页，与上一条同组，不重复计独立来源"
+    - platform: "淘宝"
+      checked_at: 2026-11-10
+      spec: "ES20-Q 轻智能马桶"
+      sample_basis: "商品页 1152.94 元，未标坑距，未展示评分"
+      stance: unclear
+      independence: independent
+      group: "淘宝"
+      confidence: low
+      key_points:
+        - "1152.94 元"
+      note: "价格旁证；坑距未标，不能确认同规格；未找到可公开核对的页面（2026-11-12 复核）"
+    - platform: "天猫"
+      url: "https://www.taobao.com/list/item/710969561477.htm"
+      checked_at: 2026-11-10
+      spec: "ES20-Q 系列（多 SKU 合并页，含 400mm）"
+      sample_basis: "累计评价 600+，店铺 4.9；标签「性价比高 66 / 客服很耐心 74 / 智能功能好 62 / 安装体验有插曲 7」"
+      sample_note: "同链接混装 F90-P、F90-G、310L 等 SKU；400mm 坑距评价可见，但无法单独统计"
+      incentivized: unknown
+      stance: pro
+      independence: same-group
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "400mm 坑距有真实成交评价"
+        - "负向集中在安装环节（7 条标签）"
+      note: "与淘宝同属阿里，独立来源计数不重复"
+  summary:
+    - "苏宁自营 1529 元（坑距 400mm）"
+    - "淘宝同型号 1152.94 元，未标坑距"
+    - "天猫旗舰店 600+ 评价，店铺 4.9，多 SKU 合并"
+    - "无商品级评分；未找到 T3 评测，独立运营方仍只有 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-10
+    note: 新增收录；坑距 400mm 价格与 305mm 参数分别取自苏宁两个页面，未实测冲水与座圈加热
+  - date: 2026-11-10
+    note: 补天猫旗舰店评价页（600+ 评价、店铺 4.9，多 SKU 合并）；与淘宝同组不重复计独立来源；未找到 T3 评测
+  - date: 2026-11-11
+    note: 补苏宁 400mm 坑距参数页 url；页面价 1529.00 元与记录一致
+  - date: 2026-11-12
+    note: 已检索未找到同规格：京东 ES20-Q1/ES20-Q 混标链接价格不可直读，苏宁 1099 元页是同运营方的 ES20N-Q1 混合 SKU，400mm 第二平台明码仍未采到，维持 B 级

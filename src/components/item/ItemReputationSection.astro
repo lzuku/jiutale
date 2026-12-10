@@ -1,0 +1,161 @@
+---
+import { formatDate, type Item } from '../../lib/items';
+import type { getReputationAggregate, SourceTier, SourceView } from '../../lib/reputation';
+
+type ReputationAggregate = ReturnType<typeof getReputationAggregate>;
+
+interface Props {
+  item: Item;
+  rep: ReputationAggregate;
+  sourceGroups: { tier: SourceTier; label: string; items: SourceView[] }[];
+  stanceLabels: Record<'pro' | 'con' | 'mixed' | 'unclear', string>;
+}
+
+const { item, rep, sourceGroups, stanceLabels } = Astro.props;
+---
+
+    <section class="item-section" aria-labelledby="reputation-title">
+      <div class="item-section-heading"><span class="section-number">08</span><h2 id="reputation-title">{rep.sourceCount <= 1 ? '来源记录' : rep.independentCount <= 1 ? '来源对照（同方）' : '口碑与多源对照'}</h2></div>
+      <div class="item-section-content">
+        {item.reputation ? (
+          <>
+            {rep.sourceCount > 0 ? (
+              <>
+                <div class="rep-block rep-summary">
+                  <h3 id="source-consensus">多源一致</h3>
+                  <p class="rep-statline">
+                    <span><b>{rep.sourceCount}</b> 个来源</span>
+                    <span><b>{rep.independentCount}</b> 个独立来源</span>
+                    <span><b>{rep.platformCount}</b> 个平台</span>
+                  </p>
+                  {rep.hasConsensus ? (
+                    <>
+                      <p class="rep-lead">{rep.proCount} 个来源同向正面{rep.ratingMin !== null && rep.ratingMax !== null ? `，可读评分 ${rep.ratingMin}–${rep.ratingMax}/5` : ''}。</p>
+                      {rep.ratingMin !== null && rep.ratingMax !== null && (
+                        <p class="rep-footnote">评分按逐条口径，不做跨平台或跨规格加权。</p>
+                      )}
+                      <p class="rep-footnote">同向来源：{rep.proSources.map((s) => s.platform).join('、')}。</p>
+                      {rep.independentCount === 1 && (
+                        <p class="rep-footnote">这 {rep.sourceCount} 个来源同属一个运营方/生态，只能视为同方口径一致，不构成跨运营方共识。</p>
+                      )}
+                      {item.reputation.summary.length > 0 && (
+                        <>
+                          <p class="rep-label">编辑归纳</p>
+                          <ul class="rep-points">{item.reputation.summary.map((point) => <li>{point}</li>)}</ul>
+                        </>
+                      )}
+                    </>
+                  ) : rep.sourceCount === 1 ? (
+                    <p>仅 1 个来源，无法形成跨来源一致；单源信息只作参考，本页不按“多方整合”表述。</p>
+                  ) : (
+                    <p>{rep.sourceCount} 个来源中仅 {rep.proCount} 个可据评分判定方向，暂不构成跨来源一致；未提供评分或型号不对应的来源不做方向推断。</p>
+                  )}
+                </div>
+
+                <div class="rep-block">
+                  <h3 id="source-divergence">来源分歧</h3>
+                  {rep.divergences.length > 0 ? (
+                    <>
+                      <p class="rep-footnote">只呈现分歧，不判定谁对。</p>
+                      <ul class="rep-divergence-list">
+                        {rep.divergences.map((d) => (
+                          <li>
+                            <h4>
+                              {d.topic}
+                              {d.confidence && <span class:list={['conf-tag', `conf-${d.confidence}`]}>置信度 {d.confidence === 'high' ? '高' : d.confidence === 'medium' ? '中' : '低'}</span>}
+                            </h4>
+                            <ul class="rep-side-list">
+                              {d.sides.map((side) => (
+                                <li>
+                                  <strong>{side.platform}</strong>
+                                  <span>{side.claim}</span>
+                                  <span class="rep-side-basis">依据：{side.basis}</span>
+                                </li>
+                              ))}
+                            </ul>
+                            <p class="rep-footnote">为什么可能不一致：{d.why}</p>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  ) : rep.hasDisagreement ? (
+                    rep.divergencePoints.length > 0 ? (
+                      <ul>
+                        {rep.divergencePoints.map((d) => (
+                          <li>{d.point}：正面来源 {d.pro.map((s) => s.platform).join('、')}；反面来源 {d.con.map((s) => s.platform).join('、')}。</li>
+                        ))}
+                      </ul>
+                    ) : (
+                      <p>来源方向出现正面与反面（{rep.proCount} 正面 / {rep.conCount} 反面），但尚未采集到可逐条对照的要点，不补写结论。</p>
+                    )
+                  ) : (
+                    <p>
+                      当前来源未出现相反结论。
+                      {rep.ratingSpread !== null && rep.ratingSpread >= 0.2 && rep.ratingMinSource && rep.ratingMaxSource && (
+                        ` 可观察到评分口径差异 ${rep.ratingSpread} 分（${rep.ratingMinSource.platform}${rep.ratingMinSource.spec ? ` ${rep.ratingMinSource.spec}` : ''} ${rep.ratingMinSource.score} vs ${rep.ratingMaxSource.platform}${rep.ratingMaxSource.spec ? ` ${rep.ratingMaxSource.spec}` : ''} ${rep.ratingMaxSource.score}），方向一致，不构成相反结论。`
+                      )}
+                    </p>
+                  )}
+                </div>
+
+                <div class="rep-block rep-sources">
+                  <h3 id="source-matrix">来源明细</h3>
+                  <p class="rep-footnote">
+                    按层级分组：T1 官方与标准 → T4 社区分享，定义见<a class="text-link" href="/standards/">来源规范</a>。
+                    评分与评价数为平台公开页面显示值；未提供的字段标「未提供」，不做估算。
+                  </p>
+                  {item.last_reviewed_at && <p class="rep-footnote">上次复评：{formatDate(item.last_reviewed_at)}</p>}
+                  {sourceGroups.map((group) => (
+                    <div class="rep-tier">
+                      <h4 class="rep-tier-head">
+                        <span class:list={['tier-badge', `tier-badge--${group.tier.toLowerCase()}`]}>{group.tier}</span>
+                        <span class="rep-tier-label">{group.label}</span>
+                        <span class="rep-tier-count">{group.items.length} 条</span>
+                      </h4>
+                      <ul class="rep-source-cards">
+                        {group.items.map((s) => (
+                          <li class="rep-src">
+                            <div class="rep-src-head">
+                              <span class="rep-platform">{s.platform}</span>
+                              {s.tierFrom === 'default' && <span class="rep-flag">未登记平台 · 按 T4</span>}
+                              <span class:list={['rep-stance', `rep-stance--${s.stance ?? 'unclear'}`]}>{stanceLabels[s.stance ?? 'unclear']}</span>
+                            </div>
+                            <dl class="rep-facts">
+                              <div><dt>样本</dt><dd>{s.reviewCount !== undefined ? `${s.reviewCount.toLocaleString('en-US')} 条` : '未提供'}</dd></div>
+                              <div><dt>评分</dt><dd>{s.score !== undefined ? `${s.score.toFixed(1)}/5` : '未提供'}</dd></div>
+                              <div><dt>规格</dt><dd>{s.spec ?? '未标注'}</dd></div>
+                              <div><dt>采集</dt><dd>{s.checkedAt ? formatDate(s.checkedAt) : '未标注'}</dd></div>
+                              <div><dt>激励评价</dt><dd>{s.incentivized === 'yes' ? '是' : s.incentivized === 'no' ? '否' : '未标注'}</dd></div>
+                            </dl>
+                            {s.sampleBasis && <p class="rep-basis"><span class="rep-tag">依据</span>{s.sampleBasis}</p>}
+                            {s.sampleNote && <p class="rep-footnote">注：{s.sampleNote}</p>}
+                            {s.keyPoints.length > 0 ? (
+                              <ul class="rep-points">{s.keyPoints.map((point) => <li>{point}</li>)}</ul>
+                            ) : (
+                              <p class="rep-missing">未采集到评价结论</p>
+                            )}
+                            {s.note && <p class="rep-footnote">{s.note}</p>}
+                            <div class="rep-src-foot">
+                              {s.url ? <a class="source-link" href={s.url} target="_blank" rel="noopener noreferrer nofollow">查看来源</a> : <span class="rep-missing">未提供链接</span>}
+                            </div>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              </>
+            ) : (
+              <p>暂无来源记录。仅展示已实际采集并核对过的平台页面，不补写来源。</p>
+            )}
+            <p class="fine-print">
+              {item.reputation.method === '编辑摘要' && '以上为基于公开信息的编辑摘要，非原文转载；来源与采集时间见上。'}
+              {item.reputation.method === '读者反馈' && `来自本站读者表态与留言，样本 N=${item.votes.sample}。`}
+              {item.reputation.method === '官方接口' && `数据来自 ${item.reputation.sources[0]?.platform ?? '来源平台'} 平台开放接口。`}
+            </p>
+          </>
+        ) : (
+          <p>口碑数据收集中。我们会通过合规渠道（平台开放接口、可核验的公开页面记录或读者反馈）收集后再展示，不引用无法溯源的评价。</p>
+        )}
+      </div>
+    </section>

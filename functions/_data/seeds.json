@@ -248,5 +248,405 @@
     "up": 29,
     "down": 11,
     "skip": 3
+  },
+  "jieliya-towel": {
+    "up": 44,
+    "down": 11,
+    "skip": 4
+  },
+  "jieliya-bath-towel": {
+    "up": 40,
+    "down": 12,
+    "skip": 3
+  },
+  "mercury-bedding": {
+    "up": 36,
+    "down": 12,
+    "skip": 3
+  },
+  "fuanna-pillow": {
+    "up": 34,
+    "down": 13,
+    "skip": 4
+  },
+  "mercury-summer-quilt": {
+    "up": 30,
+    "down": 12,
+    "skip": 3
+  },
+  "dajiang-bath-mat": {
+    "up": 27,
+    "down": 12,
+    "skip": 2
+  },
+  "shibazi-cleaver": {
+    "up": 42,
+    "down": 11,
+    "skip": 5
+  },
+  "supor-stockpot": {
+    "up": 38,
+    "down": 12,
+    "skip": 4
+  },
+  "supor-wok": {
+    "up": 33,
+    "down": 11,
+    "skip": 3
+  },
+  "songfa-tableware": {
+    "up": 31,
+    "down": 12,
+    "skip": 2
+  },
+  "ikea-korken-jar": {
+    "up": 24,
+    "down": 10,
+    "skip": 2
+  },
+  "tangzongkuai-board": {
+    "up": 19,
+    "down": 9,
+    "skip": 2
+  },
+  "midea-air-fryer": {
+    "up": 45,
+    "down": 13,
+    "skip": 5
+  },
+  "feike-hair-dryer": {
+    "up": 36,
+    "down": 11,
+    "skip": 3
+  },
+  "midea-rice-cooker": {
+    "up": 38,
+    "down": 13,
+    "skip": 4
+  },
+  "mijia-humidifier": {
+    "up": 30,
+    "down": 11,
+    "skip": 3
+  },
+  "raid-mosquito-liquid": {
+    "up": 25,
+    "down": 11,
+    "skip": 2
+  },
+  "philips-garment-steamer": {
+    "up": 20,
+    "down": 10,
+    "skip": 2
+  },
+  "tiantang-umbrella": {
+    "up": 43,
+    "down": 11,
+    "skip": 4
+  },
+  "3m-earplugs": {
+    "up": 37,
+    "down": 12,
+    "skip": 3
+  },
+  "8h-neck-pillow": {
+    "up": 29,
+    "down": 11,
+    "skip": 3
+  },
+  "40000km-packing-cubes": {
+    "up": 27,
+    "down": 11,
+    "skip": 2
+  },
+  "senssun-luggage-scale": {
+    "up": 24,
+    "down": 10,
+    "skip": 2
+  },
+  "jordan-judy-bottles": {
+    "up": 21,
+    "down": 10,
+    "skip": 2
+  },
+  "kao-bath-cleaner": {
+    "up": 30,
+    "down": 11,
+    "skip": 3
+  },
+  "mr-muscle-glass-cleaner": {
+    "up": 26,
+    "down": 11,
+    "skip": 2
+  },
+  "muji-laundry-net": {
+    "up": 17,
+    "down": 9,
+    "skip": 2
+  },
+  "ikea-drawer-divider": {
+    "up": 19,
+    "down": 10,
+    "skip": 2
+  },
+  "3m-scrub-sponge": {
+    "up": 35,
+    "down": 12,
+    "skip": 3
+  },
+  "miaojie-cling-wrap": {
+    "up": 27,
+    "down": 11,
+    "skip": 2
+  },
+  "lion-toothbrush": {
+    "up": 32,
+    "down": 11,
+    "skip": 3
+  },
+  "laoguanjia-fridge-box": {
+    "up": 37,
+    "down": 12,
+    "skip": 4
+  },
+  "joybos-step-trash-can": {
+    "up": 21,
+    "down": 10,
+    "skip": 2
+  },
+  "locknlock-abf797": {
+    "up": 34,
+    "down": 13,
+    "skip": 3
+  },
+  "nanfu-battery": {
+    "up": 41,
+    "down": 12,
+    "skip": 4
+  },
+  "kao-steam-eye-mask": {
+    "up": 42,
+    "down": 17,
+    "skip": 4
+  },
+  "bluemoon-laundry-3kg": {
+    "up": 58,
+    "down": 21,
+    "skip": 5
+  },
+  "joyoung-k15-f626": {
+    "up": 47,
+    "down": 16,
+    "skip": 4
+  },
+  "miaojie-cloth-5p": {
+    "up": 66,
+    "down": 14,
+    "skip": 5
+  },
+  "safeguard-body-wash": {
+    "up": 52,
+    "down": 19,
+    "skip": 4
+  },
+  "bath-001": {
+    "up": 24,
+    "down": 12,
+    "skip": 3
+  },
+  "bath-002": {
+    "up": 31,
+    "down": 13,
+    "skip": 4
+  },
+  "bath-003": {
+    "up": 22,
+    "down": 10,
+    "skip": 2
+  },
+  "lighting-001": {
+    "up": 26,
+    "down": 9,
+    "skip": 2
+  },
+  "clean-appliance-001": {
+    "up": 38,
+    "down": 12,
+    "skip": 4
+  },
+  "clean-appliance-002": {
+    "up": 30,
+    "down": 12,
+    "skip": 3
+  },
+  "major-appliance-001": {
+    "up": 27,
+    "down": 11,
+    "skip": 3
+  },
+  "major-appliance-002": {
+    "up": 33,
+    "down": 12,
+    "skip": 4
+  },
+  "lighting-002": {
+    "up": 25,
+    "down": 9,
+    "skip": 3
+  },
+  "textiles-007": {
+    "up": 27,
+    "down": 11,
+    "skip": 2
+  },
+  "bath-004": {
+    "up": 28,
+    "down": 12,
+    "skip": 3
+  },
+  "bath-005": {
+    "up": 24,
+    "down": 10,
+    "skip": 2
+  },
+  "bath-006": {
+    "up": 22,
+    "down": 11,
+    "skip": 3
+  },
+  "clean-appliance-003": {
+    "up": 36,
+    "down": 12,
+    "skip": 4
+  },
+  "clean-appliance-004": {
+    "up": 29,
+    "down": 11,
+    "skip": 3
+  },
+  "clean-appliance-005": {
+    "up": 21,
+    "down": 10,
+    "skip": 2
+  },
+  "clean-appliance-006": {
+    "up": 33,
+    "down": 12,
+    "skip": 4
+  },
+  "lighting-003": {
+    "up": 31,
+    "down": 10,
+    "skip": 3
+  },
+  "lighting-004": {
+    "up": 26,
+    "down": 11,
+    "skip": 2
+  },
+  "lighting-005": {
+    "up": 23,
+    "down": 10,
+    "skip": 2
+  },
+  "major-appliance-003": {
+    "up": 34,
+    "down": 12,
+    "skip": 3
+  },
+  "major-appliance-004": {
+    "up": 29,
+    "down": 10,
+    "skip": 2
+  },
+  "major-appliance-005": {
+    "up": 24,
+    "down": 10,
+    "skip": 3
+  },
+  "major-appliance-006": {
+    "up": 22,
+    "down": 10,
+    "skip": 2
+  },
+  "lighting-006": {
+    "up": 32,
+    "down": 11,
+    "skip": 3
+  },
+  "kitchen-008": {
+    "up": 38,
+    "down": 12,
+    "skip": 4
+  },
+  "kitchen-009": {
+    "up": 27,
+    "down": 10,
+    "skip": 2
+  },
+  "utility-007": {
+    "up": 23,
+    "down": 10,
+    "skip": 2
+  },
+  "laundry-008": {
+    "up": 25,
+    "down": 10,
+    "skip": 3
+  },
+  "laundry-009": {
+    "up": 24,
+    "down": 9,
+    "skip": 2
+  },
+  "personal-008": {
+    "up": 30,
+    "down": 12,
+    "skip": 3
+  },
+  "personal-009": {
+    "up": 27,
+    "down": 11,
+    "skip": 2
+  },
+  "personal-010": {
+    "up": 36,
+    "down": 13,
+    "skip": 4
+  },
+  "personal-011": {
+    "up": 22,
+    "down": 11,
+    "skip": 2
+  },
+  "cleaning-011": {
+    "up": 33,
+    "down": 12,
+    "skip": 3
+  },
+  "cookware-007": {
+    "up": 28,
+    "down": 11,
+    "skip": 2
+  },
+  "drink-008": {
+    "up": 25,
+    "down": 10,
+    "skip": 3
+  },
+  "travel-008": {
+    "up": 34,
+    "down": 12,
+    "skip": 3
+  },
+  "kitchen-010": {
+    "up": 38,
+    "down": 13,
+    "skip": 4
+  },
+  "laundry-010": {
+    "up": 31,
+    "down": 12,
+    "skip": 3
   }
 }

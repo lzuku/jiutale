@@ -37,8 +37,8 @@ price_gaps:
   - { spec: "刀刃材质标号与硬度", note: "检索结果只写不锈钢发黑处理，未给出标号，未采集" }
   - { spec: "官方建议零售价", note: "未采集" }
 editor_pick:
-  tier: primary
-  category_rank: 1
+  tier: alternative
+  category_rank: 2
   decided_at: 2026-11-06
   score: 76
   score_breakdown:

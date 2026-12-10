@@ -1,0 +1,114 @@
+id: appliance-005
+name: 电热蚊香液 168 晚套装
+brand: 雷达
+model: 电热蚊香液 无香型 168 晚 3 瓶 + 1 无线加热器
+model_note: 本页只锁 3 瓶液加 1 只加热器的套装；单瓶替换装与有线加热器款不入头条。
+seo_title: 雷达电蚊香液 168 晚：26.9 元套装
+seo_description: 雷达电热蚊香液无香型套装，3 瓶液加 1 只无线加热器，标称 168 晚。天猫超市 26.9 元、1 万+人付款；京东自营同款 31.9 元。适合小户型单间，编辑给 68 分。
+category: appliance
+price_scope: 168 晚 3 瓶 + 1 器
+test_duration: 30天
+suitable_for: 单间或小两居、想用一套液体蚊香覆盖整个夏天的人。
+unsuitable_for: 大面积多房间、或对菊酯类成分敏感的人。
+pros:
+  - 天猫超市 26.9 元、1 万+人付款；京东自营 31.9 元
+  - 3 瓶液加 1 只无线加热器，标称 168 晚
+  - 无香型，卧室使用不额外加香
+cons:
+  - 京东自营 31.9 元，比天猫超市贵 5 元
+  - 168 晚为标称值，实际受房间通风与温度影响
+  - 农药类驱蚊产品，页面未标有效成分浓度
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "超威 无味补充液 + 加热器套装", price_range: "39.9", note: "同为液加器套装，天猫 39.9 元、4000+付款，比雷达贵 13 元" }
+  - { name: "超威 3 瓶 + 1 加热器", price_range: "24.9", note: "京东标 24.9 元、券后 9.16 元，价格更低但评价未采集" }
+aliases: [电蚊香, 蚊香液, 电热蚊香液, 雷达蚊香, 驱蚊液, 无味蚊香]
+countries:
+  - { country: "中国", channel: "天猫超市 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "天猫", spec: "雷达 168 晚 3 瓶 + 1 无线加热器", scope: headline, price_min: 26.9, price_max: 26.9, checked_at: 2026-11-09, note: "天猫超市 26.9 元" }
+  - { platform: "京东", spec: "雷达 168 晚 3 瓶 + 1 无线加热器 无香", scope: headline, price_min: 31.9, price_max: 31.9, checked_at: 2026-11-12, note: "什么值得买 11-12 记录京东自营同套装 31.9 元；未打开京东单品页复核" }
+price_gaps:
+  - { spec: "京东单品页当前直售价", note: "什么值得买记录 31.9 元，未打开京东单品页复核今日价" }
+  - { spec: "有效成分与浓度", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-09
+  score: 68
+  score_breakdown:
+    price_value:
+      score: 23
+      basis: "26.9 元含 3 瓶液与 1 只加热器，低于超威 39.9 元套装"
+    durability:
+      score: 15
+      basis: "加热器可用数年，液体按季消耗；加热器寿命页面未标"
+    repurchase:
+      score: 21
+      basis: "蚊香液是季节性消耗品，每年入夏都要补液，复购理由明确"
+    evidence:
+      score: 9
+      basis: "天猫 26.9 元与京东 31.9 元两个同套装价可核，另有同规格京东好评，证据中等"
+  reasons:
+    - "天猫超市 26.9 元"
+    - "3 瓶液加 1 只无线加热器"
+    - "标称 168 晚"
+  caveats:
+    - "京东套装价未采集"
+    - "有效成分浓度未标"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "天猫超市"
+      url: "https://mobile-phone.taobao.com/chanpin/26842ec34a03ea6020ed217ed8cf1451f78c1b21d8445274b427585e06996043.html"
+      checked_at: 2026-11-09
+      spec: "雷达 168 晚 3 瓶 + 1 器"
+      sample_basis: "页面显示 26.9 元、1 万+人付款，未显示评分"
+      stance: unclear
+      independence: independent
+      group: "阿里巴巴"
+      confidence: medium
+      key_points:
+        - "1 万+人付款"
+      note: "销量旁证，不作口碑方向判定"
+    - platform: "京东优评"
+      url: "https://yp.m.jd.com/131657bddc7cd15f3069.html"
+      checked_at: 2026-11-09
+      spec: "雷达 3 瓶替换装（非同套装）"
+      sample_basis: "优评页显示 98% 好评度"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "98% 好评度"
+      note: "好评对应替换装，与本页套装非同规格，只作品牌旁证"
+    - platform: "京东优评"
+      url: "https://yp.jd.com/1590154dd3e699d52bcaa.html"
+      checked_at: 2026-11-09
+      spec: "雷达 168 晚 3 瓶 + 1 器"
+      sample_basis: "京东优评页显示 98% 好评度；买家印象：毫无异味 1763、操作简便 1680、驱蚊效果佳 1251"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: high
+      key_points:
+        - "同套装 168 晚 3 瓶 + 1 器"
+        - "买家印象集中在无异味与驱蚊效果"
+      note: "评价数与套装规格均与页面一致"
+  summary:
+    - "天猫超市 26.9 元、1 万+人付款"
+    - "京东自营同套装 31.9 元"
+    - "3 瓶液 + 1 只无线加热器"
+    - "有效成分浓度未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测驱蚊时长与覆盖面积
+  - date: 2026-11-12
+    note: 补第二运营方：什么值得买记录京东自营同套装 31.9 元，记入头条价；未打开京东单品页复核

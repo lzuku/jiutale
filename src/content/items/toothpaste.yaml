@@ -24,16 +24,18 @@ comparisons:
   - { name: 低研磨牙膏, price_range: "20-40", note: "待核对：适用人群、成分与专业建议" }
 price_refs:
   - { platform: "京东", spec: "多效护理 120g 单支", scope: headline, price_min: 14.31, price_max: 14.31, checked_at: 2026-11-04, note: "转述来源（第三方爆料页），京东活动价（11-03），未直采" }
+  - { platform: "淘宝", spec: "舒适达 多效护理 120g 单支", scope: same-spec, price_min: 12.8, price_max: 12.8, checked_at: 2026-11-12, note: "淘宝『口腔宝贝』店 12.80 元、400+人付款；标题锁 120 克与多效护理，第三方店非旗舰店" }
   - { platform: "淘宝/天猫", spec: "天猫超市70g / 淘宝100g起", scope: cross-spec, price_min: 14.9, price_max: 15.4, checked_at: 2026-11-04, note: "转述来源；70g/100g 混列，未拆分" }
   - { platform: "拼多多", spec: "牙龈护理 100g+30g×2", scope: other-model, price_min: 16.03, price_max: 16.03, checked_at: 2026-11-04, note: "转述来源（附订单截图），牙龈护理系列，非本型号" }
 price_gaps:
   - { spec: "多效护理 70g", note: "与 100g 混列，未拆分" }
   - { spec: "多效护理 100g", note: "与 70g 混列，未拆分" }
   - { spec: "多效护理 180g", note: "在售规格，未采集到单支价" }
+  - { spec: "多效护理 120g 第二家零售价", note: "2026-11-12 复核：已补淘宝 12.80 元（120g 单支、400+付款）；苏宁只见到 100g 与组合装，120g 单支仍未采到；京东仍为转述价" }
 
 editor_pick:
   tier: alternative
-  category_rank: 5
+  category_rank: 9
   decided_at: 2026-11-04
   score: 65
   score_breakdown:
@@ -114,7 +116,9 @@ countries:
   - { country: "英国", channel: "英国亚马逊在售 £3.48 起", as_of: "2026-11" }
   - { country: "美国", channel: "美国沃尔玛/塔吉特在售", as_of: "2026-11" }
   - { country: "阿联酋等中东多国", channel: "Haleon 官方说明书（阿语区）", as_of: "2026-11" }
-last_reviewed_at: 2026-11-04
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-04
     note: 收录完成，未实测
+  - date: 2026-11-12
+    note: 补淘宝同规格价：多效护理 120g 单支 12.80 元、400+人付款，标题锁规格；第三方店非旗舰店，仅作第二运营方价格，未改分数

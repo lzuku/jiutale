@@ -5,6 +5,7 @@ import EvidenceBar from '../components/EvidenceBar.astro';
 import {
   categoryLabels,
   formatDate,
+  formatMonthDay,
   formatVoteCounts,
   getItems,
   getPicksByCategory,
@@ -30,7 +31,7 @@ const rankingSchema = {
     '@type': 'ListItem',
     position: index + 1,
     name: `${entry.data.brand} ${entry.data.name}`,
-    url: `${siteConfig.url.replace(/\/$/, '')}/items/${entry.id}`,
+    url: `${siteConfig.url.replace(/\/$/, '')}/items/${entry.id}/`,
   })),
 };
 ---
@@ -38,7 +39,7 @@ const rankingSchema = {
 <BaseLayout
   title="编辑推荐榜"
   schema={rankingSchema}
-  description="每个品类由编辑组按公开四维标准选出本月首选与备选；投票用于印证与复核，不改变推荐排序。打分拆解全部公开。"
+  description="每个品类按公开四维标准选出本月首选与备选；表态用于印证与复核，不改变推荐排序。打分拆解全部公开。"
 >
   <header class="page-band">
     <div class="container page-band-inner">
@@ -48,12 +49,41 @@ const rankingSchema = {
     </div>
   </header>
   <div class="container">
+    <section class="rank-summary" aria-labelledby="rank-summary-title">
+      <div class="section-head">
+        <div class="stitle">
+          <span class="stitle-en">// 一屏结论</span>
+          <h2 class="stitle-cn" id="rank-summary-title">18 个品类，本月首选一览</h2>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="rank-summary-table">
+          <thead><tr><th scope="col">品类</th><th scope="col">本月首选</th><th scope="col">同规格价</th><th scope="col">编辑打分</th><th scope="col">证据</th></tr></thead>
+          <tbody>
+            {categories.map((category) => {
+              const primary = getPicksByCategory(items, category).find((entry) => entry.data.editor_pick!.tier === 'primary');
+              if (!primary) {
+                return <tr><td>{categoryLabels[category]}</td><td colspan="4">本月首选评审中</td></tr>;
+              }
+              const p = getPriceHeadline(primary.data);
+              const ev = getEvidenceTier(primary.data);
+              return (
+                <tr>
+                  <td>{categoryLabels[category]}</td>
+                  <td><a href={`/items/${primary.id}/`}>{primary.data.brand} {primary.data.name}</a></td>
+                  <td class="num">{p ? `¥${p.text}` : '未采集'}</td>
+                  <td class="num">{primary.data.editor_pick!.score}</td>
+                  <td><span class:list={['evidence-badge', `evidence-badge--${ev.tier.toLowerCase()}`]}>{ev.label}</span></td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
     <aside class="method-note" aria-label="推荐口径">
-      <strong>推荐口径 · 看榜前请读</strong>
-      <p>每个品类由编辑组按同一套四维标准打分：价格与规格匹配、耐用与做工、复购与耗材成本、公开证据充分度，各 25 分，满分 100。分数最高的为「本月首选」，其余为「备选」。</p>
-      <p>投票用于印证与复核，不改变推荐排序。某件商品样本满 10 且认可率低于 40% 时，自动标记「复核中」，复核结果公开。复评周期：完成实测的条目每 30 天复评一次。详见 <a href="/standards#editor-pick">方法论</a>。</p>
-      <p>价格为采集日快照，随活动与会员权益变动，仅供比较参考。</p>
-      <p>本站只做推荐与评选，不提供购物链接，不参与交易，不接受厂商合作与付费上榜。</p>
+      <strong>推荐口径</strong>
+      <p>18 个品类用同一套四维打分（价格与规格、耐用与做工、复购与耗材、公开证据，各 25 分），最高分为本月首选；表态只作印证、不改变排序，样本满 10 且认可率低于 40% 自动进入复核。价格为采集日快照，本站不参与交易、不接受付费上榜。<a href="/standards/#editor-pick">看完整方法论</a></p>
       {siteConfig.seedSample && <p class="seed-note">{siteConfig.seedLabel}</p>}
       <p><button type="button" class="button button-secondary" data-copy-link>复制本页链接</button></p>
     </aside>
@@ -70,16 +100,16 @@ const rankingSchema = {
           <div class="section-head">
             <div class="stitle">
               <span class="stitle-en">// {categoryLabels[category]}</span>
-              <h2 class="stitle-cn" id={`pick-${category}`}>{categoryLabels[category]} · 本月推荐{decidedAt ? <small class="pick-decided">评定于 {formatDate(decidedAt)}</small> : null}<svg class="stitle-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" fill="none" stroke-width="1.5" /></svg></h2>
+              <h2 class="stitle-cn" id={`pick-${category}`}>{categoryLabels[category]} · 本月首选{decidedAt ? <small class="pick-decided">评定于 {formatDate(decidedAt)}</small> : null}<svg class="stitle-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" fill="none" stroke-width="1.5" /></svg></h2>
             </div>
-            <a class="text-link" href={`/items/c/${category}`}>该品类全部收录</a>
+            <a class="text-link" href={`/items/c/${category}/`}>该品类全部收录</a>
           </div>
           {primary ? (
             <article class="pick-primary corner-frame" data-live-slug={primary.id}>
               <div class="pick-primary-main">
                 <span class="pick-tier">本月首选 · 品类第 1</span>
                 <span class:list={['evidence-badge', `evidence-badge--${primaryEvidence!.tier.toLowerCase()}`]}>{primaryEvidence!.label}</span>
-                <h3><a href={`/items/${primary.id}`}><span class="title-group"><b>{primary.data.brand}</b> <span class="tt-name">{primary.data.name}</span></span></a></h3>
+                <h3><a href={`/items/${primary.id}/`}><span class="title-group"><b>{primary.data.brand}</b> <span class="tt-name">{primary.data.name}</span></span></a></h3>
                 <p class="pick-spec"><span class="item-model">{primary.data.model}</span></p>
                 {primary.data.suitable_for && <p class="pick-suitable">适合：{primary.data.suitable_for}</p>}
                 <ul class="pick-reasons">
@@ -118,7 +148,7 @@ const rankingSchema = {
                     <div class="pick-alt-head">
                       <span class="pick-tier pick-tier-alt">备选 · 品类第 {pick.category_rank}</span>
                       <span class:list={['evidence-badge', `evidence-badge--${ev.tier.toLowerCase()}`]}>{ev.label}</span>
-                      <h3><a href={`/items/${entry.id}`}><span class="title-group"><b>{entry.data.brand}</b> <span class="tt-name">{entry.data.name}</span></span></a></h3>
+                      <h3><a href={`/items/${entry.id}/`}><span class="title-group"><b>{entry.data.brand}</b> <span class="tt-name">{entry.data.name}</span></span></a></h3>
                       <span class="pick-alt-score">编辑打分 <strong>{pick.score}</strong></span>
                     </div>
                     <p class="pick-spec"><span class="item-model">{entry.data.model}</span></p>
@@ -153,7 +183,7 @@ const rankingSchema = {
                       <div class="pick-alt-head">
                         <span class="pick-tier pick-tier-alt">备选 · 品类第 {pick.category_rank}</span>
                         <span class:list={['evidence-badge', `evidence-badge--${ev.tier.toLowerCase()}`]}>{ev.label}</span>
-                        <h3><a href={`/items/${entry.id}`}><span class="title-group"><b>{entry.data.brand}</b> <span class="tt-name">{entry.data.name}</span></span></a></h3>
+                        <h3><a href={`/items/${entry.id}/`}><span class="title-group"><b>{entry.data.brand}</b> <span class="tt-name">{entry.data.name}</span></span></a></h3>
                         <span class="pick-alt-score">编辑打分 <strong>{pick.score}</strong></span>
                       </div>
                       <p class="pick-spec"><span class="item-model">{entry.data.model}</span></p>
@@ -189,21 +219,22 @@ const rankingSchema = {
         </div>
       </div>
       <p class="section-desc">100 件规模下不再铺整卡，改为紧凑目录：品牌、商品、价格与表态人数一行读完。选择分类可筛选。</p>
-      <div class="filter-chips" aria-label="按分类筛选">
-        <a href="/rankings#archive" data-filter="all" data-label="全部" class="is-active">全部</a>
-        {categories.map((category) => <a href={`/rankings?category=${category}#archive`} data-filter={category} data-label={categoryLabels[category]}>{categoryLabels[category]}</a>)}
+      <div class="filter-chips" role="group" aria-label="按分类筛选">
+        <a href="/rankings/#archive" data-filter="all" data-label="全部" class="is-active">全部</a>
+        {categories.map((category) => <a href={`/rankings?category=${category}/#archive`} data-filter={category} data-label={categoryLabels[category]}>{categoryLabels[category]}</a>)}
       </div>
       <p class="archive-status" id="archive-status" aria-live="polite">显示全部 {archive.length} 件收录商品</p>
+      <noscript><p class="archive-status">未启用脚本时分类筛选不生效，下面列出全部收录商品。</p></noscript>
       <ul class="archive-rows" id="archive-list">
         {archive.map((entry) => {
           const price = getPriceHeadline(entry.data);
           return (
             <li class="archive-row js-category-item" data-category={entry.data.category}>
-              <a class="archive-row-main" href={`/items/${entry.id}`}>
+              <a class="archive-row-main" href={`/items/${entry.id}/`}>
                 <span class="archive-row-brand">{entry.data.brand}</span>
                 <span class="archive-row-name">{entry.data.name}</span>
               </a>
-              <span class="archive-row-meta">{categoryLabels[entry.data.category]} · {price ? `¥${price.text}` : '未采集'}</span>
+              <span class="archive-row-meta">{categoryLabels[entry.data.category]} · {price ? `¥${price.text} · 采集 ${formatMonthDay(price.date)}` : '未采集'}</span>
               <span class="archive-row-live" data-live-counts><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></span>
             </li>
           );
@@ -217,22 +248,67 @@ const rankingSchema = {
     const params = new URLSearchParams(window.location.search);
     const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-filter]'));
     const allowed = ['all', ...links.map((link) => link.dataset.filter!).filter((key) => key && key !== 'all')];
-    const requested = params.get('category') ?? 'all';
-    const selected = allowed.includes(requested) ? requested : 'all';
     const labels: Record<string, string> = {};
     links.forEach((link) => { if (link.dataset.filter) labels[link.dataset.filter] = link.dataset.label ?? link.dataset.filter; });
-    let visible = 0;
-    document.querySelectorAll<HTMLElement>('.js-category-item').forEach((card) => {
-      const show = selected === 'all' || card.dataset.category === selected;
-      card.hidden = !show;
-      if (show) visible += 1;
-    });
-    links.forEach((link) => {
-      link.classList.toggle('is-active', link.dataset.filter === selected);
-    });
     const status = document.querySelector<HTMLElement>('#archive-status');
-    if (status) status.textContent = `${labels[selected] ?? '全部'}分类 · 显示 ${visible} 件收录商品`;
     const empty = document.querySelector<HTMLElement>('#category-empty');
-    if (empty) empty.hidden = visible !== 0;
+    const archive = document.getElementById('archive');
+
+    const apply = (key: string, updateUrl = false) => {
+      const selected = allowed.includes(key) ? key : 'all';
+      let visible = 0;
+      document.querySelectorAll<HTMLElement>('.js-category-item').forEach((card) => {
+        const show = selected === 'all' || card.dataset.category === selected;
+        card.hidden = !show;
+        if (show) visible += 1;
+      });
+      links.forEach((link) => {
+        const on = link.dataset.filter === selected;
+        link.classList.toggle('is-active', on);
+        if (on) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      });
+      if (status) status.textContent = `${labels[selected] ?? '全部'}分类 · 显示 ${visible} 件收录商品`;
+      if (empty) empty.hidden = visible !== 0;
+      if (updateUrl) {
+        try {
+          const next = selected === 'all' ? '/rankings#archive' : `/rankings?category=${selected}#archive`;
+          // 与原先整页链接一致：每次筛选留一条历史，浏览器后退可回到上一筛选
+          history.pushState(null, '', next);
+        } catch {}
+      }
+    };
+
+    // 首屏按 URL 参数还原筛选；无脚本时仍由链接整页打开，下面列出全部
+    apply(params.get('category') ?? 'all');
+
+    links.forEach((link) => {
+      link.addEventListener('click', (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+        e.preventDefault();
+        apply(link.dataset.filter!, true);
+        // 从页面顶部点筛选时，立即落到目录区；已经在目录区就不打断当前滚动位置
+        if (archive) {
+          const r = archive.getBoundingClientRect();
+          if (r.top < 0 || r.top > window.innerHeight - 80) {
+            archive.scrollIntoView({ block: 'start', behavior: 'instant' as ScrollBehavior });
+          }
+        }
+      });
+    });
+
+    addEventListener('popstate', () => {
+      const key = new URLSearchParams(location.search).get('category') ?? 'all';
+      apply(key);
+    });
   </script>
+<style>
+  .rank-summary { margin: 24px 0 28px; }
+  .rank-summary-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .rank-summary-table th,
+  .rank-summary-table td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--c-line, rgba(0, 0, 0, .12)); white-space: nowrap; }
+  .rank-summary-table th { font-size: 11px; letter-spacing: .1em; color: var(--c-ink-3, #6b7280); }
+  .rank-summary-table td.num { font-variant-numeric: tabular-nums; }
+  .rank-summary-table td a { text-decoration: underline; text-underline-offset: 2px; }
+</style>
 </BaseLayout>

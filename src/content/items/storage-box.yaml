@@ -3,7 +3,7 @@ name: 带盖收纳盒
 brand: 宜家
 model: SAMLA 5L
 image:
-  src: /images/ikea-samla-5l.jpg
+  src: /images/storage-003-commons.jpg
   alt: 宜家代尔夫特店内 SAMLA 透明收纳盒陈列与价签（系列陈列，非 5L 单品特写）
   credit: Donald Trung Quoc Don / Wikimedia Commons
   license: CC BY-SA 4.0
@@ -36,6 +36,7 @@ price_refs:
 price_gaps:
   - { spec: "SAMLA 11L 附盖", note: "混列未单列，未采集" }
   - { spec: "SAMLA 22L 附盖", note: "混列未单列，未采集" }
+  - { spec: "SAMLA 5L 附盖第二家零售价", note: "2026-11-12 复核：淘宝 29.90 元代购为 5/11/22/45/65L 混列、7.00 元标题未锁容量；宜家新加坡/爱沙尼亚站同属宜家自营；已检索未找到第二运营方" }
 
 editor_pick:
   tier: primary
@@ -122,7 +123,9 @@ countries:
   - { country: "沙特阿拉伯", channel: "宜家沙特官网在售", as_of: "2026-11" }
   - { country: "中国台湾", channel: "宜家台湾官网在售", as_of: "2026-11" }
   - { country: "日本", channel: "宜家日本官网在售", as_of: "2026-11" }
-last_reviewed_at: 2026-11-04
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-04
     note: 收录完成，未实测
+  - date: 2026-11-12
+    note: 已检索未找到同规格第二运营方：淘宝代购容量混列，海外宜家站同属宜家自营；维持 C 级

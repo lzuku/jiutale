@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const fields = [
+  ['slug', 'string', '单品页地址片段，对应 /items/{slug}/'],
+  ['name / brand / model', 'string', '商品名、品牌、型号；无型号时写「无型号标注」'],
+  ['category / category_label', 'string', '品类键与中文名'],
+  ['price', 'object | null', '同规格价：text、min、max、currency、scope、checked_at；未采集为 null'],
+  ['price_scope', 'string | null', '价格对应的规格说明（如「6 片装」）'],
+  ['scores', 'object | null', '四项打分各 0–25：price_value、durability、repurchase、evidence，附 basis'],
+  ['total_score', 'number | null', '四项合计，0–100'],
+  ['evidence', 'object', '证据等级 tier（A/B/C）、中文 label、独立来源数 source_count'],
+  ['platforms', 'string[]', '计入证据的平台或运营方'],
+  ['test_status', 'string', '实测状态：未开始实测 / 实测中 / 已实测 N 天'],
+  ['checked_at', 'string | null', '价格采集日（YYYY-MM-DD）'],
+  ['updated_at / last_reviewed_at', 'string', '条目更新日与最近复评日'],
+  ['conclusion', 'string', '一句结论：本月首选 / 编辑备选 / 未入选 + 非价格理由'],
+  ['url', 'string', '站内相对地址'],
+];
+---
+
+<BaseLayout
+  fullTitle="公开数据集｜就它了"
+  description="就它了的全量机器可读数据集：130 件商品的同规格价、四项打分、证据等级与采集日期。构建时从源文件生成，JSON 格式，CC BY 4.0 许可。"
+>
+  <div class="container narrow">
+    <p class="page-kicker">// 公开数据</p>
+    <h1>公开数据集</h1>
+    <p class="lead">全站 130 件商品的结论、同规格价、四项打分与证据等级，一份 JSON。每次构建从源文件重新生成，不手工维护。</p>
+
+    <p class="download-row">
+      <a class="button button-primary" href="/data/items.json">下载 items.json</a>
+      <span>约 215 KB · 构建时生成 · 随站点更新</span>
+    </p>
+
+    <h2>字段说明</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>字段</th><th>类型</th><th>含义</th></tr></thead>
+        <tbody>
+          {fields.map(([name, type, desc]) => (
+            <tr><td><code>{name}</code></td><td>{type}</td><td>{desc}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>怎么用</h2>
+    <p>数据集顶层是 <code>_meta</code> 与 <code>items</code>。价格只保留同规格价（<code>scope=headline</code>），跨规格、异包装与批发渠道不并入；没有采集到价格的条目 <code>price</code> 为 <code>null</code>，不填估值。</p>
+    <p>打分与证据等级和页面完全同源：证据 A 需至少 3 个独立来源且同规格价可核，B 为 2 个，C 为 1 个或仅官方参数。分数是编辑量表结果，不代表性能实测。</p>
+
+    <h2>更新方式</h2>
+    <p>源文件在仓库的 <code>src/content/items/*.yaml</code>，每次 <code>deploy</code> 构建时生成 <code>/data/items.json</code>，因此文件里的 <code>generated_at</code> 就是当次构建时间。复评、补价、改结论都会反映在下一版数据里。</p>
+
+    <h2>许可与引用</h2>
+    <p>数据以 CC BY 4.0 提供，引用请署名「就它了 jiutale.net」并链回本页。价格是采集日快照，不是实时报价；引用时请保留 <code>checked_at</code>。</p>
+
+    <p class="back-row"><a href="/standards/">看统计与选品口径</a> · <a href="/changes/">看本月变动</a></p>
+  </div>
+</BaseLayout>
+
+<style>
+  .narrow { max-width: 900px; }
+  .page-kicker { margin: 24px 0 6px; font-size: 11px; letter-spacing: .18em; font-weight: 700; opacity: .7; }
+  h1 { margin: 0 0 10px; font-size: clamp(30px, 4vw, 44px); }
+  .lead { margin: 0 0 18px; font-size: 16px; line-height: 1.8; opacity: .88; }
+  .download-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0 0 26px; }
+  .download-row span { font-size: 13px; opacity: .7; }
+  h2 { margin: 30px 0 8px; font-size: 20px; }
+  p { line-height: 1.85; }
+  code { font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid rgba(127, 127, 127, .25); vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .1em; opacity: .7; }
+  .table-wrap { overflow-x: auto; }
+  .back-row { margin: 30px 0 40px; }
+</style>

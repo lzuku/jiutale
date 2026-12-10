@@ -1,0 +1,111 @@
+id: appliance-004
+name: 米家加湿器 2（4L）
+brand: 小米
+model: 米家加湿器 2 MJJSQ02LX 4L
+model_note: 本页只锁 4L 版本；米家加湿器 2 增强版与 4.5L 款不入头条。
+seo_title: 米家加湿器 2：99 元 4L 上加水
+seo_description: 米家加湿器 2（MJJSQ02LX），4L 水箱、300mL/h、20W，上加水并标 99.9% 银离子抗菌。小米商城 99 元，京东第三方 97 元。适合 20㎡ 内卧室，编辑列为小家电备选（73 分）。
+category: appliance
+price_scope: MJJSQ02LX 4L
+test_duration: 30天
+suitable_for: 20㎡ 内卧室、想用百元内解决秋冬干燥的人。
+unsuitable_for: 大客厅、需要 App 恒湿控制或要热雾的人。
+pros:
+  - 小米商城 99 元、京东第三方 97 元
+  - 4L 水箱、300mL/h、20W，上加水不用搬桶
+  - 页面标 99.9% 银离子抗菌
+cons:
+  - 机械式控制，无 App 与湿度设定
+  - 出雾式，水质硬时可能留白粉
+  - 净重 2kg，移动需整机搬
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "德尔玛 DEM-F600 5L", price_range: "79", note: "容量大 1L，京东历史价 79 元，比米家便宜 20 元" }
+  - { name: "德尔玛 DEM-F628S 5L", price_range: "139", note: "同为 5L，参考价 139 元，贵 40 元" }
+aliases: [加湿器, 米家加湿器, 上加水加湿器, 卧室加湿器, 4L加湿器, 小米加湿器]
+countries:
+  - { country: "中国", channel: "小米商城 / 小米有品 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "小米商城", spec: "米家加湿器 2 4L", scope: headline, price_min: 99.0, price_max: 99.0, checked_at: 2026-11-09, note: "小米商城 99 元" }
+  - { platform: "京东", spec: "米家加湿器 2 4L", scope: headline, price_min: 97.0, price_max: 97.0, checked_at: 2026-11-09, note: "京东发货的第三方采购页 97 元，非自营" }
+price_gaps:
+  - { spec: "雾化方式与滤芯", note: "页面未标是否需更换滤芯，未采集" }
+  - { spec: "噪音值", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-09
+  score: 73
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "97–99 元买 4L 上加水，单升约 25 元，低于德尔玛 5L 款单价"
+    durability:
+      score: 17
+      basis: "超声波雾化片为易耗件，水质硬会缩短寿命，页面未标更换周期"
+    repurchase:
+      score: 16
+      basis: "加湿器按季使用，2–3 年更换一次，复购频率低"
+    evidence:
+      score: 18
+      basis: "小米商城与京东第三方两处有价，京东价来源非自营，评价数未采集"
+  reasons:
+    - "小米商城 99 元"
+    - "4L 上加水，300mL/h"
+    - "标 99.9% 银离子抗菌"
+  caveats:
+    - "机械式，无 App"
+    - "出雾式对水质敏感"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "小米商城"
+      url: "https://m.mi.com/commodity/detail/16312"
+      checked_at: 2026-11-09
+      spec: "米家加湿器 2 4L"
+      sample_basis: "商城页面列出 99 元、4L、300mL/h、20W 与上加水结构"
+      stance: unclear
+      independence: independent
+      group: "小米"
+      confidence: high
+      key_points:
+        - "4L / 300mL/h"
+      note: "官方参数与价格，不作口碑方向判定"
+    - platform: "小米有品"
+      url: "https://www.xiaomiyoupin.com/detail?gid=155884"
+      checked_at: 2026-11-09
+      spec: "米家加湿器 2 4L"
+      sample_basis: "有品页面同款标价 99 元"
+      stance: unclear
+      independence: same-group
+      group: "小米"
+      confidence: medium
+      key_points:
+        - "同价 99 元"
+      note: "与小米商城同组，不额外增加独立来源数"
+    - platform: "京东优评"
+      url: "https://yp.jd.com/6196dcbddf58005645ce.html"
+      checked_at: 2026-11-09
+      spec: "米家加湿器 2 4L（MJJSQ06DY）"
+      sample_basis: "京东优评页显示 98% 好评度；买家印象：容量适宜 2020、非常好用 1932、声音很轻 384"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: high
+      key_points:
+        - "同型号 MJJSQ06DY 好评度 98%"
+        - "买家印象集中在容量与静音"
+      note: "评价数与型号均与页面一致"
+  summary:
+    - "小米商城 99 元、京东第三方 97 元"
+    - "4L、300mL/h、20W"
+    - "滤芯与噪音值未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测加湿量与噪音

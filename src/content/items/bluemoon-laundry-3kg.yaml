@@ -1,0 +1,97 @@
+id: laundry-007
+name: 深层洁净护理洗衣液 自然清香 3kg
+brand: 蓝月亮
+model: 深层洁净护理洗衣液 自然清香 3kg/瓶
+model_note: 本页只锁 3kg 单瓶装；1kg、1kg×2、补充装与 16 斤整箱不入头条。
+seo_title: 蓝月亮深层洁净洗衣液 3kg：49.9 元起
+seo_description: 蓝月亮深层洁净护理洗衣液自然清香 3kg/瓶，苏宁 59.88 元、淘宝 49.90 元。适合机洗家庭常备大桶，编辑列为衣物护理备选（62 分）。
+category: laundry
+price_scope: 3kg 单瓶
+test_duration: 30天
+suitable_for: 习惯机洗、想按大桶补货、对香型没有特殊要求的人。
+unsuitable_for: 只洗婴幼儿衣物、或需要无香配方的人。
+pros:
+  - 苏宁 59.88 元、淘宝 49.90 元，3kg 大桶有两条价格
+  - 深层洁净款主打去污，日常机洗够用
+  - 3kg 瓶装比小袋补充装少一次分装
+cons:
+  - 两平台价差约 10 元，低价在第三方店
+  - 自然清香仍有留香，无香需求要另选
+  - 两平台都没有公开评分，口碑无法交叉核对
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "碧浪 除菌洗衣液 3kg", price_range: "已收录", note: "同为 3kg 大桶，碧浪主打除菌，蓝月亮主打深层洁净" }
+  - { name: "奥妙 三合一洗衣凝珠 54 颗", price_range: "34.9", note: "凝珠胜在定量，按单次成本算比 3kg 洗衣液高" }
+aliases: [蓝月亮洗衣液, 洗衣液3kg, 深层洁净, 大桶洗衣液, 自然清香洗衣液]
+countries:
+  - { country: "中国", channel: "苏宁 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "深层洁净护理洗衣液 自然清香 3kg/瓶", scope: headline, price_min: 59.88, price_max: 59.88, checked_at: 2026-11-10, note: "苏宁商品页标价 59.88 元，3kg/瓶" }
+  - { platform: "淘宝", spec: "蓝月亮洗衣液 3kg 瓶装", scope: headline, price_min: 49.90, price_max: 49.90, checked_at: 2026-11-10, note: "蓝月亮清洁馆商品页 49.90 元，300+ 人付款；标题同时含自然清香与薰衣草，香型未逐一核实" }
+  - { platform: "苏宁易购", spec: "深层洁净洗衣液 3kg 薰衣草香", scope: same-spec, price_min: 59.90, price_max: 59.90, checked_at: 2026-11-10, note: "同一 3kg 规格的薰衣草香款 59.90 元，香型不同，仅作同规格旁证" }
+price_gaps:
+  - { spec: "3kg 单瓶 2026-11 京东自营价", note: "未采集，京东商品页价格未渲染" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-10
+  score: 62
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "3kg 49.90–59.88 元，折合 16.6–20 元/kg，与大桶洗衣液常态价持平，给 20 分"
+    durability:
+      score: 10
+      basis: "液体耗材无耐久结构；本站未实测去污表现，按打分规则封顶 10 分"
+    repurchase:
+      score: 22
+      basis: "洗衣液属高频复购，大桶补货周期稳定；两平台常年有货，补货方便"
+    evidence:
+      score: 10
+      basis: "两个平台同规格价可核，但都没有公开评分与评价数，按量表只给 10 分"
+  reasons:
+    - "3kg 大桶两条平台价可核"
+    - "苏宁 59.88 元、淘宝 49.90 元"
+    - "深层洁净款适合日常机洗"
+  caveats:
+    - "低价在第三方店，需核对香型"
+    - "无公开评分"
+updated_at: 2026-11-10
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0000000000/12396465923.html"
+      checked_at: 2026-11-10
+      spec: "自然清香 3kg/瓶"
+      sample_basis: "商品页列出规格与 59.88 元价格，未显示评分或评价数"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "3kg/瓶在售"
+      note: "官方参数与价格，不作口碑方向判定"
+    - platform: "淘宝"
+      checked_at: 2026-11-10
+      spec: "3kg 瓶装"
+      sample_basis: "商品列表显示 49.90 元、300+ 人付款，未展示评分"
+      stance: unclear
+      independence: independent
+      group: "淘宝"
+      confidence: low
+      key_points:
+        - "49.90 元 / 3kg"
+      note: "付款人数不是评价数，不当作口碑证据；未找到可公开核对的页面（2026-11-12 复核）"
+  summary:
+    - "苏宁 59.88 元，淘宝 49.90 元"
+    - "两平台均无公开评分"
+    - "香型在不同 listing 间有差异，已单独标注"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-10
+review_log:
+  - date: 2026-11-10
+    note: 新增收录；价格为两平台商品页快照，未实测去污与留香

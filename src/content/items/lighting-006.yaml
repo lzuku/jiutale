@@ -1,0 +1,102 @@
+id: lighting-006
+name: 立式学习灯
+brand: 小米
+model: 米家立式学习灯 2
+model_note: 本页只锁米家立式学习灯 2 白色标准款；上一代立式学习灯与台灯款不入头条。
+seo_title: 米家立式学习灯 2：2235 元的全光谱落地灯
+seo_description: 米家立式学习灯 2，立式落地、全光谱灯珠、AI 智能调整学习光，页面标「均匀柔光亮全屋」。有品 2235 元（原价 2499 元），淘宝渠道页 2126–2248 元。编辑列为照明备选（60 分）。
+category: lighting
+price_scope: 米家立式学习灯 2 白色
+test_duration: 30天
+suitable_for: 儿童书桌、客厅阅读角，想要落地式大面积照明而不占桌面的人。
+unsuitable_for: 需要台灯、夹灯或只照一小块桌面的人。
+pros:
+  - 有品 2235 元，页面标原价 2499 元
+  - 全光谱灯珠，AI 智能调整学习光
+  - 立式落地，不占书桌面积
+cons:
+  - 只有有品一个平台给明码，淘宝渠道价未锁商家
+  - 页面未列照度、显色指数与蓝光等级的具体数值
+  - 2235 元的价格是普通台灯的数十倍
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "米家台灯 2", price_range: "79", note: "小米商城 79 元，桌面台灯，照明面积小于本条" }
+  - { name: "米家立式学习灯 1 代", price_range: "未采集", note: "上一代立式灯，价格未采集，灯珠方案与本条不同" }
+aliases: [立式灯, 落地灯, 学习灯, 护眼灯, 大路灯, 米家立式学习灯]
+countries:
+  - { country: "中国", channel: "小米有品 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "小米有品", spec: "米家立式学习灯 2 白色", scope: headline, price_min: 2235, price_max: 2235, checked_at: 2026-11-11, note: "有品页面 2235 元、原价 2499 元，标小米自营、7 天无理由" }
+  - { platform: "淘宝", spec: "米家立式学习灯 2 白色", scope: headline, price_min: 2248, price_max: 2248, checked_at: 2026-11-11, note: "淘宝渠道页显示 2126–2248 元，取同型号最高价 2248 并入头条，未锁定单一商家" }
+price_gaps:
+  - { spec: "照度、显色指数与蓝光等级", note: "有品页只写全光谱与 AI 调光，未列具体数值，未采集" }
+  - { spec: "淘宝单一商家到手价", note: "渠道页混列多个卖家，未锁定单品页，不单列" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-11
+  score: 59
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "2235 元的立式全光谱灯处于同档中位，页面标原价 2499 元，按「持平」给 20 分"
+    durability:
+      score: 10
+      basis: "LED 灯珠与立式结构来自页面，本站未实测光衰，按规则封顶 10 分"
+    repurchase:
+      score: 15
+      basis: "LED 有光衰，通常数年更换一次，属需定期更换但成本一般"
+    evidence:
+      score: 14
+      basis: "有品自营价 + 淘宝渠道价可交叉，但两处都没有公开评分，按量表给 14 分"
+  reasons:
+    - "2235 元，原价 2499 元"
+    - "全光谱，AI 调光"
+    - "立式落地不占桌面"
+  caveats:
+    - "缺照度与显色数值"
+    - "淘宝价未锁商家"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "小米有品"
+      url: "https://www.xiaomiyoupin.com/detail?gid=182791"
+      checked_at: 2026-11-11
+      spec: "米家立式学习灯 2 白色"
+      sample_basis: "有品页面 2235 元、原价 2499 元，标全光谱、AI 智能调整学习光、小米自营"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "小米"
+      confidence: high
+      key_points:
+        - "2235 元"
+        - "原价 2499 元"
+      note: "官方渠道价格与卖点，不含评价方向"
+    - platform: "淘宝"
+      url: "https://mobile-phone.taobao.com/chanpin/59fbd96e21ec10513c3d3d06917b38694c2d19138aefb64764a4a77f4612675f.html"
+      checked_at: 2026-11-11
+      spec: "米家立式学习灯 2"
+      sample_basis: "淘宝渠道页显示同型号 2126–2248 元、页面更新时间 2026-11-11 10:00"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "2126–2248 元"
+      note: "渠道聚合页，未锁定单一商家，仅作价格旁证"
+  summary:
+    - "有品 2235 元，原价 2499 元"
+    - "淘宝渠道页 2126–2248 元"
+    - "两处均无公开评分"
+    - "未找到同型号第三方实测，独立运营方 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自有品商品页与淘宝渠道页，未实测照度、显色与频闪

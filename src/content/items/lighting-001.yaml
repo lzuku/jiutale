@@ -1,0 +1,107 @@
+id: lighting-001
+name: 高显色嵌入式筒灯
+brand: 欧普照明
+model: 铂钻5代 开孔7-8cm Ra90
+model_note: 本页锁铂钻5代高显色筒灯合集（开孔 7–8cm）；同店 11W 4 寸款与三色变光款不入头条。
+seo_title: 欧普 铂钻5代 筒灯：18.6 元起的 Ra90 款
+seo_description: 欧普照明铂钻5代高显色筒灯，铝材、开孔 7–8cm、色温 3300–5000K 自然光、标 Ra90，3 年质保。苏宁官方旗舰店合集价 18.6–48.5 元，按瓦数分档，单一规格单价未采集。编辑列为照明备选（40 分）。
+category: lighting
+price_scope: 铂钻5代 开孔 7–8cm 合集
+test_duration: 30天
+suitable_for: 装吊顶或过道灯、开孔已经做成 7–8cm 的人。
+unsuitable_for: 需要大功率主照明（单只 5W 以内），或开孔不是 7–8cm 的吊顶。
+pros:
+  - 标 Ra90 高显色，铝材灯体
+  - 色温 3300–5000K 自然光，3 年质保
+  - 苏宁官方旗舰店在售，CCC 认证编号可查
+cons:
+  - 页面 18.6–48.5 元是多瓦数合集价，单一规格单价未采集
+  - 参数写功率 0–5W，标题却写 3–14W，两处口径不一致
+  - 没有公开评分与评价数
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "雷士 ESTLT2090 深藏防眩筒灯", price_range: "12.8–35.5", note: "苏宁官方旗舰店同为多瓦数合集，5–9W，PC 灯体，未标开孔尺寸" }
+  - { name: "欧普 11W 4 寸筒灯", price_range: "75.9", note: "同店更大尺寸款，开孔 12.5–13cm，单价高于本条" }
+aliases: [筒灯, LED筒灯, 嵌入式筒灯, 天花灯, 孔灯, 欧普筒灯, 吊顶灯]
+countries:
+  - { country: "中国", channel: "苏宁 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "铂钻5代 开孔7-8cm（3W 白色暖白光）", scope: same-spec, price_min: 14.9, price_max: 14.9, checked_at: 2026-11-12, note: "苏宁自营单品页 14.90 元，参数标 3W、开孔 7-8cm、Ra90、全铝、3300-5000K；本页 scope 为合集，不入头条" }
+  - { platform: "苏宁易购", spec: "铂钻5代 高显色筒灯合集 开孔7-8cm", scope: cross-spec, price_min: 18.6, price_max: 48.5, checked_at: 2026-11-10, note: "官方旗舰店合集价 18.60–48.50 元，按 3–14W 瓦数分档，未拆分到单一规格，不入头条" }
+price_gaps:
+  - { spec: "3W 开孔 7–8cm 单一规格单价", note: "2026-11-12 复核：苏宁自营 3W 白色暖白光单品页标 14.90 元（开孔 7–8cm、Ra90、全铝），已记为同规格不入头条；本页 scope 为合集，头条价仍未采集" }
+  - { spec: "显色指数官方实测值", note: "标题标 Ra90，参数页未列 CRI 数值，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-11-10
+  score: 40
+  score_breakdown:
+    price_value:
+      score: 5
+      basis: "只有多瓦数合集价 18.6–48.5 元，单一规格单价未采集，价格无法核验，按最低档给 5 分"
+    durability:
+      score: 10
+      basis: "铝材灯体与 3 年质保来自页面描述，本站未实测，按规则封顶 10 分"
+    repurchase:
+      score: 15
+      basis: "LED 有光衰，通常数年更换一次，属需定期更换但成本一般"
+    evidence:
+      score: 10
+      basis: "苏宁参数页 + 京东同款列表，两个来源都没有评分与评价数，按量表只给 10 分"
+  reasons:
+    - "标 Ra90 高显色，铝材灯体"
+    - "开孔 7–8cm，常见吊顶尺寸"
+    - "3 年质保，CCC 编号可查"
+  caveats:
+    - "单一规格单价未采集"
+    - "功率口径前后不一致"
+updated_at: 2026-11-10
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/itemcanshu/0070067450/000000012431309948.html"
+      checked_at: 2026-11-10
+      spec: "铂钻5代 高显色筒灯合集"
+      sample_basis: "参数页列出铝材、功率 0–5W、色温 3300–5000K、质保 3 年、CCC 编号 2016011001835315，价格 18.60–48.50 元"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "开孔 7–8cm（标题）"
+        - "合集价 18.60–48.50 元"
+      note: "官方渠道参数与价格，不作口碑方向判定"
+    - platform: "京东"
+      url: "https://item.jd.com/100011058576.html"
+      checked_at: 2026-11-11
+      spec: "欧普 LED 筒灯 3 瓦三色 开孔 7–8.5cm"
+      sample_basis: "京东商品列表有同系列 3 瓦三色款，5 只装，页面未渲染单价"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "同系列在售"
+      note: "仅确认在售，价格未采集"
+  summary:
+    - "苏宁合集价 18.6–48.5 元"
+    - "标 Ra90、开孔 7–8cm、3 年质保"
+    - "单一规格单价与实测 CRI 未采集"
+    - "苏宁该合集评价数 0；淘宝详情页触发验证码，未取得可用评分"
+    - "未找到针对铂钻5代的 T3 评测，独立运营方 2 个，未达 5 源目标"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-10
+    note: 新增收录；只有合集价，单一规格单价未采集；未实测显色与频闪
+  - date: 2026-11-10
+    note: 试点补源未果：苏宁合集 0 评价、淘宝详情页验证码、京东仅类目页；ZOL 无该型号带测试条件的评测
+  - date: 2026-11-11
+    note: 补京东同规格 3 瓦三色 5 只装商品页 url；页面价格未渲染，单一规格单价仍未采集
+  - date: 2026-11-12
+    note: 补第二运营方复核：苏宁自营 3W 单品页 14.90 元可核，记为同规格不入头条；淘宝同系列 6W/9W 16 元瓦数不同，仍只有一个运营方，维持 C 级

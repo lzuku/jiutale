@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "刀片材质与硬度", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 3
+  category_rank: 4
   decided_at: 2026-11-06
   score: 72
   score_breakdown:
@@ -109,7 +109,9 @@ reputation:
     - "京东自营价、刀片硬度均未采集"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-11-12
+    note: 补第二运营方复核：京东在售为 33416 等不同型号，政采/校采为 B2B 参考价不计运营方；已检索未找到 2041 同型号第二零售运营方，维持 C 级

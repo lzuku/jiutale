@@ -1,0 +1,111 @@
+id: travel-001
+name: 10 骨三折晴雨伞
+brand: 天堂伞
+model: 3311E 10 骨三折晴雨伞 64cm 伞骨
+model_note: 本页只锁 3311E 10 骨三折款；同品牌 307 三折与五折扁伞不入头条。
+seo_title: 天堂伞 3311E：29.3 元起的 10 骨伞
+seo_description: 天堂伞 3311E 十骨三折晴雨伞，64cm 伞骨、碰击黑胶伞布、全钢伞架。天猫 29.3 元、京东 39.9 元、苏宁 47.99 元，京东 98% 好评。适合两人合撑，编辑列为出行用品首选（79 分）。
+category: travel
+price_scope: 3311E 10 骨三折
+test_duration: 30天
+suitable_for: 想用三十元买一把抗风大伞、接受伞身稍重的人。
+unsuitable_for: 只装小包、追求百克级轻量的人。
+pros:
+  - 天猫 29.3 元、京东 39.9 元、苏宁 47.99 元
+  - 10 根伞骨、全钢伞架，页面按双人尺寸宣传
+  - 京东好评率 98%，月销 2000+
+cons:
+  - 伞面直径页面分别标 105、110、113cm，口径不一致
+  - 开收方式在页面间有自动与非自动两种写法
+  - 10 骨加全钢，自重高于轻量款
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "天堂伞 307 三折", price_range: "32.8", note: "同为三折，京东自营 32.8 元，伞骨数少于 3311E" }
+  - { name: "天堂伞 五折黑胶扁伞", price_range: "80.1", note: "五折可收进小包，价格贵约 47 元，抗风结构不同" }
+aliases: [雨伞, 晴雨伞, 折叠伞, 天堂伞, 十骨伞, 双人伞]
+countries:
+  - { country: "中国", channel: "天猫 / 京东 / 苏宁在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "天猫", spec: "天堂伞 3311E 10 骨三折", scope: headline, price_min: 29.3, price_max: 29.3, checked_at: 2026-11-09, note: "天猫渠道 29.3 元" }
+  - { platform: "京东", spec: "天堂伞 3311E 10 骨三折", scope: headline, price_min: 39.9, price_max: 39.9, checked_at: 2026-11-09, note: "京东自营 39.9 元" }
+  - { platform: "苏宁", spec: "天堂伞 3311E 10 骨三折", scope: headline, price_min: 47.99, price_max: 47.99, checked_at: 2026-11-09, note: "苏宁页面 47.99 元" }
+price_gaps:
+  - { spec: "伞面直径与开收方式", note: "页面标注互相冲突，未锁定" }
+  - { spec: "整伞重量", note: "未采集" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-09
+  score: 79
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "29.3–47.99 元，10 骨双人伞里属低价，比五折扁伞便宜约 50 元"
+    durability:
+      score: 20
+      basis: "10 根全钢伞骨，抗风结构优于常见 8 骨，伞布黑胶长期摩擦会磨损"
+    repurchase:
+      score: 18
+      basis: "雨伞易丢易坏，2–3 年一换，复购理由直接"
+    evidence:
+      score: 19
+      basis: "天猫、京东、苏宁三处同型号有价，京东 98% 好评；直径参数不一致扣分"
+  reasons:
+    - "天猫 29.3 元"
+    - "10 骨全钢伞架"
+    - "京东 98% 好评、月销 2000+"
+  caveats:
+    - "伞面直径标注不一致"
+    - "伞身偏重"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://best.pconline.com.cn/youhui/15407292.html"
+      checked_at: 2026-11-09
+      spec: "天堂伞 3311E"
+      sample_basis: "页面记录京东自营 39.9 元、98% 好评率、月销 2000+"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "98% 好评率"
+        - "月销 2000+"
+    - platform: "什么值得买"
+      url: "https://m.smzdm.com/dynamic_detail/30395401"
+      checked_at: 2026-11-09
+      spec: "天堂伞 3311E"
+      sample_basis: "动态页记录天猫 29.3 元"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "天猫低价记录"
+      note: "价格旁证"
+    - platform: "苏宁"
+      url: "https://m.suning.com/sellers/12433929742.html"
+      checked_at: 2026-11-09
+      spec: "天堂伞 3311E"
+      sample_basis: "苏宁页面记录 47.99 元与伞面直径 113cm"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: medium
+      key_points:
+        - "47.99 元"
+      note: "价格旁证；直径与其他页面不一致"
+  summary:
+    - "天猫 29.3 元、京东 39.9 元、苏宁 47.99 元"
+    - "10 骨全钢，京东 98% 好评"
+    - "直径与开收方式标注冲突，重量未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测抗风与防水

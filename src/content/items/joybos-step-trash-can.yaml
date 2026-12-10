@@ -1,0 +1,112 @@
+id: waste-005
+name: 脚踏式垃圾桶 21.4L
+brand: 佳帮手
+model: 脚踏式垃圾桶 21.4L 手按加脚踏双开盖
+model_note: 本页只锁 21.4L 双开盖款；16.5L 与 12.3L 款不入头条；站内未收录「双桶分类」型号。
+seo_title: 佳帮手脚踏垃圾桶 21.4L：49.4 元
+seo_description: 佳帮手 21.4L 脚踏式垃圾桶，手按与脚踏双开盖，京东自营两件 98.8 元折 49.4 元/件。适合厨房大容量单桶、想免弯腰的人，编辑给 66 分。
+category: waste
+price_scope: 21.4L 双开盖款
+test_duration: 30天
+suitable_for: 厨房想用一只大容量桶、开盖不用弯腰的人。
+unsuitable_for: 必须干湿两分类、或需要桶体很窄塞进夹缝的人。
+pros:
+  - 京东自营两件 98.8 元，折 49.4 元/件
+  - 21.4L 大容量，手按与脚踏两种开法
+  - 同系列 10.3–21.5L 可选，按空间配容量
+cons:
+  - 49.4 元为两件装折价，单买价未采集
+  - 双开盖不是双桶，不能干湿分投
+  - 21.4L 款评分未采集，10 万+ 评价来自 12.3L 款
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "佳帮手 16.5L 脚踏双开盖桶", price_range: "39.9", note: "容量小 4.9L，京东 39.9 元，适合两口之家" }
+  - { name: "EKO 分类垃圾桶 12L+12L", price_range: "197.6 起", note: "真正的双桶分类，1688 两件起订 197.6 元起，价格高四倍" }
+aliases: [垃圾桶, 脚踏垃圾桶, 厨房垃圾桶, 大容量垃圾桶, 佳帮手, 双开盖]
+countries:
+  - { country: "中国", channel: "京东 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "佳帮手 21.4L 双开盖", scope: headline, price_min: 49.4, price_max: 49.4, checked_at: 2026-11-09, note: "两件 98.8 元折 49.4 元/件" }
+price_gaps:
+  - { spec: "21.4L 单买价", note: "未采集" }
+  - { spec: "桶体尺寸与内桶容量", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-09
+  score: 66
+  score_breakdown:
+    price_value:
+      score: 17
+      basis: "49.4 元/件买 21.4L 脚踏桶，低于 EKO 双桶 197.6 元，高于 16.5L 款 39.9 元"
+    durability:
+      score: 18
+      basis: "脚踏连杆与桶盖缓冲件是损耗点，页面未标材质与承重"
+    repurchase:
+      score: 12
+      basis: "垃圾桶属多年使用，复购频率低"
+    evidence:
+      score: 19
+      basis: "京东自营价格可核，同品牌 12.3L 款有 10 万+ 评价，21.4L 评分未采集"
+  reasons:
+    - "京东 49.4 元/件"
+    - "21.4L，手按加脚踏"
+    - "同系列容量可选"
+  caveats:
+    - "两件装折价"
+    - "不是双桶分类"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://www.jd.com/chanpin/2043120.html"
+      checked_at: 2026-11-09
+      spec: "佳帮手 12.3L 款（非同规格）"
+      sample_basis: "商品页显示 10 万+ 人评价"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "10 万+ 评价"
+      note: "评价量来自 12.3L 款，非同规格，只作品牌旁证"
+    - platform: "慢慢买"
+      url: "https://zhekou.manmanbuy.com/m/tag/jiaotalajitong"
+      checked_at: 2026-11-09
+      spec: "佳帮手 21.4L"
+      sample_basis: "页面记录京东两件 98.8 元、折 49.4 元/件"
+      stance: unclear
+      independence: independent
+      group: "慢慢买"
+      confidence: medium
+      key_points:
+        - "两件 98.8 元"
+      note: "价格旁证"
+    - platform: "京东消费决策指南"
+      url: "https://dir.jd.com/guide/jd-geo-guide-jia-yong-da-hao-la-ji-tong-v1"
+      checked_at: 2026-11-09
+      spec: "佳帮手 21.4L 手按 + 脚踏双开盖"
+      sample_basis: "指南页提到 21.4L 款评价常夸桶身厚实、盖合后异味不易散，也提到桶口偏大需换大袋"
+      stance: mixed
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "同规格 21.4L 双开盖"
+        - "正面为桶身厚实，负面为桶口偏大"
+      note: "指南页为定性归纳，无评分数字"
+  summary:
+    - "京东 49.4 元/件（两件装折价）"
+    - "21.4L，手按加脚踏双开盖"
+    - "单买价与桶体尺寸未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测脚踏寿命与密封
+  - date: 2026-11-12
+    note: 补第二运营方复核：淘宝 13.8–25.9 元为通用款，未锁 21.4L 与双开盖结构；已检索未找到同规格，维持 C 级

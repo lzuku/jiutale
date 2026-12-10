@@ -1,0 +1,116 @@
+id: laundry-006
+name: 双面洗衣网 3 件套
+brand: 无印良品
+model: MUJI 双面两用洗衣网三件套 大/中/小
+model_note: 本页只锁三件套；单只装与日本市场平型大号不入头条。
+seo_title: 无印良品洗衣网 3 件套：48 元
+seo_description: 无印良品双面两用洗衣网三件套，大 52×35×35cm、中 36.5×25×25cm、小 28.5×20×20cm，100% 聚酯纤维。官网 48 元，天猫同品番 MA43CC1A 50 元；淘宝官方店 15 元但规格未锁定。编辑给 58 分。
+category: laundry
+price_scope: 三件套
+test_duration: 30天
+suitable_for: 想按衣物大小分袋洗、介意毛衣变形与缠绕的人。
+unsuitable_for: 只想买一只，或预算 20 元内的人。
+pros:
+  - 三个尺寸覆盖上衣、内衣与袜子
+  - 100% 聚酯纤维，双面两用立体型
+  - 官网 48 元，规格与品番可查
+cons:
+  - 官网 48 元另加 7 元运费，满 59 元包邮
+  - 淘宝 15 元与官网差 33 元，列表页无法确认规格与真伪
+  - 官网说明装量不得超过袋容量三分之二
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "懒角落 洗衣袋 细网大兜", price_range: "8.9", note: "单只 8.9 元，淘宝 5.0 与 4.9 分，按只买更灵活" }
+  - { name: "MUJI 日本 双面用洗衣网 平型大 50×40cm", price_range: "490 日元", note: "日本官网同系列平型款，规格与国内三件套不同" }
+aliases: [洗衣网, 洗衣袋, 洗衣网袋, 无印良品洗衣袋, 护衣袋, 洗毛衣]
+countries:
+  - { country: "中国", channel: "无印良品官网 / 淘宝官方店在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "无印良品官网", spec: "MUJI 双面两用洗衣网 3 件套", scope: headline, price_min: 48.0, price_max: 48.0, checked_at: 2026-11-09, note: "官网 48 元，另计 7 元运费" }
+  - { platform: "天猫", spec: "MA43CC1A 双面两用洗衣网 3 件套 立体型", scope: headline, price_min: 50.0, price_max: 50.0, checked_at: 2026-11-12, note: "识货同品番页标天猫 50 元、京东 50 元；未打开天猫单品页复核" }
+  - { platform: "淘宝", spec: "MUJI 洗衣网（规格未锁定）", scope: other-model, price_min: 15.0, price_max: 15.0, checked_at: 2026-11-09, note: "淘宝官方店 15 元，列表页未锁规格，标非同型号" }
+price_gaps:
+  - { spec: "淘宝 15 元对应规格", note: "列表页未标尺寸与件数，未采集" }
+  - { spec: "耐洗次数", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 7
+  decided_at: 2026-11-09
+  score: 58
+  score_breakdown:
+    price_value:
+      score: 12
+      basis: "48 元三只、另加运费，比懒角落单只 8.9 元贵，按只算不划算"
+    durability:
+      score: 17
+      basis: "聚酯纤维细网，拉链为损耗点；官网提示装量不超三分之二可延长寿命"
+    repurchase:
+      score: 16
+      basis: "洗衣网属耐用品，破洞才换，复购频率低"
+    evidence:
+      score: 13
+      basis: "官网 48 元与天猫 50 元两个同品番价可核，淘宝 15 元规格未锁定，证据中等"
+  reasons:
+    - "三个尺寸分袋洗"
+    - "100% 聚酯纤维"
+    - "官网规格与品番可查"
+  caveats:
+    - "官网价另加运费"
+    - "淘宝低价规格未锁"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "无印良品官网"
+      url: "https://www.muji.com.cn/cn/mstore/commodity/86095"
+      checked_at: 2026-11-09
+      spec: "MUJI 双面两用洗衣网 3 件套"
+      sample_basis: "官网列出三个尺寸、100% 聚酯纤维、48 元与库存 10 件，无评分"
+      stance: unclear
+      independence: independent
+      group: "无印良品"
+      confidence: high
+      key_points:
+        - "三尺寸规格"
+        - "48 元"
+      note: "官方规格与价格，不作口碑方向判定"
+    - platform: "淘宝官方店"
+      url: "https://mobile-phone.taobao.com/chanpin/2e157c2c49de98a4c7b6a2759fbb5a51576d25e97bad1c5b3a4d6e4be8ccd066.html"
+      checked_at: 2026-11-09
+      spec: "MUJI 洗衣网（规格未锁定）"
+      sample_basis: "页面显示 15 元、2000+ 人付款"
+      stance: unclear
+      independence: same-group
+      group: "无印良品"
+      confidence: low
+      key_points:
+        - "2000+ 人付款"
+      note: "同品牌渠道，规格未锁，不并入同规格比价"
+    - platform: "京东评价"
+      url: "https://club.jd.com/repay/100032591385_T6NbOsR1gZ4tdRKBXaCdxn6I_1.html"
+      checked_at: 2026-11-09
+      spec: "MUJI 双面两用洗衣网 3 件套（52/36.5/28.5cm）"
+      sample_basis: "京东评价页 5 分，原句「大中小号一共有三个，网眼儿针织的很密实…比之前好很多」"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "三件套尺寸与官方一致"
+        - "评价认可网眼密实与耐用"
+      note: "单条晒单，评价数少"
+  summary:
+    - "官网 48 元，另加 7 元运费"
+    - "天猫同品番 MA43CC1A 50 元"
+    - "三个尺寸，100% 聚酯纤维"
+    - "淘宝 15 元规格未锁定"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测护形与拉链耐久
+  - date: 2026-11-12
+    note: 补第二运营方：识货同品番页标天猫 50 元、京东 50 元，记入头条价；未打开天猫单品页复核

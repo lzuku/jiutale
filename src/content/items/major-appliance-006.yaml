@@ -1,0 +1,120 @@
+id: major-appliance-006
+name: 16 升燃气热水器
+brand: 万和
+model: JSQ30-16V6 PRO 16L 天然气
+model_note: 本页只锁 JSQ30-16V6 PRO 16 升天然气款；13 升、零冷水与冷凝机型不入头条。
+seo_title: 万和 JSQ30-16V6 PRO：1399 元起的 16 升燃气热水器
+seo_description: 万和安睡洗 V6 PRO JSQ30-16V6 PRO 燃气热水器，16 升/分钟、二级能效、强排式、30kW、5 年整机质保，尺寸 560×345×173mm。苏宁自营 1449 元、万和官方旗舰店 1399 元。编辑列为大家电备选（45 分）。
+category: major-appliance
+price_scope: JSQ30-16V6 PRO 16L 天然气
+test_duration: 30天
+suitable_for: 一厨一卫或一厨两卫、燃气表支持 16 升、需要恒温强排机的人。
+unsuitable_for: 需要零冷水、冷凝一级能效或浴室内部安装的人。
+pros:
+  - 万和官方旗舰店 1399 元、苏宁自营 1449 元
+  - 16 升/分钟，二级能效，5 年整机质保
+  - CCC 证书与生产企业信息在参数页可查
+cons:
+  - 淘宝第三方店同型号标 2299 元，价差过大
+  - 非防冻、不支持零冷水，北方室外安装要另选
+  - 页面评价数都是 0，没有可核口碑
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "万和 JSQ30-16M6 PRO 16 升", price_range: "未采集", note: "同系列 16 升机型，价格未采集，功能定位不同" }
+  - { name: "万和 16 升零冷水机型", price_range: "未采集", note: "带零冷水功能，价格未采集，与本条非零冷水款不可直接比价" }
+aliases: [燃气热水器, 热水器, 16升热水器, 万和热水器, 强排热水器, 恒温热水器]
+countries:
+  - { country: "中国", channel: "苏宁 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "JSQ30-16V6 PRO 16L 天然气", scope: headline, price_min: 1399, price_max: 1449, checked_at: 2026-11-11, note: "苏宁自营 1449 元、万和官方旗舰店 1399 元，同型号同规格" }
+  - { platform: "淘宝", spec: "JSQ30-16V6 PRO 16L 骨瓷白 天然气", scope: same-spec, price_min: 2299, price_max: 2299, checked_at: 2026-11-11, note: "万和牛淘专卖店 2299 元，店铺 4.9 分；明显高于苏宁，未并入头条" }
+price_gaps:
+  - { spec: "京东自营当前价", note: "2026-11-12 复核：慢慢买记录京东自营 1697.54 元（含国补，07-21），超 90 天未重采；其余京东页面未显示同型号当前价" }
+  - { spec: "安装辅材费", note: "页面写视安装环境收费，烟管与燃气软管价格未列" }
+editor_pick:
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-11-11
+  score: 45
+  score_breakdown:
+    price_value:
+      score: 13
+      basis: "1399–1449 元的 16 升恒温机价格不高，但淘宝同型号 2299 元，渠道价差影响判断"
+    durability:
+      score: 10
+      basis: "5 年整机质保来自苏宁参数页，热交换器材质未列，按规则封顶 10 分"
+    repurchase:
+      score: 10
+      basis: "热水器属长周期大家电，八到十年更换，需定期清理水垢"
+    evidence:
+      score: 12
+      basis: "苏宁两个卖家价 + 淘宝同型号价，但三个来源评价数均为 0，按量表给 12 分"
+  reasons:
+    - "1399 元起，16 升恒温"
+    - "5 年整机质保"
+    - "CCC 证书可查"
+  caveats:
+    - "淘宝同型号 2299 元"
+    - "非防冻、非零冷水"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0000000000/000000012447145045.html"
+      checked_at: 2026-11-11
+      spec: "JSQ30-16V6 PRO 16L 天然气"
+      sample_basis: "苏宁自营 1449 元、万和官方旗舰店 1399 元；两处好评率 100%、评价 0 条；参数列 16 升、二级能效、30kW、5 年质保"
+      sample_note: "好评率基于 0 条评价，属无样本"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "1399–1449 元"
+        - "16L / 二级能效"
+      note: "渠道价格与参数，评价数为 0"
+    - platform: "苏宁易购 · 万和官方旗舰店"
+      url: "https://product.suning.com/0070126411/000000012447145045.html"
+      checked_at: 2026-11-11
+      spec: "JSQ30-16V6 PRO 16L 天然气"
+      sample_basis: "万和官方旗舰店 1399 元，好评率 100%、评价 0 条"
+      sample_note: "品牌自营店铺价格，评价 0 条"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "万和"
+      confidence: high
+      key_points:
+        - "官方旗舰店 1399 元"
+      note: "品牌官方店铺价格，不作口碑方向判定"
+    - platform: "淘宝"
+      url: "https://pcdetail.taobao.com/UHJuWHFNelRLbTF3R2hHVHh0SS9qQT09.html"
+      checked_at: 2026-11-11
+      spec: "JSQ30-16V6 PRO 16L 骨瓷白 天然气"
+      sample_basis: "万和牛淘专卖店 2299 元，店铺 4.9 分、90 天新增 28 条好评；页面可见 1 条安装评价"
+      tier: "T3"
+      stance: pro
+      independence: independent
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "店铺 4.9 分"
+        - "2299 元"
+      note: "店铺评分非单品评分，仅作方向参考"
+  summary:
+    - "万和官方旗舰店 1399 元、苏宁自营 1449 元"
+    - "淘宝同型号 2299 元，价差大"
+    - "三个来源评价数均为 0"
+    - "未找到同型号第三方实测，独立运营方 3 个（苏宁、万和、阿里）"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁两个卖家页与淘宝单品页，未实测出水温度与噪音
+  - date: 2026-11-12
+    note: 已检索未找到当前同规格价：京东自营 1697.54 元（含国补）为 07-21 记录，超 90 天；淘宝 2299 元已记；维持 B 级

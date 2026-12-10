@@ -1,0 +1,114 @@
+id: fresh-006
+name: 保鲜罩 300 只
+brand: 妙洁
+model: 一次性保鲜膜套 300 只
+model_note: 本页只锁 300 只平口款；抗菌松紧款与 100 只装不入头条。
+seo_title: 妙洁保鲜罩 300 只：17 元档
+seo_description: 妙洁一次性保鲜膜套 300 只，食品级，主打强韧不易破。天猫超市 19.9 元、两件折 17.04 元；京东累计 200 万+ 评价。适合剩菜碗盘快罩，编辑给 71 分。
+category: fresh
+price_scope: 300 只装
+test_duration: 30天
+suitable_for: 剩菜碗盘要快罩、不想撕保鲜膜的人。
+unsuitable_for: 需要耐高温蒸煮或长期冷冻密封的人。
+pros:
+  - 天猫超市 19.9 元，两件折 17.04 元
+  - 300 只装，折约 0.06–0.07 元/只
+  - 京东累计 200 万+ 人评价
+cons:
+  - 京东 300 只价未采集
+  - 页面未标具体材质
+  - 淘宝 22.79 元为抗菌松紧款，非同规格
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "美丽雅 保鲜膜套 100 只", price_range: "8.9", note: "京东券后 8.9 元，折 0.089 元/只，比妙洁略贵" }
+  - { name: "美丽雅 保鲜罩 200 只", price_range: "15.3", note: "京东 15.3 元，折 0.077 元/只，价格接近" }
+aliases: [保鲜罩, 保鲜膜套, 一次性保鲜袋, 碗罩, 妙洁保鲜膜, 剩菜罩]
+countries:
+  - { country: "中国", channel: "天猫超市 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "天猫", spec: "妙洁 300 只平口款", scope: headline, price_min: 17.04, price_max: 19.9, checked_at: 2026-11-09, note: "单件 19.9 元，两件折 17.04 元" }
+  - { platform: "苏宁易购", spec: "妙洁 保鲜罩 300 只 一次性食品级保鲜膜套", scope: same-spec, price_min: 21.9, price_max: 21.9, checked_at: 2026-11-12, note: "苏宁页面标 21.90 元，标题与天猫同款一致；页面同时标『无货』，只作标价旁证" }
+price_gaps:
+  - { spec: "京东 300 只价格", note: "未采集" }
+  - { spec: "材质与耐温", note: "页面未标注，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-09
+  score: 71
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "折 0.057–0.066 元/只，低于美丽雅 100 只装的 0.089 元/只"
+    durability:
+      score: 12
+      basis: "一次性薄膜，强度只够覆盖碗口，不能承重或反复使用"
+    repurchase:
+      score: 23
+      basis: "厨房高频消耗，一包 300 只用完即补，复购理由最强"
+    evidence:
+      score: 14
+      basis: "仅天猫一个渠道同规格有价，京东 200 万+ 评价但无好评率"
+  reasons:
+    - "天猫两件折 17.04 元"
+    - "300 只，约 0.06 元/只"
+    - "京东 200 万+ 评价"
+  caveats:
+    - "材质未标"
+    - "京东同规格价缺"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://www.jd.com/phb/key_6196acf61984e370a3b2.html"
+      checked_at: 2026-11-09
+      spec: "妙洁 300 只保鲜罩"
+      sample_basis: "榜单页显示 200 万+ 人评价，好评率未显示"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "200 万+ 评价"
+      note: "评价量旁证，方向未判定"
+    - platform: "什么值得买"
+      url: "https://www.smzdm.com/p/183462572/"
+      checked_at: 2026-11-09
+      spec: "妙洁 300 只保鲜罩"
+      sample_basis: "爆料页记录两件 34 元、折 17.04 元"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "两件折价"
+      note: "价格旁证"
+    - platform: "京东优评"
+      url: "http://yp.jd.com/1620d9f15e943c7b6ab7.html"
+      checked_at: 2026-11-09
+      spec: "妙洁 保鲜罩 300 只"
+      sample_basis: "京东优评页显示 99% 好评度；买家印象：质地厚实 95、密封严实 72、完全够用 8"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: high
+      key_points:
+        - "同规格 300 只 99% 好评度"
+        - "买家印象集中在厚实与密封"
+      note: "评价数与规格均与页面一致"
+  summary:
+    - "天猫 19.9 元、两件折 17.04 元"
+    - "苏宁同款标价 21.90 元，页面显示无货"
+    - "300 只，约 0.06 元/只"
+    - "材质与京东价未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测破损率与耐温
+  - date: 2026-11-12
+    note: 补第二运营方复核：苏宁同款 300 只标价 21.90 元但页面显示无货，只作标价旁证；京东 300 只价仍未显示，等级仍 B

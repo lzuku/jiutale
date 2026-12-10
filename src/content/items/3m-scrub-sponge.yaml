@@ -1,0 +1,100 @@
+id: kitchen-006
+name: 思高 百洁布 6 片装
+brand: 3M
+model: 思高 6105+1 百洁布 6 片装
+model_note: 本页只锁 6 片装（5+1）；不粘锅专用 6 片装与超细纤维抹布不入头条。
+seo_title: 3M 思高百洁布 6 片：3.9 元起
+seo_description: 3M 思高 6105+1 百洁布 6 片装，单片 84×104mm，含金刚砂。京东自营 7.9 元、券后 3.9 元，99% 好评率、200 万+ 评价。适合铁锅与碗盘重油污，编辑列为厨房首选（73 分）。
+category: kitchen
+price_scope: 6 片装
+test_duration: 30天
+suitable_for: 铁锅、碗盘重油污，想用低价百洁布勤换的人。
+unsuitable_for: 不粘锅、陶瓷釉面等怕刮表面。
+pros:
+  - 京东自营 7.9 元、券后 3.9 元，折 0.65 元/片
+  - 3M 官网标单片 84×104mm，含金刚砂
+  - 京东 99% 好评率、200 万+ 人评价
+cons:
+  - 6 片实为 5+1，按 6 片算单价会偏低
+  - 金刚砂不适合不粘锅
+  - 淘宝 5 片装 3.99 元属非同规格
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "3M 思高 6105 百洁布 5 片装", price_range: "3.99–7.90", note: "淘宝 5 片装，片数少一片，单价不能直接对比" }
+  - { name: "3M 思高 超细纤维抹布 30×30cm 8 片", price_range: "83.6", note: "京东自营 83.6 元，适合擦台面，不适合重油污" }
+aliases: [百洁布, 洗碗布, 清洁布, 3M百洁布, 思高, 去污布]
+countries:
+  - { country: "中国", channel: "京东 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "3M 6105+1 六片装", scope: headline, price_min: 3.9, price_max: 7.9, checked_at: 2026-11-09, note: "自营 7.9 元，券后 3.9 元" }
+price_gaps:
+  - { spec: "淘宝 6 片装价格", note: "只见到 5 片装，6 片未采集" }
+  - { spec: "单块使用天数", note: "未采集" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-09
+  score: 73
+  score_breakdown:
+    price_value:
+      score: 24
+      basis: "3.9–7.9 元六片，折 0.65–1.32 元/片，属最低价位"
+    durability:
+      score: 14
+      basis: "金刚砂层会随使用磨平，属消耗品，单片通常用 1–2 周"
+    repurchase:
+      score: 20
+      basis: "洗碗布高频更换，囤货理由充分"
+    evidence:
+      score: 15
+      basis: "京东价格与 99% 好评可核，200 万+ 评价；仅一个渠道有同规格价"
+  reasons:
+    - "京东券后 3.9 元"
+    - "6 片装含金刚砂"
+    - "99% 好评、200 万+ 评价"
+  caveats:
+    - "实为 5+1 片"
+    - "不适合不粘锅"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://www.jd.com/chanpin/2446595.html"
+      checked_at: 2026-11-09
+      spec: "3M 6105+1 六片装"
+      sample_basis: "页面显示 99% 好评率、200 万+ 人评价"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: high
+      key_points:
+        - "99% 好评率"
+        - "200 万+ 评价"
+    - platform: "3M 官网"
+      url: "https://www.3m.com.cn/3M/zh_CN/p/d/v000492232/"
+      checked_at: 2026-11-09
+      spec: "3M 6105 百洁布"
+      sample_basis: "官网列出单片 84×104mm 与金刚砂材质"
+      stance: unclear
+      independence: independent
+      group: "3M"
+      confidence: high
+      key_points:
+        - "84×104mm"
+        - "含金刚砂"
+      note: "官方参数，不作口碑方向判定"
+  summary:
+    - "京东 7.9 元、券后 3.9 元"
+    - "6 片装，单片 84×104mm"
+    - "99% 好评、200 万+ 评价"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测耐磨与掉砂
+  - date: 2026-11-12
+    note: 补第二运营方复核：天猫/苏宁/识货只见 6105 五片装（3.99–6.01 元），本页为 6105+1 六片装；已检索未找到六片装同规格第二运营方，维持 C 级

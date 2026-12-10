@@ -1,0 +1,112 @@
+id: travel-002
+name: 1100 隔音耳塞 10 副装
+brand: 3M
+model: 1100 子弹型泡棉耳塞 10 副/袋
+model_note: 本页只锁 1100 无绳子弹型 10 副装；1110 带线款与 1270 树型款不作同款比价。
+seo_title: 3M 1100 耳塞：10 副 8.4 元
+seo_description: 3M 1100 子弹型泡棉耳塞 10 副装，官网标 NRR 29dB、GB SNR 34dB。京东 8.4 元、苏宁 12 元，京东优评 98% 好评。适合旅行睡眠与宿舍降噪，编辑列为出行用品备选（76 分）。
+category: travel
+price_scope: 1100 款 10 副装
+test_duration: 30天
+suitable_for: 想用十元以内解决旅行、宿舍、午休降噪，且能接受定期换新的人。
+unsuitable_for: 想在泳池防水使用、或希望一副长期复用的人。
+pros:
+  - 官网标 NRR 29dB、GB SNR 34dB，降噪有公开数据
+  - 10 副 8.4 元起，单副不足 1 元
+  - 京东优评 98% 好评度，评价数 100 万+
+cons:
+  - 泡棉消耗品，连用 2–3 次后隔音会衰减
+  - 需揉搓捏细再塞入，佩戴手法影响效果
+  - 泡棉不防水，商品标题里的“游泳”不宜当真
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "3M 1110 带线泡棉耳塞 10 副", price_range: "14.89 元", note: "同泡棉材质，带线不容易丢，单副贵约 0.5 元" }
+  - { name: "3M 1270 免揉搓树型耳塞", price_range: "10.35 元/副", note: "免揉搓、带小柄，单副价格高，适合嫌麻烦的人" }
+aliases: [耳塞, 隔音耳塞, 防噪音耳塞, 睡眠耳塞, 3M耳塞, 旅行耳塞]
+countries:
+  - { country: "中国", channel: "京东 / 苏宁 / 天猫在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "3M 1100 10 副装", scope: headline, price_min: 8.4, price_max: 8.4, checked_at: 2026-11-09, note: "京东自营 11-05 记录 8.4 元；百亿补贴 10 副赠盒 7.83 元" }
+  - { platform: "苏宁易购", spec: "3M 1100 10 付/袋 五金包装", scope: headline, price_min: 12.0, price_max: 12.0, checked_at: 2026-11-09, note: "苏宁页面标 12.00 元，同为 10 副袋装" }
+price_gaps:
+  - { spec: "天猫同规格实时价", note: "只见到型号未明示的组合装，未采集" }
+  - { spec: "单副克重", note: "页面未标注，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-09
+  score: 76
+  score_breakdown:
+    price_value:
+      score: 25
+      basis: "10 副 8.4 元，单副不足 1 元；同类泡棉耳塞多在 1–2 元一副"
+    durability:
+      score: 15
+      basis: "泡棉属消耗品，官方定位随弃型，连用 2–3 次隔音衰减"
+    repurchase:
+      score: 20
+      basis: "旅行与宿舍高频消耗，单价低，用完即补，复购路径短"
+    evidence:
+      score: 16
+      basis: "京东、苏宁两个平台同规格有价，京东优评 98% 好评度可核；天猫同规格价未采集"
+  reasons:
+    - "10 副 8.4 元"
+    - "官网降噪数据可查"
+    - "98% 好评度"
+  caveats:
+    - "泡棉会衰减"
+    - "不防水"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "https://yp.jd.com/98559b66385c9ad4f1c4.html"
+      checked_at: 2026-11-09
+      spec: "3M 1100 10 副装"
+      sample_basis: "京东优评页显示 98% 好评度、100 万+ 条评价；买家印象：体感舒适 209、超级隔音 89、质感一流 85"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: high
+      key_points:
+        - "同型号 1100 好评度 98%"
+        - "买家印象集中在隔音与佩戴舒适"
+      note: "评价数与好评度均来自 1100 同款页"
+    - platform: "3M 中国官网"
+      url: "https://www.3m.com.cn/3M/zh_CN/p/d/v000547588/"
+      checked_at: 2026-11-09
+      spec: "3M 1100"
+      sample_basis: "官网参数页标 NRR 29dB、EN SNR 35dB、GB SNR 34dB"
+      stance: unclear
+      independence: independent
+      group: "3M"
+      confidence: high
+      key_points:
+        - "NRR 29dB"
+        - "GB SNR 34dB"
+      note: "官方参数页，不作口碑方向判定"
+    - platform: "苏宁易购"
+      url: "https://m.suning.com/itemcanshu/0000000000/12411461501.html"
+      checked_at: 2026-11-09
+      spec: "3M 1100 10 付/袋"
+      sample_basis: "苏宁参数页标 12.00 元、10 付/袋；评价数为 0"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: medium
+      key_points:
+        - "10 付袋装 12 元"
+      note: "仅作同规格价格与规格旁证，无评价"
+  summary:
+    - "京东 8.4 元、苏宁 12 元，均为 10 副装"
+    - "京东优评同款 98% 好评度，100 万+ 评价"
+    - "官网标 NRR 29dB、GB SNR 34dB"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面与比价记录，未实测降噪与佩戴胀感

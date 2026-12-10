@@ -1,0 +1,119 @@
+id: clean-appliance-001
+name: 扫拖机器人 3C 增强版
+brand: 米家
+model: 3C 增强版 LDS 5000Pa
+model_note: 本页只锁 3C 增强版；3C 标准版（4000Pa）与带基站的 5 系列不入头条。
+seo_title: 米家扫拖机器人 3C 增强版：1089 元的 LDS 款
+seo_description: 米家扫拖机器人 3C 增强版，LDS 激光导航、5000Pa 吸力、平板拖地、二合一尘盒水箱，不支持自动洗拖布。苏宁小米旗舰店 1089 元、好评率 100%，小米商城 1099 元。编辑列为清洁电器首选（60 分）。
+category: clean-appliance
+price_scope: 3C 增强版 单机
+test_duration: 30天
+suitable_for: 想用千元出头解决日常浮灰与毛发、能接受自己倒尘盒洗拖布的人。
+unsuitable_for: 想要自动集尘、自动洗拖布基站的人。
+pros:
+  - 苏宁小米旗舰店 1089 元，小米商城 1099 元，两处可核
+  - LDS 激光导航 + 5000Pa 吸力，千元档配置完整
+  - 平板拖地 + 二合一尘盒水箱，机身不高
+cons:
+  - 不支持自动洗拖布，拖布要手洗
+  - 平板拖地对付干涸污渍弱于旋转拖布
+  - 苏宁好评率 100%，但页面未给评价数
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "米家扫拖机器人 5 Pro 水箱版", price_range: "未采集", note: "带高温洗烘基站与 AI 三摄，苏宁页面未渲染价格，定位高于本条" }
+  - { name: "米家扫拖机器人 3C 标准版", price_range: "未采集", note: "4000Pa、同代导航，价格未采集，本条为增强版" }
+aliases: [扫地机器人, 扫拖机器人, 扫地机, 米家扫地机, 激光导航扫地机, 拖地机器人]
+countries:
+  - { country: "中国", channel: "苏宁 / 小米商城在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "米家 3C 增强版 单机", scope: headline, price_min: 1089, price_max: 1089, checked_at: 2026-11-10, note: "小米旗舰店页面 1089.00 元，标注好评率 100%，未给评价数" }
+  - { platform: "小米商城", spec: "米家 3C 增强版 单机", scope: headline, price_min: 1099, price_max: 1099, checked_at: 2026-11-10, note: "小米商城售价 1099 元，原价 1299 元，页面显示 3 万+条评论" }
+price_gaps:
+  - { spec: "实测吸力与续航", note: "官方标 5000Pa，续航数值页面未标注，未采集" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-10
+  score: 60
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "1089–1099 元，LDS 导航 + 5000Pa 在千元档属持平水平，按「持平」给 20 分"
+    durability:
+      score: 10
+      basis: "无本站实测，仅有公开评价可对照，按规则给 10 分"
+    repurchase:
+      score: 15
+      basis: "滤网、边刷、拖布需定期更换，属需定期更换、成本一般"
+    evidence:
+      score: 15
+      basis: "苏宁好评率 100% 属单一来源好评率，小米商城评论数不作评分，按量表给 15 分"
+  reasons:
+    - "1089 元，LDS + 5000Pa"
+    - "两个官方渠道价格可核"
+    - "机身不高，平板拖地适合日常"
+  caveats:
+    - "不支持自动洗拖布"
+    - "无实测续航"
+updated_at: 2026-11-10
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0070977076/12418900654.html"
+      checked_at: 2026-11-10
+      spec: "米家 3C 增强版"
+      sample_basis: "页面标 1089.00 元，小米旗舰店销售，好评率 100%，未给评价数"
+      stance: pro
+      independence: independent
+      group: "苏宁"
+      confidence: low
+      key_points:
+        - "好评率 100%"
+        - "1089.00 元"
+      note: "只有好评率比例，没有评价数，按低置信记录"
+    - platform: "小米商城"
+      url: "https://m.mi.com/commodity/detail/18649"
+      checked_at: 2026-11-10
+      spec: "米家 3C 增强版"
+      sample_basis: "官方商城 1099 元，页面显示共 3 万+条评论，未给平均分"
+      stance: unclear
+      independence: independent
+      group: "小米"
+      confidence: medium
+      key_points:
+        - "1099 元"
+        - "3 万+条评论"
+      note: "评论数不是评分，不当作评分证据"
+    - platform: "什么值得买"
+      url: "https://post.smzdm.com/p/aqq333g7/"
+      checked_at: 2026-11-10
+      spec: "3C 增强版（与石头 S50 对照）"
+      sample_basis: "值友单人自用 1 台，文中称重与爬坡为自测；页面显示全部评论 36 条"
+      sample_note: "个人长测，样本 1 台，无测试方法与对照条件"
+      tier: "T4"
+      incentivized: unknown
+      stance: con
+      independence: independent
+      group: "什么值得买"
+      confidence: low
+      key_points:
+        - "宣传 5000Pa，参数页写 4000Pa，客服说不清各档实际吸力"
+        - "基站称重 219g，比对照机型轻 134.9g"
+        - "可自行爬约 2cm 门槛；虚拟墙在 1 米内无法设置"
+      note: "个人使用记录，只作方向性线索，不当作实测结论"
+  summary:
+    - "苏宁 1089 元、小米商城 1099 元"
+    - "LDS 激光导航、5000Pa、平板拖地"
+    - "值友长测提出 5000Pa 与参数页 4000Pa 不一致、基站偏轻"
+    - "未找到 T3 带测试条件的评测；平台评价基数为 0 或无法取数，独立运营方 3 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-10
+review_log:
+  - date: 2026-11-10
+    note: 新增收录；价格取自苏宁与小米商城页面，未实测吸力、续航与拖地效果
+  - date: 2026-11-10
+    note: 补什么值得买值友长测（T4 覆盖：个人样本 1 台），记录 5000Pa/4000Pa 口径矛盾；未找到 T3 评测

@@ -1,0 +1,119 @@
+id: major-appliance-002
+name: 10kg 洗烘套装
+brand: 小天鹅
+model: TG10V628T+TH10VH628T 热泵
+model_note: 本页只锁 TG10V628T+TH10VH628T 10 洗 10 烘套装；628P 智慧投放版本与 12kg 款不入头条。
+seo_title: 小天鹅 628 洗烘套装：5882 元的热泵分体
+seo_description: 小天鹅水魔方洗烘套装 TG10V628T+TH10VH628T，10kg 洗 + 10kg 热泵烘、1 级能效、洗净比 1.28、1200 转、3 年质保。苏宁标价 5882 元（页面另有 11.11 到手不高于 4999 的宣传），识货记录京东渠道 3500 元起。编辑列为大家电首选（60 分）。
+category: major-appliance
+price_scope: TG10V628T+TH10VH628T 套装
+test_duration: 30天
+suitable_for: 家里没有阳台晾晒、想一次买齐洗衣机与热泵烘干机的人。
+unsuitable_for: 只想买洗烘一体机、或预留宽度不足 625mm 的位置。
+pros:
+  - 10kg 洗 + 10kg 热泵烘，分体套装
+  - 1 级能效，洗净比 1.28，1200 转
+  - 苏宁标价 5882 元（页面另有到手不高于 4999 的宣传），识货记录京东 3500 元起
+cons:
+  - 识货渠道价未在京东单品页复核，与苏宁标价差 2382 元
+  - 预留高度 1719mm，阳台柜要提前量
+  - 分体两台占地，小户型要先划位置
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "海尔 XQG100-BLEG583HU1+GA100-STQ583HU1", price_range: "6834", note: "苏宁 6834 元，同为 10kg 热泵分体套装，价格高约 950 元" }
+  - { name: "小天鹅 628P 套装（10 洗 10 烘 智投）", price_range: "未采集", note: "同系列带智能投放版本，京东在售，价格未采集" }
+aliases: [洗烘套装, 洗烘分体, 洗衣机烘干机套装, 热泵烘干, 小天鹅洗烘, 10kg洗烘]
+countries:
+  - { country: "中国", channel: "苏宁 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "TG10V628T+TH10VH628T 套装", scope: headline, price_min: 5882, price_max: 5882, checked_at: 2026-11-10, note: "苏宁自营商品页标价 5882.00 元，页面宣传 11.11 到手不高于 4999 元" }
+  - { platform: "京东", spec: "TG10V628T+TH10VH628T 套装 黑色", scope: headline, price_min: 3500, price_max: 3500, checked_at: 2026-11-12, note: "识货商品页标京东渠道 3500 元起（14 家店，含官方旗舰店），同页淘宝 3800 元、天猫 4250 元；未打开京东单品页复核" }
+price_gaps:
+  - { spec: "京东单品页当前价", note: "识货渠道页标 3500 元起，未打开京东单品页复核活动价与到手价" }
+  - { spec: "整机尺寸（宽×深×高）", note: "苏宁参数页尺寸字段为 1*1*1 毫米，疑为占位数据，未采集" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-10
+  score: 60
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "5882 元的 10kg 热泵分体套装落在大盘中间价位，按「持平」给 20 分"
+    durability:
+      score: 10
+      basis: "整机质保 3 年来自页面描述，本站未实测，按规则封顶 10 分"
+    repurchase:
+      score: 20
+      basis: "套装属耐用品，无固定耗材；滤网自清即可，长期成本可接受"
+    evidence:
+      score: 10
+      basis: "苏宁 5882 元与京东 3500 元两个平台同套装价可核，但没有公开评分，按量表给 10 分"
+  reasons:
+    - "10 洗 10 烘，热泵分体"
+    - "1 级能效、洗净比 1.28"
+    - "苏宁页面有到手 4999 的宣传"
+  caveats:
+    - "第二平台明码未采集"
+    - "预留高度 1719mm"
+updated_at: 2026-11-10
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/itemcanshu/0000000000/000000012446928161.html"
+      checked_at: 2026-11-10
+      spec: "TG10V628T+TH10VH628T"
+      sample_basis: "参数页标价 5882.00 元，列 10kg 洗衣/10kg 脱水、1 级能效、洗净比 1.28、1200 转、质保 3 年"
+      sample_note: "页面显示好评率 100%，但评价数 0，属无样本"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "5882.00 元"
+        - "10 洗 10 烘，1 级能效"
+      note: "官方渠道参数与标价，不作口碑方向判定"
+    - platform: "京东"
+      checked_at: 2026-11-10
+      spec: "TG10V628T+TH10VH628T"
+      sample_basis: "京东商品页确认同型号套装在售，价格未渲染"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "同型号在售"
+      note: "仅确认在售，价格未采集；未找到可公开核对的页面（2026-11-12 复核）"
+    - platform: "识货"
+      url: "http://m.shihuo.cn/page/supplierList/2217333986?id=7721647&sku_id=2217333986"
+      checked_at: 2026-11-12
+      spec: "TG10V628T+TH10VH628T 套装"
+      sample_basis: "渠道页列出京东 3500 元起（14 家店）、淘宝 3800 元、天猫 4250 元（官方旗舰店），型号完全一致"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "识货"
+      confidence: low
+      key_points:
+        - "京东 3500 元起"
+        - "天猫 4250 元"
+      note: "价格聚合页，只用于记录渠道价，不作口碑方向判定"
+  summary:
+    - "苏宁标价 5882 元"
+    - "识货记录京东 3500 元起、淘宝 3800 元、天猫 4250 元"
+    - "10 洗 10 烘、1 级能效、洗净比 1.28"
+    - "苏宁好评率 100% 基于 0 条评价；京东同型号虽有评价原文，但缺评价总数"
+    - "未找到带测试条件的 T3 横评，可核运营方 2 个（苏宁、京东）"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-10
+    note: 新增收录；价格取自苏宁自营标价，未实测烘干温度与噪音
+  - date: 2026-11-10
+    note: 试点补源未果：苏宁 0 评价、京东评价页无总数且 SKU 不同、ZOL 0 点评；未用相近型号替代
+  - date: 2026-11-12
+    note: 补第二运营方：识货同型号页记京东 3500 元起、淘宝 3800、天猫 4250；记入头条价并登记来源，未打开京东单品页复核

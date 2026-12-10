@@ -1,0 +1,98 @@
+id: textiles-006
+name: 全棉夏凉被 200×230cm
+brand: 水星家纺
+model: A 类抑菌防螨 40 支全棉夏凉被 200×230cm
+model_note: 本页只锁 200×230cm 全棉款；大豆纤维款与七孔抗菌款不入头条。
+seo_title: 水星全棉夏凉被 200×230：259 元
+seo_description: 水星家纺 A 类 40 支全棉夏凉被，200×230cm 双人可机洗。京东官方旗舰店到手 259 元；同尺寸富安娜大豆纤维款 131.39 元。适合要全棉面料加 A 类标注的人，编辑给 73 分。
+category: textiles
+price_scope: 200×230cm 全棉款
+test_duration: 30天
+suitable_for: 夏天开空调、想盖全棉面料且能整条机洗的双人床用户。
+unsuitable_for: 只想花 130 元买薄被、或需要冬被的人。
+pros:
+  - 京东官方旗舰店到手 259 元
+  - 200×230cm 双人尺寸，页面标 A 类与 40 支全棉
+  - 可水洗，夏季换洗不需要送干洗
+cons:
+  - 比富安娜大豆纤维同尺寸款贵约 128 元
+  - 克重未标注，厚薄无法按数字比较
+  - 99% 好评对应的链接是另一填充款
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "富安娜 大豆纤维夏凉被 200×230cm", price_range: "131.39", note: "京东自营含补贴 131.39 元，填充为大豆纤维，价格低一半" }
+  - { name: "水星 克洛怡抗菌七孔可水洗夏被 200×230cm", price_range: "219", note: "同为水星 200×230cm，七孔填充，便宜 40 元" }
+aliases: [夏凉被, 空调被, 夏被, 薄被, 水星夏凉被, 全棉夏被]
+countries:
+  - { country: "中国", channel: "京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "水星 A 类 40 支全棉夏凉被 200×230cm", scope: headline, price_min: 259.0, price_max: 259.0, checked_at: 2026-11-09, note: "官方旗舰店到手价 259 元" }
+price_gaps:
+  - { spec: "填充克重", note: "页面未标注，未采集" }
+  - { spec: "缩水率与耐洗次数", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-09
+  score: 73
+  score_breakdown:
+    price_value:
+      score: 16
+      basis: "259 元高于同尺寸大豆纤维款 131.39 元与七孔款 219 元，胜在面料"
+    durability:
+      score: 18
+      basis: "40 支全棉可水洗，夏季使用强度低，耐用性中上"
+    repurchase:
+      score: 20
+      basis: "夏凉被按季使用、可机洗，2–3 年更换一次，复购理由明确"
+    evidence:
+      score: 19
+      basis: "京东单一渠道价格可核，好评度来自另一填充款，证据中等"
+  reasons:
+    - "京东 259 元"
+    - "200×230cm，A 类 40 支全棉"
+    - "可机洗，夏季换洗方便"
+  caveats:
+    - "比大豆纤维款贵 128 元"
+    - "克重未标注"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "什么值得买"
+      url: "https://m.smzdm.com/p/184013193/"
+      checked_at: 2026-11-09
+      spec: "水星 A 类抑菌防螨 40 支全棉夏凉被 200×230cm"
+      sample_basis: "爆料页记录京东官方旗舰店到手 259 元"
+      stance: pro
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "到手价 259 元"
+    - platform: "京东优评"
+      url: "http://yp.jd.com/162078e55c805fd51660.html"
+      checked_at: 2026-11-09
+      spec: "水星夏凉被双人 可机洗 200×230cm（另一填充款）"
+      sample_basis: "优评页显示 99% 好评度"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "99% 好评度"
+      note: "好评对应非同 SKU，只作品牌做工旁证"
+  summary:
+    - "京东官方旗舰店 259 元"
+    - "同尺寸大豆纤维款 131.39 元"
+    - "克重与缩水率未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测透气与起球
+  - date: 2026-11-12
+    note: 补第二运营方复核：天猫/京东 200×230 为倾城江枫等不同系列，本页南法系列未找到同款；已检索未找到同规格，维持 C 级

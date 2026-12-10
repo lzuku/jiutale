@@ -1,0 +1,103 @@
+id: personal-009
+name: 丝质柔滑去屑洗发露 750ml
+brand: 海飞丝
+model: 丝质柔滑型 750ml/瓶
+model_note: 本页只锁 750ml 单瓶；750g、850g 与补充装属不同规格，不入头条。
+seo_title: 海飞丝丝质柔滑 750ml：苏宁 55 元的去屑装
+seo_description: 海飞丝丝质柔滑型去屑洗发露 750ml，苏宁自营 55.00 元、京东 58 元（券后约 49.23 元）。适合干枯发质与轻度头屑。编辑列个护备选（68 分）。
+category: personal
+price_scope: 750ml 单瓶
+test_duration: 30天
+suitable_for: 头发偏干、有轻度头屑，想买大瓶家庭装的人。
+unsuitable_for: 需要控油强清洁、或指定无硅油/氨基酸配方的人。
+pros:
+  - 苏宁自营 55.00 元，750ml 单瓶明码
+  - 京东同规格 58 元，券后约 49.23 元，可交叉核对
+  - 丝质柔滑型偏滋润，秋冬干发更合适
+cons:
+  - 京东低价依赖满 99 减 20 券，单买拿不到券后价
+  - 去屑效果来自配方宣称，本站未做头屑实测
+  - 750g 与 750ml 两个规格同时在售，容易买错
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "海飞丝 丝质柔滑型 850g", price_range: "59.70", note: "京东自营 850g 券后 59.70 元，规格更大，不入 750ml 头条" }
+  - { name: "海飞丝 丝质柔滑型 750g", price_range: "89.49", note: "苏宁 750g 标示 89.49 元，与 750ml 是不同计量规格" }
+aliases: [洗发水, 洗发露, 海飞丝, 去屑洗发水, 丝质柔滑, 750ml洗发水]
+countries:
+  - { country: "中国", channel: "苏宁 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "750ml/瓶", scope: headline, price_min: 55, price_max: 55, checked_at: 2026-11-11, note: "苏宁自营 750ml/瓶 55.00 元，明码单瓶" }
+  - { platform: "京东", spec: "750ml/瓶", scope: headline, price_min: 49.23, price_max: 58, checked_at: 2026-11-11, note: "京东面价 58 元，满 99 减 20 后约 49.23 元/瓶（需买 2 瓶）" }
+price_gaps:
+  - { spec: "天猫同规格", note: "天猫 750ml 仅见聚合页 45.80–49.70 元，未进入商详核对，未计入" }
+  - { spec: "去屑实测", note: "未见同型号第三方头屑实测，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-11-11
+  score: 68
+  score_breakdown:
+    price_value:
+      score: 18
+      basis: "55 元 750ml 落在同档中位，券后可到 49 元，按「持平」给 18 分"
+    durability:
+      score: 11
+      basis: "洗发水一次性消耗，无耐用性可评，按规则给 11 分"
+    repurchase:
+      score: 24
+      basis: "洗发水按月消耗，家庭装约两个月一瓶，复购频率高"
+    evidence:
+      score: 15
+      basis: "苏宁与京东两个运营方同规格可核，但低价依赖券，给 15 分"
+  reasons:
+    - "苏宁 55 元、京东券后约 49 元"
+    - "750ml 家庭装，滋润型适合干发"
+  caveats:
+    - "京东低价需凑单用券"
+    - "750g 与 750ml 易混"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/bigimages/12440680372.html"
+      checked_at: 2026-11-11
+      spec: "750ml/瓶"
+      sample_basis: "苏宁自营页面标注 750ml/瓶 55.00 元，未显示有效评价数"
+      sample_note: "未取得评价样本，不作口碑方向判定"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: medium
+      key_points:
+        - "750ml 55.00 元"
+        - "自营发货"
+      note: "渠道价格旁证，不构成口碑证据"
+    - platform: "京东"
+      url: "https://m.smzdm.com/dynamic_detail/25081636"
+      checked_at: 2026-11-11
+      spec: "750ml/瓶"
+      sample_basis: "什么值得买记录京东价 58 元、满 99 减 20 后 49.23 元/瓶"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "面价 58 元"
+        - "券后约 49.23 元"
+      note: "比价页转述京东价格，未进入商详核对"
+  summary:
+    - "苏宁自营 750ml 55.00 元"
+    - "京东面价 58 元、券后约 49.23 元"
+    - "独立运营方 2 个，证据等级 B"
+    - "未找到第三方去屑实测"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁自营页与什么值得买京东比价页，未做使用实测

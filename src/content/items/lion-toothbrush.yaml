@@ -1,0 +1,99 @@
+id: personal-006
+name: 细齿洁 软毛牙刷 12 支
+brand: 狮王
+model: 细齿洁 0.01 弹力护龈牙刷 12 支装
+model_note: 本页只锁 12 支软毛装；晶彩 2 支装与羽纤 4 支装不入头条。
+seo_title: 狮王细齿洁牙刷 12 支：31.91 元
+seo_description: 狮王细齿洁 0.01 弹力护龈牙刷 12 支装，软毛护龈。京东券后 31.91 元，折 2.66 元/支；京东优评 99% 好评度。适合牙龈敏感与家庭囤货，编辑给 73 分。
+category: personal
+price_scope: 12 支软毛装
+test_duration: 30天
+suitable_for: 牙龈敏感、想一次囤半年牙刷的家庭。
+unsuitable_for: 需要硬毛强力去渍、或只用电动牙刷的人。
+pros:
+  - 京东券后 31.91 元，折 2.66 元/支
+  - 京东优评 99% 好评度，「倍感舒适」印象 4030 条
+  - 12 支装，按三个月一换够用三年
+cons:
+  - 31.91 元需用券，页面另见同 12 支 61.31 元链接
+  - 标题的 0.01 是系列名，不是刷毛直径
+  - 天猫 6.98 元是 2 支晶彩款，不能直接比单价
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "狮王 细齿洁 0.01 晶彩牙刷 2 支", price_range: "6.98", note: "天猫超市 6.98 元两支，折 3.49 元/支，规格不同" }
+  - { name: "狮王 细齿洁 羽纤牙龈倍护 4 支", price_range: "41.8", note: "京东自营 4 支 41.8 元，折 10.45 元/支，定位更高" }
+aliases: [牙刷, 软毛牙刷, 狮王牙刷, 细齿洁, 护龈牙刷, 家庭装牙刷]
+countries:
+  - { country: "中国", channel: "京东 / 天猫超市在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "狮王 细齿洁 12 支软毛", scope: headline, price_min: 31.91, price_max: 61.31, checked_at: 2026-11-09, note: "券后 31.91 元；另一同 12 支链接 61.31 元" }
+price_gaps:
+  - { spec: "刷毛直径", note: "0.01 为系列名，实际直径未采集" }
+  - { spec: "京东日常价", note: "券后价之外的常卖价未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-09
+  score: 73
+  score_breakdown:
+    price_value:
+      score: 23
+      basis: "券后折 2.66 元/支，低于羽纤款 10.45 元/支，属家庭装低价"
+    durability:
+      score: 13
+      basis: "牙刷建议三个月更换，软毛易外翻，属短周期消耗品"
+    repurchase:
+      score: 20
+      basis: "12 支装用完需补，牙刷是刚性复购品"
+    evidence:
+      score: 17
+      basis: "京东同规格两条价格，优评 99% 好评；缺第二独立运营方"
+  reasons:
+    - "京东券后 31.91 元"
+    - "折 2.66 元/支"
+    - "京东优评 99% 好评度"
+  caveats:
+    - "价格依赖用券"
+    - "0.01 不是刷毛直径"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/16750369d2eec89189666.html"
+      checked_at: 2026-11-09
+      spec: "狮王 细齿洁 0.01 弹力护龈 12 支"
+      sample_basis: "优评页显示 99% 好评度，倍感舒适 4030 条、使用感佳 2467 条"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: high
+      key_points:
+        - "99% 好评度"
+        - "倍感舒适 4030 条"
+    - platform: "什么值得买"
+      url: "https://m.smzdm.com/sou/10671/"
+      checked_at: 2026-11-09
+      spec: "狮王 细齿洁 12 支"
+      sample_basis: "页面记录券后 31.91 元"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "券后价记录"
+      note: "价格旁证"
+  summary:
+    - "京东券后 31.91 元、折 2.66 元/支"
+    - "12 支软毛装"
+    - "刷毛直径与日常价未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测刷毛外翻速度
+  - date: 2026-11-12
+    note: 补第二运营方复核：淘宝 12 支家庭装 19.90 元未标 0.01mm，苏宁为 10 支装，天猫只有 6 支/2 支；已检索未找到可确认同型号的 12 支装，维持 C 级

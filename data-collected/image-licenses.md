@@ -4,8 +4,8 @@
 
 | 品牌 | 型号 | 可用图 URL | 许可证类型 | 是否需要署名 | 条款链接 | 结论 |
 |---|---|---|---|---|---|---|
-| Scrub Daddy | Original | https://commons.wikimedia.org/wiki/File:Scrub_Daddy_single.jpg （本地 `/images/scrub-daddy-original.jpg`） | CC BY-SA 4.0 | 需要，署名 The Sharpest Lives | https://creativecommons.org/licenses/by-sa/4.0/ | 可用 |
-| 宜家 IKEA | SAMLA 5L | https://commons.wikimedia.org/wiki/File:Samla,_IKEA_Delft_(2020)_01.jpg （本地 `/images/ikea-samla-5l.jpg`） | CC BY-SA 4.0 | 需要，署名 Donald Trung Quoc Don | https://creativecommons.org/licenses/by-sa/4.0/ | 可用 |
+| Scrub Daddy | Original | https://commons.wikimedia.org/wiki/File:Scrub_Daddy_single.jpg （本地 `/images/kitchen-001-commons.jpg`） | CC BY-SA 4.0 | 需要，署名 The Sharpest Lives | https://creativecommons.org/licenses/by-sa/4.0/ | 可用 |
+| 宜家 IKEA | SAMLA 5L | https://commons.wikimedia.org/wiki/File:Samla,_IKEA_Delft_(2020)_01.jpg （本地 `/images/storage-003-commons.jpg`） | CC BY-SA 4.0 | 需要，署名 Donald Trung Quoc Don | https://creativecommons.org/licenses/by-sa/4.0/ | 可用 |
 | 花王 Kao | 浴室泡沫清洁剂 500ml | 无 | — | — | https://www.kao.com/global/en/terms-of-use/ | 需授权 |
 | 茶花 | 家用晾衣夹 40 只 | 无 | — | — | https://www.chahua.com/ | 未找到 |
 | 凡士林 Vaseline | 润唇膏 7g | 无 | — | — | https://www.unilever.com/ | 需授权 |

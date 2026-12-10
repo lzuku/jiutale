@@ -35,7 +35,7 @@ editor_pick:
   tier: alternative
   category_rank: 2
   decided_at: 2026-11-06
-  score: 70
+  score: 78
   score_breakdown:
     price_value:
       score: 24
@@ -98,7 +98,7 @@ reputation:
       confidence: low
       key_points:
         - "面价 39.9 元，券后 16.55 元"
-      note: "仅价格，不计入口碑方向"
+      note: "仅价格，不计入口碑方向；未找到可公开核对的页面（2026-11-12 复核）"
   summary:
     - "淘宝 4.9 分、8000+ 评价，是本期样本量最大的除湿条目"
     - "10 袋装 49.9 元，单袋约 4.99 元；天猫超市券后更低"

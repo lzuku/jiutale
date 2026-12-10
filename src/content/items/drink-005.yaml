@@ -1,7 +1,7 @@
 id: drink-005
 name: 玻璃冷水壶 1.0L
 brand: 乐扣乐扣
-model: 乐扣乐扣 LLG969 高硼硅玻璃冷水壶 1.0L
+model: LLG969 高硼硅玻璃冷水壶 1.0L
 model_note: 本页只锁 LLG969 1.0L 玻璃款；塑料 900ml 冷水壶、不锈钢保温壶 1.3L 与 1.5L 款均不入头条。
 seo_title: 乐扣乐扣 LLG969 玻璃冷水壶 1L：可进冰箱
 seo_description: 乐扣乐扣 LLG969 高硼硅玻璃冷水壶 1.0L，可整壶放进冰箱冷藏，壶盖可密封也可敞口。京东自营 60.34 元、淘宝 75–89 元；编辑列为饮水备选（70 分），玻璃壶身偏重。
@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "官方建议零售价", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 4
+  category_rank: 5
   decided_at: 2026-11-06
   score: 70
   score_breakdown:
@@ -51,7 +51,7 @@ editor_pick:
       basis: "冷水壶属长期用品，复购频率低"
     evidence:
       score: 20
-      basis: "京东自营价与京东单条评价同属京东，淘宝两条未锁型号；证据 B 级且样本小"
+      basis: "京东自营价与京东单条评价同属京东，慢慢买与淘宝两条未锁型号、不计独立来源；独立运营方 1 个，证据 C 级且样本小"
   reasons:
     - "京东自营 60.34 元"
     - "可整壶放冰箱冷藏"
@@ -107,7 +107,9 @@ reputation:
     - "京东只有 1 条 5 分评价，样本小"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-11-12
+    note: 补第二运营方复核：京东同品牌页只有 1.8L 与花茶杯，未锁 LLG969 1.0L；已检索未找到同型号第二运营方，维持 C 级

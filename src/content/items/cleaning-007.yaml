@@ -33,7 +33,7 @@ price_gaps:
   - { spec: "600g 单瓶 2026-11 京东自营实时价", note: "只采到京东中采云 10.90 元，未复核自营当前价" }
 editor_pick:
   tier: alternative
-  category_rank: 4
+  category_rank: 7
   decided_at: 2026-11-06
   score: 66
   score_breakdown:
@@ -58,6 +58,30 @@ editor_pick:
     - "只有一条同规格价格记录"
 updated_at: 2026-11-06
 
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/1316b68ce9a307554fff.html"
+      checked_at: 2026-11-10
+      spec: "蓝月亮 地板清洗剂 600g/瓶 柠檬香"
+      sample_basis: "京东优评页显示 99% 好评度，买家印象「清新好闻」1055、「清洁力强」1042、「操作简便」812；页面未给出总评价数"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "99% 好评度"
+        - "好评集中在气味与清洁力"
+      note: "好评度为京东聚合数据，样本总量未公开"
+  summary:
+    - "京东优评 99% 好评度，规格为 600g/瓶 柠檬香"
+    - "买家印象集中在清新好闻与清洁力"
+    - "样本总量未公开，本站未实测"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-11-12
+    note: 补第二运营方复核：天猫只有 600g×2 瓶 19.9 元，包装数量不同；已检索未找到单瓶 600g 同规格，维持 C 级

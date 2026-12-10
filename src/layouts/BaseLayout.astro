@@ -1,6 +1,6 @@
 ---
 import { siteConfig } from '../config';
-import { REVIEW_MIN_SAMPLE, REVIEW_RATE_BELOW } from '../lib/items';
+import { REVIEW_MIN_SAMPLE, REVIEW_RATE_BELOW, formatDate, getItems } from '../lib/items';
 import '../styles/global.css';
 
 interface Props {
@@ -21,8 +21,18 @@ const {
   schema,
 } = Astro.props;
 const pageTitle = fullTitle || (title === siteConfig.name ? title : siteConfig.titleTemplate.replace('{page}', title));
-const canonical = new URL(Astro.url.pathname, siteConfig.url);
 const pathname = Astro.url.pathname;
+// 顶部导航选中态：服务端按路由判定，不依赖 JS；单品页与品类页都归属「全部商品」
+const routePath = pathname.replace(/\/+$/, '') || '/';
+const navSection =
+  routePath === '/items' || routePath.startsWith('/items/')
+    ? 'items'
+    : ['/rankings', '/standards', '/about', '/search', '/saved'].includes(routePath)
+      ? routePath.slice(1)
+      : '';
+// Cloudflare Pages 对目录型页面统一 308 到带斜杠的地址；canonical 必须指向最终 URL
+const canonicalPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '') + '/';
+const canonical = new URL(canonicalPath, siteConfig.url);
 const base = siteConfig.url.replace(/\/$/, '');
 const globalSchema: Record<string, unknown>[] = [
   {
@@ -34,7 +44,7 @@ const globalSchema: Record<string, unknown>[] = [
     inLanguage: 'zh-CN',
     potentialAction: {
       '@type': 'SearchAction',
-      target: { '@type': 'EntryPoint', urlTemplate: `${base}/search?q={search_term_string}` },
+      target: { '@type': 'EntryPoint', urlTemplate: `${base}/search/?q={search_term_string}` },
       'query-input': 'required name=search_term_string',
     },
   },
@@ -50,13 +60,18 @@ const globalSchema: Record<string, unknown>[] = [
 const pageSchema = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
 const allSchema = [...globalSchema, ...pageSchema];
 const ogImage = `${base}/og-default.png`;
+// 页脚「数据核对」取内容里的最新更新日，不再写死旧日期
+const latestUpdate = (await getItems()).reduce(
+  (latest, entry) => (entry.data.updated_at > latest ? entry.data.updated_at : latest),
+  new Date(0),
+);
 ---
 
 <!doctype html>
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, viewport-fit=cover" />
     <meta name="generator" content={Astro.generator} />
     <meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow'} />
     <meta name="description" content={description} />
@@ -82,9 +97,13 @@ const ogImage = `${base}/og-default.png`;
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
     <link rel="alternate" type="application/rss+xml" title={siteConfig.name} href="/rss.xml" />
-    {/* 中文搜索验证位：拿到百度/必应验证码后替换 content 即可 */}
-    <meta name="baidu-site-verification" content="REPLACE_WITH_BAIDU_CODE" />
-    <meta name="msvalidate.01" content="REPLACE_WITH_BING_CODE" />
+    <noscript>
+      <style is:inline>
+        /* 无脚本时，滚动进入动画的标题与卡片不能停在 opacity:0 */
+        .stitle-en, .stitle-cn, .kv-title, .rise { opacity: 1 !important; transform: none !important; }
+        .stitle-arrow { transform: none !important; }
+      </style>
+    </noscript>
     {allSchema.map((item) => (
       <script type="application/ld+json" is:inline set:html={JSON.stringify(item)} />
     ))}
@@ -97,13 +116,17 @@ const ogImage = `${base}/og-default.png`;
           <span>{siteConfig.brand}</span>
           <small>编辑推荐榜</small>
         </a>
-        <nav class="site-nav" aria-label="主导航">
-          <a href="/search" aria-current={pathname === '/search' ? 'page' : undefined}>搜索</a>
-          <a href="/rankings" aria-current={pathname === '/rankings' ? 'page' : undefined}>榜单</a>
-          <a href="/items" aria-current={pathname === '/items' ? 'page' : undefined}>全部商品</a>
-          <a href="/standards" aria-current={pathname === '/standards' ? 'page' : undefined}>选品标准</a>
-          <a href="/about" aria-current={pathname === '/about' ? 'page' : undefined}>关于与披露</a>
-          <a href="/saved" aria-current={pathname === '/saved' ? 'page' : undefined}>收藏 <span class="saved-count" data-saved-count></span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单" data-nav-toggle>
+          <span class="nav-toggle-box" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="nav-toggle-text" aria-hidden="true">菜单</span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="主导航">
+          <a href="/search/" aria-current={navSection === 'search' ? 'page' : undefined}>搜索</a>
+          <a href="/rankings/" aria-current={navSection === 'rankings' ? 'page' : undefined}>榜单</a>
+          <a href="/items/" aria-current={navSection === 'items' ? 'page' : undefined}>全部商品</a>
+          <a href="/standards/" aria-current={navSection === 'standards' ? 'page' : undefined}>选品标准</a>
+          <a href="/about/" aria-current={navSection === 'about' ? 'page' : undefined}>关于与披露</a>
+          <a href="/saved/" aria-current={navSection === 'saved' ? 'page' : undefined}>收藏 <span class="saved-count" data-saved-count></span></a>
         </nav>
       </div>
     </header>
@@ -118,33 +141,136 @@ const ogImage = `${base}/og-default.png`;
           <p class="footer-claim">「就它了」不是一句口号：每个品类只留一个结论，结论由编辑按公开量表给出，用过的人可以点头或摇头。</p>
         </div>
         <div class="footer-links">
-          <a href="/standards">统计与选品口径</a>
-          <a href="/about">利益披露与联系</a>
-          <a href="/changelog">更新日志</a>
-          <a href="/subscribe">订阅每周一封</a>
+          <a href="/standards/">统计与选品口径</a>
+          <a href="/about/">利益披露与联系</a>
+          <a href="/changelog/">更新日志</a>
+          <a href="/changes/">本月变动</a>
+          <a href="/data/">公开数据集</a>
+          <a href="/scenes/">场景清单</a>
+          <a href="/subscribe/">写信给编辑</a>
           <a href="/rss.xml">RSS</a>
-          <a href="/corrections">纠错与核查记录</a>
-          <a href="/privacy">隐私说明</a>
-          <a href="/terms">使用条款</a>
+          <a href="/corrections/">纠错与核查记录</a>
+          <a href="/privacy/">隐私说明</a>
+          <a href="/terms/">使用条款</a>
           <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>
         </div>
       </div>
       <div class="container footer-note">
-        本站不设购买链接、不接受厂商合作与付费上榜，结论来自编辑公开打分与用户投票印证。<br />
+        本站不设结算通道、不接受厂商合作与付费上榜，结论来自编辑公开打分与用户表态印证。<br />
         价格与使用体验会随规格、批次和个人场景变化；榜单不构成消费承诺。<br />
-        编辑：本站编辑组 · 数据核对：2026-11-04 · 信息有误？<a href="/corrections">提交纠错</a>，48 小时内核查并公开结果。
+        编辑：就它了 · 数据核对：{latestUpdate > new Date(0) ? formatDate(latestUpdate) : '待核对'} · 信息有误？<a href="/corrections/">提交纠错</a>，48 小时内核查并公开结果。
       </div>
     </footer>
+    <button class="to-top" type="button" aria-label="回到顶部" data-to-top>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 19V6M12 6l-6 6M12 6l6 6" />
+      </svg>
+    </button>
     <script>
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            io.unobserve(entry.target);
+      // 移动端导航抽屉：按钮切换，Esc/点链接/点空白/宽度回到桌面时自动收起
+      (() => {
+        const toggle = document.querySelector('[data-nav-toggle]');
+        const nav = document.getElementById('site-nav');
+        if (!toggle || !nav) return;
+        const mq = matchMedia('(max-width: 760px)');
+        // 抽屉展开时锁住背景滚动。iOS Safari 只给 body 加 overflow:hidden 仍会滚，
+        // 这里用 position:fixed + 负 top 固定当前位置，关闭时按记录的 scrollY 还原，避免跳动。
+        let lockedY = 0;
+        const lockScroll = () => {
+          lockedY = window.scrollY;
+          document.body.style.position = 'fixed';
+          document.body.style.top = `-${lockedY}px`;
+          document.body.style.width = '100%';
+        };
+        const unlockScroll = () => {
+          const locked = document.body.style.position === 'fixed';
+          document.body.style.position = '';
+          document.body.style.top = '';
+          document.body.style.width = '';
+          if (locked) {
+            const prev = document.documentElement.style.scrollBehavior;
+            document.documentElement.style.scrollBehavior = 'auto';
+            window.scrollTo(0, lockedY);
+            document.documentElement.style.scrollBehavior = prev;
           }
+        };
+        // 打开抽屉不改写历史记录：抽屉内点链接直接交给浏览器导航。
+        // 早前用 pushState + history.back() 关抽屉，会在返回栈留下幽灵记录、并让导航晚几十毫秒；现已移除。
+        const setOpen = (open) => {
+          const wasOpen = nav.classList.contains('is-open');
+          if (open === wasOpen) return;
+          nav.classList.toggle('is-open', open);
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          toggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+          document.body.classList.toggle('nav-open', open);
+          if (open) lockScroll();
+          else unlockScroll();
+        };
+        toggle.addEventListener('click', () => setOpen(!nav.classList.contains('is-open')));
+        // 抽屉内链接不 preventDefault，只关闭抽屉，浏览器按原速跳转
+        nav.addEventListener('click', (e) => {
+          if (e.target.closest('a') && nav.classList.contains('is-open')) setOpen(false);
         });
-      }, { threshold: 0.2 });
-      document.querySelectorAll('.stitle, .flash-deco, .rise, .kv').forEach((el) => io.observe(el));
+        addEventListener('popstate', () => {
+          if (nav.classList.contains('is-open')) setOpen(false);
+        });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+        document.addEventListener('click', (e) => {
+          if (!nav.classList.contains('is-open')) return;
+          if (e.target.closest('#site-nav') || e.target.closest('[data-nav-toggle]')) return;
+          setOpen(false);
+        });
+        const onResize = () => { if (!mq.matches) setOpen(false); };
+        mq.addEventListener ? mq.addEventListener('change', onResize) : mq.addListener(onResize);
+      })();
+    </script>
+    <script>
+      // 回到顶部：滚动超过约一屏后出现；进入页脚时自动抬升，避免压住页脚文字
+      (() => {
+        const btn = document.querySelector('[data-to-top]');
+        if (!btn) return;
+        const footer = document.querySelector('.site-footer');
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+        let ticking = false;
+        const sync = () => {
+          const past = window.scrollY > window.innerHeight * 0.9;
+          btn.classList.toggle('is-visible', past);
+          if (footer) {
+            const overlap = window.innerHeight - footer.getBoundingClientRect().top;
+            // 页脚比视口还高时，overlap 会大于视口；夹住上限，避免把按钮顶出屏幕外
+            const lift = Math.max(0, Math.min(Math.round(overlap + 12), Math.round(window.innerHeight - 120)));
+            btn.style.setProperty('--lift', `${lift}px`);
+          }
+          ticking = false;
+        };
+        addEventListener('scroll', () => {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(sync);
+        }, { passive: true });
+        addEventListener('resize', sync);
+        sync();
+        btn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: reduce.matches ? 'auto' : 'smooth' });
+        });
+      })();
+    </script>
+    <script>
+      const revealTargets = document.querySelectorAll('.stitle, .flash-deco, .rise, .kv');
+      // 旧浏览器没有 IntersectionObserver：直接显示，别让内容停在淡出态
+      if (!('IntersectionObserver' in window)) {
+        revealTargets.forEach((el) => el.classList.add('is-in'));
+      } else {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-in');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.2 });
+        revealTargets.forEach((el) => io.observe(el));
+      }
     </script>
     <script>
       // 表格横滑提示：仅在内容宽度超过可视宽度时渲染
@@ -169,7 +295,12 @@ const ogImage = `${base}/og-default.png`;
       // 收藏：localStorage mh-saved = [slug]，事件委托处理所有收藏按钮
       const SAVED_KEY = 'mh-saved';
       const getSaved = () => { try { return JSON.parse(localStorage.getItem(SAVED_KEY) || '[]'); } catch { return []; } };
-      const setSaved = (arr) => { try { localStorage.setItem(SAVED_KEY, JSON.stringify(arr)); } catch {} syncSavedUI(); };
+      // 返回是否写入成功：存储被禁时不静默吞掉，交给按钮给出可见反馈
+      const setSaved = (arr) => {
+        try { localStorage.setItem(SAVED_KEY, JSON.stringify(arr)); } catch { return false; }
+        syncSavedUI();
+        return true;
+      };
       function syncSavedUI() {
         const saved = getSaved();
         document.querySelectorAll('[data-saved-count]').forEach((el) => { el.textContent = saved.length ? `(${saved.length})` : ''; });
@@ -178,6 +309,8 @@ const ogImage = `${base}/og-default.png`;
           btn.classList.toggle('is-active', on);
           btn.setAttribute('aria-pressed', on ? 'true' : 'false');
           btn.querySelector('span').textContent = on ? '已收藏' : '收藏';
+          // 可访问名称跟随状态变化，避免读屏一直听到「收藏」
+          btn.setAttribute('aria-label', `${on ? '取消收藏' : '收藏'} ${btn.dataset.favLabel || ''}`.trim());
         });
       }
       document.addEventListener('click', (e) => {
@@ -185,8 +318,22 @@ const ogImage = `${base}/og-default.png`;
         if (!btn) return;
         const slug = btn.dataset.fav;
         const saved = getSaved();
-        setSaved(saved.includes(slug) ? saved.filter((s) => s !== slug) : [...saved, slug]);
+        const ok = setSaved(saved.includes(slug) ? saved.filter((s) => s !== slug) : [...saved, slug]);
+        if (ok) return;
+        const label = btn.querySelector('span');
+        btn.classList.add('is-error');
+        btn.setAttribute('aria-label', '本机存储不可用，收藏没有保存');
+        if (label) label.textContent = '无法保存';
+        setTimeout(() => {
+          btn.classList.remove('is-error');
+          btn.removeAttribute('aria-label');
+          syncSavedUI();
+        }, 1800);
       });
+      // 多标签页同步：另一个标签收藏/取消后，当前页立即跟随
+      addEventListener('storage', (e) => { if (e.key === SAVED_KEY) syncSavedUI(); });
+      // 同页改写收藏（如 /saved 的单项移除）后，让页头计数立即跟随
+      addEventListener('mh:saved-changed', syncSavedUI);
       syncSavedUI();
     </script>
     <script>
@@ -197,12 +344,14 @@ const ogImage = `${base}/og-default.png`;
         const text = btn.dataset.copyLink || location.href;
         const labelEl = btn.querySelector('span');
         const label = labelEl ? labelEl.textContent : btn.textContent;
-        const done = () => {
-          if (labelEl) labelEl.textContent = '已复制'; else btn.textContent = '已复制';
-          setTimeout(() => {
-            if (labelEl) labelEl.textContent = label; else btn.textContent = label;
-          }, 1600);
+        // 只在文字节点上改状态，保留按钮内的图标；失败态也会恢复，不会永久停在「复制失败」
+        const setLabel = (txt) => { if (labelEl) labelEl.textContent = txt; else btn.textContent = txt; };
+        const flash = (txt, ms) => {
+          setLabel(txt);
+          setTimeout(() => setLabel(label), ms);
         };
+        const done = () => flash('已复制', 1600);
+        const fail = () => flash('复制失败', 1800);
         try {
           if (!navigator.clipboard || !window.isSecureContext) throw new Error('no-clipboard');
           await navigator.clipboard.writeText(text);
@@ -215,55 +364,129 @@ const ogImage = `${base}/og-default.png`;
           ta.style.opacity = '0';
           document.body.appendChild(ta);
           ta.select();
-          try { document.execCommand('copy') ? done() : (btn.textContent = '复制失败'); } catch { btn.textContent = '复制失败'; }
+          try { document.execCommand('copy') ? done() : fail(); } catch { fail(); }
           ta.remove();
         }
       });
     </script>
+    <script>
+      // 折叠面板记忆：同一页刷新后保持展开状态；存储被禁时静默降级
+      (() => {
+        const KEY = 'mh-details';
+        const read = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } };
+        const write = (map) => { try { localStorage.setItem(KEY, JSON.stringify(map)); } catch {} };
+        const blocks = Array.from(document.querySelectorAll('details'));
+        if (!blocks.length) return;
+        const map = read();
+        // 用稳定标识做键：优先 id / aria-labelledby；其余按「标题 + 正文摘要」算内容哈希。
+        // 不用位置序号，也不依赖 summary 文案（很多折叠块都叫「展开」，会撞键）。
+        const keyOf = (el) => {
+          const stable = el.id || el.getAttribute('aria-labelledby');
+          if (stable) return `${location.pathname}#${stable}`;
+          const summary = el.querySelector('summary');
+          const label = (summary?.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 24);
+          const body = (el.textContent || '')
+            .replace(summary?.textContent || '', '')
+            .replace(/\s+/g, ' ')
+            .trim()
+            .slice(0, 80);
+          if (!label && !body) return null;
+          // 雷达对比表里同一段依据会在多行重复，用「对比对象 + 行标签」做作用域，避免撞键
+          const scopeEl = el.closest('[data-peer-table]');
+          const scope = scopeEl?.dataset.peerTable || '';
+          const row = el.closest('tr');
+          const rowLabel = row
+            ? (row.querySelector('th, td')?.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 16)
+            : '';
+          let h = 2166136261;
+          const src = `${scope}|${rowLabel}|${label}|${body}`;
+          for (let i = 0; i < src.length; i++) {
+            h ^= src.charCodeAt(i);
+            h = Math.imul(h, 16777619);
+          }
+          return `${location.pathname}#t:${(h >>> 0).toString(36)}`;
+        };
+        blocks.forEach((el) => {
+          const key = keyOf(el);
+          if (!key) return;
+          el.dataset.detailKey = key;
+          if (map[key] === true) el.open = true;
+          el.addEventListener('toggle', () => {
+            const next = read();
+            if (el.open) next[key] = true;
+            else delete next[key];
+            write(next);
+          });
+        });
+      })();
+    </script>
+    <script>
+      // 品类页的横向 chip 行：把当前品类滚到可见位置，避免选中项停在屏幕外
+      (() => {
+        const row = document.querySelector('.items-chips');
+        const active = row && row.querySelector('a[aria-current="page"]');
+        if (!row || !active || row.scrollWidth <= row.clientWidth) return;
+        const rowBox = row.getBoundingClientRect();
+        const activeBox = active.getBoundingClientRect();
+        row.scrollLeft += activeBox.left - rowBox.left - (rowBox.width - activeBox.width) / 2;
+      })();
+    </script>
     <script define:vars={{ voteApi: siteConfig.voteApiBase, voteMin: REVIEW_MIN_SAMPLE, reviewBelow: REVIEW_RATE_BELOW, seedSample: siteConfig.seedSample }}>
-      // 卡片实时票数：批量拉投票接口；失败时保留构建时数值，只在控制台留痕
+      // 卡片实时票数：一次批量请求拿多张卡片的计数；失败时保留构建时数值，只在控制台留痕
       (async () => {
         const cards = [...document.querySelectorAll('[data-live-slug]')];
         if (!cards.length) return;
-        const seedQ = seedSample ? '' : '?seed=0';
+        // /api/vote -> /api/votes；自定义地址则以 /batch 结尾
+        const batchApi = /\/vote\/?$/.test(voteApi) ? voteApi.replace(/\/vote\/?$/, '/votes') : `${voteApi}/batch`;
+        const slugs = [...new Set(cards.map((card) => card.dataset.liveSlug).filter(Boolean))];
+        const CHUNK = 40; // 服务端单次上限 50，这里留余量
+        const counts = new Map();
         let failed = 0;
-        await Promise.all(cards.map(async (card) => {
+        for (let i = 0; i < slugs.length; i += CHUNK) {
+          const part = slugs.slice(i, i + CHUNK);
           try {
-            const res = await fetch(`${voteApi}/${card.dataset.liveSlug}${seedQ}`);
+            const q = new URLSearchParams({ slugs: part.join(',') });
+            if (!seedSample) q.set('seed', '0');
+            const res = await fetch(`${batchApi}?${q}`);
             if (!res.ok) throw new Error(String(res.status));
-            const d = await res.json();
-            const rated = d.up + d.down;
-            const rate = rated > 0 ? Math.round((d.up / rated) * 1000) / 10 : null;
-            card.dataset.liveSample = String(d.sample);
-            card.dataset.liveRate = rate === null ? '' : String(rate);
-            const cell = card.querySelector('[data-live-sample-cell]');
-            if (cell) cell.hidden = d.sample === 0;
-            const s = card.querySelector('[data-live-sample]');
-            if (s && d.sample > 0) s.textContent = `N=${d.sample}`;
-            const counts = card.querySelector('[data-live-counts-text]');
-            if (counts) {
-              counts.textContent = d.sample === 0
-                ? '样本同步中'
-                : d.sample < voteMin || rate === null
-                  ? `已有 ${d.sample} 人表态`
-                  : `${d.sample} 人表态 · ${rate}% 认可（${d.up} 认可 / ${d.down} 不认可）`;
-            }
-            const stage = card.querySelector('[data-live-stage]');
-            if (stage) {
-              let st = 'pending', txt = '样本同步中';
-              const review = d.sample >= voteMin && rated > 0 && (d.up / rated) * 100 < reviewBelow;
-              if (review) { st = 'review'; txt = '复核中'; }
-              else if (d.sample > 0 && d.sample < voteMin) { st = 'voting'; txt = `已有 ${d.sample} 人表态`; }
-              else if (d.sample >= voteMin && rate !== null) { st = 'reached'; txt = `${d.sample} 人表态 · ${rate}% 认可`; }
-              stage.dataset.stage = st;
-              stage.textContent = txt;
-            }
+            const data = await res.json();
+            for (const [slug, c] of Object.entries(data.counts || {})) counts.set(slug, c);
           } catch {
-            failed++;
+            failed += part.length;
           }
-        }));
+        }
+        cards.forEach((card) => {
+          const d = counts.get(card.dataset.liveSlug);
+          if (!d) return;
+          const rated = d.up + d.down;
+          const rate = rated > 0 ? Math.round((d.up / rated) * 1000) / 10 : null;
+          card.dataset.liveSample = String(d.sample);
+          card.dataset.liveRate = rate === null ? '' : String(rate);
+          const cell = card.querySelector('[data-live-sample-cell]');
+          if (cell) cell.hidden = d.sample === 0;
+          const s = card.querySelector('[data-live-sample]');
+          if (s && d.sample > 0) s.textContent = `N=${d.sample}`;
+          const countsText = card.querySelector('[data-live-counts-text]');
+          if (countsText) {
+            countsText.textContent = d.sample === 0
+              ? '样本同步中'
+              : d.sample < voteMin || rate === null
+                ? `已有 ${d.sample} 人表态`
+                : `${d.sample} 人表态 · ${rate}% 认可（${d.up} 认可 / ${d.down} 不认可）`;
+          }
+          const stage = card.querySelector('[data-live-stage]');
+          if (stage) {
+            let st = 'pending', txt = '样本同步中';
+            const review = d.sample >= voteMin && rated > 0 && (d.up / rated) * 100 < reviewBelow;
+            if (review) { st = 'review'; txt = '复核中'; }
+            else if (d.sample > 0 && d.sample < voteMin) { st = 'voting'; txt = `已有 ${d.sample} 人表态`; }
+            else if (d.sample >= voteMin && rate !== null) { st = 'reached'; txt = `${d.sample} 人表态 · ${rate}% 认可`; }
+            stage.dataset.stage = st;
+            stage.textContent = txt;
+          }
+        });
         if (failed > 0) {
-          console.warn(`[vote] ${failed}/${cards.length} 张卡片的实时表态未取到，已保留构建时数值`);
+          console.warn(`[vote] ${failed}/${slugs.length} 件商品的实时表态未取到，已保留构建时数值`);
         }
       })();
     </script>

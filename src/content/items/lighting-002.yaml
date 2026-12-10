@@ -1,0 +1,105 @@
+id: lighting-002
+name: LED 吸顶灯 圆形 21-30W
+brand: 欧普照明
+model: WS 圆形吸顶灯 21–30W 白色
+model_note: 本页只锁 21–30W、照射 10–15㎡ 的圆形白色款；同系列 11–15W 款与页面 ¥55–160 的多规格合集不入头条。
+seo_title: 欧普 LED 吸顶灯 21-30W：55 元的卧室整灯
+seo_description: 欧普照明 WS 圆形 LED 吸顶灯，21–30W、照射面积 10–15㎡、3 年质保，苏宁官方旗舰店 55 元。页面未标色温与显色指数，淘宝同品牌 11.5W 款 48 元但规格更小。编辑列为照明备选（60 分）。
+category: lighting
+price_scope: WS 圆形 21–30W 白色
+test_duration: 30天
+suitable_for: 卧室、儿童房或阳台要换一盏不挑电路、按普通开关就能用的整灯的人。
+unsuitable_for: 需要调色温、接入智能家居，或要先确认显色指数再买灯的人。
+pros:
+  - 苏宁官方旗舰店 55 元，21–30W 覆盖 10–15㎡
+  - 圆形白色亚克力灯罩，普通开关控制，不挑线路
+  - 页面标 3 年质保，并给出 CCC 编号 2021011001422317
+cons:
+  - 参数页没有色温与显色指数，光色无法与其它灯横比
+  - 只有苏宁一个明码价，淘宝同品牌是 11.5W 款，不能当同规格价
+  - 没有公开评分与实测，光衰、频闪未验证
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "欧普照明 铂钻5代 筒灯", price_range: "已收录", note: "同为欧普照明；筒灯要按开孔嵌入、按点位买，本条是装在房间中心的整灯" }
+  - { name: "欧普照明 11.5W 阳台灯（直径 26cm）", price_range: "48.00", note: "淘宝店铺页 48 元，功率与尺寸都小于本条 21–30W，只能作价格旁证，不能合成区间" }
+aliases: [吸顶灯, LED吸顶灯, 卧室灯, 阳台灯, 圆形吸顶灯, 欧普吸顶灯]
+countries:
+  - { country: "中国", channel: "苏宁 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "欧普 WS 圆形 21–30W 白色", scope: headline, price_min: 55, price_max: 55, checked_at: 2026-11-10, note: "欧普照明官方旗舰店商品页标 55.00 元，参数标 21–30W、10–15㎡、质保 3 年" }
+  - { platform: "淘宝", spec: "欧普 简尚全白 11.5W 直径 26cm", scope: other-model, price_min: 48, price_max: 48, checked_at: 2026-11-10, note: "店铺页 48.00 元、2 人付款；功率与尺寸均不同，不入头条" }
+price_gaps:
+  - { spec: "色温与显色指数（Ra）", note: "两张商品页都未标注，未采集" }
+  - { spec: "同链接 11–15W 档单价", note: "页面只给 55.00–160.00 合集区间，未拆分到单一功率，未采集" }
+  - { spec: "21–30W 同规格第二运营方", note: "2026-11-12 复核：淘宝 WS 系列 49 元款标题未标瓦数（搜索页归类 24W，不能确认即 21–30W），京东 30W 为不同型号；已检索未找到可确认同规格的第二运营方" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-10
+  score: 60
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "21–30W 整灯 55 元，与同功率入门款持平，按「持平」给 20 分"
+    durability:
+      score: 10
+      basis: "页面只写质保 3 年与 CCC 编号，本站未实测光衰，按规则封顶 10 分"
+    repurchase:
+      score: 20
+      basis: "LED 整灯没有耗材，正常使用多年不换，长期成本可接受"
+    evidence:
+      score: 10
+      basis: "一个官方渠道明码价 + 一个不同规格的旁证，没有公开评分，按量表给 10 分"
+  reasons:
+    - "49–55 元档位里规格写得最全的一档"
+    - "21–30W、10–15㎡，卧室与阳台都够用"
+    - "官方旗舰店在售，CCC 编号可查"
+  caveats:
+    - "无显色指数与色温"
+    - "单一明码价"
+updated_at: 2026-11-10
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/itemcanshu/0070067450/12413496416.html"
+      checked_at: 2026-11-10
+      spec: "WS 圆形 21–30W"
+      sample_basis: "参数页标 55.00 元，功率 21–30W、照射 10–15㎡、质保 3 年、CCC 2021011001422317，未展示评分与评价数"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: medium
+      key_points:
+        - "55.00 元"
+        - "21–30W / 10–15㎡"
+      note: "官方渠道参数与价格，不作口碑方向判定"
+    - platform: "淘宝"
+      checked_at: 2026-11-10
+      spec: "欧普 简尚全白 11.5W 直径 26cm"
+      sample_basis: "店铺页 48.00 元、2 人付款，为同品牌不同功率款"
+      stance: unclear
+      independence: independent
+      group: "淘宝"
+      confidence: low
+      key_points:
+        - "48.00 元 / 11.5W"
+      note: "不同规格，只作品牌在售旁证；未找到可公开核对的页面（2026-11-12 复核）"
+  summary:
+    - "苏宁官方旗舰店 55 元，21–30W"
+    - "色温、显色指数未标注"
+    - "无公开评分，未实测光衰与频闪"
+    - "苏宁该规格评价数 0；京东类目页只有评价数、无好评度"
+    - "未找到针对 WS 21–30W 的 T3 评测，独立运营方 2 个，未达 5 源目标"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-10
+    note: 新增收录；价格与参数取自苏宁欧普官方旗舰店参数页，未实测照度与频闪
+  - date: 2026-11-10
+    note: 试点补源未果：苏宁 0 评价、京东同系列类目页无好评度、淘宝详情页验证码；未找到 T3 评测
+  - date: 2026-11-12
+    note: 补第二运营方复核：淘宝 49 元 WS 款未标瓦数，京东 30W 为不同型号；无法确认同规格，维持 C 级

@@ -28,7 +28,10 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
   data-seed-disabled={siteConfig.seedSample ? 'false' : 'true'}
 >
   <h3 class="vote-panel-title">这个推荐，你认可吗</h3>
-  <p class="vote-note">投票用于印证与复核，不改变推荐排序。样本满 {REVIEW_MIN_SAMPLE} 且认可率低于 {REVIEW_RATE_BELOW}% 时，该推荐自动进入复核并公示结果。</p>
+  <p class="vote-note">表态用于印证与复核，不改变推荐排序。样本满 {REVIEW_MIN_SAMPLE} 且认可率低于 {REVIEW_RATE_BELOW}% 时，该推荐自动进入复核并公示结果。</p>
+  {seedSample > 0 && (
+    <p class="vote-seed-note" data-vote-seed-note>当前样本含编辑部内测投放，随真实表态累积按同一口径合并。</p>
+  )}
   <p class="review-flag" data-vote-review hidden={!inReview}>用户反馈与编辑推荐不一致，已进入复核。</p>
   <div class="vote-summary">
     <div>
@@ -44,17 +47,12 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
       <strong data-vote-skip aria-live="polite">{hasVotes ? seedSkip : '样本同步中'}</strong>
     </div>
   </div>
-  {seedSample > 0 && (
-    <p class="vote-seed-note" data-vote-seed-note>
-      样本含编辑部内测：本页 <span data-vote-seed-total>{item.votes.sample}</span> 条表态中 <strong>{seedSample}</strong> 条为内测样本，非真实用户投票。
-    </p>
-  )}
   {!siteConfig.seedSample && hasVotes && (
     <p class="vote-seed-note" data-vote-seed-note>
-      本页 <span data-vote-seed-total>{item.votes.sample}</span> 条表态均为真实用户投票。
+      本页 <span data-vote-seed-total>{item.votes.sample}</span> 条表态均为真实用户表态。
     </p>
   )}
-  <div class="paddle-row" data-paddle-row role="group" aria-label="投票选项：认可或不认可">
+  <div class="paddle-row" data-paddle-row role="group" aria-label="表态选项：认可或不认可">
     <button type="button" class="paddle paddle-up" data-choice="up" aria-pressed="false">
       <span class="paddle-face" aria-hidden="true">
         <svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><path d="M10 25.5 20 35 38 14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -102,7 +100,7 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
           <label class="nominate-field"><span class="nominate-label">品牌 / 型号 <small>选填 · ≤40 字</small></span><input type="text" name="brand" data-nominate-brand maxlength="40" autocomplete="off" /></label>
           <label class="nominate-field"><span class="nominate-label">理由 <small>选填 · ≤140 字</small></span><textarea name="reason" data-nominate-reason maxlength="140" rows="2"></textarea></label>
           <div class="nominate-actions"><button type="submit" class="button button-primary nominate-submit" data-nominate-submit>提交给编辑</button></div>
-          <p class="fine-print nominate-privacy">提交内容不会直接公开；编辑核对后会决定是否收录，结果公布在 <a href="/corrections">/corrections</a>。</p>
+          <p class="fine-print nominate-privacy">提交内容不会直接公开；编辑核对后会决定是否收录，结果公布在 <a href="/corrections/">/corrections</a>。</p>
           <p class="nominate-status" data-nominate-status role="status" aria-live="polite"></p>
         </form>
       </section>`);
@@ -116,8 +114,19 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
     try {
       token = localStorage.getItem('mh-voter-token');
     } catch {}
+    // randomUUID 在旧 Safari 与非安全上下文里不存在；缺失时降级生成等长 UUID v4
+    const newToken = () => {
+      if (globalThis.crypto && typeof crypto.randomUUID === 'function') return crypto.randomUUID();
+      const b = new Uint8Array(16);
+      if (globalThis.crypto && typeof crypto.getRandomValues === 'function') crypto.getRandomValues(b);
+      else for (let i = 0; i < 16; i++) b[i] = Math.floor(Math.random() * 256);
+      b[6] = (b[6] & 0x0f) | 0x40;
+      b[8] = (b[8] & 0x3f) | 0x80;
+      const h = [...b].map((x) => x.toString(16).padStart(2, '0')).join('');
+      return `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
+    };
     if (!token) {
-      token = crypto.randomUUID();
+      token = newToken();
       try { localStorage.setItem('mh-voter-token', token); } catch {}
     }
     const defaultStatus = els.status ? els.status.textContent : '';
@@ -158,12 +167,15 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
 
     async function load() {
       try {
-        const res = await fetch(`${api}/${slug}${seedQ}${seedQ ? '&' : '?'}token=${encodeURIComponent(token)}`);
+        const res = await fetch(`${api}/${slug}${seedQ}${seedQ ? '&' : '?'}token=${encodeURIComponent(token)}`, {
+          signal: AbortSignal.timeout ? AbortSignal.timeout(8000) : undefined,
+        });
         if (!res.ok) throw new Error(String(res.status));
         const data = await res.json();
         render(data);
       } catch {
-        showError();
+        // 拉取失败不等于「你刚才没投上」：给中性提示，不误报提交失败
+        if (els.status) els.status.textContent = '表态数据暂时没取到，仍可提交你的选择。';
       }
     }
 
@@ -177,6 +189,7 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ choice: btn.dataset.choice, token }),
+            signal: AbortSignal.timeout ? AbortSignal.timeout(10000) : undefined,
           });
           const data = await res.json().catch(() => null);
           if (res.status === 429) {
@@ -192,8 +205,10 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
           votes[slug] = { choice: btn.dataset.choice, sample: data.sample, at: Date.now() };
           try { localStorage.setItem('mh-votes', JSON.stringify(votes)); } catch {}
           els.status.textContent = data.changed ? '已记录你的选择；再次点击其他选项可改票。' : '已记录你的选择。';
-        } catch {
-          showError(btn);
+        } catch (err) {
+          const timedOut = err && (err.name === 'TimeoutError' || err.name === 'AbortError');
+          const offline = err instanceof TypeError;
+          showError(btn, timedOut ? '网络超时，请稍后再试。' : offline ? '网络没连上，请检查后重试。' : undefined);
           if (els.status) els.status.textContent = defaultStatus;
         } finally {
           row?.removeAttribute('aria-busy');
@@ -221,6 +236,7 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ slug, name, brand, reason, token }),
+          signal: AbortSignal.timeout ? AbortSignal.timeout(10000) : undefined,
         });
         if (res.status === 429) {
           nominateStatus.textContent = '提交太频繁，请 10 分钟后再试。';
@@ -245,7 +261,7 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
         nominateStatus.textContent = '已收到，编辑核对后决定是否收录；见 /corrections';
         nominateForm.reset();
       } catch {
-        nominateStatus.textContent = '提交失败，请检查网络后重试。';
+        nominateStatus.textContent = '提交失败或网络超时，请检查网络后重试。';
       } finally {
         nominateSubmit.disabled = false;
         nominateSubmit.textContent = nominateLabel;

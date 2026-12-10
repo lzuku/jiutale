@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { scenes } from '../../data/scenes';
+---
+
+<BaseLayout
+  fullTitle="场景清单｜就它了"
+  description="按具体生活场景挑出的站内清单：租房第一次配齐、给父母换小家电、梅雨季防潮、厨房从零开火、独居清洁最低配、换季收纳。"
+>
+  <div class="container narrow">
+    <p class="page-kicker">// 场景清单</p>
+    <h1>不知道该买哪个时，先看场景</h1>
+    <p class="lead">每个场景只列站内已收录、同规格价可核的条目，并写清为什么是这几件、为什么不是别的。没有合适收录件的品类会直接留空说明。</p>
+
+    <ul class="scene-grid">
+      {scenes.map((scene) => (
+        <li>
+          <a href={`/scenes/${scene.slug}/`}>
+            <span class="scene-title">{scene.title}</span>
+            <span class="scene-q">{scene.question}</span>
+            <span class="scene-count">{scene.slugs.length} 件</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <p class="footnote">清单不构成购买建议；价格为采集快照，本站不拿佣金、不提供购买链接。</p>
+  </div>
+</BaseLayout>
+
+<style>
+  .narrow { max-width: 980px; }
+  .page-kicker { margin: 24px 0 6px; font-size: 11px; letter-spacing: .18em; font-weight: 700; opacity: .7; }
+  h1 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 42px); }
+  .lead { margin: 0 0 22px; font-size: 15.5px; line-height: 1.8; opacity: .88; }
+  .scene-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; list-style: none; margin: 0; padding: 0; }
+  .scene-grid a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 14px 16px; border: 1px solid rgba(127, 127, 127, .3); }
+  .scene-grid a:hover { border-color: rgba(127, 127, 127, .7); }
+  .scene-title { font-size: 16px; font-weight: 700; }
+  .scene-q { font-size: 13.5px; line-height: 1.65; opacity: .78; }
+  .scene-count { font-size: 11.5px; opacity: .55; }
+  .footnote { margin: 24px 0 40px; font-size: 12.5px; opacity: .62; }
+  @media (max-width: 680px) { .scene-grid { grid-template-columns: 1fr; } }
+</style>

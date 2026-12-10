@@ -1,0 +1,153 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getItems, getPriceHeadline, priceScopeLabels, categoryLabels } from '../../lib/items';
+import { getEvidenceTier } from '../../lib/reputation';
+import { scenes } from '../../data/scenes';
+
+export function getStaticPaths() {
+  return scenes.map((scene) => ({ params: { slug: scene.slug }, props: { scene } }));
+}
+
+const { scene } = Astro.props;
+const entries = await getItems();
+const bySlug = new Map(entries.map((entry) => [entry.id, entry]));
+const dateOnly = (value: Date | string) =>
+  value instanceof Date ? value.toISOString().slice(0, 10) : String(value).slice(0, 10);
+const PRICE_REASON = /[¥￥]|元|价格|券后|到手价|售价|均价|折扣/;
+
+const rows = scene.slugs.map((slug) => {
+  const entry = bySlug.get(slug);
+  if (!entry) throw new Error(`场景 ${scene.slug} 引用了不存在的条目：${slug}`);
+  const item = entry.data;
+  const price = getPriceHeadline(item);
+  const evidence = getEvidenceTier(item);
+  const pick = item.editor_pick;
+  const why = pick?.reasons.find((reason) => !PRICE_REASON.test(reason)) ?? '';
+  return {
+    slug,
+    name: `${item.brand} ${item.name}`,
+    model: item.model,
+    category: item.category,
+    categoryLabel: categoryLabels[item.category],
+    price: price ? `¥${price.text}` : '未采集',
+    scope: price ? priceScopeLabels.headline : '',
+    date: price ? dateOnly(price.date) : '',
+    min: price?.min ?? null,
+    score: pick?.score ?? null,
+    tier: evidence.tier,
+    why,
+  };
+});
+
+const priced = rows.filter((row) => row.min !== null);
+const total = priced.length === rows.length ? priced.reduce((sum, row) => sum + (row.min ?? 0), 0) : null;
+
+const listSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: scene.title,
+  description: scene.question,
+  numberOfItems: rows.length,
+  itemListElement: rows.map((row, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: row.name,
+    url: `https://jiutale.net/items/${row.slug}/`,
+  })),
+};
+
+const schema = [listSchema];
+---
+
+<BaseLayout fullTitle={`${scene.title}｜场景清单｜就它了`} description={scene.question} schema={schema}>
+  <div class="container narrow">
+    <p class="page-kicker">// 场景清单</p>
+    <h1>{scene.title}</h1>
+
+    <section class="qbox">
+      <p class="qbox-label">这页解决什么问题</p>
+      <p class="qbox-text">{scene.question}</p>
+    </section>
+
+    <p class="intro">{scene.intro}</p>
+    {scene.budget && <p class="budget">预算口径：{scene.budget}{total !== null ? `　按各件同规格价下限合计约 ¥${Math.round(total)}，实际以区间为准` : ''}</p>}
+
+    <h2>为什么是这几件</h2>
+    <p class="copy">{scene.whyThese}</p>
+
+    <h2>清单</h2>
+    <ol class="scene-list">
+      {rows.map((row) => (
+        <li>
+          <div class="row-head">
+            <a class="row-name" href={`/items/${row.slug}/`}>{row.name}</a>
+            <span class="row-price">{row.price}</span>
+          </div>
+          <p class="row-meta">
+            {row.scope && <span>{row.scope}</span>}
+            {row.date && <span>采集日期 {row.date}</span>}
+            {row.score !== null && <span>编辑打分 {row.score}</span>}
+            <span>证据 {row.tier}</span>
+            <span><a href={`/items/c/${row.category}/`}>{row.categoryLabel}</a></span>
+            <span class="row-model">{row.model}</span>
+          </p>
+          {row.why && <p class="row-why">{row.why}</p>}
+        </li>
+      ))}
+    </ol>
+
+    <h2>为什么不是别的</h2>
+    <p class="copy">{scene.whyNot}</p>
+
+    {scene.gaps && scene.gaps.length > 0 && (
+      <div class="gapbox">
+        <p class="gapbox-label">没有硬凑的品类</p>
+        {scene.gaps.map((gap) => <p class="gapbox-text">{gap}</p>)}
+      </div>
+    )}
+
+    <p class="footnote">价格为同规格价快照，采集日期见每条明细，不是实时报价；本站不拿佣金、不提供购买链接。完整判断规则见 <a href="/standards/">我们怎么判断</a>。</p>
+    {scene.related && scene.related.length > 0 && (
+      <div class="nextbox">
+        <p class="nextbox-label">下一步可能想知道</p>
+        <ul>
+          {scene.related.map((slug) => scenes.find((item) => item.slug === slug)).filter(Boolean).map((next) => (
+            <li><a href={`/scenes/${next!.slug}/`}>{next!.title}</a></li>
+          ))}
+        </ul>
+      </div>
+    )}
+    <p class="back-row"><a href="/scenes/">全部场景清单</a> · <a href="/changes/">本月变动</a></p>
+  </div>
+</BaseLayout>
+
+<style>
+  .narrow { max-width: 900px; }
+  .page-kicker { margin: 24px 0 6px; font-size: 11px; letter-spacing: .18em; font-weight: 700; opacity: .7; }
+  h1 { margin: 0 0 14px; font-size: clamp(30px, 4vw, 44px); }
+  .qbox { margin: 0 0 18px; padding: 14px 16px; border-left: 3px solid var(--c-accent); background: rgba(127, 127, 127, .07); }
+  .qbox-label { margin: 0 0 4px; font-size: 11px; letter-spacing: .14em; font-weight: 700; opacity: .65; }
+  .qbox-text { margin: 0; font-size: 16px; line-height: 1.7; }
+  .intro, .copy { font-size: 14.5px; line-height: 1.9; opacity: .9; }
+  .budget { margin: 0 0 6px; font-size: 13px; opacity: .7; }
+  h2 { margin: 28px 0 8px; font-size: 20px; }
+  .scene-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(127, 127, 127, .28); }
+  .scene-list li { padding: 12px 0 10px; border-bottom: 1px solid rgba(127, 127, 127, .2); }
+  .row-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .row-name { font-size: 15.5px; font-weight: 700; }
+  .row-price { font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+  .row-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 4px 0 0; font-size: 12px; opacity: .62; }
+  .row-model { margin-left: auto; }
+  .row-why { margin: 6px 0 0; font-size: 13.5px; line-height: 1.75; opacity: .85; }
+  .gapbox { margin: 18px 0 0; padding: 12px 14px; border: 1px dashed rgba(127, 127, 127, .45); }
+  .gapbox-label { margin: 0 0 4px; font-size: 11px; letter-spacing: .14em; font-weight: 700; opacity: .65; }
+  .gapbox-text { margin: 0; font-size: 13.5px; line-height: 1.7; opacity: .85; }
+  .footnote { margin: 22px 0 0; font-size: 12.5px; line-height: 1.7; opacity: .62; }
+  .nextbox { margin: 18px 0 0; padding: 12px 14px; border-left: 2px solid rgba(127, 127, 127, .45); }
+  .nextbox-label { margin: 0 0 4px; font-size: 11px; letter-spacing: .14em; font-weight: 700; opacity: .65; }
+  .nextbox ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13.5px; }
+  .back-row { margin: 16px 0 40px; font-size: 13.5px; }
+  @media (max-width: 560px) {
+    .row-head { flex-direction: column; gap: 2px; }
+  }
+</style>

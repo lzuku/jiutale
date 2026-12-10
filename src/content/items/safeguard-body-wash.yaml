@@ -1,0 +1,98 @@
+id: personal-007
+name: 纯白清香沐浴露 720ml
+brand: 舒肤佳
+model: 经典健护系列 纯白清香沐浴露 720ml
+model_note: 本页只锁 720ml 单瓶纯白清香；1kg、720g 与套装不入头条。
+seo_title: 舒肤佳纯白清香沐浴露 720ml：32.9 元
+seo_description: 舒肤佳经典健护纯白清香沐浴露 720ml，苏宁 32.90 元、淘宝 33.80 元。家庭常备大瓶，编辑列为个护备选（62 分）。
+category: personal
+price_scope: 720ml 单瓶
+test_duration: 30天
+suitable_for: 想买一瓶全家共用、对香型没有特殊要求的人。
+unsuitable_for: 皮肤敏感需要无香或氨基酸配方、以及只想买小瓶试用的人。
+pros:
+  - 苏宁 32.90 元、淘宝 33.80 元，720ml 大瓶两条价
+  - 纯白清香，接受度广
+  - 经典健护系列，超市与电商都好补货
+cons:
+  - 含香精与表活，敏感肌需先试
+  - 720ml 单瓶偏大，独居用得慢
+  - 两平台都没有公开评分，口碑无法交叉核对
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "凡士林 修护润唇膏", price_range: "已收录", note: "同为个护，润唇膏针对唇部干燥，沐浴露针对身体清洁" }
+  - { name: "狮王 细齿洁牙刷", price_range: "已收录", note: "同属个护日用品，购买场景常合并" }
+aliases: [沐浴露, 沐浴乳, 舒肤佳, 纯白清香, 家庭装沐浴露, 大瓶沐浴露]
+countries:
+  - { country: "中国", channel: "苏宁 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "经典健护 纯白清香 720ml", scope: headline, price_min: 32.90, price_max: 32.90, checked_at: 2026-11-10, note: "苏宁商家页 32.90 元，规格 720ml" }
+  - { platform: "淘宝", spec: "舒肤佳 纯白清香 720ml", scope: headline, price_min: 33.80, price_max: 33.80, checked_at: 2026-11-10, note: "禾子生活日用商品页 33.80 元，66 人付款" }
+  - { platform: "苏宁易购", spec: "纯白清香 720ml", scope: same-spec, price_min: 34.56, price_max: 34.56, checked_at: 2026-11-10, note: "苏宁另一商品页 34.56 元，标注「苏宁宜品推荐」，同规格旁证" }
+price_gaps:
+  - { spec: "720ml 京东自营当前价", note: "未采集，京东商品页价格未渲染" }
+  - { spec: "成分表与 pH", note: "商品页未列出完整成分，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 11
+  decided_at: 2026-11-10
+  score: 62
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "720ml 32.90–33.80 元，折合约 45.7–46.9 元/L，与大瓶沐浴露常态价持平，给 20 分"
+    durability:
+      score: 10
+      basis: "液体清洁耗材，无耐久结构；本站未实测清洁力与肤感，按规则封顶 10 分"
+    repurchase:
+      score: 22
+      basis: "沐浴露属高频复购，720ml 约用 1–2 个月，补货节奏稳定"
+    evidence:
+      score: 10
+      basis: "两个平台同规格价可核，但都没有公开评分与评价数，按量表只给 10 分"
+  reasons:
+    - "苏宁 32.90 元，720ml 大瓶"
+    - "纯白清香，接受度广"
+    - "超市与电商都好补货"
+  caveats:
+    - "含香精，敏感肌需先试"
+    - "无公开评分"
+updated_at: 2026-11-10
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://m.suning.com/sellers/12414413937.html"
+      checked_at: 2026-11-10
+      spec: "720ml 纯白清香"
+      sample_basis: "商家页显示 32.90 元与 720ml 规格，未显示评分或评价数"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "720ml 在售"
+      note: "官方参数与价格，不作口碑方向判定"
+    - platform: "淘宝"
+      checked_at: 2026-11-10
+      spec: "720ml"
+      sample_basis: "商品列表显示 33.80 元、66 人付款，未展示评分"
+      stance: unclear
+      independence: independent
+      group: "淘宝"
+      confidence: low
+      key_points:
+        - "33.80 元"
+      note: "付款人数不是评价数，不当作口碑证据；未找到可公开核对的页面（2026-11-12 复核）"
+  summary:
+    - "苏宁 32.90 元，淘宝 33.80 元"
+    - "两平台均无公开评分"
+    - "完整成分表未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-10
+review_log:
+  - date: 2026-11-10
+    note: 新增收录；价格为两平台商品页快照，未实测清洁力与肤感

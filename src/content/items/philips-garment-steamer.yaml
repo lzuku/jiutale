@@ -1,0 +1,113 @@
+id: appliance-006
+name: 手持蒸汽挂烫机
+brand: 飞利浦
+model: STH3050/50 手持蒸汽电熨斗 1500W
+model_note: 本页只锁 STH3050/50；同品牌 0.1L 以下便携款与他牌 1L 水箱款不入头条。
+seo_title: 飞利浦 STH3050 挂烫机：799 元
+seo_description: 飞利浦 STH3050/50 手持蒸汽挂烫机，1500W、蒸汽束最高 54g/min、0.1L 水箱，平熨与垂直四合一。淘宝官方旗舰店 799 元，京东自营价未采集。适合差旅与单件快烫，编辑给 62 分。
+category: appliance
+price_scope: STH3050/50
+test_duration: 30天
+suitable_for: 出差前快速烫一件衬衫、衣柜不大的人。
+unsuitable_for: 一次要烫多件、或需要大水箱连续蒸汽的人。
+pros:
+  - 1500W、蒸汽束最高 54g/min
+  - 平熨、垂直、干熨、湿熨四合一
+  - 0.1L 水箱，机身可随手拿
+cons:
+  - 0.1L 水箱续航短，烫两三件就要加水
+  - 淘宝旗舰店 799 元，政府采购页 239.2 元无法用同规格解释
+  - 京东自营价与评分数未采集
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "美的 YBD15M1 1500W 1L", price_range: "309–439", note: "水箱 1L、蒸汽 55g/min，价格约一半，适合连续烫多件" }
+  - { name: "美的 YBJ12JD 22g/min", price_range: "109", note: "蒸汽量只有本机四成，价格低 690 元，适合偶尔用" }
+aliases: [挂烫机, 手持挂烫机, 蒸汽熨斗, 飞利浦挂烫机, 电熨斗, 便携熨斗]
+countries:
+  - { country: "中国", channel: "淘宝官方旗舰店在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "淘宝", spec: "飞利浦 STH3050/50", scope: headline, price_min: 799.0, price_max: 799.0, checked_at: 2026-11-09, note: "淘宝官方旗舰店 799 元、1000+付款" }
+  - { platform: "政府采购商城", spec: "飞利浦 STH3050 同系列", scope: other-model, price_min: 239.2, price_max: 239.2, checked_at: 2026-11-09, note: "标 54g/min、0.1L，但价格无法用同规格解释，标非同型号" }
+price_gaps:
+  - { spec: "京东自营价", note: "2026-11-12 复核：京东在售为 STH3050/10（177.9 元含国补），与头条 /50 属不同子型号，未采信；/50 未见到京东、苏宁明码" }
+  - { spec: "整机重量与连续蒸汽时长", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-11-09
+  score: 62
+  score_breakdown:
+    price_value:
+      score: 11
+      basis: "799 元是美的 1L 款的两倍左右，同档价格明显偏高"
+    durability:
+      score: 18
+      basis: "1500W 蒸汽结构成熟，水箱与密封圈为易耗件，页面未标更换件"
+    repurchase:
+      score: 14
+      basis: "挂烫机属多年使用的小家电，复购频率低"
+    evidence:
+      score: 19
+      basis: "只有淘宝旗舰店一个同规格价格，政府采购页价格无法同规格核对"
+  reasons:
+    - "1500W、54g/min 蒸汽束"
+    - "四合一，0.1L 便携"
+    - "官方旗舰店在售"
+  caveats:
+    - "0.1L 水箱续航短"
+    - "仅一个价格渠道"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "淘宝官方旗舰店"
+      url: "https://mobile-phone.taobao.com/chanpin/8d6526a2c4a3f10293c5678c11844c5d2aeefc6543003124bcce7723be1c7459.html"
+      checked_at: 2026-11-09
+      spec: "飞利浦 STH3050/50"
+      sample_basis: "页面显示 799 元、1000+人付款，未显示评分"
+      stance: unclear
+      independence: independent
+      group: "阿里巴巴"
+      confidence: medium
+      key_points:
+        - "1000+人付款"
+      note: "销量旁证，不作口碑方向判定"
+    - platform: "政府采购商城"
+      url: "https://hljcg.hlj.gov.cn/mall-view/product/detail?aType=10&pType=1&skuId=3375938"
+      checked_at: 2026-11-09
+      spec: "飞利浦 STH3050 同系列（非同型号）"
+      sample_basis: "页面标 54g/min、0.1L、239.2 元"
+      stance: unclear
+      independence: independent
+      group: "政府采购"
+      confidence: low
+      key_points:
+        - "参数与低价记录"
+      note: "价格与旗舰店差距过大，标非同型号，不并入头条"
+    - platform: "京东评价"
+      url: "https://club.jd.com/repay/100109754308_T6NaMc93j54tdRKAX6CcxHqB_1.html"
+      checked_at: 2026-11-09
+      spec: "飞利浦 STH3050/50"
+      sample_basis: "京东评价页商品名与型号为 STH3050/50，评价得分 5 分"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "型号确为 STH3050/50"
+        - "单条 5 分评价"
+      note: "仅一条可核评价，只作弱正面参考"
+  summary:
+    - "淘宝官方旗舰店 799 元"
+    - "1500W、54g/min、0.1L"
+    - "京东自营价与重量未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测蒸汽连续性与熨烫效果
+  - date: 2026-11-12
+    note: 已检索未找到同规格：京东只有 STH3050/10（177.9 元含国补），子型号不同不认；淘宝 799/906 元同属淘宝生态，第二运营方未补上，维持 B 级

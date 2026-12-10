@@ -110,11 +110,11 @@ reputation:
       confidence: low
       key_points:
         - "同型号 1178 元"
-      note: "仅价格，不计入口碑方向"
+      note: "仅价格，不计入口碑方向；未找到可公开核对的页面（2026-11-12 复核）"
   divergences:
     - topic: "同一型号标 22L/天 还是 25L/天"
       why: "厂商标称口径可能对应不同温湿度工况（如 30℃/RH80% 与 27℃/RH60%），本页不判定哪个为准"
-      confidence: medium
+      confidence: low
       sides:
         - platform: "苏宁商品页"
           claim: "除湿量 22 升/天"

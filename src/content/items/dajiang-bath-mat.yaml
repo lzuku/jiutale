@@ -1,0 +1,127 @@
+id: textiles-005
+name: 浴室吸水地垫 40×60cm
+brand: 大江
+model: 浴室脚垫 卫生间门口吸水防滑垫 40×60cm
+model_note: 本页只锁 40×60cm 小尺寸；同品牌 50×80cm 与 80×120cm 不入头条。
+seo_title: 大江浴室地垫 40×60：49.9 元吸水垫
+seo_description: 大江浴室脚垫 40×60cm，京东活动价 49.9 元、页面另标 40.3 元，淘宝官方旗舰店 45.9 元，好评率 99%。适合浴室门口小面积吸水；同品牌大尺寸曾有防滑投诉，编辑给 71 分列为备选。
+category: textiles
+price_scope: 40×60cm
+test_duration: 30天
+suitable_for: 浴室门口或洗手台前需要一块小面积吸水垫的人。
+unsuitable_for: 需要强防滑认证、或家里有老人小孩常在湿区行走的人。
+pros:
+  - 京东活动价 49.9 元，淘宝官方旗舰店 40×60cm 45.9 元
+  - 40×60cm 常规小尺寸，门口与洗手台前都放得下
+  - 京东好评率 99%
+cons:
+  - 页面未明写材质与厚度
+  - 买家评价「厚度可以再大一点」
+  - 同品牌 50×80cm 防滑垫有滑倒投诉报道
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "京东京造 摩摩苔原 浴室垫 40×60cm", price_range: "37.65", note: "同尺寸，标 10mm 厚绒与 TPR 防滑底，便宜约 12 元" }
+  - { name: "大江 TPE 浴室防滑垫 80×120cm", price_range: "99.9", note: "同品牌大尺寸，规格不同，价格约两倍" }
+aliases: [地垫, 浴室垫, 吸水地垫, 防滑垫, 门口地垫, 大江地垫]
+countries:
+  - { country: "中国", channel: "京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "大江 浴室脚垫 40×60cm", scope: headline, price_min: 40.3, price_max: 49.9, checked_at: 2026-11-09, note: "活动价 49.9 元，页面同时标 40.3 元，按区间记录" }
+  - { platform: "淘宝", spec: "大江 浴室地垫 40×60cm", scope: headline, price_min: 45.9, price_max: 45.9, checked_at: 2026-11-12, note: "淘宝商品页 45.90 元，店铺大江官方旗舰店，买家评价标注尺寸 40x60cm" }
+price_gaps:
+  - { spec: "材质与厚度", note: "页面未明写，未采集" }
+  - { spec: "防滑摩擦系数", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-11-09
+  score: 71
+  score_breakdown:
+    price_value:
+      score: 18
+      basis: "40–50 元买 40×60cm 垫子，比京造 37.65 元贵，价格不占优"
+    durability:
+      score: 15
+      basis: "材质与厚度未标，评价提到偏薄，耐久无法判断"
+    repurchase:
+      score: 17
+      basis: "地垫可按季更换，单价低，复购阻力小"
+    evidence:
+      score: 21
+      basis: "京东 40.3–49.9 元与淘宝 45.9 元两条同尺寸价可核，99% 好评可核，另有防滑投诉作风险旁证"
+  reasons:
+    - "京东 40.3–49.9 元"
+    - "40×60cm 常规尺寸"
+    - "京东好评率 99%"
+  caveats:
+    - "材质与厚度未标"
+    - "同品牌大尺寸有滑倒投诉"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "什么值得买"
+      url: "https://www.smzdm.com/p/145148577/"
+      checked_at: 2026-11-09
+      spec: "大江 浴室脚垫 40×60cm"
+      sample_basis: "爆料页记录京东活动价 49.9 元与页面 40.3 元，并引用 99% 好评率"
+      stance: pro
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "99% 好评率"
+        - "价格区间记录"
+    - platform: "京东排行榜"
+      url: "https://m.jd.com/phb/key_15248705833351314719a.html"
+      checked_at: 2026-11-09
+      spec: "大江 浴室垫 40×60cm"
+      sample_basis: "榜单页显示该尺寸在浴室垫类目排名与评价摘要"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "类目榜单在列"
+      note: "榜单页只作动销旁证，不作口碑方向判定"
+    - platform: "媒体投诉报道"
+      url: "http://m.toutiao.com/group/7039674662716080653/"
+      checked_at: 2026-11-09
+      spec: "大江 50×80cm 防滑垫（非同规格）"
+      sample_basis: "报道记录同品牌 50×80cm 防滑垫的滑倒投诉个案"
+      stance: con
+      independence: independent
+      group: "媒体"
+      confidence: low
+      key_points:
+        - "同品牌大尺寸有滑倒投诉"
+      note: "非同规格，只作防滑风险提示，不并入本条评分"
+    - platform: "淘宝"
+      url: "https://www.taobao.com/list/item/630603545488.htm"
+      checked_at: 2026-11-12
+      spec: "大江 浴室地垫 40×60cm"
+      sample_basis: "商品页 45.90 元，店铺大江官方旗舰店，买家评价标注尺寸 40x60cm，店铺服务 4.9"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "淘宝天猫"
+      confidence: low
+      key_points:
+        - "45.90 元"
+        - "买家评价尺寸 40x60cm"
+      note: "只作第二平台价格，不作口碑方向"
+  summary:
+    - "京东 40.3–49.9 元，淘宝官方旗舰店 45.9 元"
+    - "好评率 99%"
+    - "材质、厚度、防滑系数未采集"
+    - "同品牌另一尺寸出现滑倒投诉"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格与好评为公开页面记录，未实测防滑与吸水
+  - date: 2026-11-12
+    note: 补第二运营方：淘宝大江官方旗舰店 40×60cm 45.9 元，记入头条价；买家评价标注尺寸一致

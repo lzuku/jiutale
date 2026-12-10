@@ -1,0 +1,119 @@
+id: drink-008
+name: 气压式保温壶 2.5L
+brand: 富光
+model: WFZ6042-2500 黑色
+model_note: 本页只锁 2.5L 气压式；3L、1.5L 桌面款与玻璃内胆暖壶不入头条。
+seo_title: 富光 WFZ6042 保温壶 2.5L：137 元的按压款
+seo_description: 富光 WFZ6042-2500 气压式保温壶 2.5L，按压出水、免提倾倒。京东约 137 元、天猫 111 元，1688 一件起订 85 元，官网 1.5L 款零售 140 元可对照。编辑列饮水备选（69 分）。
+category: drink
+price_scope: 2.5L 气压式
+test_duration: 30天
+suitable_for: 办公室、客厅、家里老人使用，想按一下出水不用提壶的人。
+unsuitable_for: 需要随身携带、或只要 1L 以内小壶的人。
+pros:
+  - 2.5L 容量够半天饮用，按压出水省力
+  - 京东约 137 元、天猫 111 元，1688 一件起订 85 元
+  - 富光官网同系列 1.5L 零售 140 元，可核对品牌定价
+cons:
+  - 气压壶结构比普通暖壶复杂，坏了不易修
+  - 137 元（天猫 111 元）与 1688 85 元价差大，渠道混乱
+  - 未找到同型号第三方保温时长实测
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "富光 气压式保温壶 3L", price_range: "121.49", note: "京东自营 3L 121.49 元，容量更大、单价更高" }
+  - { name: "富光 FGA 闲雅桌面保温壶 1.5L", price_range: "140.00", note: "官网零售价 140 元，1.5L 桌面款，规格不同" }
+aliases: [保温壶, 热水瓶, 气压壶, 富光保温壶, 大容量保温壶, 开水瓶]
+countries:
+  - { country: "中国", channel: "京东 / 1688 / 富光官网在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "WFZ6042-2500 2.5L", scope: headline, price_min: 137, price_max: 137, checked_at: 2026-11-11, note: "什么值得买记录京东 137 元，常卖价 139 元" }
+  - { platform: "天猫", spec: "WFZ6042-2500 2.5L 316 不锈钢", scope: headline, price_min: 111, price_max: 111, checked_at: 2026-11-12, note: "识货同型号渠道页标天猫 111 元（2 家店，含官方旗舰店）、京东 140 元；未打开天猫单品页复核" }
+  - { platform: "1688", spec: "2.5L 气压式", scope: same-spec, price_min: 85, price_max: 85, checked_at: 2026-11-11, note: "1688 富光店铺一件起订 85 元，批发渠道" }
+  - { platform: "富光官网", spec: "FGA 闲雅 1.5L", scope: cross-spec, price_min: 140, price_max: 140, checked_at: 2026-11-11, note: "官网零售价 140 元，容量 1.5L，与本条 2.5L 不同" }
+price_gaps:
+  - { spec: "苏宁同规格", note: "苏宁列表仅见玻璃内胆款 45.87 元，未找到 2.5L 气压款" }
+  - { spec: "保温时长实测", note: "未见同型号第三方 6/12/24 小时水温实测，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-11-11
+  score: 69
+  score_breakdown:
+    price_value:
+      score: 19
+      basis: "137 元处 2.5L 气压壶中位，1688 85 元说明有下探空间，给 19 分"
+    durability:
+      score: 18
+      basis: "不锈钢内胆加气压泵，泵体为易损件，无拆解数据，给 18 分"
+    repurchase:
+      score: 18
+      basis: "壶体可用三到五年，密封圈与泵体可能中途更换，属中低频复购"
+    evidence:
+      score: 14
+      basis: "京东 137 元与天猫 111 元两个零售运营方可核，1688 仅作旁证；缺评价与保温实测，给 14 分"
+  reasons:
+    - "2.5L 按压出水"
+    - "京东 137 元、1688 85 元"
+  caveats:
+    - "渠道价差大"
+    - "无保温时长实测"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://m.smzdm.com/dynamic_detail/29675027"
+      checked_at: 2026-11-11
+      spec: "WFZ6042-2500 2.5L"
+      sample_basis: "什么值得买记录京东 137 元，常卖价 139 元、历史低价 54.5 元"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "137 元"
+        - "常卖价 139 元"
+      note: "比价页转述价格与价格趋势，未进入商详核对"
+    - platform: "1688"
+      url: "https://www.1688.com/chanpin/-322E356CB2BBD0E2B8D6B1A3CEC2BAF8.html"
+      checked_at: 2026-11-11
+      spec: "2.5L 气压式"
+      sample_basis: "1688 列表显示富光店铺一件起订 85 元"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "1688"
+      confidence: low
+      key_points:
+        - "85 元一件起订"
+      note: "批发平台报价，仅作价格旁证"
+    - platform: "识货"
+      url: "http://m.shihuo.cn/page/supplierList/2996296233?id=3582114&sku_id=2996296233"
+      checked_at: 2026-11-12
+      spec: "WFZ6042-2500 2.5L 316 不锈钢"
+      sample_basis: "同型号渠道页标天猫 111 元（2 家店，含官方旗舰店）、京东 140 元"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "识货"
+      confidence: low
+      key_points:
+        - "天猫 111 元"
+      note: "渠道价聚合页，只用于记录天猫价，不作口碑方向"
+  summary:
+    - "京东 137 元，常卖价 139 元"
+    - "天猫同型号 111 元（识货渠道页）"
+    - "1688 一件起订 85 元"
+    - "官方 1.5L 零售 140 元可对照"
+    - "1688 为批发渠道不计运营方，零售运营方 2 个（京东、天猫）"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自什么值得买与 1688 列表页，未实测保温时长
+  - date: 2026-11-12
+    note: 补第二运营方：识货同型号页标天猫 111 元、京东 140 元，记入头条价；未打开天猫单品页复核

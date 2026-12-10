@@ -1,0 +1,103 @@
+id: kitchen-009
+name: 青柠洗洁精 1kg
+brand: 立白
+model: 青柠洗洁精 1kg 瓶装
+model_note: 本页只锁青柠香型 1kg 单瓶；1kg×2 组合装、488g 小瓶与生姜香型不入头条。
+seo_title: 立白青柠洗洁精 1kg：9.9 元的去油款
+seo_description: 立白天然青柠洗洁精 1kg 瓶装，去油污、可洗果蔬，执行标准 GB 14930.1，保质期 3 年。苏宁 9.90 元；天猫超市 1kg×2 组合装 20.51 元，折合单瓶约 10.3 元但非单瓶规格。编辑列为厨房小工具备选（55 分）。
+category: kitchen
+price_scope: 青柠洗洁精 1kg 单瓶
+test_duration: 30天
+suitable_for: 日常洗碗、想买小瓶先试、需要能洗果蔬的洗洁精的人。
+unsuitable_for: 大家庭想买大桶补充装、或需要食品级认证的人。
+pros:
+  - 苏宁 9.90 元的 1kg 单瓶，单价低
+  - 去油污、可洗果蔬，执行标准 GB 14930.1 可查
+  - 青柠香型，1kg 瓶装单手可拿
+cons:
+  - 只有苏宁一个平台给 1kg 单瓶明码
+  - 参数页标「非食品级」，与「可洗果蔬」需按说明稀释
+  - 没有公开评分与评价数
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "立白青柠洗洁精 1kg×2 组合装", price_range: "20.51", note: "天猫超市 20.51 元，折合单瓶约 10.3 元，属组合装不入头条" }
+  - { name: "立白青提茉莉洗洁精 488g", price_range: "9.9", note: "立白官网会员价 9.9 元，容量 488g，规格小于本条" }
+aliases: [洗洁精, 洗涤灵, 洗碗液, 立白洗洁精, 青柠洗洁精, 果蔬洗洁精]
+countries:
+  - { country: "中国", channel: "苏宁 / 天猫在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "青柠洗洁精 1kg 单瓶", scope: headline, price_min: 9.9, price_max: 9.9, checked_at: 2026-11-11, note: "苏宁 9.90 元，参数列 1kg、瓶装、去油污、可洗果蔬、GB 14930.1" }
+  - { platform: "京东", spec: "青柠洗洁精 1kg 单瓶", scope: headline, price_min: 10.5, price_max: 10.5, checked_at: 2026-11-12, note: "慢慢买记录京东自营 10.50 元（2026-11-10 抓取），规格同为 1kg 单瓶" }
+  - { platform: "天猫", spec: "立白青柠洗洁精 1kg×2 瓶", scope: other-pack, price_min: 20.51, price_max: 20.51, checked_at: 2026-11-11, note: "天猫超市 20.51 元、4000+ 人付款，两瓶装，折合单瓶约 10.3 元，不入头条" }
+price_gaps:
+  - { spec: "1kg 单瓶的天猫明码", note: "天猫只见到 1kg×2 组合装；京东 1kg 单瓶已补 10.50 元" }
+  - { spec: "公开评分", note: "苏宁与天猫页面均未显示可核评分，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 10
+  decided_at: 2026-11-11
+  score: 55
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "9.90 元的 1kg 单瓶处于同档低位，组合装折合约 10.3 元，价格判断一致"
+    durability:
+      score: 8
+      basis: "洗洁精属消耗品，保质期 3 年；不做耐用性判断，按规则给低分"
+    repurchase:
+      score: 15
+      basis: "日常高频消耗，单瓶约用一个月，复购频繁且单价稳定"
+    evidence:
+      score: 12
+      basis: "苏宁单瓶价 + 天猫组合装价可交叉，但两处都无公开评分，按量表给 12 分"
+  reasons:
+    - "9.9 元，1kg 单瓶"
+    - "去油污，可洗果蔬"
+    - "执行标准可查"
+  caveats:
+    - "仅苏宁有单瓶明码"
+    - "非食品级标注"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0000000000/12424059031.html"
+      checked_at: 2026-11-11
+      spec: "青柠洗洁精 1kg 单瓶"
+      sample_basis: "苏宁 9.90 元；参数列 1kg、瓶装、去油污、可洗果蔬、非食品级、GB 14930.1，未显示评价数"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "9.90 元"
+        - "1kg / GB 14930.1"
+      note: "渠道价格与参数，无评价样本"
+    - platform: "天猫"
+      url: "https://mobile-phone.taobao.com/chanpin/2a3a0a69384a9b21c753bf873df05ada.html"
+      checked_at: 2026-11-11
+      spec: "立白青柠洗洁精 1kg×2 瓶"
+      sample_basis: "渠道页显示天猫超市 20.51 元、4000+ 人付款，为 1kg×2 组合装"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "组合装 20.51 元"
+      note: "组合装价格，规格与本条单瓶不同，仅作价格旁证"
+  summary:
+    - "苏宁 9.90 元，1kg 单瓶"
+    - "天猫超市 1kg×2 组合装 20.51 元"
+    - "两处均无公开评分"
+    - "未找到同规格第三方实测，独立运营方 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁商品页与天猫渠道页，未实测去油力与残留

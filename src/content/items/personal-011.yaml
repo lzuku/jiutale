@@ -1,0 +1,102 @@
+id: personal-011
+name: 三刀头电动剃须刀
+brand: 飞科
+model: FS903 星空黑
+model_note: 本页只锁 FS903 星空黑标准装；FS901、FS909 及带鬓角刀礼盒不入头条。
+seo_title: 飞科 FS903 剃须刀：109 元的三刀头水洗款
+seo_description: 飞科 FS903 旋转式三刀头电动剃须刀，全身水洗、USB 充电，京东约 108.90 元、1688 一件起订 109 元。适合预算百元、每天短须的人。编辑列个护备选（64 分）。
+category: personal
+price_scope: FS903 星空黑 标准装
+test_duration: 30天
+suitable_for: 胡须不浓密、每天或隔天刮一次、预算一百元出头的人。
+unsuitable_for: 需要往复式贴面、或络腮胡浓密需要高扭矩机型的人。
+pros:
+  - 京东约 108.90 元，1688 一件起订 109 元，两个运营方可交叉
+  - 三刀头旋转式，全身水洗，冲洗方便
+  - 百元档里配件与刀网更容易买到
+cons:
+  - 低价多依赖券与活动，日常价接近 135 元
+  - 未找到同型号第三方剃须效率实测
+  - 塑料机身，握持质感一般
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "飞科 FS901 标配 + 3 个刀网", price_range: "147.20", note: "京东 147.20 元，带鬓角刀与备用刀网，属另一型号组合" }
+  - { name: "飞科 FS909", price_range: "未采集", note: "同品牌 LED 显示款，价格未采集，与本条不可直接比价" }
+aliases: [剃须刀, 电动剃须刀, 刮胡刀, 飞科剃须刀, 三刀头剃须刀, 男士剃须刀]
+countries:
+  - { country: "中国", channel: "京东 / 1688 在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "FS903 星空黑", scope: headline, price_min: 108.9, price_max: 135.06, checked_at: 2026-11-11, note: "什么值得买记录京东自营 108.90 元；慢慢买记录商品面价 135.06 元（需领券）" }
+  - { platform: "苏宁易购", spec: "FS903 星空黑", scope: headline, price_min: 143, price_max: 198.7, checked_at: 2026-11-12, note: "苏宁自营 198.70 元、另一商家 143.00 元，均为 FS903 同型号，跨度较大按区间记录" }
+  - { platform: "1688", spec: "FS903 星空黑", scope: same-spec, price_min: 109, price_max: 109, checked_at: 2026-11-11, note: "1688 一件起订 109 元，批发渠道，非零售主渠道" }
+price_gaps:
+  - { spec: "天猫同规格", note: "天猫未找到 FS903 标准装明码价；苏宁已补 143–198.70 元" }
+  - { spec: "剃须效率实测", note: "未见同型号第三方对比实测，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 10
+  decided_at: 2026-11-11
+  score: 64
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "108.90 元落在三刀头水洗款低位，1688 同价可印证，给 21 分"
+    durability:
+      score: 14
+      basis: "刀网与电池为损耗件，官方未给寿命数据，按规则给 14 分"
+    repurchase:
+      score: 14
+      basis: "整机两到三年更换，刀网可单换，属低频复购"
+    evidence:
+      score: 15
+      basis: "京东与 1688 两个运营方可核，但缺商详评价与实测，给 15 分"
+  reasons:
+    - "约 109 元，三刀头全身水洗"
+    - "京东与 1688 同价可交叉"
+  caveats:
+    - "日常价接近 135 元"
+    - "无第三方实测"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://www.smzdm.com/p/185851260/"
+      checked_at: 2026-11-11
+      spec: "FS903 星空黑"
+      sample_basis: "什么值得买记录京东自营 108.90 元、原价 121 元，页面标注京东自营"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "108.90 元"
+        - "京东自营"
+      note: "比价页转述，未进入商详核对评价数"
+    - platform: "1688"
+      url: "https://s.1688.com/kq/-B7C9BFC6CCEAD0EBB5B6C8ABC9EDCBAECFB4.html"
+      checked_at: 2026-11-11
+      spec: "FS903 星空黑"
+      sample_basis: "1688 列表显示一件起订 109 元，另有 134 元报价"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "1688"
+      confidence: low
+      key_points:
+        - "109 元一件起订"
+      note: "批发平台报价，仅作价格旁证"
+  summary:
+    - "京东自营 108.90 元"
+    - "1688 一件起订 109 元"
+    - "独立运营方 2 个，证据等级 B"
+    - "未找到第三方剃须效率实测"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自什么值得买与 1688 列表页，未做剃须实测

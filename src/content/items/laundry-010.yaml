@@ -1,0 +1,103 @@
+id: laundry-010
+name: 加香透明洗衣皂 206g
+brand: 雕牌
+model: 透明皂 206g×2 块
+model_note: 本页只锁 206g×2 块装；5 块装、202g 净爽青柠与香水皂礼盒不入头条。
+seo_title: 雕牌透明皂 206g 两块：8.9 元的日常洗衣皂
+seo_description: 雕牌 206g 加香透明洗衣皂两块装，去渍留香、适合手洗内衣与领口。京东约 8.90 元、1688 一件起订 8.53 元。编辑列衣物护理备选（62 分）。
+category: laundry
+price_scope: 206g×2 块
+test_duration: 30天
+suitable_for: 手洗内衣、袜子、领口袖口局部搓洗的人。
+unsuitable_for: 只用洗衣机、或需要洗衣液定量投放的人。
+pros:
+  - 两块 8.90 元，单块不到 4.5 元
+  - 1688 一件起订 8.53 元，与京东价接近
+  - 固体皂便于局部搓洗，不占量杯
+cons:
+  - 手洗为主，机洗溶解慢
+  - 香型偏浓，敏感人群需留意
+  - 皂体遇水易软，需沥水盒
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "雕牌 206g 透明皂 5 块装", price_range: "46.80", note: "苏宁 5 块装 46.80 元，折合单块约 9.36 元，属组合装" }
+  - { name: "雕牌 202g 净爽青柠透明皂", price_range: "未采集", note: "同品牌另一规格，价格未采集，与本条不可直接比价" }
+aliases: [洗衣皂, 透明皂, 肥皂, 雕牌肥皂, 手洗皂, 内衣皂]
+countries:
+  - { country: "中国", channel: "京东 / 1688 / 苏宁在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "206g×2 块", scope: headline, price_min: 8.9, price_max: 8.9, checked_at: 2026-11-11, note: "什么值得买记录京东 8.90 元两块装" }
+  - { platform: "1688", spec: "206g×2 块", scope: same-spec, price_min: 8.53, price_max: 8.91, checked_at: 2026-11-11, note: "1688 一件起订 8.53–8.91 元，批发渠道" }
+  - { platform: "天猫", spec: "206g×2 块", scope: headline, price_min: 18, price_max: 18, checked_at: 2026-11-12, note: "天猫超市 206g×2 块 18.00 元、6000+ 评价，同规格" }
+  - { platform: "苏宁易购", spec: "206g 5 块装", scope: other-pack, price_min: 46.8, price_max: 46.8, checked_at: 2026-11-11, note: "苏宁 5 块装 46.80 元，折合单块约 9.36 元" }
+price_gaps:
+  - { spec: "去渍实测", note: "未见同型号第三方去污力对比测试，未采集" }
+  - { spec: "机洗适用性", note: "官方未给机洗用量，机洗场景不做推荐" }
+editor_pick:
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-11-11
+  score: 62
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "两块 8.90 元，单块不到 4.5 元，处同档低位，给 22 分"
+    durability:
+      score: 8
+      basis: "皂体属一次性消耗品，遇水易软，耐用性评分低，给 8 分"
+    repurchase:
+      score: 20
+      basis: "两块约一个月用完，复购频率高但单价低，给 20 分"
+    evidence:
+      score: 12
+      basis: "京东与 1688 价格接近，但均为列表转述、缺商详评价，给 12 分"
+  reasons:
+    - "8.90 元两块，单价低"
+    - "适合局部搓洗"
+  caveats:
+    - "以手洗为主"
+    - "香型偏浓"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://m.smzdm.com/ju/s2z1q64/"
+      checked_at: 2026-11-11
+      spec: "206g×2 块"
+      sample_basis: "什么值得买记录京东 206g×2 块 8.90 元"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "8.90 元两块"
+      note: "比价页转述，未进入商详核对"
+    - platform: "1688"
+      url: "https://s.1688.com/kq/-B7CAD4EDB5F1C5C6.html"
+      checked_at: 2026-11-11
+      spec: "206g×2 块"
+      sample_basis: "1688 列表显示 206g×2 一件起订 8.53–8.91 元"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "1688"
+      confidence: low
+      key_points:
+        - "8.53 元一件起订"
+      note: "批发平台报价，仅作价格旁证"
+  summary:
+    - "京东 8.90 元两块"
+    - "1688 一件起订 8.53 元"
+    - "苏宁 5 块装 46.80 元"
+    - "天猫超市 18.00 元，同规格可核"
+    - "独立运营方 2 个（京东、天猫），证据等级 B；已检索未找到第三独立来源"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自什么值得买与 1688 列表页，未做去污力实测

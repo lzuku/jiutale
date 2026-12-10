@@ -13,22 +13,24 @@ import { siteConfig } from '../config';
 
     <div class="notfound-actions">
       <a class="button button-primary" href="/">返回首页</a>
-      <a class="button button-secondary" href="/search">去搜索</a>
-      <a class="button button-secondary" href="/rankings">看编辑推荐榜</a>
+      <a class="button button-secondary" href="/search/">去搜索</a>
+      <a class="button button-secondary" href="/rankings/">看编辑推荐榜</a>
     </div>
 
-    <div class="search-bar">
-      <input id="notfound-search" type="search" placeholder="输入商品名或场景，如：指甲刀 / 胶带 / 收纳盒" aria-label="搜索商品" autocomplete="off" />
-      <a class="button button-primary" id="notfound-search-btn" href="/search">搜索</a>
-    </div>
+    <form class="search-bar" action="/search" method="get" role="search">
+      <input id="notfound-search" name="q" type="search" placeholder="输入商品名或场景，如：指甲刀 / 胶带 / 收纳盒" aria-label="搜索商品" autocomplete="off" enterkeyhint="search" />
+      <button type="submit" class="button button-primary" id="notfound-search-btn">搜索</button>
+    </form>
     <p class="fine-print">也可以<a href={`mailto:${siteConfig.contactEmail}?subject=页面失效反馈`}>反馈失效链接</a>，附上你点击的地址。</p>
   </div>
 
   <script>
     const nfInput = document.getElementById('notfound-search');
-    const nfBtn = document.getElementById('notfound-search-btn');
-    const go = () => { location.href = `/search?q=${encodeURIComponent(nfInput.value.trim())}`; };
-    nfBtn.addEventListener('click', (e) => { e.preventDefault(); go(); });
-    nfInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
+    const nfForm = nfInput.closest('form');
+    nfForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const q = nfInput.value.trim();
+      location.href = q ? `/search/?q=${encodeURIComponent(q)}` : '/search/';
+    });
   </script>
 </BaseLayout>

@@ -1,0 +1,115 @@
+id: appliance-003
+name: 3L 智能电饭煲
+brand: 美的
+model: MB-FB30M161 全智能电饭煲 3L
+model_note: 本页只锁 FB30M161 3L；同品牌 MB-WYJ301 机械款与 4L 款不入头条。
+seo_title: 美的 FB30M161 电饭煲 3L：128 元
+seo_description: 美的 MB-FB30M161 电饭煲，3L、605W、1.5mm 蜂窝内胆、8 小时预约。京东渠道 128.09 元，苏宁 198.90 元，苏泊尔同容量券后 110.81 元。适合 2–3 人小家庭，编辑列为小家电备选（75 分）。
+category: appliance
+price_scope: FB30M161 3L
+test_duration: 30天
+suitable_for: 2–3 人小家庭，想要预约煮饭、预算 150 元内的人。
+unsuitable_for: 4 人以上、或指定 IH 电磁加热的人。
+pros:
+  - 京东渠道 128.09 元（标价 142.32 元），苏宁 198.90 元
+  - 3L、605W，1.5mm 蜂窝内胆，8 小时预约
+  - 605W 功率对学生宿舍以外的普通插排更友好
+cons:
+  - 底盘加热，不是 IH
+  - 部分京东链接已下柜，价格页不稳定
+  - 无 3C 编号与内胆涂层材质说明
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "苏泊尔 SF30FC0187 3L", price_range: "110.81–162", note: "同为 3L，券后 110.81 元，比美的低约 17 元" }
+  - { name: "美的 MB-WYJ301 3L 机械式", price_range: "119–199", note: "同品牌机械款，无预约，价格区间更宽" }
+aliases: [电饭煲, 电饭锅, 美的电饭煲, 3L电饭煲, 迷你电饭煲, 预约电饭煲]
+countries:
+  - { country: "中国", channel: "京东 / 美的商城在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "美的 FB30M161 3L", scope: headline, price_min: 128.09, price_max: 142.32, checked_at: 2026-11-09, note: "渠道价 128.09 元，页面标价 142.32 元" }
+  - { platform: "苏宁易购", spec: "美的 FB30M161 3L", scope: headline, price_min: 198.9, price_max: 198.9, checked_at: 2026-11-12, note: "苏宁单品页直显 198.90 元，型号与容量一致" }
+price_gaps:
+  - { spec: "内胆涂层材质", note: "页面只写蜂窝聚能内胆，涂层未采集" }
+  - { spec: "3C 证书编号", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-09
+  score: 75
+  score_breakdown:
+    price_value:
+      score: 19
+      basis: "128 元买 3L 带预约款，比苏泊尔券后 110.81 元略贵，属同档"
+    durability:
+      score: 19
+      basis: "底盘加热结构简单、故障点少，内胆涂层寿命取决于淘洗方式，材质未标"
+    repurchase:
+      score: 15
+      basis: "电饭煲通常用 3–5 年，复购频率低"
+    evidence:
+      score: 22
+      basis: "京东 128.09 元与苏宁 198.90 元两个同型号价可核，另有参数页与单条评价"
+  reasons:
+    - "京东 128.09 元"
+    - "3L、605W、8 小时预约"
+    - "1.5mm 蜂窝内胆"
+  caveats:
+    - "底盘加热非 IH"
+    - "内胆涂层未标"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "什么值得买"
+      url: "https://wiki.smzdm.com/ju/s2zj7v3/"
+      checked_at: 2026-11-09
+      spec: "美的 FB30M161 3L"
+      sample_basis: "页面记录渠道价 128.09 元、标价 142.32 元"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "价格记录"
+      note: "价格旁证"
+    - platform: "京东评价"
+      url: "https://club.jd.com/repay/10028985302892_T6NbMM51i58tdhuOXaKdyXmH_1.html"
+      checked_at: 2026-11-09
+      spec: "美的 FB30M161 3L"
+      sample_basis: "可见单条 5 分评价原文，整体评价总数未采集"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "单条 5 分评价"
+      note: "仅一条评价，方向参考有限"
+    - platform: "苏宁易购"
+      url: "https://m.suning.com/product/0000000000/000000012451486466.html"
+      checked_at: 2026-11-12
+      spec: "美的 FB30M161 3L"
+      sample_basis: "单品页直显 198.90 元，型号与容量一致；未显示评分与评价数"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: low
+      key_points:
+        - "198.90 元"
+      note: "只作第二平台价格，不作口碑方向"
+  summary:
+    - "京东 128.09 元、标价 142.32 元"
+    - "苏宁 198.90 元"
+    - "3L、605W、8 小时预约"
+    - "内胆涂层与 3C 编号未采集"
+    - "可核运营方 2 个（京东、苏宁），缺可用评分样本"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测米饭口感与预约误差
+  - date: 2026-11-12
+    note: 补第二运营方：苏宁单品页同型号 198.90 元，记入头条价并登记来源；页面无评分

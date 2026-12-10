@@ -1,0 +1,113 @@
+id: textiles-003
+name: A 类全棉四件套
+brand: 水星家纺
+model: 繁华系列 粉槿雅韵 A 类 100% 棉四件套（被套 200×230cm）
+model_note: 本页只锁被套 200×230cm 床单款；1.5m 床款与 60 支款不入头条。
+seo_title: 水星家纺全棉四件套 200×230：290 元起
+seo_description: 水星家纺繁华系列 A 类 100% 棉四件套，被套 200×230cm 适配 1.8m 床。淘宝 290 元、天猫 300 元，官方店标 340 元。适合要 A 类全棉基础款的人，编辑列为家纺布艺备选（75 分）。
+category: textiles
+price_scope: 被套 200×230cm 床单款
+test_duration: 30天
+suitable_for: 1.8m 床、想要 A 类全棉基础款、预算 300 元上下的人。
+unsuitable_for: 指定 60 支以上高支高密、或只要床笠款的人。
+pros:
+  - 淘宝 290 元、天猫 300 元，价差 10 元
+  - 页面明标 A 类与 100% 棉，被套 200×230cm
+  - 识货记录该品牌官方店累计已售 6000+
+cons:
+  - 290 元来自第三方体验店，官方店标 340 元
+  - 该 SKU 页面月销显示 0，近期成交弱
+  - 未标面料支数，手感只能按 A 类标准推断
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "罗莱 100% 纯棉四件套 200×230cm", price_range: "230", note: "京东自营 230 元，比水星低 60 元，同为全棉基础款" }
+  - { name: "水星 60 支新疆长绒棉 花屿叙语 200×230cm", price_range: "274", note: "同为水星系，标 60 支，价格只高约 4 元，支数更明确" }
+aliases: [四件套, 床品, 被套, 床单, 水星四件套, 全棉四件套, 1.8米床]
+countries:
+  - { country: "中国", channel: "淘宝 / 天猫 / 品牌官方店在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "淘宝", spec: "水星 粉槿雅韵 被套 200×230cm 床单款", scope: headline, price_min: 290.0, price_max: 290.0, checked_at: 2026-11-09, note: "识货聚合页记录第三方体验店 290 元" }
+  - { platform: "天猫", spec: "水星 粉槿雅韵 被套 200×230cm 床单款", scope: headline, price_min: 300.0, price_max: 300.0, checked_at: 2026-11-09, note: "识货聚合页记录天猫渠道 300 元" }
+  - { platform: "品牌官方店", spec: "水星 粉槿雅韵 被套 200×230cm 床单款", scope: same-spec, price_min: 340.0, price_max: 340.0, checked_at: 2026-11-09, note: "官方店标价 340 元，不并入头条区间" }
+price_gaps:
+  - { spec: "面料支数", note: "页面只标 100% 棉与 A 类，支数未采集" }
+  - { spec: "床单尺寸与缩水率", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-09
+  score: 75
+  score_breakdown:
+    price_value:
+      score: 17
+      basis: "290–340 元区间，比罗莱同尺寸高 60 元，但低于多数品牌 A 类款"
+    durability:
+      score: 20
+      basis: "A 类全棉、常规 40 支级别，耐洗性取决于支数与密度，支数未标"
+    repurchase:
+      score: 15
+      basis: "四件套通常按 2–3 年更换，复购频率低"
+    evidence:
+      score: 23
+      basis: "淘宝、天猫同规格价可核，6000+ 累计成交；无独立评分源，仍算多源"
+  reasons:
+    - "淘宝 290 元、天猫 300 元"
+    - "A 类 100% 棉，被套尺寸明确"
+    - "品牌官方店累计已售 6000+"
+  caveats:
+    - "低价来自第三方体验店"
+    - "支数未标注"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "识货"
+      url: "https://m.shihuo.cn/page/goodsDetail?goodsId=8422320"
+      checked_at: 2026-11-09
+      spec: "水星 粉槿雅韵 被套 200×230cm"
+      sample_basis: "页面汇总 7 家店铺报价 290/300/340 元，并显示官方店累计已售 6000+"
+      stance: unclear
+      independence: independent
+      group: "识货"
+      confidence: medium
+      key_points:
+        - "同规格三档报价"
+        - "官方店累计已售 6000+"
+      note: "比价聚合页，作价格与动销旁证"
+    - platform: "慢慢买"
+      url: "https://zhekou.manmanbuy.com/m/tag/luolaijiafang"
+      checked_at: 2026-11-09
+      spec: "罗莱 100% 纯棉四件套 200×230cm（对比对象）"
+      sample_basis: "页面记录罗莱同尺寸 230 元，用于横向比较"
+      stance: unclear
+      independence: independent
+      group: "慢慢买"
+      confidence: low
+      key_points:
+        - "罗莱同尺寸 230 元"
+      note: "对比对象价格，不作本条目口碑方向"
+    - platform: "京东排行榜"
+      url: "https://www.jd.com/phb/key_1524883346d666ce64f1b.html"
+      checked_at: 2026-11-09
+      spec: "水星家纺 A 类全棉四件套 200×230cm"
+      sample_basis: "京东排行榜页显示该四件套已有 20 万人评论，原句「水星家纺的牌子不错，纯棉四件套这个价钱可以了」"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "同规格 200×230cm 有 20 万条评论"
+        - "评论认可品牌与纯棉手感"
+      note: "榜单页只给评论总量与一条代表性原句"
+  summary:
+    - "淘宝 290 元、天猫 300 元、官方店 340 元"
+    - "品牌官方店累计已售 6000+"
+    - "支数、缩水率未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开聚合页记录，未实测缩水与起球

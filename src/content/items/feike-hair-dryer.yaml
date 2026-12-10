@@ -1,0 +1,111 @@
+id: appliance-002
+name: 可折叠电吹风 1800W
+brand: 飞科
+model: FH6277 电吹风 1800W 可折叠 6 档
+model_note: 本页只锁 FH6277；同品牌 FH6372 高速款与礼盒装不入头条。
+seo_title: 飞科 FH6277 吹风机：69.52 元起
+seo_description: 飞科 FH6277 可折叠电吹风，1800W、6 档、带集风嘴。京东活动价 69.52 元、苏宁 89 元、淘宝 75.9 元，ZOL 评分 9.5。适合学生与差旅，编辑列为小家电备选（76 分）。
+category: appliance
+price_scope: FH6277 1800W
+test_duration: 30天
+suitable_for: 学生、差旅或备用吹风，想用百元内解决吹干的人。
+unsuitable_for: 追求高速无刷电机、要低噪快干长发的人。
+pros:
+  - 京东活动实付 69.52 元、苏宁 89 元、淘宝 75.9 元
+  - 1800W、6 档含冷风，可折叠收纳
+  - ZOL 评分 9.5（13 人评分）
+cons:
+  - 无高速无刷电机，长发吹干速度一般
+  - 重量未标注
+  - 苏宁同款两个页面标 89 与 128 元，口径不一
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "徕芬 SE 1500W", price_range: "369 起", note: "高速款，价格是飞科五倍，干发速度与噪音表现不同档" }
+  - { name: "飞科 FH6372", price_range: "299", note: "同品牌高速款，299 元，适合长发高频使用" }
+aliases: [吹风机, 电吹风, 飞科吹风机, 折叠吹风机, 1800W吹风机, 学生吹风机]
+countries:
+  - { country: "中国", channel: "京东 / 苏宁 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "飞科 FH6277 1800W", scope: headline, price_min: 69.52, price_max: 79.0, checked_at: 2026-11-09, note: "页面价 79 元，爆料实付 69.52 元" }
+  - { platform: "苏宁", spec: "飞科 FH6277 1800W", scope: headline, price_min: 89.0, price_max: 89.0, checked_at: 2026-11-09, note: "苏宁页面 89 元" }
+  - { platform: "淘宝", spec: "飞科 FH6277 1800W", scope: headline, price_min: 75.9, price_max: 75.9, checked_at: 2026-11-09, note: "淘宝渠道 75.9 元" }
+price_gaps:
+  - { spec: "整机重量与噪音值", note: "页面未标注，未采集" }
+  - { spec: "3C 证书编号", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-09
+  score: 76
+  score_breakdown:
+    price_value:
+      score: 23
+      basis: "69.52–89 元，约为徕芬 SE 的五分之一，百元内完成吹干需求"
+    durability:
+      score: 17
+      basis: "有刷电机加折叠转轴，长期高频使用不如高速款，页面标 2 年联保"
+    repurchase:
+      score: 16
+      basis: "吹风机通常用 2–4 年，复购频率低"
+    evidence:
+      score: 20
+      basis: "京东、苏宁、淘宝三渠道同型号有价，ZOL 有 13 人评分，样本小"
+  reasons:
+    - "京东实付 69.52 元"
+    - "1800W 六档，可折叠"
+    - "ZOL 评分 9.5"
+  caveats:
+    - "无高速无刷电机"
+    - "重量与噪音未标"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "ZOL"
+      url: "https://wap.zol.com.cn/1311/1310788/index.html"
+      checked_at: 2026-11-09
+      spec: "飞科 FH6277"
+      sample_basis: "ZOL 产品页显示 9.5 分、13 人评分"
+      stance: pro
+      independence: independent
+      group: "ZOL"
+      confidence: low
+      key_points:
+        - "9.5 分 / 13 人"
+      note: "评分样本仅 13 人"
+    - platform: "什么值得买"
+      url: "https://www.smzdm.com/p/184931286/"
+      checked_at: 2026-11-09
+      spec: "飞科 FH6277"
+      sample_basis: "爆料页记录京东活动实付 69.52 元"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "实付价记录"
+      note: "价格旁证"
+    - platform: "飞科官网"
+      url: "https://m.flyco.com/a/1000-0"
+      checked_at: 2026-11-09
+      spec: "飞科 FH6277"
+      sample_basis: "官网产品页列出 1800W、6 档与可折叠结构"
+      stance: unclear
+      independence: independent
+      group: "飞科"
+      confidence: high
+      key_points:
+        - "1800W / 6 档"
+      note: "官方参数"
+  summary:
+    - "京东 69.52–79 元、苏宁 89 元、淘宝 75.9 元"
+    - "1800W、六档、可折叠"
+    - "重量、噪音与 3C 编号未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测风速与出风温度

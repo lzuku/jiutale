@@ -1,3 +1,8 @@
+# 平台验证文件必须以 .html 原路径返回 200（Pages 默认会把 /x.html 308 到 /x）
+/google1865267295c64da5.html  /google1865267295c64da5  200
+/baidu_verify_codeva-ytJEgLdWsb.html  /baidu_verify_codeva-ytJEgLdWsb  200
 # 旧品类路由 301 到新入口，避免两套页面重复收录
 /c/:category  /items/c/:category/  301
 /c/*  /items/c/:splat/  301
+# 旧单品 id 301 到修正后的 slug
+/items/cleaning-003/  /items/laundry-liquid/  301

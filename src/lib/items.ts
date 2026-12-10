@@ -18,6 +18,14 @@ export const categoryLabels: Record<Category, string> = {
   waste: '垃圾处理',
   drink: '饮水',
   utility: '工具与用电',
+  textiles: '家纺布艺',
+  cookware: '餐厨具',
+  appliance: '小家电',
+  travel: '出行用品',
+  bath: '卫浴',
+  lighting: '照明',
+  'clean-appliance': '清洁电器',
+  'major-appliance': '大家电',
 };
 
 export const categoryDescriptions: Record<Category, string> = {
@@ -31,6 +39,14 @@ export const categoryDescriptions: Record<Category, string> = {
   waste: '垃圾桶、垃圾袋与分类动线',
   drink: '滤水壶、杯壶与滤芯',
   utility: '文具、五金小工具与用电安全',
+  textiles: '毛巾、浴巾、床品与地垫',
+  cookware: '锅具、刀具、砧板与餐具',
+  appliance: '吹风机、加湿器与电蚊香',
+  travel: '雨伞、拖鞋与旅行收纳',
+  bath: '花洒、马桶、龙头与地漏',
+  lighting: '筒灯、台灯与照明小件',
+  'clean-appliance': '扫地机、洗地机与清洁小家电',
+  'major-appliance': '电热水器与洗烘套装',
 };
 
 export const sourceLabels: Record<Item['source'], string> = {
@@ -67,7 +83,14 @@ export function getStats(item: Item) {
   };
 }
 
-/** 头条价格带：只取 scope=headline 的同一规格采集价，不做跨规格聚合。
+/** 型号字段常自带品牌前缀（如「美的 MF-KZC5089」），与品牌并排展示时去掉前缀，避免「美的 · 美的 …」 */
+export function getModelLabel(item: Pick<Item, 'brand' | 'model'>) {
+  const model = item.model.trim();
+  if (!model || model === '无型号标注' || !model.startsWith(item.brand)) return item.model;
+  return model.slice(item.brand.length).trim() || item.model;
+}
+
+/** 同规格价格带：只取 scope=headline 的同一规格采集价，不做跨规格聚合。
  *  无采集返回 null，页面写「未采集」，不插值、不估价 */
 export function getPriceHeadline(item: Item) {
   const refs = item.price_refs.filter((r) => r.scope === 'headline' && !(r.note ?? '').includes('美元'));
@@ -85,9 +108,58 @@ export function getPriceHeadline(item: Item) {
   };
 }
 
+/** 平台名归一：去掉「优评 / 官网 / 商城 / 旗舰店」这类子站后缀，只用于把价格行与已登记的公开页面配上。
+ *  不做模糊匹配，匹配不上就留空，不构造搜索页。 */
+const PLATFORM_NOISE = /优评|中国官网|官网|商城|旗舰店|自营店|自营|官方|易购/gi;
+export function normalizePlatform(value?: string | null) {
+  return (value ?? '').replace(PLATFORM_NOISE, '').replace(/\s+/g, '').toLowerCase();
+}
+
+export type PriceSourceLink = {
+  /** 可直接用的外链；同一 URL 在表内只给第一次，后续 repeat=true 且 url=null */
+  url: string | null;
+  /** 实际匹配到的来源页平台名，用于页面上说明「来源页来自哪个登记」 */
+  matchedPlatform: string | null;
+  repeat: boolean;
+};
+
+/** 价格来源页：price_refs 自身没有 url 字段（100 件 254 条全部为空），
+ *  因此按平台名 / 来源分组匹配 reputation.sources 里已登记的公开页面；
+ *  匹配不到如实留空，由页面显示「暂无价格来源链接」。 */
+export function getPriceSourceLinks(item: Item): PriceSourceLink[] {
+  const sources = item.reputation?.sources ?? [];
+  const seen = new Set<string>();
+  return item.price_refs.map((ref) => {
+    const want = normalizePlatform(ref.platform);
+    const hit = want
+      ? sources.find(
+          (s) =>
+            !!s.url &&
+            (normalizePlatform(s.platform) === want || normalizePlatform(s.group ?? '') === want),
+        )
+      : undefined;
+    const url = hit?.url?.trim() || null;
+    const repeat = !!url && seen.has(url);
+    if (url) seen.add(url);
+    return {
+      url: repeat ? null : url,
+      matchedPlatform: hit?.platform ?? null,
+      repeat,
+    };
+  });
+}
+
+/** 同规格价采集日距今超过 30 天时，提示「价格待更新」 */
+export const PRICE_STALE_DAYS = 30;
+export function isPriceStale(date: string | Date, now = Date.now()) {
+  const then = date instanceof Date ? date.getTime() : Date.parse(`${date}T00:00:00Z`);
+  if (Number.isNaN(then)) return false;
+  return Math.floor((now - then) / 86_400_000) > PRICE_STALE_DAYS;
+}
+
 /** 价格表「口径」标签，与采集记录 scope 一一对应 */
 export const priceScopeLabels: Record<Item['price_refs'][number]['scope'], string> = {
-  headline: '头条 · 同规格',
+  headline: '同规格',
   'same-spec': '同规格 · 不入头条',
   'other-pack': '异包装 · 不入头条',
   'cross-spec': '跨规格 · 不单列',
@@ -112,6 +184,20 @@ export function formatMonthDay(date: Date) {
 const neutralizePending = (text: string) =>
   text.replaceAll('待实测：', '观察点：').replaceAll('待实测', '观察点').replaceAll('，未实测', '');
 
+/** 术语在渲染层收口，YAML 原文不改：同规格采集价 / 头条价 一律显示为「同规格价」 */
+const unifyTerms = (text: string) =>
+  text.replaceAll('同规格采集价', '同规格价').replaceAll('同规格头条价', '同规格价').replaceAll('头条价', '同规格价');
+
+const unifyPick = (pick: NonNullable<ItemEntry['data']['editor_pick']>) => ({
+  ...pick,
+  summary: unifyTerms(pick.summary ?? ''),
+  reasons: pick.reasons.map(unifyTerms),
+  caveats: (pick.caveats ?? []).map(unifyTerms),
+  score_breakdown: Object.fromEntries(
+    Object.entries(pick.score_breakdown).map(([key, value]) => [key, { ...value, basis: unifyTerms(value.basis) }]),
+  ) as typeof pick.score_breakdown,
+});
+
 /** 读取条目；seedSample=true 时用固定内测样本覆盖表态初值，YAML 本身不改。
  *  空态措辞的渲染层替换对所有模式生效，避免关掉种子后旧文案回潮 */
 export async function getItems() {
@@ -121,10 +207,11 @@ export async function getItems() {
     const data = {
       ...entry.data,
       ...(seed ? { votes: { up: seed.up, down: seed.down, sample: seed.sample } } : {}),
-      pros: entry.data.pros.map(neutralizePending),
-      cons: entry.data.cons.map(neutralizePending),
-      comparisons: entry.data.comparisons.map((c) => ({ ...c, note: neutralizePending(c.note ?? '') })),
+      pros: entry.data.pros.map((text) => unifyTerms(neutralizePending(text))),
+      cons: entry.data.cons.map((text) => unifyTerms(neutralizePending(text))),
+      comparisons: entry.data.comparisons.map((c) => ({ ...c, note: unifyTerms(neutralizePending(c.note ?? '')) })),
       review_log: entry.data.review_log.map((r) => ({ ...r, note: neutralizePending(r.note ?? '') })),
+      ...(entry.data.editor_pick ? { editor_pick: unifyPick(entry.data.editor_pick) } : {}),
     };
     return { ...entry, data } as ItemEntry;
   });
@@ -143,7 +230,7 @@ export function needsReview(votes: { sample: number; up: number; down: number })
   return votes.sample >= REVIEW_MIN_SAMPLE && rated > 0 && (votes.up / rated) * 100 < REVIEW_RATE_BELOW;
 }
 
-/** 印证徽章：投票不改变排序，只展示表态状态 */
+/** 印证徽章：表态不改变排序，只展示表态状态 */
 export function getEndorsementBadge(votes: { sample: number; up: number; down: number }) {
   if (needsReview(votes)) return { stage: 'review' as const, label: '复核中' };
   if (votes.sample === 0) return { stage: 'pending' as const, label: '样本同步中' };
@@ -175,13 +262,13 @@ export function getPrimaryPicks(items: ItemEntry[]) {
   return items.filter((e) => e.data.editor_pick?.tier === 'primary');
 }
 
-/** 品类结论导语：本月首选 + 备选用数 + 投票边界 */
+/** 品类结论导语：本月首选 + 备选用数 + 表态边界 */
 export function getCategoryLead(entries: ItemEntry[]) {
   const picks = entries
     .filter((e) => e.data.editor_pick && e.data.editor_pick.tier !== 'none')
     .sort((a, b) => a.data.editor_pick!.category_rank - b.data.editor_pick!.category_rank);
   const primary = picks.find((e) => e.data.editor_pick!.tier === 'primary');
   const altCount = picks.length - (primary ? 1 : 0);
-  if (!primary) return `${entries.length} 件候选，本月首选评审中。投票仅作印证，不改变排序。`;
-  return `本月首选：${primary.data.name}（编辑打分 ${primary.data.editor_pick!.score}）。备选 ${altCount} 件。投票仅作印证，不改变排序。`;
+  if (!primary) return `${entries.length} 件候选，本月首选评审中。表态仅作印证，不改变排序。`;
+  return `本月首选：${primary.data.brand} ${primary.data.name}（编辑打分 ${primary.data.editor_pick!.score}）。备选 ${altCount} 件。表态仅作印证，不改变排序。`;
 }

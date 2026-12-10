@@ -3,7 +3,7 @@ name: 清洁海绵
 brand: Scrub Daddy
 model: Original
 image:
-  src: /images/scrub-daddy-original.jpg
+  src: /images/kitchen-001-commons.jpg
   alt: Scrub Daddy Original 清洁海绵单只装，笑脸造型与两个圆孔
   credit: The Sharpest Lives / Wikimedia Commons
   license: CC BY-SA 4.0
@@ -34,10 +34,12 @@ price_refs:
   - { platform: "品牌官网（美国）", spec: "Original 1ct 单只装", scope: same-spec, price_min: 3.99, price_max: 3.99, checked_at: 2026-11-04, note: "美元 USD，同规格，不入人民币带" }
   - { platform: "淘宝/天猫", spec: "天猫国际自营 3只装", scope: other-pack, price_min: 64, price_max: 64, checked_at: 2026-11-04, note: "列表页直显，3 只装价格，不混入单只区间" }
   - { platform: "淘宝/天猫", spec: "单只装", scope: headline, price_min: 19.9, price_max: 39, checked_at: 2026-11-04, note: "列表页直显，单只装多店铺区间" }
+price_gaps:
+  - { spec: "Original 单块同规格第二家零售价", note: "2026-11-10 复核：淘宝/天猫 19.9-39 元已计入头条但同属阿里系；京东同款价格打码、苏宁未收录该品牌；第二运营方人民币同规格价仍为未采集，保持单源" }
 
 editor_pick:
   tier: alternative
-  category_rank: 4
+  category_rank: 6
   decided_at: 2026-11-04
   score: 65
   score_breakdown:
@@ -150,7 +152,9 @@ countries:
   - { country: "菲律宾", channel: "品牌官网菲律宾站 4只装 ₱810", as_of: "2026-11" }
   - { country: "墨西哥", channel: "品牌官网墨西哥站在售 MX$89 起", as_of: "2026-11" }
   - { country: "中国", channel: "天猫国际自营在售", as_of: "2026-11" }
-last_reviewed_at: 2026-11-04
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-04
     note: 收录完成，未实测
+  - date: 2026-11-12
+    note: 补第二运营方复核：京东未见 Scrub Daddy Original 在售，只有淘宝/1688 与官网；已检索未找到同规格第二运营方，维持 C 级

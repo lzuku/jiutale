@@ -1,0 +1,104 @@
+id: major-appliance-003
+name: 1.5 匹挂机空调
+brand: 小米
+model: 35GW-PG15/N1A1 巨省电 2026款
+model_note: 本页只锁 35GW-PG15/N1A1 1.5 匹白色款；巨省电 Pro 的 35GW-PG15/V1A1 与 3 匹 72GW-PG30 不入头条。
+seo_title: 米家空调 35GW-PG15/N1A1：1999 元的新一级 1.5 匹
+seo_description: 米家空调巨省电 2026 款 35GW-PG15/N1A1，1.5 匹、新一级能效、APF 5.45、双排冷凝器、上下左右扫风，适用 12–23㎡。苏宁自营 1999 元、有品 2099 元、苏宁旗舰店 2199 元。编辑列为大家电备选（58 分）。
+category: major-appliance
+price_scope: 35GW-PG15/N1A1 1.5 匹 白色
+test_duration: 30天
+suitable_for: 12–23㎡ 卧室或小客厅、想用两千元以内买新一级变频挂机的人。
+unsuitable_for: 需要 2 匹以上、或要新风/无风感等附加功能的人。
+pros:
+  - 苏宁自营 1999 元，新一级能效，APF 5.45
+  - 双排冷凝器，上下左右扫风，内外机自清洁
+  - 整机 10 年质保，参数页可核对
+cons:
+  - 三个渠道 1999–2199 元，价差 200 元
+  - 两个平台的好评率都基于 0 条评价，不能当口碑
+  - 没有第三方实测的制冷速度与噪音数据
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "米家空调 巨省电 Pro 35GW-PG15/V1A1", price_range: "2039.15", note: "苏宁自营到手价 2039.15 元，超一级能效，型号不同不入头条" }
+  - { name: "米家空调 3 匹 72GW-PG30/N1A1", price_range: "未采集", note: "同系列 3 匹挂机，价格未采集，与本条 1.5 匹不可直接比价" }
+aliases: [空调, 挂机空调, 1.5匹空调, 米家空调, 巨省电, 变频空调, 卧室空调]
+countries:
+  - { country: "中国", channel: "苏宁 / 小米有品在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "35GW-PG15/N1A1 1.5 匹", scope: headline, price_min: 1999, price_max: 2199, checked_at: 2026-11-11, note: "苏宁自营 1999 元、小米智能家居旗舰店 2199 元，同型号同规格，按卖家分列后合并为 1999–2199" }
+  - { platform: "小米有品", spec: "米家空调 巨省电 大 1.5 匹 双排铜管", scope: headline, price_min: 2099, price_max: 2099, checked_at: 2026-11-11, note: "有品页面 2099 元，标 APF 5.45、双排冷凝器，与 35GW-PG15/N1A1 参数一致" }
+price_gaps:
+  - { spec: "第三方实测制冷速度与噪音", note: "未找到同型号公开实测，未采集" }
+  - { spec: "安装附加费", note: "页面只写基础安装政策，高空费与加长管费用未列明" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-11
+  score: 58
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "1999 元的新一级 1.5 匹落在同档中低位，有品 2099 元可交叉核对，按「持平」给 20 分"
+    durability:
+      score: 10
+      basis: "10 年整机质保来自苏宁参数页，本站未拆机，按规则封顶 10 分"
+    repurchase:
+      score: 13
+      basis: "空调用八到十年，滤网可自行清洗，属低频更换、维护成本低"
+    evidence:
+      score: 15
+      basis: "苏宁两个卖家价 + 有品自营价可交叉，但两处好评率均为 0 条评价，按量表给 15 分"
+  reasons:
+    - "1999 元，新一级能效 APF 5.45"
+    - "双排冷凝器，上下左右扫风"
+    - "整机 10 年质保"
+  caveats:
+    - "渠道价差 200 元"
+    - "无第三方实测"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0000000000/000000012449870820.html"
+      checked_at: 2026-11-11
+      spec: "35GW-PG15/N1A1 1.5 匹"
+      sample_basis: "苏宁自营 1999 元、小米智能家居旗舰店 2199 元；两处均显示好评率 100%、评价 0 条"
+      sample_note: "好评率基于 0 条评价，属无样本，不作口碑方向判定"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "自营 1999 元"
+        - "新一级 / APF 5.45"
+      note: "渠道价格与参数，评价数为 0，不构成口碑证据"
+    - platform: "小米有品"
+      url: "https://www.xiaomiyoupin.com/detail?gid=181794"
+      checked_at: 2026-11-11
+      spec: "米家空调 巨省电 大 1.5 匹 双排铜管"
+      sample_basis: "有品页面 2099 元、原价 3199 元，标一级能效、APF 5.45、双排冷凝器、小米自营"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "小米"
+      confidence: high
+      key_points:
+        - "2099 元"
+        - "APF 5.45"
+      note: "官方渠道价格与参数，不含评价方向"
+  summary:
+    - "苏宁自营 1999 元，旗舰店 2199 元"
+    - "有品 2099 元，参数与型号一致"
+    - "两处好评率均基于 0 条评价"
+    - "未找到同型号第三方实测，独立运营方 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁商品页与有品商品页，未实测制冷、噪音与耗电

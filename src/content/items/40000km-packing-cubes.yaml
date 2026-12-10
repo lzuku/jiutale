@@ -1,0 +1,98 @@
+id: travel-004
+name: 旅行收纳袋 6 件套
+brand: 四万公里
+model: SW1003 防水旅行收纳袋 6 件套
+model_note: 本页只锁 SW1003 六件套；同品牌压缩袋与单件衣物袋不入头条。
+seo_title: 四万公里收纳袋 6 件套：29 元
+seo_description: 四万公里 SW1003 旅行收纳袋 6 件套，标称防水面料，含衣物袋、内衣袋与鞋袋。京东 29 元、98% 好评度；单袋尺寸未公示。适合短途分类收纳，编辑给 71 分。
+category: travel
+price_scope: SW1003 六件套
+test_duration: 30天
+suitable_for: 短途出差、只想把衣物内衣鞋子分开装的人。
+unsuitable_for: 想压进行李箱省空间、需要抽气或手卷压缩的人。
+pros:
+  - 京东 29 元，与京造压缩款 29.9 元同价
+  - 6 件分区，含衣物袋、内衣袋与鞋袋
+  - 标称防水面料，京东 98% 好评度
+cons:
+  - 单袋长宽高未公示，装箱适配只能靠猜
+  - 非压缩结构，厚衣物没有体积收益
+  - 苏宁在售但价格未显示，只有一个渠道有价
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "京东京造 小蓝条 免抽气手卷压缩 6 件套", price_range: "29.9", note: "同价，可手卷排气，厚衣收纳更省体积" }
+  - { name: "Jidaocook 加厚 6 件套", price_range: "12.5", note: "同为六件套，价格不到一半，面料厚度未标" }
+aliases: [旅行收纳袋, 收纳袋, 分装袋, 衣物收纳袋, 鞋袋, 行李箱收纳]
+countries:
+  - { country: "中国", channel: "京东 / 苏宁在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "四万公里 SW1003 六件套", scope: headline, price_min: 29.0, price_max: 29.0, checked_at: 2026-11-09, note: "京东选购页 29 元" }
+price_gaps:
+  - { spec: "单袋尺寸与面料克重", note: "页面未公示，未采集" }
+  - { spec: "拉链品牌与防水等级", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-09
+  score: 71
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "29 元六件套，与京造压缩款同价，比 Jidaocook 12.5 元贵但件数一致"
+    durability:
+      score: 15
+      basis: "非压缩薄面料，拉链与缝线是主要损耗点，面料克重未标"
+    repurchase:
+      score: 18
+      basis: "收纳袋会随出行频率磨损，属可补货的低价耗材"
+    evidence:
+      score: 17
+      basis: "京东价格与 98% 好评可核，苏宁无价，缺第二渠道价格"
+  reasons:
+    - "京东 29 元"
+    - "6 件分区含鞋袋"
+    - "京东 98% 好评度"
+  caveats:
+    - "单袋尺寸未公示"
+    - "非压缩结构"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "https://yp.jd.com/16200a81a4247da37e35.html"
+      checked_at: 2026-11-09
+      spec: "四万公里 SW1003 六件套"
+      sample_basis: "优评页显示 98% 好评度，评价数未显示"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "98% 好评度"
+    - platform: "苏宁"
+      url: "https://product.suning.com/0000000000/12443639657.html"
+      checked_at: 2026-11-09
+      spec: "四万公里 SW1003 六件套"
+      sample_basis: "页面在售，包装清单写明旅行收纳袋套装×6，价格未渲染"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: low
+      key_points:
+        - "包装清单 6 件"
+      note: "件数旁证，价格未采集"
+  summary:
+    - "京东 29 元、98% 好评度"
+    - "6 件分区，含鞋袋"
+    - "单袋尺寸与防水等级未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测防水与拉链耐久
+  - date: 2026-11-12
+    note: 补第二运营方复核：什么值得买同款「26 元起」为聚合记录，未指向第二零售运营方；已检索未找到可核同规格价，维持 C 级

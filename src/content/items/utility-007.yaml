@@ -1,0 +1,119 @@
+id: utility-007
+name: 6 位总控插排 3 米
+brand: 公牛
+model: GN-609 6位总控 3米
+model_note: 本页只锁 GN-609 6 位总控 3 米线长款；1.8 米、5 米与 10 米款不入头条。
+seo_title: 公牛 GN-609 插排：76.8 元的 6 位 3 米款
+seo_description: 公牛 GN-609 插排，6 位总控、线长 3 米、10A、过载保护，CCC 证书 2016010201927738 可查，尺寸 204×76×29mm。苏宁 76.80 元；淘宝 GN-609 3 米款 44.98 元。编辑列为工具与用电备选（49 分）。
+category: utility
+price_scope: GN-609 6位总控 3米
+test_duration: 30天
+suitable_for: 书房或电视柜需要 6 个插位、一根 3 米线走远一点的人。
+unsuitable_for: 只需 1–2 个插位、或需要 USB/Type-C 快充的人。
+pros:
+  - 6 位总控，3 米线长，覆盖范围大；淘宝同规格 44.98 元
+  - 过载保护、CCC 证书编号可查
+  - 公牛官网产品页列明 10A 与插位结构
+cons:
+  - 苏宁 76.80 元，比同类 1.8 米款贵不少
+  - 页面品牌栏写「苏宁宜品推荐」，非公牛自营旗舰店
+  - 苏宁 76.80 元与淘宝 44.98 元差价大，没有公开评分
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "公牛 GN-609 6 位总控 1.8 米", price_range: "未采集", note: "同型号短线款，价格未采集，不能按 3 米价代替" }
+  - { name: "公牛 GN-605 5 米 10 位", price_range: "未采集", note: "插位与线长都不同，价格未采集，仅说明同品牌规格跨度大" }
+aliases: [插排, 插线板, 排插, 接线板, 公牛插排, 6位插排, 过载保护插排]
+countries:
+  - { country: "中国", channel: "苏宁 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "GN-609 6位总控 3米", scope: headline, price_min: 76.8, price_max: 76.8, checked_at: 2026-11-11, note: "苏宁 76.80 元，参数列 6 插位、3 米、过载保护、CCC 2016010201927738" }
+  - { platform: "淘宝", spec: "GN-609 6位总控 3米", scope: headline, price_min: 44.98, price_max: 44.98, checked_at: 2026-11-12, note: "淘宝页面「正品公牛插座GN-609总控6位3米」44.98 元，标题锁 6 位与 3 米；未点进单品页核对" }
+  - { platform: "淘宝", spec: "GN-609 1.8/3/5/10 米混合", scope: cross-spec, price_min: 33.9, price_max: 35.9, checked_at: 2026-11-11, note: "淘宝渠道页 33.90–35.90 元，线长混列，不能确认是 3 米款，不入头条" }
+price_gaps:
+  - { spec: "3 米款京东自营价", note: "京东只检索到型号列表页，未打开单品页取价" }
+  - { spec: "1.8 米同型号价", note: "未采集，不能用 3 米价折算" }
+editor_pick:
+  tier: alternative
+  category_rank: 7
+  decided_at: 2026-11-11
+  score: 49
+  score_breakdown:
+    price_value:
+      score: 12
+      basis: "76.80 元买 6 位 3 米插排不算便宜，淘宝混合线长价 33.9 元起，无法同规格比较"
+    durability:
+      score: 10
+      basis: "总控开关与过载保护来自参数页，本站未拆解，按规则封顶 10 分"
+    repurchase:
+      score: 15
+      basis: "插排属长期用品，正常使用可用多年，复购频率低"
+    evidence:
+      score: 12
+      basis: "苏宁 76.80 元与淘宝 44.98 元两个同规格明码，公牛官网只给参数，无公开评分，按量表给 12 分"
+  reasons:
+    - "6 位总控，3 米线长"
+    - "过载保护，CCC 可查"
+    - "公牛官网参数可对照"
+  caveats:
+    - "仅单平台明码"
+    - "品牌栏非公牛自营"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://m.suning.com/itemcanshu/0000000000/000000012430067944.html"
+      checked_at: 2026-11-11
+      spec: "GN-609 6位总控 3米"
+      sample_basis: "参数页 76.80 元，列 6 插位、3 米、过载保护、CCC 2016010201927738，品牌栏为「苏宁宜品推荐」"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "76.80 元"
+        - "6 位 / 3 米"
+      note: "渠道参数与价格，品牌栏非公牛官方旗舰店"
+    - platform: "公牛官网"
+      url: "https://www.gongniu.cn/show-24-1167-1.html"
+      checked_at: 2026-11-11
+      spec: "GN-609 延长线插座"
+      sample_basis: "官网产品页列 GN-609、最大电流 10A、6 插口、全长 1.8/3/5/10 米，未标价格"
+      tier: "T1"
+      stance: unclear
+      independence: independent
+      group: "公牛"
+      confidence: high
+      key_points:
+        - "10A / 6 插口"
+        - "线长 1.8–10 米"
+      note: "厂商官方参数，不含价格与口碑"
+    - platform: "淘宝"
+      url: "https://guangtao.taobao.com/topic-145100127"
+      checked_at: 2026-11-12
+      spec: "GN-609 6位总控 3米"
+      sample_basis: "页面列出「正品公牛插座GN-609总控6位3米」44.98 元，未显示评分与评价数"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "淘宝天猫"
+      confidence: low
+      key_points:
+        - "44.98 元"
+      note: "渠道聚合页价格，只作第二平台价，不作口碑方向"
+  summary:
+    - "苏宁 76.80 元，6 位 3 米"
+    - "淘宝 GN-609 3 米款 44.98 元"
+    - "公牛官网确认 10A 与线长规格"
+    - "未找到同规格第三方测评，可核运营方 2 个（苏宁、淘宝）"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁参数页，规格与公牛官网对照，未实测插拔寿命与过载保护
+  - date: 2026-11-12
+    note: 补第二运营方：淘宝 GN-609 3 米款 44.98 元，标题锁 6 位与线长；未点进单品页核对

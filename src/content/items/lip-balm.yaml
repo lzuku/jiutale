@@ -26,12 +26,12 @@ price_refs:
   - { platform: "拼多多", spec: "经典修护组合装", scope: other-pack, price_min: 40, price_max: 40, checked_at: 2026-11-04, note: "转述（比价页），组合装，不入单只价格带" }
   - { platform: "美国亚马逊", spec: "Lip Therapy Stick 原味 12支盒装", scope: other-pack, price_min: 15, price_max: 15, checked_at: 2026-11-04, note: "美元 USD，12 支盒装，币种/包装不可比" }
 price_gaps:
-  - { spec: "7g 单只装", note: "与双支混列，未单列" }
-  - { spec: "7g×2 双支装", note: "与单只混列，未单列" }
+  - { spec: "7g 单只装", note: "2026-11-11 复核淘宝/天猫，仅见聚合页天猫超市 7g 小Q罐 19.90 元，无法进入商详页确认规格与库存，按规则不填头条价" }
+  - { spec: "7g×2 双支装", note: "2026-11-11 复核，聚合页天猫超市 7g×2 29.90 元，未进入商详页核对，保持与单只混列" }
 
 editor_pick:
   tier: alternative
-  category_rank: 4
+  category_rank: 5
   decided_at: 2026-11-04
   score: 70
   score_breakdown:
@@ -131,7 +131,9 @@ countries:
   - { country: "英国", channel: "英国博姿在售", as_of: "2026-11" }
   - { country: "马来西亚", channel: "凡士林官网马来站产品页", as_of: "2026-11" }
   - { country: "印度尼西亚", channel: "凡士林官网印尼站产品页", as_of: "2026-11" }
-last_reviewed_at: 2026-11-04
+last_reviewed_at: 2026-11-11
 review_log:
   - date: 2026-11-04
     note: 收录完成，未实测
+  - date: 2026-11-11
+    note: 补采 7g 单只头条价未果：仅见淘宝聚合页天猫超市价，无法进入商详页核对，保持未采集

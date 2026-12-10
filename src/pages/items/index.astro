@@ -40,14 +40,22 @@ const itemListSchema = {
     '@type': 'ListItem',
     position: index + 1,
     name: `${entry.data.brand} ${entry.data.name}`,
-    url: `${siteConfig.url.replace(/\/$/, '')}/items/${entry.id}`,
+    url: `${siteConfig.url.replace(/\/$/, '')}/items/${entry.id}/`,
   })),
+};
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: '首页', item: `${siteConfig.url.replace(/\/$/, '')}/` },
+    { '@type': 'ListItem', position: 2, name: '全部商品', item: `${siteConfig.url.replace(/\/$/, '')}/items/` },
+  ],
 };
 ---
 
 <BaseLayout
   title="全部商品"
-  schema={itemListSchema}
+  schema={[itemListSchema, breadcrumbSchema]}
   description={`当前收录 ${total} 件平价日用品，按 ${categories.length} 个品类分组；每个品类只给一个结论。可按品类查看完整清单。`}
 >
   <header class="page-band">
@@ -57,15 +65,15 @@ const itemListSchema = {
       </nav>
       <p class="eyebrow">ALL ITEMS</p>
       <h1>全部商品</h1>
-      <p>当前收录 {total} 件，按 {categories.length} 个品类分组。这里是清单，不是推荐排序：组内按更新时间排列，推荐结论在 <a class="text-link" href="/rankings">编辑推荐榜</a>。每类先显示前 {previewPerGroup} 件，完整清单点该品类页。</p>
+      <p>当前收录 {total} 件，按 {categories.length} 个品类分组。这里是清单，不是推荐排序：组内按更新时间排列，推荐结论在 <a class="text-link" href="/rankings/">编辑推荐榜</a>。每类先显示前 {previewPerGroup} 件，完整清单点该品类页。</p>
     </div>
   </header>
 
   <div class="container items-page">
     <nav class="filter-chips filter-chips--scroll items-chips" aria-label="按品类筛选">
-      <a href="/items" class="is-active" aria-current="page">全部 <span class="chip-count">{total}</span></a>
+      <a href="/items/" class="is-active" aria-current="page">全部 <span class="chip-count">{total}</span></a>
       {groups.map((group) => (
-        <a href={`/items/c/${group.key}`}>{group.label} <span class="chip-count">{group.entries.length}</span></a>
+        <a href={`/items/c/${group.key}/`}>{group.label} <span class="chip-count">{group.entries.length}</span></a>
       ))}
     </nav>
 
@@ -74,13 +82,13 @@ const itemListSchema = {
         <p class="items-nav-title">// 品类</p>
         <ul>
           <li>
-            <a href="/items" class="is-active" aria-current="page">
+            <a href="/items/" class="is-active" aria-current="page">
               <span>全部</span><span class="items-nav-count">{total}</span>
             </a>
           </li>
           {categories.map((category) => (
             <li>
-              <a href={`/items/c/${category}`}>
+              <a href={`/items/c/${category}/`}>
                 <span>{categoryLabels[category]}</span><span class="items-nav-count">{countOf(category)}</span>
               </a>
             </li>
@@ -101,7 +109,7 @@ const itemListSchema = {
                   <svg class="stitle-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" fill="none" stroke-width="1.5" /></svg>
                 </h2>
               </div>
-              <a class="text-link" href={`/items/c/${group.key}`}>看该类结论</a>
+              <a class="text-link" href={`/items/c/${group.key}/`}>看该类结论</a>
             </div>
             {group.entries.length === 1 && <p class="group-thin">该类目前仅 1 件结论，暂不单独拆分类目。</p>}
             <div class="items-grid">
@@ -109,7 +117,7 @@ const itemListSchema = {
             </div>
             {group.hasMore && (
               <p class="items-more">
-                <a class="text-link" href={`/items/c/${group.key}`}>查看{group.label}全部 {group.entries.length} 件 →</a>
+                <a class="text-link" href={`/items/c/${group.key}/`}>查看{group.label}全部 {group.entries.length} 件 →</a>
               </p>
             )}
           </section>

@@ -1,0 +1,120 @@
+id: clean-appliance-005
+name: 有线蒸汽拖把 ZQ610
+brand: 德尔玛
+model: ZQ610 1300W 210ml
+model_note: 本页只锁 ZQ610 有线蒸汽拖把；无线款与蒸汽清洁机其他型号不入头条。
+seo_title: 德尔玛 ZQ610 蒸汽拖把：351 元的有线款
+seo_description: 德尔玛 ZQ610 有线蒸汽拖把，1300W、210ml 水箱、附 5 种刷头，标高温蒸汽抑菌，适用 70㎡ 以下硬质地面。ZOL 报价页记录京东 351 元，淘宝同型号 432 元；苏宁自营同款页面未标价。编辑列为清洁电器备选（45 分）。
+category: clean-appliance
+price_scope: ZQ610 有线 单机
+test_duration: 30天
+suitable_for: 厨房瓷砖、卫生间地面需要高温蒸汽清洁，且家里有插座可覆盖的人。
+unsuitable_for: 想无线使用，或主要清洁地毯的人。
+pros:
+  - ZOL 报价页记录京东 351 元，淘宝同型号 432 元
+  - 5 种刷头，可换头清洁地面与缝隙
+  - 1300W、210ml 水箱，标高温蒸汽抑菌
+cons:
+  - 两个平台差 81 元，苏宁自营页面未标价
+  - ZOL 标 1600W、230ml，苏宁标 1300W、210ml，口径不一致
+  - 有线使用，电源线 4 米以内
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "卡赫 SC5D 蒸汽拖把", price_range: "未采集", note: "定位更高，价格未采集" }
+  - { name: "米家无线洗地机 4C", price_range: "889", note: "无线洗地机，价格约为本条两倍，形态不同" }
+aliases: [蒸汽拖把, 蒸汽清洁机, 高温蒸汽拖把, 德尔玛拖把, 有线拖把, 厨房蒸汽清洁]
+countries:
+  - { country: "中国", channel: "京东 / 苏宁在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "德尔玛 ZQ610 有线蒸汽拖把", scope: headline, price_min: 351, price_max: 351, checked_at: 2026-11-11, note: "ZOL 报价页记录京东 351 元，链接指向京东商品页，未在京东页面复核" }
+  - { platform: "淘宝", spec: "德尔玛 ZQ610 有线蒸汽拖把 五合一", scope: headline, price_min: 432, price_max: 432, checked_at: 2026-11-12, note: "淘宝商品页「德尔玛zq610蒸汽拖把…手持五合一」432 元，未标功率与水箱容量，按型号 ZQ610 归为同规格" }
+price_gaps:
+  - { spec: "苏宁自营当前价", note: "苏宁商品页未标价，未采集" }
+  - { spec: "淘宝单品页参数", note: "商品页只给型号与「五合一」，未标功率、水箱容量，未确认与苏宁参数是否一致" }
+  - { spec: "功率与水箱口径", note: "ZOL 标 1600W / 230ml，苏宁标 1300W / 210ml，未确认哪个准确" }
+  - { spec: "刷头与除垢剂价格", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-11-11
+  score: 45
+  score_breakdown:
+    price_value:
+      score: 10
+      basis: "只有 ZOL 转述的京东 351 元，未在京东页面复核，按「证据单薄」给 10 分"
+    durability:
+      score: 10
+      basis: "无本站实测，只有页面参数，按规则给 10 分"
+    repurchase:
+      score: 15
+      basis: "刷头与除垢耗材需更换，属需定期更换、成本一般"
+    evidence:
+      score: 10
+      basis: "京东 351 元与淘宝 432 元两个同型号价可核，但都没有评分与评价数，按量表给 10 分"
+  reasons:
+    - "351 元，有线蒸汽拖把"
+    - "5 种刷头，一机多用"
+    - "1300W，高温蒸汽"
+  caveats:
+    - "价格未在京东复核"
+    - "功率与水箱口径不一致"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://m.suning.com/product/0030000173/12385631288.html"
+      checked_at: 2026-11-11
+      spec: "德尔玛 ZQ610"
+      sample_basis: "商品页参数列 1300W、210ml 水箱、手持式、适用 70㎡ 以下，暂无评价，未标价格"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "1300W / 210ml"
+        - "暂无评价"
+      note: "官方渠道参数，不作口碑方向判定"
+    - platform: "ZOL"
+      url: "https://detail.zol.com.cn/cleaning-machine/index1312783.shtml"
+      checked_at: 2026-11-11
+      spec: "德尔玛 ZQ610"
+      sample_basis: "报价页列出在售电商京东 351 元，参数标 1600W、230ml、蒸汽拖把"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "ZOL"
+      confidence: low
+      key_points:
+        - "京东 351 元"
+        - "1600W / 230ml"
+      note: "报价页参数与苏宁页面不一致，只作价格与规格旁证"
+    - platform: "淘宝"
+      url: "https://world.taobao.com/item/b3NwZm1qMnhzSXVUWWZwMkw4Q0FPZz09.htm"
+      checked_at: 2026-11-12
+      spec: "德尔玛 ZQ610 五合一"
+      sample_basis: "商品页标价 432 元，标题写明 ZQ610、手持五合一；页面未显示评分与评价数"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "淘宝天猫"
+      confidence: low
+      key_points:
+        - "432 元"
+      note: "第三方店铺价格，只作第二平台价格，不作口碑方向判定"
+  summary:
+    - "ZOL 记录京东 351 元，淘宝同型号 432 元"
+    - "苏宁同款未标价，暂无评价"
+    - "功率与水箱两个来源不一致"
+    - "截至 2026-11-12 未找到带测试条件的评测，可核运营方 2 个（京东、淘宝）"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自 ZOL 报价页转述的京东价，苏宁只提供参数，未实测蒸汽量与清洁效果
+  - date: 2026-11-12
+    note: 补第二运营方：淘宝商品页 ZQ610 五合一 432 元；页面未标功率与水箱容量，按型号归为同规格，无评分

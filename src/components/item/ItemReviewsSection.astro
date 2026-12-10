@@ -1,0 +1,22 @@
+---
+import type { Item } from '../../lib/items';
+
+interface Props {
+  item: Item;
+  negSummary: string[];
+}
+
+const { item, negSummary } = Astro.props;
+---
+
+    <section class="item-section" aria-labelledby="negative-title">
+      <div class="item-section-heading"><span class="section-number">06</span><h2 id="negative-title">不认可的人在意什么</h2></div>
+      <div class="item-section-content">
+        <p data-neg-zero hidden={item.votes.sample > 0}>暂无读者负面反馈。用过的话，欢迎分享你的感受。</p>
+        <p>反面证据直接呈现，不做辩解。以下为收录缺点观察点{negSummary.length > 0 ? '与公开口碑中的负面反馈' : ''}。</p>
+        <ul class="neg-tags">
+          {item.cons.map((point) => <li class="neg-tag">{point}</li>)}
+          {negSummary.map((point) => <li class="neg-tag neg-tag-source">{point}（来自口碑摘要）</li>)}
+        </ul>
+      </div>
+    </section>

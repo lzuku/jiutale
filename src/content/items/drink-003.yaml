@@ -83,7 +83,7 @@ reputation:
       confidence: low
       key_points:
         - "同型号 58.90 元"
-      note: "仅价格与付款人数，不计入口碑方向"
+      note: "仅价格与付款人数，不计入口碑方向；未找到可公开核对的页面（2026-11-12 复核）"
     - platform: "美的商城"
       url: "https://m.midea.cn/shop/search?fsid=1000000000400702&navid=201965"
       checked_at: 2026-11-06

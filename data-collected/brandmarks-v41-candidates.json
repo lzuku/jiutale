@@ -1,0 +1,667 @@
+{
+  "titlesByBrand": {
+    "四万公里": [],
+    "8H": [],
+    "威猛先生": [],
+    "蓝月亮": [],
+    "妙洁": [],
+    "茶花": [],
+    "大江": [],
+    "美的": [
+      "File:Logo MDV (Produced by Midea).png",
+      "File:Logo MDV (brand of Midea Group) 2025.png",
+      "File:Midea Corporate Logo.png",
+      "File:Comfee' logo.svg"
+    ],
+    "乐扣乐扣": [
+      "File:Lock 37E and Blue Peter logo - geograph.org.uk - 7754473.jpg",
+      "File:Blue Lock Logo Japan.png",
+      "File:Blue Lock anime logo EN.svg",
+      "File:Lock haven athletics logo.png",
+      "File:Blue Lock Logo.png",
+      "File:Lock & Co. Hatters logo.jpg",
+      "File:MIWA LOCK logo.svg",
+      "File:Blue Lock manga logo.svg",
+      "File:LOCK&LOCK LOGO.jpg"
+    ],
+    "飞科": [],
+    "太力": [],
+    "富安娜": [],
+    "老管家": [],
+    "德业": [
+      "File:Deye logo.png",
+      "File:1 mirror logo WHITE BORDER withOUT website JPG.jpg"
+    ],
+    "绿之源": [],
+    "花仙子": [],
+    "洁丽雅": [],
+    "佐敦朱迪": [],
+    "佳帮手": [],
+    "贝印": [
+      "File:Kai Corporation logo.svg",
+      "File:Kershaw Knives logo, updated 2014.png"
+    ],
+    "奥妙": [],
+    "滴露": [
+      "File:Dettol brand wordmark.png"
+    ],
+    "ARIEL 碧浪": [],
+    "狮王": [
+      "File:Red Lion Hotels Corporation logo.svg"
+    ],
+    "凡士林": [
+      "File:Vaseline new logo.png",
+      "File:Vaseline Logo.svg"
+    ],
+    "水星家纺": [],
+    "小米": [
+      "File:Xiaomi logo (2021-).svg",
+      "File:Xiaomi Logo.jpg",
+      "File:Mi-logo-01.png",
+      "File:Xiaomi HyperOS logo enlarged.jpg",
+      "File:Xiaomi logo other version.svg",
+      "File:Xiaomi logo different version.png"
+    ],
+    "无印良品": [
+      "File:MUJI logo.svg",
+      "File:Loft-MUJI Logo.jpg"
+    ],
+    "南孚": [],
+    "飞利浦": [
+      "File:Philips AVENT logo.svg",
+      "File:Philips old logo (text).png",
+      "File:Philips logo.svg",
+      "File:Philip morris brand logo.png",
+      "File:Philip Morris USA Logo.svg",
+      "File:Philips logo new.svg",
+      "File:Logo Philips Classics.png",
+      "File:Logo Philips Records.png",
+      "File:Logo Philips Classics Burgundy.png"
+    ],
+    "雷达": [],
+    "世达": [],
+    "Scrub Daddy": [],
+    "香山": [],
+    "十八子作": [],
+    "松发瓷器": [],
+    "苏泊尔": [
+      "File:Supor logo 2.png",
+      "File:CoSup Logo.png",
+      "File:Logo sup de luxe.jpg",
+      "File:Logo ŠUP Prešov.png",
+      "File:Logo Paris-Est Sup.svg",
+      "File:Logo SupAutonome-FO.jpg",
+      "File:Logo Sup de Vente.jpg",
+      "File:ŠUP Košice logo.png",
+      "File:Logo de SupCamer.cm.png",
+      "File:Logo-vetagro-sup-ensv-horizontal.jpg"
+    ],
+    "唐宗筷": [],
+    "天堂伞": [],
+    "舒适达": []
+  },
+  "info": {
+    "File:Philips logo.svg": {
+      "mime": "image/svg+xml",
+      "w": 800,
+      "h": 160,
+      "bytes": 2935,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Philips_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Philips logo"
+    },
+    "File:Philips logo new.svg": {
+      "mime": "image/svg+xml",
+      "w": 500,
+      "h": 92,
+      "bytes": 1637,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Philips_logo_new.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Philips logo following the March 2008 Identity Update"
+    },
+    "File:MUJI logo.svg": {
+      "mime": "image/svg+xml",
+      "w": 512,
+      "h": 333,
+      "bytes": 2693,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/MUJI_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "MUJI logo"
+    },
+    "File:1 mirror logo WHITE BORDER withOUT website JPG.jpg": {
+      "mime": "image/jpeg",
+      "w": 1545,
+      "h": 735,
+      "bytes": 151848,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/1_mirror_logo_WHITE_BORDER_withOUT_website_JPG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "DEFYE logo"
+    },
+    "File:Vaseline Logo.svg": {
+      "mime": "image/svg+xml",
+      "w": 203,
+      "h": 140,
+      "bytes": 14829,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Vaseline_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Vaseline Logo"
+    },
+    "File:Midea Corporate Logo.png": {
+      "mime": "image/png",
+      "w": 2199,
+      "h": 909,
+      "bytes": 149614,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Midea_Corporate_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Midea Corporate Logo"
+    },
+    "File:Philip Morris USA Logo.svg": {
+      "mime": "image/svg+xml",
+      "w": 1488,
+      "h": 241,
+      "bytes": 9601,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Philip_Morris_USA_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": " Logo "
+    },
+    "File:Supor logo 2.png": {
+      "mime": "image/png",
+      "w": 682,
+      "h": 112,
+      "bytes": 10141,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Supor_logo_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Logo of Supor "
+    },
+    "File:Philips AVENT logo.svg": {
+      "mime": "image/svg+xml",
+      "w": 1280,
+      "h": 620,
+      "bytes": 10121,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Philips_AVENT_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Logo of Philips AVENT "
+    },
+    "File:LOCK&LOCK LOGO.jpg": {
+      "mime": "image/jpeg",
+      "w": 850,
+      "h": 850,
+      "bytes": 159895,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/LOCK%26LOCK_LOGO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "desc": " File:LocknLock letter EN B.png locknlock_bi "
+    },
+    "File:Mi-logo-01.png": {
+      "mime": "image/png",
+      "w": 13256,
+      "h": 14699,
+      "bytes": 936808,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Mi-logo-01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "desc": "Xiaomi'nin güncel logosu."
+    },
+    "File:Philip morris brand logo.png": {
+      "mime": "image/png",
+      "w": 509,
+      "h": 234,
+      "bytes": 23440,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Philip_morris_brand_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Logo of the cigarette brand."
+    },
+    "File:Red Lion Hotels Corporation logo.svg": {
+      "mime": "image/svg+xml",
+      "w": 330,
+      "h": 199,
+      "bytes": 9323,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Red_Lion_Hotels_Corporation_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Red Lion Hotels Corporation logo"
+    },
+    "File:Xiaomi logo (2021-).svg": {
+      "mime": "image/svg+xml",
+      "w": 512,
+      "h": 512,
+      "bytes": 1881,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Xiaomi_logo_%282021-%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Xiaomi logo"
+    },
+    "File:Kershaw Knives logo, updated 2014.png": {
+      "mime": "image/png",
+      "w": 240,
+      "h": 75,
+      "bytes": 1314,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Kershaw_Knives_logo%2C_updated_2014.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "The Kershaw Knives logo was redesigned in 2014 for the company's 40th anniversary."
+    },
+    "File:Blue Lock Logo Japan.png": {
+      "mime": "image/png",
+      "w": 1776,
+      "h": 435,
+      "bytes": 6415,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Blue_Lock_Logo_Japan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "desc": "Blue Lock title in japanese (Burū Rokku)."
+    },
+    "File:CoSup Logo.png": {
+      "mime": "image/png",
+      "w": 1665,
+      "h": 1665,
+      "bytes": 123729,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/CoSup_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "desc": "Logo for CoSup. From 2015 onwards."
+    },
+    "File:Loft-MUJI Logo.jpg": {
+      "mime": "image/jpeg",
+      "w": 4618,
+      "h": 3464,
+      "bytes": 614604,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Loft-MUJI_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "LINOASのロフト、無印フロアにて撮影"
+    },
+    "File:Dettol brand wordmark.png": {
+      "mime": "image/png",
+      "w": 721,
+      "h": 224,
+      "bytes": 8453,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Dettol_brand_wordmark.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Wordmark portion of the Dettol brand logo"
+    },
+    "File:Blue Lock Logo.png": {
+      "mime": "image/png",
+      "w": 659,
+      "h": 124,
+      "bytes": 32747,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Blue_Lock_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Blue Lock Logo"
+    },
+    "File:Vaseline new logo.png": {
+      "mime": "image/png",
+      "w": 3110,
+      "h": 2109,
+      "bytes": 5635359,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Vaseline_new_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Logo of Vaseline, used since 2018 in the United States and 2020 outside the United States"
+    },
+    "File:Lock & Co. Hatters logo.jpg": {
+      "mime": "image/jpeg",
+      "w": 695,
+      "h": 683,
+      "bytes": 147775,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Lock_%26_Co._Hatters_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Lock &amp; Co. Hatters logo."
+    },
+    "File:Kai Corporation logo.svg": {
+      "mime": "image/svg+xml",
+      "w": 64,
+      "h": 27,
+      "bytes": 567,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Kai_Corporation_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": " Kai Corporation logo."
+    },
+    "File:Logo Philips Classics.png": {
+      "mime": "image/png",
+      "w": 2460,
+      "h": 518,
+      "bytes": 1334511,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Logo_Philips_Classics.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Logo du label discographique Philips Classics."
+    },
+    "File:Logo Philips Classics Burgundy.png": {
+      "mime": "image/png",
+      "w": 1764,
+      "h": 432,
+      "bytes": 1145875,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Logo_Philips_Classics_Burgundy.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Logo du label discographique Philips Classics"
+    },
+    "File:Xiaomi HyperOS logo enlarged.jpg": {
+      "mime": "image/jpeg",
+      "w": 1400,
+      "h": 1280,
+      "bytes": 76329,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Xiaomi_HyperOS_logo_enlarged.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "​小米澎湃OS全新logo，上为图案，下为中英名称。"
+    },
+    "File:Blue Lock manga logo.svg": {
+      "mime": "image/svg+xml",
+      "w": 542,
+      "h": 106,
+      "bytes": 2079,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Blue_Lock_manga_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": " The logo of Blue Lock – Japanese manga series "
+    },
+    "File:Logo MDV (Produced by Midea).png": {
+      "mime": "image/png",
+      "w": 768,
+      "h": 337,
+      "bytes": 29245,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Logo_MDV_%28Produced_by_Midea%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Logo MDV (Produced by Midea)."
+    },
+    "File:Lock haven athletics logo.png": {
+      "mime": "image/png",
+      "w": 1555,
+      "h": 233,
+      "bytes": 158008,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Lock_haven_athletics_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "athletics logo"
+    },
+    "File:Deye logo.png": {
+      "mime": "image/png",
+      "w": 140,
+      "h": 54,
+      "bytes": 2041,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Deye_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "desc": " Deye "
+    },
+    "File:Xiaomi Logo.jpg": {
+      "mime": "image/jpeg",
+      "w": 3072,
+      "h": 4096,
+      "bytes": 2499102,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Xiaomi_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "desc": "A depiction of the Xiaomi logo as seen in a Challenger store in Vivocity, Singapore."
+    },
+    "File:MIWA LOCK logo.svg": {
+      "mime": "image/svg+xml",
+      "w": 512,
+      "h": 196,
+      "bytes": 2280,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/MIWA_LOCK_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Logomark of MIWA LOCK Co.,LTD."
+    },
+    "File:Lock 37E and Blue Peter logo - geograph.org.uk - 7754473.jpg": {
+      "mime": "image/jpeg",
+      "w": 1024,
+      "h": 683,
+      "bytes": 347312,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Lock_37E_and_Blue_Peter_logo_-_geograph.org.uk_-_7754473.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "desc": "Lock 37E and Blue Peter logo "
+    },
+    "File:Logo MDV (brand of Midea Group) 2025.png": {
+      "mime": "image/png",
+      "w": 2904,
+      "h": 2332,
+      "bytes": 71194,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Logo_MDV_%28brand_of_Midea_Group%29_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Logo of MDV (brand of Midea Group) 2025."
+    },
+    "File:Blue Lock anime logo EN.svg": {
+      "mime": "image/svg+xml",
+      "w": 512,
+      "h": 111,
+      "bytes": 225943,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Blue_Lock_anime_logo_EN.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": " The logo of Blue Lock – Japanese anime television series in English"
+    },
+    "File:Xiaomi logo other version.svg": {
+      "mime": "image/svg+xml",
+      "w": 225,
+      "h": 225,
+      "bytes": 9937,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Xiaomi_logo_other_version.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Xiaomi logo"
+    },
+    "File:Xiaomi logo different version.png": {
+      "mime": "image/png",
+      "w": 225,
+      "h": 225,
+      "bytes": 3200,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Xiaomi_logo_different_version.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Xiaomi logo"
+    },
+    "File:Logo Philips Records.png": {
+      "mime": "image/png",
+      "w": 798,
+      "h": 264,
+      "bytes": 65805,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Logo_Philips_Records.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Logo historique des disques Philips"
+    },
+    "File:Philips old logo (text).png": {
+      "mime": "image/png",
+      "w": 1536,
+      "h": 1024,
+      "bytes": 107908,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Philips_old_logo_%28text%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Philips watermark (1948 version)"
+    },
+    "File:Comfee' logo.svg": {
+      "mime": "image/svg+xml",
+      "w": 512,
+      "h": 108,
+      "bytes": 2319,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Comfee%27_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": " Comfee' logo."
+    },
+    "File:Logo de SupCamer.cm.png": {
+      "mime": "image/png",
+      "w": 277,
+      "h": 119,
+      "bytes": 28086,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Logo_de_SupCamer.cm.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "desc": "Logo officiel de SupCamer.cm"
+    },
+    "File:Logo SupAutonome-FO.jpg": {
+      "mime": "image/jpeg",
+      "w": 638,
+      "h": 354,
+      "bytes": 108343,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_SupAutonome-FO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "desc": "Logo SupAutonome-FO"
+    },
+    "File:Logo sup de luxe.jpg": {
+      "mime": "image/jpeg",
+      "w": 109,
+      "h": 122,
+      "bytes": 6235,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Logo_sup_de_luxe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Sup de Luxe"
+    },
+    "File:Logo Sup de Vente.jpg": {
+      "mime": "image/jpeg",
+      "w": 452,
+      "h": 452,
+      "bytes": 49565,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Logo_Sup_de_Vente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "desc": "Logo de l'école Sup de Vente"
+    },
+    "File:Logo-vetagro-sup-ensv-horizontal.jpg": {
+      "mime": "image/jpeg",
+      "w": 1600,
+      "h": 1600,
+      "bytes": 183110,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Logo-vetagro-sup-ensv-horizontal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "desc": "Logo ENSV VetAgro Sup"
+    },
+    "File:Logo Paris-Est Sup.svg": {
+      "mime": "image/svg+xml",
+      "w": 150,
+      "h": 150,
+      "bytes": 4413,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Logo_Paris-Est_Sup.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Logo Paris-Est Sup"
+    },
+    "File:ŠUP Košice logo.png": {
+      "mime": "image/png",
+      "w": 900,
+      "h": 900,
+      "bytes": 129833,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/%C5%A0UP_Ko%C5%A1ice_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "desc": "Logo of School of the arts industry in Košice, Slovakia"
+    },
+    "File:Logo ŠUP Prešov.png": {
+      "mime": "image/png",
+      "w": 816,
+      "h": 424,
+      "bytes": 48826,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Logo_%C5%A0UP_Pre%C5%A1ov.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "desc": "Logo školy"
+    }
+  },
+  "wt": {
+    "File:Philips logo.svg": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Philips logo new.svg": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:MUJI logo.svg": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Vaseline Logo.svg": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Logo de SupCamer.cm.png": {
+      "tpl": "",
+      "hasTrademark": false
+    },
+    "File:Logo SupAutonome-FO.jpg": {
+      "tpl": "",
+      "hasTrademark": false
+    },
+    "File:Logo sup de luxe.jpg": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": false
+    },
+    "File:Philip Morris USA Logo.svg": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Supor logo 2.png": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Philips AVENT logo.svg": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Logo Sup de Vente.jpg": {
+      "tpl": "",
+      "hasTrademark": false
+    },
+    "File:Philip morris brand logo.png": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Logo Paris-Est Sup.svg": {
+      "tpl": "",
+      "hasTrademark": false
+    },
+    "File:Red Lion Hotels Corporation logo.svg": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": false
+    },
+    "File:Xiaomi logo (2021-).svg": {
+      "tpl": "pd-textlogo",
+      "hasTrademark": true
+    },
+    "File:Kershaw Knives logo, updated 2014.png": {
+      "tpl": "",
+      "hasTrademark": true
+    },
+    "File:Blue Lock Logo Japan.png": {
+      "tpl": "",
+      "hasTrademark": false
+    },
+    "File:Dettol brand wordmark.png": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Blue Lock Logo.png": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Logo ŠUP Prešov.png": {
+      "tpl": "",
+      "hasTrademark": false
+    },
+    "File:Kai Corporation logo.svg": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Xiaomi HyperOS logo enlarged.jpg": {
+      "tpl": "",
+      "hasTrademark": false
+    },
+    "File:Blue Lock manga logo.svg": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Logo MDV (Produced by Midea).png": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Deye logo.png": {
+      "tpl": "",
+      "hasTrademark": false
+    },
+    "File:MIWA LOCK logo.svg": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Logo MDV (brand of Midea Group) 2025.png": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Xiaomi logo other version.svg": {
+      "tpl": "pd-textlogo",
+      "hasTrademark": true
+    },
+    "File:Xiaomi logo different version.png": {
+      "tpl": "pd-textlogo",
+      "hasTrademark": true
+    },
+    "File:Logo Philips Records.png": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Philips old logo (text).png": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    },
+    "File:Comfee' logo.svg": {
+      "tpl": "PD-textlogo",
+      "hasTrademark": true
+    }
+  }
+}

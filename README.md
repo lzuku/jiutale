@@ -1,6 +1,6 @@
 # 就它了 · 每类只留一个结论
 
-> 给下一位接手的人：这是一份**按当前代码核对过**的开发说明。所有命令都在 Windows PowerShell 下验证过；所有数字（50 件 / 73 页 / A29 B13 C8）取自 2026-11-06 的构建产物。文末「已知坑」是真实踩过的，先看那一节能省半天。
+> 给下一位接手的人：这是一份**按当前代码核对过**的开发说明。所有命令都在 Windows PowerShell 下验证过；所有数字（100 件 / 18 品类 / 131 页 / 证据 A31 B45 C24）取自 2026-11-10 的构建产物。文末「已知坑」是真实踩过的，先看那一节能省半天。
 
 ## 1. 这是什么
 
@@ -36,8 +36,8 @@ npx -y node@22.23.4 node_modules/astro/bin/astro.mjs preview
 src/
   config.ts              站点品牌、URL、投票基址、种子开关、复核阈值。改这里影响全站标题/描述/canonical/投票地址
   content.config.ts      Content Collection 的 Zod schema。改这里会让不合法 YAML 直接构建失败
-  content/items/*.yaml   50 件商品，一文件一件；文件名 = 单品页 URL slug
-  data/seed-votes.ts     50 条编辑部内测样本（up/down/skip），页面与 KV 快照的唯一来源
+  content/items/*.yaml   100 件商品，一文件一件；文件名 = 单品页 URL slug
+  data/seed-votes.ts     100 条编辑部内测样本（up/down/skip），页面与 KV 快照的唯一来源
   data/synonyms.ts       搜索同义词/相近词，按 slug 分组
   lib/items.ts           读取、排序、头条价、品类文案、徽标等纯函数
   lib/reputation.ts      口碑聚合 + 证据等级 A/B/C 推导。改这里会改变全站徽标
@@ -51,8 +51,11 @@ functions/_data/         构建时生成的 slugs.json / seeds.json（勿手改�
 server/                  本地开发用投票服务 + votes.json（已 gitignore）+ nominations.json
 scripts/gen-edge-data.mjs 由 YAML + seed-votes 生成 functions/_data（build 前自动跑）
 scripts/seed-kv.mjs      KV 校验/推送脚本（只推真实票，不推种子）
-data-collected/          v35/v36 采集留档 CSV、候选池 catalog-100.md、图片许可
-launch/                  上线操作单、上线清单、SEO 报告、群发话术
+scripts/indexnow.mjs     把 dist/sitemap.xml 的 URL 批量提交 IndexNow（Bing/Yandex），默认不在 deploy 流程内
+scripts/price-audit.mjs  只读扫描全部价格条目，按采集日分档并列出单平台头条价
+scripts/regress.mjs      预部署回归闸门：扫 dist 校验页数/h1/canonical/title/description/禁用串，部署前强制跑
+data-collected/          v35/v36 采集留档 CSV、候选池 catalog-100.md、图片许可、brandmarks-v40.md
+launch/                  上线操作单、上线清单、SEO 报告、收录提交操作单、价格复核SOP、群发话术
 dist/                    构建产物，不提交
 ```
 
@@ -60,7 +63,7 @@ dist/                    构建产物，不提交
 
 ## 4. 数据模型
 
-完整 schema 见 [content.config.ts](file:///C:/Users/Administrator/Documents/Trae-CN/temp_20261103_03/src/content.config.ts)。下表只列**你实际会填的字段**。
+完整 schema 见 [content.config.ts](./src/content.config.ts)。下表只列**你实际会填的字段**。
 
 ### 4.1 主字段
 
@@ -71,9 +74,9 @@ dist/                    构建产物，不提交
 | `brand` | string | 是 | 品牌 | 与 `name` 混写 |
 | `model` | string | 否 | 型号/规格，默认「无型号标注」 | 编造型号；没有就写「无型号标注」 |
 | `model_note` | string | 否 | 规格边界说明（哪些规格不入头条） | 把多规格解释写进 `model` |
-| `seo_title` | string | 否 | 单品页 SEO 标题，逐页手写 | 套模板 → 50 页标题重复 |
+| `seo_title` | string | 否 | 单品页 SEO 标题，逐页手写 | 套模板 → 100 页标题重复 |
 | `seo_description` | string | 否 | 单品页描述，含是什么/适合谁/价格/结论 | 少于 60 字或复制别页 |
-| `category` | enum | 是 | 10 类之一 | 拼错直接构建失败；归错类会出现在错误品类页 |
+| `category` | enum | 是 | 18 类之一 | 拼错直接构建失败；归错类会出现在错误品类页 |
 | `price_scope` | string | 否 | 头条价覆盖的唯一规格 | 写成整个品类或「约」 |
 | `test_duration` | string | 是 | 计划/已实测周期 | 未实测写成「已实测 30 天」 |
 | `suitable_for` / `unsuitable_for` | string | 是 | 谁适合 / 谁不适合 | 只写优点，不写不适合 |
@@ -138,8 +141,8 @@ editor_pick:
   caveats: [最多 2 条]
 ```
 
-- 四个维度各 25 分，合计必须等于 `score`（当前 50 件逐件核对全部一致；schema 不校验，靠人工/脚本核）。
-- `category_rank` 在同一品类内**不能重复**，且 `score` 应与排序一致；当前数据存在 2 处重复 rank、6 个品类「首选分数低于备选」，见第 11 节。
+- 四个维度各 25 分，合计必须等于 `score`（当前 100 件逐件核对全部一致；schema 不校验，靠人工/脚本核）。
+- `category_rank` 在同一品类内**不能重复**，且 `score` 应与排序一致；当前 100 件已核，无重复 rank，`laundry-liquid` 已归回 laundry。
 - `tier: none` 的条目仍可有 `editor_pick` 块（用于保留评分），但不会出现在「本月首选/备选」区块。
 
 ## 5. 怎么加一件商品
@@ -148,7 +151,7 @@ editor_pick:
 
 1. **建 YAML**：`src/content/items/<slug>.yaml`，复制同品类现有文件改。
    - 漏了 `id`/`category`/`pros×3`/`cons×3`/`comparisons×2` → `astro build` 直接失败。
-2. **归品类**：`category` 必须是 schema 里 10 个枚举之一；归错类会出现在错误品类页和错误筛选下。
+2. **归品类**：`category` 必须是 schema 里 18 个枚举之一；归错类会出现在错误品类页和错误筛选下。
 3. **锁规格与头条价**：先写 `model`、`model_note`、`price_scope`，再填 `price_refs`，同规格才给 `scope: headline`。
    - 跨规格写 headline → 头条价虚低/虚高，是本站最严重的口径错误。
 4. **补口碑 ≥3 个独立来源**：`reputation.sources` 至少 3 个不同 `group`，每个带可点 `url` 与 `checked_at`。
@@ -191,6 +194,17 @@ node server/vote-server.mjs
 
 # 只生成线上函数需要的 slugs.json / seeds.json
 node scripts/gen-edge-data.mjs
+
+# 价格复核扫描（只读，不改数据）
+npx -y node@22.23.4 scripts/price-audit.mjs
+
+# 预部署回归闸门（只读 dist；deploy.ps1 在部署前自动调用，失败即中止）
+npx -y node@22.23.4 scripts/regress.mjs
+.\deploy.ps1 -RegressOnly   # 同一闸门，走部署脚本入口
+
+# 把 dist/sitemap.xml 的 URL 提交给 IndexNow（Bing/Yandex）；先构建，默认不在 deploy 流程
+npx -y node@22.23.4 scripts/indexnow.mjs
+npx -y node@22.23.4 scripts/indexnow.mjs --dry-run   # 只打印将提交的 URL，不发请求
 
 # 逐件校验种子与快照一致，并打印票数差异
 node scripts/seed-kv.mjs --check
@@ -249,12 +263,13 @@ node -e "const fs=require('fs');const w=[];(function r(d){for(const f of fs.read
 
 ### 7.4 证据等级 A/B/C 的推导公式
 
-代码在 [reputation.ts](file:///C:/Users/Administrator/Documents/Trae-CN/temp_20261103_03/src/lib/reputation.ts) 的 `getEvidenceTier()`：
+代码在 [reputation.ts](./src/lib/reputation.ts) 的 `getEvidenceTier()`：
 
 ```
 repGroups     = 有方向的来源（stance ∈ pro/con/mixed）按 group 去重
 pricePlatforms= price_refs 中 scope=headline 的平台去重
-keys          = repGroups ∪ { price:<platform> }
+operator(x)   = 平台/来源名归一到运营方（苏宁 / 淘宝天猫 / 京东 / 拼多多 / 小米 / 值得买）
+keys          = { operator(repGroups) } ∪ { operator(pricePlatforms) }
 hasHeadline   = pricePlatforms.size > 0
 
 A = keys ≥ 3 且 hasHeadline
@@ -262,6 +277,7 @@ B = keys ≥ 2
 C = 其余
 ```
 
+- 先归运营方再合并：苏宁口碑 + 苏宁价格 = 1 个来源，不再各算一次（2026-11-10 修正，修复前有 35 件被虚高一级）。
 - 官方参数页（`unclear`）不计入 `repGroups`。
 - 同规格但没有 headline 价时，即使 3 个来源也只能 B（页面会显示「3 源（价格待核）」）。
 - 不要手填等级；页面徽标完全由数据推导，改来源就会改等级。
@@ -274,7 +290,7 @@ C = 其余
 
 ### 7.6 薄页标准
 
-满足任一即视为薄页：正文可读汉字 < 400；或只有参数罗列、没有编辑观点（谁适合/谁不适合/为什么是它）。当前 50 件全部 ≥400 汉字。
+满足任一即视为薄页：正文可读汉字 < 400；或只有参数罗列、没有编辑观点（谁适合/谁不适合/为什么是它）。当前 100 件全部 ≥400 汉字。
 
 ## 8. 设计系统
 
@@ -299,14 +315,14 @@ C = 其余
 | `votes.json` 被写坏，票数全丢 | 手工编辑或并发写入 | 写入前会自动留 `votes.json.bak`；恢复时停服务、把 `.bak` 复制回 `votes.json`；大改前另存日期备份 |
 | 页面里出现 `/c/${category}` 字面量 | 在 Astro 模板的普通 HTML 属性里写了 JS 模板字符串 | 改成 Astro 表达式（花括号内用模板字符串），或在前端脚本里拼接 |
 | h1 出现重复品牌，如「南孚 南孚 5 号电池」 | `brand` 与 `name` 都写了品牌 | `name` 只写商品名 |
-| 同一秒多人投票，部分票丢失 | Cloudflare KV 同 key 写入限制约 1 次/秒 | 当前 50 件规模可接受；上量后改为「聚合 key + 分片」或 Durable Object |
+| 同一秒多人投票，部分票丢失 | Cloudflare KV 同 key 写入限制约 1 次/秒 | 当前 100 件规模可接受；上量后改为「聚合 key + 分片」或 Durable Object |
 | 新条目投票 400 `invalid_slug` | 投票服务启动时才读 YAML 目录 | 加完 YAML 后重启 `node server/vote-server.mjs`；线上重跑 `gen-edge-data` 再部署 |
 | YAML 里 `77790`、`2041` 导致 schema 报错 | 纯数字被解析为 number，`aliases` 要求 string | 给纯数字型号加引号：`"77790"` |
 | 提名内容误提交到仓库 | 本地 `server/nominations.json` 与线上 `nom:` 前缀含用户提交文本 | 已在 `.gitignore` 排除本地文件；线上导出到仓库外，90 天后自动过期 |
 
 ## 10. 部署
 
-完整步骤见 [上线操作单.md](file:///C:/Users/Administrator/Documents/Trae-CN/temp_20261103_03/launch/%E4%B8%8A%E7%BA%BF%E6%93%8D%E4%BD%9C%E5%8D%95.md)。要点：
+完整步骤见 [上线操作单.md](./launch/%E4%B8%8A%E7%BA%BF%E6%93%8D%E4%BD%9C%E5%8D%95.md)。要点：
 
 - **实际只绑定一个 KV namespace：`VOTES`**。`functions/api/vote/[slug].ts` 与 `functions/api/nominate.ts` 都读 `env.VOTES`，用 key 前缀区分：
   - `votes:<slug>` → `{ [token]: 'up'|'down'|'skip' }`（只存真实票）
@@ -315,27 +331,100 @@ C = 其余
 - `wrangler.toml` 里 `id` 必须换成真实 KV id；`VOTE_ORIGIN` 填正式域名。
 - **种子导入顺序**：`npm run build`（自动生成 `functions/_data/*.json`）→ `node scripts/seed-kv.mjs --check` → `npm run edge:deploy` → 确认 KV 绑定 → 如需迁移本地真实票再 `--push`。**永远不要把 `seed-*` token 推进 KV**。
 - 生产同域时前端用相对路径 `/api/vote`，无需 CORS；投票若部署到别的域名，构建时设 `PUBLIC_VOTE_API_BASE`，并同步改 `_headers` 的 `connect-src`。
-- 当前仓库**没有 `.git`**，Cloudflare Pages 的 Git 集成尚未配置；现阶段只能 `wrangler pages deploy dist` 直传。
+- 当前仓库**有 `.git`**，但 Cloudflare Pages 的 Git 集成尚未配置；现阶段仍用 `wrangler pages deploy dist --branch test` 直传（`deploy.ps1` 已封装）。
 
-## 11. 当前状态（2026-11-06）
+## 11. 本地改完怎么上线
+
+### 11.1 先理解一件事：这站没有数据库
+
+`output: 'static'`，所有页面在 `astro build` 时就渲染成 `dist/` 里的 HTML。改 YAML、改文案、改样式之后，**源文件变了不等于线上变了**，必须重新构建再把 `dist/` 传上 Cloudflare Pages。没有任何「后台编辑、即时生效」的通路；唯一例外是投票票数，它走 KV，运行时写入。
+
+所以固定是四步：**重建边缘数据 → 构建 → 回归闸门 → 部署**。`deploy.ps1` 把这四步串起来，并强制带上正确的分支名。
+
+### 11.2 一键上线：`.\deploy.ps1`
+
+```powershell
+.\deploy.ps1                    # 改了商品数据（YAML / seed-votes）：全流程
+.\deploy.ps1 -SkipSeed          # 只改代码/文案/样式，跳过边缘数据重建
+.\deploy.ps1 -RegressOnly       # 只对现有 dist 跑回归闸门，不构建也不部署
+.\deploy.ps1 -Preview           # 构建完不部署，只在 127.0.0.1:4321 起本地预览
+```
+
+固定用 `npx -y node@22.23.4` 调 Node，不碰系统 Node 20；部署命令里硬编码了 `--branch test`。每步失败会打印失败步骤与常见原因，成功会打印构建页数、部署 URL，并抽查线上首页：**HTTP 200 且 canonical = `https://jiutale.net/`**，不一致只警告不中止。
+
+**部署前回归闸门（硬性规则）**：构建后、`wrangler pages deploy` 之前，脚本会强制跑 `scripts/regress.mjs`；任何一项失败即 `exit 1`，线上不动。检查项：131 页、边缘数据与 YAML 一致、每页 1 个 `<h1>`、canonical 为 `https://jiutale.net` 绝对地址且与文件路由一致（含尾斜杠）、title 非空/唯一/≤60 字符、description 非空、首页 + `/items` + 全部品类页 + 全部单品页齐备、无 `jiutale.com` / `pages.dev` / `REPLACE_WITH_`、无 `console.log(` / `TODO` / `lorem` / 探针文件。横向溢出（六档宽度）没有无头脚本，闸门会打印「需人工确认」，不假装覆盖。
+
+### 11.3 本地开发：`.\dev.ps1`
+
+```powershell
+.\dev.ps1
+# 站点预览：http://127.0.0.1:4321/
+# 投票接口：http://127.0.0.1:4322/api/vote/<slug>
+```
+
+它先后台起 `server/vote-server.mjs`（4322），再前台起 `astro preview`（固定绑 `127.0.0.1`，不绑 `::1`）。`Ctrl+C` 退出时会把后台投票进程一起收掉，不留孤儿进程。
+
+### 11.4 三条必踩的坑
+
+| 坑 | 后果 | 做法 |
+|---|---|---|
+| 部署漏 `--branch test` | 变成预览部署，线上不更新，但 `pages.dev` 链接照样 200，极难发现 | 别手敲 wrangler，用 `.\deploy.ps1`（分支名写死在脚本里） |
+| 直接 `astro preview` 看改动 | preview 只读 `dist/` 快照，看到的还是上次构建结果 | 先 `.\deploy.ps1 -Preview`（内部先 build），或手动先构建 |
+| 只起 4321 就点投票 | 投票请求打到 4322，进程没起 → 举牌无反应 | 用 `.\dev.ps1` 一次起两个；单独起时记得 `node server/vote-server.mjs` |
+
+### 11.5 脚本跑不起来：执行策略
+
+Windows PowerShell 5.1 默认禁止跑 `.ps1`，报错形如：
+
+```
+无法加载文件 ...\deploy.ps1，因为在此系统上禁止运行脚本
+```
+
+**只对当前窗口临时放开**，关掉窗口即恢复：
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\deploy.ps1
+```
+
+或者不改进程策略，单次绕过：
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\deploy.ps1
+```
+
+**不要**把全局策略改成 `Unrestricted`：那会让本机任意下载来的脚本都能直接执行。脚本本身按 UTF-8 带 BOM 保存，中文在 5.1 下不会乱码。
+
+## 12. 当前状态（2026-11-10）
 
 | 项 | 现状 |
 |---|---|
-| 条目 | 50 件 / 10 品类（每类 5 件） |
-| 页面 | 构建 73 页：50 单品 + 10 品类 + 13 固定页 |
-| sitemap | 70 条（不含 `/search`、`/saved`、404） |
-| 证据等级 | A 29 / B 13 / C 8；本批新增 15 件为 A 9 / B 6 / C 0 |
-| 种子票 | 50 个 slug，样本 31–158，认可率 61.5%–91.5% |
-| 图片 | 2 件有 CC 许可图（署名可点），48 件信息型占位 |
-| 插排 | **空**。未拿到「3C 证书有效期 + 官网儿童保护门明示」双证，按规则不放行，改收剪刀/美工刀/工具箱 |
-| 未做 | 账号体系、评论、CMS、爬虫、访问统计、错误监控、Git 仓库 |
-| 已知内容问题 | 2 个品类 `category_rank` 重复（personal、waste）；6 个品类的「首选」评分低于某个备选（cleaning/fresh/humidity/kitchen/utility/personal）；cleaning 的 rank 有 1/3/5/6/7 断档 |
-| 已知版式问题 | 首页 60 张卡 / 50 件：10 个品类首选在「结论区」与全量列表各出现一次 |
+| 条目 | 100 件 / 18 品类。7 件：travel、kitchen、cleaning、laundry、textiles、drink、personal；6 件：appliance、fresh、humidity、storage、cookware、waste、utility；3 件：bath；2 件：clean-appliance、lighting、major-appliance |
+| 页面 | 构建 131 页：100 单品 + 18 品类 + 13 固定页 |
+| sitemap | 128 条（不含 `/search`、`/saved`、404），全部带尾斜杠，静态页 308 已修 |
+| 证据等级 | A 31 / B 45 / C 24（按运营方去重后；修复前 A 52 / B 38 / C 10） |
+| 种子票 | 100 个 slug，样本 26–158，认可率 61.5%–91.5% |
+| 价格 | 无采集日期 0 条；>90 天 0 条；31–60 天 1 条；头条价单平台 48 件 |
+| 品牌字标 | 39/100，`public/images/brandmarks/` 19 个文件、424.2 KB（另有 2 件 CC 商品图） |
+| 图片 | 2 件有 CC 许可商品图，其余信息型占位 |
+| 收录 | sitemap 与 IndexNow（Bing/Yandex）已接；GSC / Bing / 百度后台验证待用户提供验证文件，见 [收录提交操作单.md](./launch/%E6%94%B6%E5%BD%95%E6%8F%90%E4%BA%A4%E6%93%8D%E4%BD%9C%E5%8D%95.md) |
+| 首页高度 | 375px 宽 14,120px（硬预算 15,000px） |
+| 插排 | **空**。未拿到「3C 证书有效期 + 官网儿童保护门明示」双证，按规则不放行 |
+| 未做 | 账号体系、评论、CMS、爬虫、访问统计、错误监控、Git 集成 |
 
-## 12. 下一步路线
+**已知技术债（按优先级）**
 
-1. **补到 100 件**：按品类分批，每批 10–15 件；先补 B→A 的证据缺口，再扩新品。批次结束必须跑第 6 节的构建自检与 50 件回归里的九项。
-2. **补证优先级**：C 级（8 件）→ 补第二个独立运营方来源；B 级（13 件）→ 补第三源或第二个 headline 价格平台；A 级不再加来源，转向复评。
-3. **编辑口径修复**：先解决重复 rank 与「首选分数低于备选」，再决定是否重排全部品类（约 2–3 人时）。
-4. **性能分界**：`/items` 到 100 件再考虑分页或懒加载；`/rankings` 投票请求到 100 条时改为批量端点（一次 GET 多 slug）。
-5. **拆组件时机**：`items/[slug].astro` 已 611 行，再加两个区块就拆出 `DecisionCard`、`PriceTable`、`EvidenceSection`；三套卡片保持独立，不合并。
+1. **头条价单平台 48 件**：证据可核性最薄的一环，按月补第二运营方；补不到就在 `price_gaps` 写明「仅单源」。
+2. **C 级 24 件**：多数只有官方参数 + 单一口碑，需补第二个独立运营方。
+3. **`laundry-001` 无 `reputation.sources`**：只有 2 个头条价格来源，等级由价格推导为 B；没有找到同规格可核评价，未补。
+4. **字标覆盖 39%**：剩余 61 件多为国内品牌，Commons 无 PD-textlogo / PD-shape 文件；不硬凑。
+5. **`items/[slug].astro` 已超 700 行**：再加两个区块就该拆 `DecisionCard` / `PriceTable` / `EvidenceSection`。
+6. **首页品类卡 18 个**：375px 宽已接近预算上限，再加品类需同步压卡片高度。
+
+## 13. 下一步路线
+
+1. **按月补单源价**：每月挑 10 件头条价单平台条目，优先「采集日最旧 + 品类重要度高」，补到就更新 `price_refs`，补不到写进 `price_gaps`。
+2. **C 级补证**：24 件 C 级优先补第二个独立运营方；仍不足则维持 C 并在页面注明「基础收录」。
+3. **收录后台**：用户拿到 GSC / Bing / 百度验证文件后放入 `public/` 根目录，重新构建部署，再提交 sitemap。
+4. **性能分界**：`/items` 已 100 件，下一步考虑分页或懒加载；`/rankings` 投票改批量端点。
+5. **拆组件时机**：`items/[slug].astro` 再加区块就拆。

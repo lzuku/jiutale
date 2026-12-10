@@ -34,7 +34,7 @@ price_gaps:
   - { spec: "袋体厚度（丝）", note: "检索结果未给出，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 5
+  category_rank: 6
   decided_at: 2026-11-06
   score: 62
   score_breakdown:
@@ -106,7 +106,9 @@ reputation:
     - "抗菌/防螨为品牌官方宣称，本站未实测"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-11-12
+    note: 补第二运营方复核：淘宝 6 件套为其他品牌且未标含手泵；已检索未找到同款 6 件套含泵第二运营方，维持 C 级

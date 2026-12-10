@@ -1,0 +1,101 @@
+id: storage-006
+name: 乌普道拉 抽屉分隔件 60cm
+brand: 宜家
+model: UPPDATERA 乌普道拉 抽屉分隔件 60cm 货号 904.864.17
+model_note: 本页只锁 60cm 框架款；同系列 55cm 分隔件与用具收纳盘不入头条。
+seo_title: 宜家乌普道拉抽屉分隔件 60cm：79.99 元
+seo_description: 宜家 UPPDATERA 抽屉分隔件 60cm，分隔件宽 55cm、高度 12.6–19.4cm 可调、0.33kg，PP/ABS 材质。宜家中国官网 79.99 元，北京地址暂不支持配送到家。编辑给 61 分。
+category: storage
+price_scope: 60cm 框架款
+test_duration: 30天
+suitable_for: 家里是宜家 60cm 抽屉、想把餐具和瓶罐分开的人。
+unsuitable_for: 需要送货上门、或抽屉不是宜家体系的人。
+pros:
+  - 宜家中国官网 79.99 元，规格与货号齐全
+  - 分隔件宽 55cm，覆盖常见 60cm 抽屉
+  - 高度 12.6–19.4cm 可调，净重 0.33kg
+cons:
+  - 北京地址显示暂不支持配送到家，只能门店自提
+  - 官网只有 3 条晒单，无星级评分
+  - 官方指定搭配 MAXIMERA 等宜家抽屉，非通用
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "宜家 UPPDATERA 可调式抽屉收纳件 灰色 60cm", price_range: "49.99", note: "同为 60cm，官方 49.99 元，便宜 30 元" }
+  - { name: "宜家 UPPDATERA 用具收纳盘 20×50cm", price_range: "49.99", note: "同系列盘式收纳，适合餐具平放，价格 49.99 元" }
+aliases: [抽屉分隔, 抽屉收纳, 餐具分隔, 宜家分隔件, 乌普道拉, 抽屉整理]
+countries:
+  - { country: "中国", channel: "宜家官网与门店在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "宜家", spec: "UPPDATERA 60cm 分隔件", scope: headline, price_min: 79.99, price_max: 79.99, checked_at: 2026-11-09, note: "宜家中国官网 79.99 元" }
+price_gaps:
+  - { spec: "是否支持配送到家", note: "北京地址显示不支持，其他城市未采集" }
+  - { spec: "其他渠道价格", note: "2026-11-12 复核：淘宝代购只查到乌普道拉盘子架、餐具盘等其他件，无 60cm 分隔件同货号；宜家香港站 HK$80、摩洛哥站 149DH 同属宜家自营；已检索未找到第二运营方" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-09
+  score: 61
+  score_breakdown:
+    price_value:
+      score: 13
+      basis: "79.99 元一只分隔件，比同系列 49.99 元款贵 30 元，单价偏高"
+    durability:
+      score: 19
+      basis: "PP/ABS 加合成橡胶，抽屉内无日晒，正常使用可用多年"
+    repurchase:
+      score: 13
+      basis: "分隔件按抽屉一次配齐，复购频率低"
+    evidence:
+      score: 16
+      basis: "仅宜家官网一个渠道有价与规格，3 条晒单无评分，证据偏弱"
+  reasons:
+    - "宜家官网 79.99 元"
+    - "60cm 框架，55cm 分隔宽度"
+    - "高度 12.6–19.4cm 可调"
+  caveats:
+    - "北京不支持配送到家"
+    - "仅 3 条晒单"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "宜家官网"
+      url: "https://www.ikea.cn/cn/zh/p/uppdatera-wu-pu-dao-la-chou-ti-fen-ge-jian-90486417/"
+      checked_at: 2026-11-09
+      spec: "UPPDATERA 60cm 分隔件"
+      sample_basis: "官网列出尺寸、材质、0.33kg、79.99 元与 3 条晒单；晒单内容为「分区规整」「整洁不杂乱」"
+      stance: pro
+      independence: independent
+      group: "宜家"
+      confidence: low
+      key_points:
+        - "规格与货号齐全"
+        - "3 条晒单均为正面"
+      note: "规格价格与晒单同页，晒单仅 3 条，按弱正面计入"
+    - platform: "宜家官网英文品类页"
+      url: "https://www.ikea.cn/cn/en/cat/drawer-dividers-24257/"
+      checked_at: 2026-11-09
+      spec: "UPPDATERA divider for drawer, 60 cm"
+      sample_basis: "英文品类页同样列出 60cm 分隔件 79.99 元，与中文商品页一致"
+      stance: unclear
+      independence: same-group
+      group: "宜家"
+      confidence: medium
+      key_points:
+        - "同规格 60cm 标 79.99 元"
+        - "与中文商品页价格一致"
+      note: "同一运营方的第二页面，只作价格复核，不计独立来源"
+  summary:
+    - "宜家官网 79.99 元"
+    - "60cm 框架，高度可调"
+    - "无评分，配送范围未全量采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为官网公开价，未实测抽屉适配与滑动
+  - date: 2026-11-12
+    note: 已检索未找到同规格第二运营方：淘宝代购无该货号 60cm 分隔件，海外宜家站同属宜家自营；维持 C 级

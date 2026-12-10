@@ -33,7 +33,7 @@ price_gaps:
   - { spec: "24 瓶整箱批发价", note: "只采到 1688 批发页 3.66 元/瓶，非零售口径，不采集" }
 editor_pick:
   tier: alternative
-  category_rank: 3
+  category_rank: 4
   decided_at: 2026-11-06
   score: 70
   score_breakdown:

@@ -4,9 +4,9 @@ import { siteConfig } from '../config';
 ---
 
 <BaseLayout
-  title="我的收藏与投票"
+  title="我的收藏与表态"
   noindex
-  description={`${siteConfig.brand}收藏与我投过的商品，仅保存在本浏览器，可随时清除。`}
+  description={`${siteConfig.brand}收藏与我投过的商品，仅保存在本浏览器，清除浏览器数据后即消失。`}
 >
   <div class="container">
     <section class="page-hero">
@@ -17,9 +17,9 @@ import { siteConfig } from '../config';
 
     <noscript>
       <div class="empty-state">
-        <h3>收藏与投票记录保存在本机浏览器，需要脚本才能读取</h3>
+        <h3>收藏与表态记录保存在本机浏览器，需要脚本才能读取</h3>
         <p>开启浏览器脚本后刷新本页即可查看；你的数据不在服务器上，清除浏览器数据后即失效。</p>
-        <p><a class="text-link" href="/rankings">先去编辑推荐榜看看</a></p>
+        <p><a class="text-link" href="/rankings/">先去编辑推荐榜看看</a></p>
       </div>
     </noscript>
 
@@ -44,6 +44,7 @@ import { siteConfig } from '../config';
           <span class="stitle-en">// 收藏</span>
           <h2 class="stitle-cn" id="saved-title">收藏的商品<svg class="stitle-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" fill="none" stroke-width="1.5" /></svg></h2>
         </div>
+        <button type="button" class="text-link" id="saved-clear" hidden>清空收藏</button>
       </div>
       <div class="item-list" id="saved-list"></div>
       <div class="empty-state" id="saved-empty" hidden><h3>还没有收藏</h3><p>在商品卡或单品页点击「收藏」，即可在这里看到它。</p></div>
@@ -72,8 +73,15 @@ import { siteConfig } from '../config';
         return raw ? JSON.parse(raw) : fallback;
       } catch { storageBroken = true; return fallback; }
     };
-    const saved = readStore('mh-saved', []);
-    const myVotes = readStore('mh-votes', {});
+    const getSaved = () => {
+      const value = readStore('mh-saved', []);
+      return Array.isArray(value) ? value.filter((slug) => typeof slug === 'string') : [];
+    };
+    const writeSaved = (next) => {
+      try { localStorage.setItem('mh-saved', JSON.stringify(next)); return true; } catch { return false; }
+    };
+    const voteValue = readStore('mh-votes', {});
+    const myVotes = voteValue && typeof voteValue === 'object' && !Array.isArray(voteValue) ? voteValue : {};
     const showStatus = (msg) => {
       const el = document.getElementById('saved-status');
       if (el) { el.textContent = msg; el.hidden = false; }
@@ -88,20 +96,95 @@ import { siteConfig } from '../config';
         return `
         <article class="item-card">
           <div class="item-card-topline"><span class="category-label">${esc(it.categoryLabel)}</span>${it.pickTier === 'primary' ? '<span class="status-badge">本月首选</span>' : it.pickTier === 'alternative' ? '<span class="status-badge">编辑备选</span>' : ''}</div>
-          <h3><a href="/items/${esc(it.slug)}"><span class="title-group"><b>${esc(it.brand)}</b> <span class="tt-name">${esc(it.name)}</span></span></a></h3>
-          <p class="item-spec"><span class="item-model">${esc(it.model || '无型号标注')}</span><span>同规格采集价 ${esc(it.price)}</span></p>
+          <h3><a class="item-link" href="/items/${esc(it.slug)}/"><span class="title-group"><b>${esc(it.brand)}</b> <span class="tt-name">${esc(it.name)}</span></span></a></h3>
+          <p class="item-spec"><span class="item-model">${esc(it.model || '无型号标注')}</span><span>同规格价 ${esc(it.price)}</span></p>
           ${it.suitableFor ? `<p class="item-suitable">适合：${esc(it.suitableFor)}</p>` : ''}
           <div class="item-metrics"><span>表态 <strong>${sample === 0 ? '样本同步中' : sample + ' 人'}</strong></span>${sample >= 10 && rate !== null ? `<span>认可率 <strong>${rate}%</strong></span>` : ''}${extra || ''}</div>
         </article>`;
       };
 
       const savedList = document.getElementById('saved-list');
-      const savedItems = saved.map((s) => bySlug[s]).filter(Boolean);
-      savedList.innerHTML = savedItems.map((it) => card(it)).join('');
-      document.getElementById('saved-empty').hidden = savedItems.length > 0;
+      const savedEmpty = document.getElementById('saved-empty');
+      const clearBtn = document.getElementById('saved-clear');
+      let armed = false;
+      let confirmTimer = null;
+
+      const syncCount = (count) => {
+        document.querySelectorAll('[data-saved-count]').forEach((el) => { el.textContent = count ? `(${count})` : ''; });
+      };
+
+      // 收藏列表的唯一渲染入口：清空、单项移除、跨标签同步都走这里
+      const renderSaved = () => {
+        const stored = getSaved();
+        const seen = new Set();
+        const valid = [];
+        stored.forEach((slug) => {
+          if (bySlug[slug] && !seen.has(slug)) { seen.add(slug); valid.push(slug); }
+        });
+        // 条目下线或存储损坏留下的无效 slug：顺手清掉，避免页头计数与列表不一致
+        if (valid.length !== stored.length && writeSaved(valid)) {
+          dispatchEvent(new Event('mh:saved-changed'));
+        }
+        const items = valid.map((slug) => bySlug[slug]);
+        savedList.innerHTML = items.map((it) => card(it, `<button type="button" class="saved-remove" data-remove="${esc(it.slug)}" aria-label="从收藏中移除 ${esc(it.name)}">移除</button>`)).join('');
+        savedEmpty.hidden = items.length > 0;
+        clearBtn.hidden = items.length === 0;
+        if (items.length === 0) {
+          armed = false;
+          clearBtn.textContent = '清空收藏';
+          clearBtn.classList.remove('is-danger');
+          clearTimeout(confirmTimer);
+        }
+        syncCount(items.length);
+      };
+
+      renderSaved();
+
+      savedList.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-remove]');
+        if (!btn) return;
+        const slug = btn.dataset.remove;
+        if (!writeSaved(getSaved().filter((item) => item !== slug))) {
+          showStatus('本机存储不可用，没能移除收藏。');
+          return;
+        }
+        renderSaved();
+        dispatchEvent(new Event('mh:saved-changed'));
+        showStatus('已从收藏中移除。');
+      });
+
+      // 清空收藏：两次点击确认，5 秒内不确认自动复位；存储被禁时明确失败
+      const disarm = () => {
+        armed = false;
+        clearBtn.textContent = '清空收藏';
+        clearBtn.classList.remove('is-danger');
+        clearTimeout(confirmTimer);
+      };
+      clearBtn.addEventListener('click', () => {
+        if (!armed) {
+          armed = true;
+          clearBtn.textContent = '确认清空？';
+          clearBtn.classList.add('is-danger');
+          confirmTimer = setTimeout(disarm, 5000);
+          showStatus('再次点击「确认清空？」将删除本机全部收藏，此操作不可撤销。');
+          return;
+        }
+        disarm();
+        if (!writeSaved([])) {
+          showStatus('本机存储不可用，没能清空收藏。');
+          return;
+        }
+        renderSaved();
+        dispatchEvent(new Event('mh:saved-changed'));
+        showStatus('已清空本机收藏。');
+      });
+
+      // 另一个标签页收藏/取消/清空后，本页列表立即跟随
+      addEventListener('storage', (e) => { if (e.key === 'mh-saved') renderSaved(); });
 
       // 最近浏览（mh-recent）：无数据时不渲染区块
-      const recent = readStore('mh-recent', []);
+      const recentValue = readStore('mh-recent', []);
+      const recent = Array.isArray(recentValue) ? recentValue : [];
       const recentItems = recent.map((r) => bySlug[r && r.slug]).filter(Boolean).slice(0, 8);
       document.getElementById('recent-list').innerHTML = recentItems.map((it) => card(it)).join('');
       document.getElementById('recent-block').hidden = recentItems.length === 0;
@@ -112,7 +195,9 @@ import { siteConfig } from '../config';
       const votedList = document.getElementById('voted-list');
       const rows = await Promise.all(votedSlugs.map(async (slug) => {
         try {
-          const r = await fetch(`${voteApiBase}/${slug}${seedSample ? '' : '?seed=0'}`);
+          const r = await fetch(`${voteApiBase}/${slug}${seedSample ? '' : '?seed=0'}`, {
+            signal: AbortSignal.timeout ? AbortSignal.timeout(8000) : undefined,
+          });
           if (!r.ok) return null;
           const live = await r.json();
           const mine = myVotes[slug];
@@ -120,7 +205,7 @@ import { siteConfig } from '../config';
           const it = bySlug[slug] || { slug, name: slug, categoryLabel: '', brand: '', model: '', price: '未采集', sample: live.sample, rate: null };
           const rated = live.up + live.down;
           const rate = rated > 0 ? Math.round((live.up / rated) * 1000) / 10 : null;
-          return card({ ...it, sample: live.sample, rate }, `<span>我的选择 <strong>${CHOICE_LABEL[mine.choice] || mine.choice}</strong></span><span><a class="text-link" href="/items/${esc(slug)}">去看最新认可率</a></span>`);
+          return card({ ...it, sample: live.sample, rate }, `<span>我的选择 <strong>${CHOICE_LABEL[mine.choice] || mine.choice}</strong></span><span><a class="text-link" href="/items/${esc(slug)}/">去看最新认可率</a></span>`);
         } catch { return null; }
       }));
       votedList.innerHTML = rows.filter(Boolean).join('');
@@ -128,7 +213,7 @@ import { siteConfig } from '../config';
       if (updates.length) {
         const notice = document.getElementById('update-notice');
         notice.hidden = false;
-        document.getElementById('update-notice-text').textContent = `：${updates.join('、')} 的样本量与你投票时相比有变化。`;
+        document.getElementById('update-notice-text').textContent = `：${updates.join('、')} 的样本量与你表态时相比有变化。`;
       }
     }).catch(() => {
       showStatus('收藏暂时没能打开，请刷新页面重试。');

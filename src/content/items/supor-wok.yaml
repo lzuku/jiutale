@@ -1,0 +1,111 @@
+id: cookware-002
+name: 火红点不粘炒锅 30cm
+brand: 苏泊尔
+model: 火红点无油烟不粘炒锅 EC30AHP01 30cm 带盖
+model_note: 本页只锁 EC30AHP01 30cm；同系列 32cm、有钛无涂层款与不锈钢炒锅不入头条。
+seo_title: 苏泊尔 EC30AHP01 炒锅 30cm：237 元
+seo_description: 苏泊尔火红点 EC30AHP01 不粘炒锅，30cm 铝合金带盖，燃气灶与电磁炉通用。苏宁 237.15 元、什么值得买报价 287.78 元，京东优评同系列 96% 好评度。编辑列为餐厨具备选（75 分）。
+category: cookware
+price_scope: EC30AHP01 30cm 带盖
+test_duration: 30天
+suitable_for: 想少放油、需要燃气灶与电磁炉都能用的两口之家。
+unsuitable_for: 坚持无涂层、或需要整锅进洗碗机的人。
+pros:
+  - 苏宁 237.15 元，什么值得买报价 287.78 元
+  - 30cm 口径带可立玻璃盖，燃气与电磁炉通用
+  - 京东优评同系列 96% 好评度，「容易清洗」提及 401 条
+cons:
+  - 涂层标 PTFE 还是陶瓷未写明
+  - 同系列不同型号价差 149.66–287.78 元
+  - 不粘锅涂层有使用温度上限，页面未标本型号上限
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "爱仕达 NWG8330E 30cm 铝合金带盖", price_range: "69–88.9", note: "同为 30cm 带盖不粘锅，常卖 88.9 元、底价 69 元，价格低三分之二" }
+  - { name: "苏泊尔 JGC05 30cm 有钛无涂层", price_range: "149.66", note: "同为 30cm，无涂层，需用券，适合不接受涂层的人" }
+aliases: [炒锅, 不粘锅, 苏泊尔炒锅, 30cm炒锅, 火红点, 电磁炉炒锅]
+countries:
+  - { country: "中国", channel: "苏宁 / 天猫 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁", spec: "苏泊尔 EC30AHP01 30cm 带盖", scope: headline, price_min: 237.15, price_max: 237.15, checked_at: 2026-11-09, note: "苏宁页面标价 237.15 元" }
+  - { platform: "什么值得买", spec: "苏泊尔 EC30AHP01 30cm", scope: headline, price_min: 287.78, price_max: 287.78, checked_at: 2026-11-09, note: "百科页报价记录 287.78 元" }
+price_gaps:
+  - { spec: "涂层类型与耐温上限", note: "页面只写不粘有涂层，未采集" }
+  - { spec: "锅体重量与锅底厚度", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-09
+  score: 75
+  score_breakdown:
+    price_value:
+      score: 15
+      basis: "237–288 元，比爱仕达同尺寸 69–88.9 元贵一倍以上，价格不占优"
+    durability:
+      score: 18
+      basis: "铝合金锅体加不粘涂层，涂层寿命取决于使用温度与铲具，类型未标"
+    repurchase:
+      score: 19
+      basis: "不粘锅一般 1–2 年换一次，属于有明确更换周期的耐用品"
+    evidence:
+      score: 23
+      basis: "苏宁与什么值得买两处同型号价格，京东优评 96% 好评，三个独立来源"
+  reasons:
+    - "苏宁 237.15 元"
+    - "30cm 带盖，燃气与电磁炉通用"
+    - "京东优评同系列 96% 好评度"
+  caveats:
+    - "涂层类型未标"
+    - "比爱仕达同尺寸贵一倍"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/6196e3a3a25cbe0eb4a0.html"
+      checked_at: 2026-11-09
+      spec: "苏泊尔 火红点 30cm 不粘炒锅（页面未锁型号）"
+      sample_basis: "优评页显示 96% 好评度，「容易清洗」401 条、「受热均匀」312 条"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "96% 好评度"
+        - "容易清洗 401 条"
+      note: "好评页未标具体型号，只作同系列旁证"
+    - platform: "苏宁"
+      url: "https://m.suning.com/bigimages/12448509321.html"
+      checked_at: 2026-11-09
+      spec: "苏泊尔 EC30AHP01 30cm"
+      sample_basis: "页面列出型号 EC30AHP01、30cm、带盖与 237.15 元"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: medium
+      key_points:
+        - "型号与口径确认"
+      note: "参数与价格旁证，不作口碑方向判定"
+    - platform: "什么值得买"
+      url: "https://wiki.m.smzdm.com/p/6168g7w/"
+      checked_at: 2026-11-09
+      spec: "苏泊尔 EC30AHP01 30cm"
+      sample_basis: "百科页记录报价 287.78 元"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "报价记录"
+      note: "价格旁证"
+  summary:
+    - "苏宁 237.15 元、什么值得买报价 287.78 元"
+    - "京东优评同系列 96% 好评度"
+    - "涂层类型与耐温上限未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测不粘寿命与油烟

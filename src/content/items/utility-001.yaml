@@ -31,11 +31,12 @@ price_refs:
   - { platform: "京东", spec: "得力 H8005B 5m 钢卷尺", scope: other-model, price_min: 16.9, price_max: 16.9, checked_at: 2026-11-06, note: "居家款，型号不同，仅作旁证" }
 price_gaps:
   - { spec: "TT304 尺带宽度", note: "检索结果未给出 TT304 尺带宽度，未采集" }
+  - { spec: "TT304 5m 同型号第二运营方", note: "2026-11-12 复核：淘宝只见「3/5 米自锁」泛型号链接 7.00 元与公英制 5m 9.90 元，均未锁 TT304；已检索未找到同型号明码" }
 editor_pick:
   tier: alternative
-  category_rank: 4
+  category_rank: 6
   decided_at: 2026-11-06
-  score: 72
+  score: 67
   score_breakdown:
     price_value:
       score: 23
@@ -58,6 +59,30 @@ editor_pick:
     - "无激光功能，高处测量要两个人配合"
 updated_at: 2026-11-06
 
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://club.jd.com/repay/100321113908_T6NbMcF2gJUtdhuCX6OcwX6D_1.html"
+      checked_at: 2026-11-10
+      spec: "得力 TT304 5m 自锁钢卷尺 灰色"
+      sample_basis: "评价页可见 TT304 5m 灰的单条 5 分评价，未展示好评率与总评价数，不能当评分样本"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "型号完全一致"
+        - "只有单条评价"
+      note: "单条评价不构成口碑样本；好评率与评价数未采集"
+  summary:
+    - "京东评价页可核 TT304 5m 灰色型号"
+    - "只有单条 5 分评价，没有好评率与评价数"
+    - "按规则不计入口碑，等级仍为 C"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-11-12
+    note: 补第二运营方复核：淘宝链接只写 3/5 米自锁、未锁 TT304，不能确认同型号；维持 C 级

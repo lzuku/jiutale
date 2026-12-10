@@ -1,0 +1,54 @@
+---
+import VotePanel from '../VotePanel.astro';
+import { formatDate, type getPriceHeadline, type Item, type ItemEntry } from '../../lib/items';
+
+interface Props {
+  item: Item;
+  entry: ItemEntry;
+  price: ReturnType<typeof getPriceHeadline>;
+  priceStale: boolean;
+}
+
+const { item, entry, price, priceStale } = Astro.props;
+---
+
+    <section class="item-section" aria-labelledby="price-title">
+      <div class="item-section-heading"><span class="section-number">01</span><h2 id="price-title">同规格价与采集日期</h2><a class="how-link" href="/standards/#price">这是怎么算的</a></div>
+      <div class="item-section-content">
+        <p class="price-scope-note">{price ? `口径：只取「${price.scope}」这一规格，不含其它规格${price.rumor ? '，含转述' : ''}；价格随活动与会员权益波动，本页只记录采集日快照，不估价。` : `按「${item.price_scope ?? item.model}」尚未采集到同规格公开价，不作估计。`}{priceStale ? ' 该价格采集已超过 30 天，可能已变动，请以平台实时价为准。' : ''}</p>
+      </div>
+    </section>
+
+    <section class="item-section" aria-labelledby="audience-title">
+      <div class="item-section-heading"><span class="section-number">02</span><h2 id="audience-title">适合谁 / 不适合谁</h2></div>
+      <div class="item-section-content">
+        <div class="definition-grid">
+          <div class="definition-card"><span>可能适合</span><p>{item.suitable_for}</p></div>
+          <div class="definition-card"><span>可能不适合</span><p>{item.unsuitable_for}</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="item-section" aria-labelledby="duration-title">
+      <div class="item-section-heading"><span class="section-number">03</span><h2 id="duration-title">实测状态与计划</h2></div>
+      <div class="item-section-content">
+        <p><strong>计划实测 {item.test_duration}</strong></p>
+        <p>{item.source === 'pending' ? '本条处于收录阶段，使用记录将在统一场景下补齐，并按使用频率与阶段更新。' : '实测记录按实际使用场景与阶段更新归档。'}</p>
+      </div>
+    </section>
+
+    <section class="item-section" aria-labelledby="pros-cons-title">
+      <div class="item-section-heading"><span class="section-number">04</span><h2 id="pros-cons-title">3 个优点 / 3 个缺点</h2></div>
+      <div class="item-section-content">
+        <p>以下均为待验证观察点，不是实测结论。</p>
+        <div class="pro-con-grid">
+          <div><h3>优点观察点</h3><ul>{item.pros.map((point) => <li>{point}</li>)}</ul></div>
+          <div><h3>缺点观察点</h3><ul>{item.cons.map((point) => <li>{point}</li>)}</ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="item-section" aria-labelledby="votes-title">
+      <div class="item-section-heading"><span class="section-number">05</span><h2 id="votes-title">用户印证：认可率与表态人数</h2><a class="how-link" href="/standards/#vote-rule">这是怎么算的</a></div>
+      <div class="item-section-content"><VotePanel item={item} slug={entry.id} /></div>
+    </section>

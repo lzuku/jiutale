@@ -27,13 +27,15 @@ countries:
   - { country: "中国", channel: "天猫 / 淘宝 / 京东在售", as_of: "2026-11" }
 price_refs:
   - { platform: "天猫（经慢慢买）", spec: "老管家 薰衣草除湿盒 230g 3盒装", scope: headline, price_min: 12.9, price_max: 12.9, checked_at: 2026-11-04, note: "慢慢买记录 11-04 天猫价 12.90 元" }
+  - { platform: "京东（经慢慢买）", spec: "老管家 薰衣草除湿盒 230g×3 盒", scope: headline, price_min: 11.9, price_max: 11.9, checked_at: 2026-11-09, note: "慢慢买记录 11-09 京东自营价 11.90 元，同香型同盒数" }
   - { platform: "淘宝", spec: "老管家 活性炭除湿盒 230g*9盒", scope: other-pack, price_min: 32.85, price_max: 32.85, checked_at: 2026-11-06, note: "9 盒装，盒数不同，不入头条" }
   - { platform: "天猫超市（经慢慢买）", spec: "老管家 除湿桶补充包 350g", scope: cross-spec, price_min: 14.75, price_max: 14.75, checked_at: 2026-11-04, note: "350g 补充包，非 230g 盒装，不入头条" }
 price_gaps:
   - { spec: "230g×3 盒的适配体积", note: "检索结果未给出官方适用面积/体积，未采集" }
+  - { spec: "230g×3 同规格更多平台", note: "2026-11-10 复核：已补京东自营 11.9 元（薰衣草 3 盒装）；9 盒装 29.8 元为不同盒数，不入头条" }
 editor_pick:
   tier: alternative
-  category_rank: 3
+  category_rank: 4
   decided_at: 2026-11-06
   score: 68
   score_breakdown:
@@ -48,7 +50,7 @@ editor_pick:
       basis: "回南天、梅雨季集中复购；单盒覆盖体积有限，大柜需要多盒"
     evidence:
       score: 11
-      basis: "只有一条 230g×3 同规格价格记录，其余为异盒数或异克重旁证；证据 C 级"
+      basis: "230g×3 同规格天猫 12.9 元与京东 11.9 元两条价格可核；独立运营方 2 个，证据 B 级"
   reasons:
     - "12.90 元 3 盒，单盒约 4.3 元"
     - "无需插电，衣柜角落就能放"
@@ -57,6 +59,27 @@ editor_pick:
     - "吸满即弃，属一次性耗材"
     - "适配体积未采集"
 updated_at: 2026-11-06
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/1316b9a8200c5cd9de9b.html"
+      checked_at: 2026-11-10
+      spec: "老管家 薰衣草除湿盒 230g*3"
+      sample_basis: "京东优评页显示 99% 好评度，买家印象「清新好闻」966、「操作简便」808、「除湿力强」174；页面未给出总评价数"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "99% 好评度"
+        - "买家印象含除湿力强"
+      note: "好评度为京东聚合数据，样本总量未公开"
+  summary:
+    - "京东优评 99% 好评度，规格为 230g×3 盒"
+    - "买家印象集中在气味、操作与除湿力"
+    - "样本总量未公开，本站未实测"
+  method: 编辑摘要
 
 review_log:
   - date: 2026-11-06

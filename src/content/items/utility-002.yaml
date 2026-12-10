@@ -35,7 +35,7 @@ price_gaps:
   - { spec: "单粒容量（mAh）", note: "检索结果未给出，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 2
+  category_rank: 3
   decided_at: 2026-11-06
   score: 75
   score_breakdown:

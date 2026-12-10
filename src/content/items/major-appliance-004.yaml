@@ -1,0 +1,107 @@
+id: major-appliance-004
+name: 218 升三门冰箱
+brand: 海尔
+model: BCD-218STPS 218L 三门
+model_note: 本页只锁 BCD-218STPS 炫金 218 升三门款；同系列对开门与 300 升以上机型不入头条。
+seo_title: 海尔 BCD-218STPS：998 元起的 218 升三门冰箱
+seo_description: 海尔 BCD-218STPS 218 升三门冰箱，直冷、3 级能效、0.69 度/天、机械控温、自动除霜，尺寸 528×549×1735mm。ZOL 记录京东 998 元、苏宁 1319 元；ZOL 4010 人评分 9.0。编辑列为大家电备选（52 分）。
+category: major-appliance
+price_scope: BCD-218STPS 218L 三门 炫金
+test_duration: 30天
+suitable_for: 三口之家、租房或小厨房，想用千元出头买三门直冷冰箱的人。
+unsuitable_for: 需要风冷无霜、变频静音或 300 升以上容量的人。
+pros:
+  - ZOL 记录京东 998 元，低于苏宁 1319 元
+  - 218 升三门，冷藏 126 + 冷冻 57 + 中门 35 升
+  - ZOL 4010 人评分 9.0，96% 给 4–5 星
+cons:
+  - 直冷 + 3 级能效，0.69 度/天，长期电费高于一级机型
+  - 定频压缩机，36dB 标称噪音，夜间安静度一般
+  - 整机质保只有 1 年，压缩机保修需另问
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "海尔 BCD-218WGHC3E9G9 218 升风冷", price_range: "未采集", note: "同容量风冷三门，价格未采集，与本条直冷款不可直接比价" }
+  - { name: "海尔 BCD-253WGHTD 253 升三门", price_range: "未采集", note: "容量更大，价格未采集，仅说明同品牌有更大规格" }
+aliases: [冰箱, 三门冰箱, 218升冰箱, 海尔冰箱, 直冷冰箱, 小冰箱]
+countries:
+  - { country: "中国", channel: "苏宁 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "海尔 BCD-218STPS 218L 三门", scope: headline, price_min: 998, price_max: 998, checked_at: 2026-11-11, note: "ZOL 报价页「在售电商」列出京东 998 元，链接为京东联盟跳转，未单独打开京东商品页" }
+  - { platform: "苏宁易购", spec: "海尔 BCD-218STPS 218L 三门 炫金", scope: headline, price_min: 1319, price_max: 1319, checked_at: 2026-11-11, note: "海尔步步赢专卖店 1319 元，好评率 100%、评价 0 条" }
+price_gaps:
+  - { spec: "京东商品页当前价", note: "ZOL 只给联盟跳转价 998 元，未打开京东单品页核对库存与到手价" }
+  - { spec: "压缩机保修年限", note: "苏宁参数页只写整机 1 年，压缩机单独保修期未列" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-11
+  score: 52
+  score_breakdown:
+    price_value:
+      score: 15
+      basis: "京东记录 998 元、苏宁 1319 元，218 升三门里价格低，但 3 级能效拉高长期电费"
+    durability:
+      score: 10
+      basis: "直冷与定频结构简单、故障点少，但整机只保 1 年，按规则封顶 10 分"
+    repurchase:
+      score: 12
+      basis: "冰箱属长周期大家电，八到十年才换，日常只需除霜与清洗"
+    evidence:
+      score: 15
+      basis: "ZOL 4010 人评分 9.0 + 京东/苏宁两处价格，但京东未开单品页，按量表给 15 分"
+  reasons:
+    - "998 元起，218 升三门"
+    - "ZOL 4010 人评分 9.0"
+    - "冷藏 126 + 冷冻 57 + 中门 35 升"
+  caveats:
+    - "直冷 3 级能效"
+    - "整机质保仅 1 年"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "ZOL 中关村在线"
+      url: "https://detail.zol.com.cn/icebox/index1325938.shtml"
+      checked_at: 2026-11-11
+      spec: "海尔 BCD-218STPS 218L"
+      sample_basis: "ZOL 汇总 4010 人评分 9.0，96% 给 4–5 星；报价页参考价 1349 元，在售电商列京东 998 元"
+      review_count: 4010
+      score: 4.5
+      stance: pro
+      independence: independent
+      group: "ZOL"
+      confidence: high
+      key_points:
+        - "4010 人评分 9.0"
+        - "京东 998 元"
+      note: "聚合评分与渠道价，评分为站内用户打分"
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0070946695/12308968072.html"
+      checked_at: 2026-11-11
+      spec: "BCD-218STPS 218L 三门 炫金"
+      sample_basis: "海尔步步赢专卖店 1319 元，好评率 100%、评价 0 条；参数列 218 升、直冷、3 级能效、0.69 度/天"
+      sample_note: "好评率基于 0 条评价，属无样本"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "1319 元"
+        - "218 升 / 3 级能效"
+      note: "渠道价格与参数，评价数为 0，不构成口碑证据"
+  review_count: 4010
+  score: 4.5
+  summary:
+    - "ZOL 记录京东 998 元，参考价 1349 元"
+    - "苏宁 1319 元，评价 0 条"
+    - "ZOL 4010 人评分 9.0，96% 给 4–5 星"
+    - "未找到同型号 T3 深度评测，独立运营方 3 个（ZOL、京东、苏宁）"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自 ZOL 报价页与苏宁商品页，未通电实测制冷与噪音

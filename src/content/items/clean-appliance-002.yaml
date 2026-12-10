@@ -1,0 +1,101 @@
+id: clean-appliance-002
+name: 无线洗地机 4C
+brand: 米家
+model: 4C 单滚刷 60℃ 烘干
+model_note: 本页只锁 4C；5C（18000Pa）、4 Pro（21000Pa）与 3 Pro 不入头条。
+seo_title: 米家无线洗地机 4C：889 元的热水洗地机
+seo_description: 米家无线洗地机 4C，单滚刷、60℃ 恒温烘、三重防缠毛、全链路杀菌。苏宁 889 元，小米有品 899 元（原价 1499 元）。编辑列为清洁电器备选（55 分）。
+category: clean-appliance
+price_scope: 4C 单机
+test_duration: 30天
+suitable_for: 家里有小孩或宠物、需要拖完能自清洁烘干的人。
+unsuitable_for: 想一次清洁大面积、或需要 180° 躺平钻床底的人。
+pros:
+  - 苏宁 889 元、小米有品 899 元，两处可核
+  - 60℃ 恒温烘干 + 全链路杀菌，拖完不用手晾滚刷
+  - 三重防缠毛结构，长头发不易绕刷
+cons:
+  - 单滚刷，边角贴边能力弱于双滚刷
+  - 续航与清水箱容量页面未标数值，未采集
+  - 只有商品页描述，没有公开评分
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "米家无线洗地机 5C", price_range: "969", note: "苏宁 969 元，标 18000Pa、45 分钟续航，参数高于本条" }
+  - { name: "米家无线洗地机 4 Pro", price_range: "1699", note: "小米商城 1699 元，21000Pa 吸力，价格约为本条两倍" }
+aliases: [洗地机, 无线洗地机, 吸拖一体机, 米家洗地机, 拖地机, 自清洁洗地机]
+countries:
+  - { country: "中国", channel: "苏宁 / 小米有品在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "米家无线洗地机 4C 单机", scope: headline, price_min: 889, price_max: 889, checked_at: 2026-11-10, note: "苏宁页面 889.00 元，标 15 分钟速烘、全链杀菌、三重防缠毛" }
+  - { platform: "小米有品", spec: "米家无线洗地机 4C 单机", scope: headline, price_min: 899, price_max: 899, checked_at: 2026-11-10, note: "小米有品售价 899 元，原价 1499 元，标 60℃ 恒温烘" }
+price_gaps:
+  - { spec: "续航与清水箱/污水箱容量", note: "两平台页面均未标具体数值，未采集" }
+  - { spec: "滚刷材质与更换价格", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-10
+  score: 55
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "889–899 元落在入门洗地机价位，与同类持平，按「持平」给 20 分"
+    durability:
+      score: 10
+      basis: "无本站实测，只有公开描述，按规则给 10 分"
+    repurchase:
+      score: 15
+      basis: "滚刷与滤芯需定期更换，属需定期更换、成本一般"
+    evidence:
+      score: 10
+      basis: "两个平台价格可核，但都没有评分与评价数，按量表只给 10 分"
+  reasons:
+    - "889 元，带 60℃ 烘干"
+    - "三重防缠毛，长头发家庭友好"
+    - "两平台价格可核"
+  caveats:
+    - "单滚刷，贴边弱"
+    - "续航数值未采集"
+updated_at: 2026-11-10
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0070977076/124450552057.html"
+      checked_at: 2026-11-10
+      spec: "米家无线洗地机 4C"
+      sample_basis: "商品页 889.00 元，参数区标型号 4C、产地中国大陆、制造商小米通讯技术有限公司"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "889.00 元"
+      note: "官方渠道价格与参数，不作口碑方向判定"
+    - platform: "小米有品"
+      url: "https://www.xiaomiyoupin.com/detail?gid=171446"
+      checked_at: 2026-11-10
+      spec: "米家无线洗地机 4C"
+      sample_basis: "页面售价 899 元，原价 1499 元，标 60℃ 恒温烘、三重防缠毛"
+      stance: unclear
+      independence: independent
+      group: "小米"
+      confidence: medium
+      key_points:
+        - "899 元"
+      note: "官方商城价格旁证，未展示评分"
+  summary:
+    - "苏宁 889 元、小米有品 899 元"
+    - "60℃ 烘干、三重防缠毛"
+    - "续航与水箱容量未采集"
+    - "未找到带测试条件的 T3 评测；平台评价基数为 0 或取不到，独立运营方 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-10
+review_log:
+  - date: 2026-11-10
+    note: 新增收录；价格取自苏宁与小米有品页面，未实测清洁力与续航
+  - date: 2026-11-10
+    note: 试点补源未果：京东选购指南与值得买长文均无实测、无评分；苏宁该型号评价 0，未硬凑来源

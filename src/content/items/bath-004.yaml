@@ -1,0 +1,121 @@
+id: bath-004
+name: 单把单孔面盆龙头
+brand: 九牧
+model: 32680 单把单孔 冷热
+model_note: 本页只锁 32680 亮银 1B1 单龙头；枪灰 HBS1 款与带角阀套装不入头条。
+seo_title: 九牧 32680 面盆龙头：229 元的单孔冷热款
+seo_description: 九牧 32680 单把单孔面盆龙头，锌合金阀体 + 陶瓷阀芯、镀铬、单把双控、固定出水。官网促销价 229 元（原价 799 元），京东列表价 195 元；官网页面销量 3152、评价 35 条，苏宁同型号暂无报价。编辑列为卫浴备选（60 分）。
+category: bath
+price_scope: 32680 亮银 1B1 单龙头
+test_duration: 30天
+suitable_for: 单孔台盆、想换掉老式双把手龙头、预算两百元出头的人。
+unsuitable_for: 需要抽拉、升降或双孔安装的台盆。
+pros:
+  - 官网 229 元、京东列表价 195 元，官网页面标原价 799 元
+  - 锌合金阀体 + 陶瓷阀芯，单把双控冷热
+  - 官网显示销量 3152、评价 35 条，可核对
+cons:
+  - 苏宁同型号页面显示「暂无报价」，可核价格只有官网与京东
+  - 单出水、固定龙头，不能抽拉或升降
+  - 官网只给评价条数，没有平均分
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "九牧 32756 精铜一体面盆龙头", price_range: "298", note: "官网 298 元，精铜一体，价格比本条高 69 元" }
+  - { name: "九牧 32344 三出水抽拉龙头", price_range: "449", note: "官网 449 元，带抽拉与三出水，功能多于本条" }
+aliases: [面盆龙头, 水龙头, 洗脸盆龙头, 台盆龙头, 单孔龙头, 九牧龙头]
+countries:
+  - { country: "中国", channel: "九牧官网 / 苏宁在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "九牧官网", spec: "32680 亮银 1B1 单龙头", scope: headline, price_min: 229, price_max: 229, checked_at: 2026-11-11, note: "官网促销价 229.00 元，原价 799 元；页面销量 3152、评价 35 条" }
+  - { platform: "京东", spec: "九牧 32680 亮银 1B1 单龙头", scope: headline, price_min: 195, price_max: 195, checked_at: 2026-11-12, note: "什么值得买比价列表页标「自动除垢龙头【32680】亮银」京东 195 元，页面未标更新时间，未打开京东单品页复核" }
+price_gaps:
+  - { spec: "苏宁同型号 32680 价格", note: "苏宁商品页显示「暂无报价」，未采集到可核价格" }
+  - { spec: "京东单品页当前价", note: "什么值得买列表页标 195 元，未在京东单品页复核库存与到手价，未标页面更新时间" }
+  - { spec: "商品评分", note: "官网只显示评价 35 条，未给平均分" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-11
+  score: 60
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "229 元低于同品牌抽拉款，页面标原价 799 元，按「有额外价值」给 20 分"
+    durability:
+      score: 10
+      basis: "锌合金阀体 + 陶瓷阀芯来自页面，本站未实测，按规则封顶 10 分"
+    repurchase:
+      score: 20
+      basis: "龙头属耐用品，无固定耗材，阀芯与软管损坏才需维修"
+    evidence:
+      score: 10
+      basis: "官网 229 元与京东 195 元两条同型号价可核，但都没有公开评分，按量表给 10 分"
+  reasons:
+    - "229 元，单孔冷热龙头"
+    - "陶瓷阀芯，单把双控"
+    - "官网销量与评价条数可查"
+  caveats:
+    - "苏宁同型号暂无报价"
+    - "不含抽拉与升降"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "九牧官网"
+      url: "https://www.ejomoo.com.cn/item/32680.htm"
+      checked_at: 2026-11-11
+      spec: "32680 亮银 1B1 单龙头"
+      sample_basis: "官网促销价 229.00 元，原价 799 元；页面显示销量 3152、评价 35 条，未给平均分"
+      sample_note: "官网只展示评价条数，无评分与逐条评价方向统计"
+      tier: "T1"
+      stance: unclear
+      independence: independent
+      group: "九牧"
+      confidence: high
+      key_points:
+        - "229.00 元"
+        - "销量 3152、评价 35 条"
+      note: "品牌官方商城的价格与销量，不作口碑方向判定"
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0010359162/12448150543.html"
+      checked_at: 2026-11-11
+      spec: "32680 单把单孔"
+      sample_basis: "参数页列出锌合金阀体、陶瓷阀芯、单孔、单把双控、镀铬，价格栏为「暂无报价」"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "单孔、单把双控"
+        - "暂无报价"
+      note: "官方渠道参数，不作口碑方向判定"
+    - platform: "什么值得买"
+      url: "https://m.smzdm.com/ju/sr0w6z3/"
+      checked_at: 2026-11-12
+      spec: "九牧 32680 亮银"
+      sample_basis: "比价列表页列出「自动除垢龙头【32680】亮银」京东 195 元、枪灰 220 元，页面未标更新时间"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "值得买"
+      confidence: low
+      key_points:
+        - "京东 195 元"
+      note: "比价聚合页，只用于记录京东价格的出处，不作口碑方向判定"
+  summary:
+    - "九牧官网 229 元，原价 799 元"
+    - "京东列表价 195 元（亮银），页面未标更新时间"
+    - "苏宁同型号暂无报价"
+    - "官网销量 3152、评价 35 条，无平均分"
+    - "截至 2026-11-12 未找到 T3 评测，独立运营方 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自九牧官网促销页，苏宁只提供参数与「暂无报价」，未实测出水与阀芯手感
+  - date: 2026-11-12
+    note: 补第二运营方：什么值得买比价列表页标京东 32680 亮银 195 元，记入头条价并登记来源；未打开京东单品页复核，页面无评分

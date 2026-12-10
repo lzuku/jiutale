@@ -1,0 +1,102 @@
+id: clean-appliance-004
+name: 除螨仪 Pro
+brand: 米家
+model: Pro 14kPa 有线
+model_note: 本页只锁米家除螨仪 Pro；标准版与非 Pro 款不入头条。
+seo_title: 米家除螨仪 Pro：319 元起的 14kPa 有线款
+seo_description: 米家除螨仪 Pro，14kPa 吸力、LED 智能屏显、可视化胶囊尘杯、紫外线与超声除菌，0.4L 尘杯可水洗，3 米电源线。苏宁小米旗舰店 319 元，小米有品 329 元（原价 399 元）。编辑列为清洁电器备选（55 分）。
+category: clean-appliance
+price_scope: 除螨仪 Pro 单机
+test_duration: 30天
+suitable_for: 想给床垫、沙发做定期吸尘除螨，能接受有线使用的人。
+unsuitable_for: 想要无线自由移动，或需要吸地毯深层垃圾的人。
+pros:
+  - 苏宁 319 元、有品 329 元，两处可核
+  - 14kPa 吸力 + 紫外线与超声除菌
+  - 0.4L 尘杯可水洗，带 LED 屏显
+cons:
+  - 有线设计，3 米线限制移动范围
+  - 页面写工作时长 28 分钟，与有线供电口径矛盾
+  - 无评分，苏宁页面 0 条评价
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "美的 BC8 床宝除螨仪", price_range: "234.86", note: "慢慢买记录 11-10 京东自营 234.86 元（含国补），价格更低" }
+  - { name: "米家除螨仪 标准版", price_range: "未采集", note: "非 Pro 款，价格未采集" }
+aliases: [除螨仪, 床上除螨, 除螨吸尘器, 米家除螨仪, 紫外线除螨, 床垫清洁]
+countries:
+  - { country: "中国", channel: "苏宁 / 小米有品在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "米家除螨仪 Pro 单机", scope: headline, price_min: 319, price_max: 319, checked_at: 2026-11-11, note: "小米旗舰店商品页 319.00 元，好评率 100%，评价 0 条" }
+  - { platform: "小米有品", spec: "米家除螨仪 Pro 单机", scope: headline, price_min: 329, price_max: 329, checked_at: 2026-11-11, note: "有品页面 329 元，原价 399 元，另有 8.5 折活动未计入" }
+price_gaps:
+  - { spec: "滤芯与滚刷更换价格", note: "未采集" }
+  - { spec: "实际吸力与除螨率", note: "页面只给厂商标称，未找到带测试条件的第三方数据" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-11
+  score: 55
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "319–329 元落在有线除螨仪中等价位，与同类持平，按「持平」给 20 分"
+    durability:
+      score: 10
+      basis: "无本站实测，只有页面参数，按规则给 10 分"
+    repurchase:
+      score: 15
+      basis: "滤芯与滚刷需定期更换，属需定期更换、成本一般"
+    evidence:
+      score: 10
+      basis: "两个平台价格可核，但都没有评分与有效评价数，按量表给 10 分"
+  reasons:
+    - "319 元起，两平台可核"
+    - "14kPa + 紫外线与超声"
+    - "0.4L 尘杯可水洗"
+  caveats:
+    - "有线使用，3 米线"
+    - "工作时长口径矛盾"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0070977076/12403449202.html"
+      checked_at: 2026-11-11
+      spec: "米家除螨仪 Pro"
+      sample_basis: "商品页 319.00 元，好评率 100%、评价 0 条；参数列 14kPa、0.4L 尘杯、3 米线、工作时长 28 分钟"
+      tier: "T2"
+      stance: pro
+      independence: independent
+      group: "苏宁"
+      confidence: low
+      key_points:
+        - "319.00 元"
+        - "评价 0 条"
+      note: "好评率没有评价数支撑，按低置信记录"
+    - platform: "小米有品"
+      url: "https://www.xiaomiyoupin.com/detail?gid=157612"
+      checked_at: 2026-11-11
+      spec: "米家除螨仪 Pro"
+      sample_basis: "有品页面 329 元，原价 399 元，未展示评分"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "小米"
+      confidence: medium
+      key_points:
+        - "329 元"
+      note: "官方渠道价格，不作口碑方向判定"
+  summary:
+    - "苏宁 319 元、有品 329 元"
+    - "14kPa、紫外线与超声、0.4L 可水洗尘杯"
+    - "有线供电与工作时长 28 分钟口径矛盾"
+    - "无有效评分；独立运营方 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁与有品页面，未实测吸力、除螨率与噪音

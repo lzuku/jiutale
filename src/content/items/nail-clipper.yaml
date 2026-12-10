@@ -25,6 +25,8 @@ price_refs:
   - { platform: "京东", spec: "001系列 中号M 单把", scope: other-model, price_min: 29.6, price_max: 29.6, checked_at: 2026-11-04, note: "转述（比价站），自营补贴价；001 系列，非 119" }
   - { platform: "淘宝/天猫", spec: "119系列防飞溅指甲钳 单把", scope: headline, price_min: 28.8, price_max: 49.9, checked_at: 2026-11-04, note: "列表页直显，119 系列多店区间" }
   - { platform: "拼多多", spec: "001系列 单把", scope: other-model, price_min: 15.9, price_max: 15.9, checked_at: 2026-11-04, note: "转述（爆料页），多人团价；001 系列，非 119" }
+price_gaps:
+  - { spec: "119 系列 单把第二家零售价", note: "2026-11-12 复核：京东在售 119 中号 M 单把但价格未显示；值得买 119 小号 S 26.9 元为不同尺寸，不认；淘宝/天猫 28.8-49.9 元仍为头条；119 第二运营方同规格价仍未采集" }
 
 editor_pick:
   tier: alternative
@@ -109,7 +111,9 @@ countries:
   - { country: "中国台湾", channel: "BigGo 比价 KF-1001 NT$129", as_of: "2026-11" }
   - { country: "韩国", channel: "Skinsli 在售 KF-1000 $18.00", as_of: "2026-11" }
   - { country: "印度尼西亚", channel: "Tokopedia 在售", as_of: "2026-11" }
-last_reviewed_at: 2026-11-04
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-04
     note: 收录完成，未实测
+  - date: 2026-11-12
+    note: 已检索未找到同规格：京东 119 中号 M 单把价格未显示，值得买 26.9 元为 119 小号 S（尺寸不同不认）；维持 C 级

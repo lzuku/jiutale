@@ -4,12 +4,13 @@ import ItemCard from '../../../components/ItemCard.astro';
 import {
   categoryDescriptions,
   categoryLabels,
-  getCategoryLead,
   getItems,
-  sortByUpdated,
+  getPriceHeadline,
   type Category,
 } from '../../../lib/items';
 import { getEvidenceTier } from '../../../lib/reputation';
+import { scenes } from '../../../data/scenes';
+import { siteConfig } from '../../../config';
 
 export function getStaticPaths() {
   return (Object.keys(categoryLabels) as Category[]).map((category) => ({ params: { category } }));
@@ -20,8 +21,15 @@ const label = categoryLabels[category];
 const desc = categoryDescriptions[category];
 const all = await getItems();
 const categories = Object.keys(categoryLabels) as Category[];
-const entries = sortByUpdated(all.filter((entry) => entry.data.category === category));
-const lead = getCategoryLead(entries);
+// 呈现层按编辑推荐顺位排；YAML 里的 category_rank 不改，未入选的排在最后、按更新时间倒序
+const entries = all
+  .filter((entry) => entry.data.category === category)
+  .sort((a, b) => {
+    const ra = a.data.editor_pick?.category_rank ?? Number.MAX_SAFE_INTEGER;
+    const rb = b.data.editor_pick?.category_rank ?? Number.MAX_SAFE_INTEGER;
+    return ra - rb || String(b.data.updated_at).localeCompare(String(a.data.updated_at));
+  });
+
 // 重排后若品类第 1 名的证据仍只有 C 级（或打分低于 60），显式说明结论待补证，不假装权威
 const categoryPicks = entries
   .filter((entry) => entry.data.editor_pick && entry.data.editor_pick.tier !== 'none')
@@ -33,26 +41,71 @@ const weakEvidence = Boolean(
     primaryEvidence &&
     (primaryEvidence.tier === 'C' || primary.data.editor_pick!.score < 60),
 );
+const primaryPrice = primary ? getPriceHeadline(primary.data) : null;
+// 结论卡的理由要回答「为什么是它」；价格已在卡内单独一行，纯价格理由在这里跳过
+const isPriceReason = (reason: string) => /[¥￥]|元|价格|券后|到手价|售价|均价|折扣/.test(reason);
+const whyReasons = primary ? primary.data.editor_pick!.reasons.filter((reason) => !isPriceReason(reason)).slice(0, 3) : [];
+const reasonsLimited = Boolean(primary) && whyReasons.length === 0;
+const shownReasons = primary ? (reasonsLimited ? primary.data.editor_pick!.reasons.slice(0, 2) : whyReasons) : [];
 const countOf = (key: Category) => all.filter((entry) => entry.data.category === key).length;
+const categoryOf = new Map(all.map((entry) => [entry.id, entry.data.category]));
+const scenesForCategory = scenes
+  .filter((scene) => scene.slugs.some((slug) => categoryOf.get(slug) === category))
+  .slice(0, 3);
 const total = all.length;
+const base = siteConfig.url.replace(/\/$/, '');
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: '首页', item: `${base}/` },
+    { '@type': 'ListItem', position: 2, name: '全部商品', item: `${base}/items/` },
+    { '@type': 'ListItem', position: 3, name: label, item: `${base}/items/c/${category}/` },
+  ],
+};
 ---
 
 <BaseLayout
   title={`${label} · 全部商品`}
-  description={`${label}类目前收录 ${entries.length} 件，按更新时间排列。${desc}。每个品类只给一个结论。`}
+  description={`${label}类目前收录 ${entries.length} 件，按编辑推荐顺位排列。${desc}。每个品类只给一个结论。`}
+  schema={[breadcrumbSchema]}
 >
   <header class="page-band">
     <div class="container page-band-inner">
       <nav class="breadcrumbs" aria-label="面包屑">
-        <a href="/">首页</a><span>/</span><a href="/items">全部商品</a><span>/</span><span>{label}</span>
+        <a href="/">首页</a><span>/</span><a href="/items/">全部商品</a><span>/</span><span>{label}</span>
       </nav>
       <p class="eyebrow">ALL ITEMS / {category.toUpperCase()}</p>
       <h1>{label}</h1>
-      <p>{desc}。当前收录 {entries.length} 件，按更新时间排列，不是推荐排序。{lead}</p>
+      <p>{desc}。当前收录 {entries.length} 件，按编辑推荐顺位排列。表态仅作印证，不改变排序。</p>
+      {primary && (
+        <div class="category-verdict">
+          <p class="category-verdict-kicker">// 这个品类的结论</p>
+          <p class="category-verdict-lead">
+            <strong>本月首选：{primary.data.brand} {primary.data.name}</strong>
+            <span class="category-verdict-price">{primaryPrice ? `同规格 ¥${primaryPrice.text}` : '同规格价未采集'}</span>
+            <span class:list={['evidence-badge', `evidence-badge--${primaryEvidence!.tier.toLowerCase()}`]}>{primaryEvidence!.label}</span>
+          </p>
+          <ul class="category-verdict-reasons">
+            {shownReasons.map((reason) => <li>{reason}</li>)}
+          </ul>
+          {reasonsLimited && <p class="category-verdict-note">依据有限：现有理由以价格为主，其余证据见单品页。</p>}
+          {primary.data.editor_pick!.caveats.length > 0 && <p class="category-verdict-caveat">慎入点：{primary.data.editor_pick!.caveats.join('；')}</p>}
+          <p class="category-verdict-links"><a class="text-link" href={`/items/${primary.id}/`}>看单品完整结论 →</a><a class="text-link" href={`/rankings/#pick-${category}`}>看完整榜单 →</a></p>
+          {scenesForCategory.length > 0 && (
+            <p class="category-verdict-scenes">
+              这个品类出现在：
+              {scenesForCategory.map((scene, index) => (
+                <>{index > 0 && ' · '}<a class="text-link" href={`/scenes/${scene.slug}/`}>{scene.title}</a></>
+              ))}
+            </p>
+          )}
+        </div>
+      )}
       {weakEvidence && (
         <div class="disclosure-box category-evidence-note">
           <strong>该类目前证据偏弱，结论待补证。</strong>
-          <p>本月首选「{primary!.data.name}」编辑打分 {primary!.data.editor_pick!.score} 分，但公开证据为 {primaryEvidence!.label}（{primaryEvidence!.sourceCount} 个可核来源）。排序按现有分数与证据等级得出，不代表已完成横向实测，后续补到第二、第三来源后会重新评定。</p>
+          <p>本月首选「{primary!.data.brand} {primary!.data.name}」编辑打分 {primary!.data.editor_pick!.score} 分，但公开证据为 {primaryEvidence!.label}（{primaryEvidence!.sourceCount} 个可核来源），不代表已完成横向实测，后续补到第二、第三来源后会重新评定。</p>
         </div>
       )}
     </div>
@@ -60,10 +113,10 @@ const total = all.length;
 
   <div class="container items-page">
     <nav class="filter-chips filter-chips--scroll items-chips" aria-label="按品类筛选">
-      <a href="/items">全部 <span class="chip-count">{total}</span></a>
+      <a href="/items/">全部 <span class="chip-count">{total}</span></a>
       {categories.map((key) => (
         <a
-          href={`/items/c/${key}`}
+          href={`/items/c/${key}/`}
           class:list={{ 'is-active': key === category }}
           aria-current={key === category ? 'page' : undefined}
         >{categoryLabels[key]} <span class="chip-count">{countOf(key)}</span></a>
@@ -75,12 +128,12 @@ const total = all.length;
         <p class="items-nav-title">// 品类</p>
         <ul>
           <li>
-            <a href="/items"><span>全部</span><span class="items-nav-count">{total}</span></a>
+            <a href="/items/"><span>全部</span><span class="items-nav-count">{total}</span></a>
           </li>
           {categories.map((key) => (
             <li>
               <a
-                href={`/items/c/${key}`}
+                href={`/items/c/${key}/`}
                 class:list={{ 'is-active': key === category }}
                 aria-current={key === category ? 'page' : undefined}
               >
@@ -92,7 +145,7 @@ const total = all.length;
       </aside>
 
       <div class="items-main">
-        <p class="archive-status">{label} · 共 {entries.length} 件</p>
+        <p class="archive-status">{label} · 共 {entries.length} 件 · 按推荐顺位</p>
         {entries.length > 0 ? (
           <div class="items-grid items-grid--full">
             {entries.map((entry) => <ItemCard entry={entry} variant="index" />)}
@@ -100,10 +153,10 @@ const total = all.length;
         ) : (
           <div class="items-empty">
             <h3>该品类暂未收录</h3>
-            <p>骨架里已列出位置，采集完成后会补上。可以先看看 <a class="text-link" href="/items">其他品类</a>。</p>
+            <p>骨架里已列出位置，采集完成后会补上。可以先看看 <a class="text-link" href="/items/">其他品类</a>。</p>
           </div>
         )}
-        <p class="items-more"><a class="text-link" href="/items">← 返回全部商品</a></p>
+        <p class="items-more"><a class="text-link" href="/items/">← 返回全部商品</a></p>
       </div>
     </div>
   </div>
@@ -121,4 +174,43 @@ const total = all.length;
     color: #c7ccd4;
     margin-top: 6px;
   }
+  .category-verdict {
+    margin-top: var(--space-3);
+    max-width: 76ch;
+    padding: 14px 16px;
+    border: 1px solid rgba(255, 255, 255, .18);
+    border-left: 3px solid var(--c-accent);
+    background: rgba(255, 255, 255, .04);
+  }
+  .category-verdict-kicker {
+    margin: 0 0 6px;
+    font-size: 11px;
+    letter-spacing: .16em;
+    font-weight: 700;
+    color: #9aa4b0;
+  }
+  .category-verdict-lead {
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 12px;
+    font-size: 17px;
+    line-height: 1.5;
+    color: #f5f7f9;
+  }
+  .category-verdict-price { font-variant-numeric: tabular-nums; color: #e8c800; }
+  .category-verdict-reasons {
+    margin: 8px 0 0;
+    padding-left: 18px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #c8cfd8;
+  }
+  .category-verdict-caveat { margin: 8px 0 0; font-size: 13px; color: #9aa4b0; }
+  .category-verdict-note { margin: 8px 0 0; font-size: 12.5px; color: #9aa4b0; }
+  .category-verdict-links { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 14px; }
+  .category-verdict-links .text-link { color: var(--c-link-on-dark); }
+  .category-verdict-scenes { margin: 8px 0 0; font-size: 12.5px; color: #9aa4b0; }
+  .category-verdict-scenes .text-link { color: var(--c-link-on-dark); }
 </style>

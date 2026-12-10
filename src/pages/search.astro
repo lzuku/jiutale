@@ -1,30 +1,41 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { siteConfig } from '../config';
-import { categoryLabels } from '../lib/items';
+import { categoryLabels, getItems } from '../lib/items';
 
 const categories = Object.entries(categoryLabels).map(([key, label]) => ({ key, label }));
+const totalItems = (await getItems()).length;
 ---
 
 <BaseLayout
   title="搜索"
   noindex
-  description={`在${siteConfig.brand}按名称、品类、功能或场景查找已收录的平价好物；无匹配时可提名补充。`}
+  description={`在${siteConfig.brand}按名称、品牌、品类、功能或场景查找已收录的平价好物；支持拼音与首字母，无匹配时可提名补充。`}
 >
   <div class="container">
     <section class="page-hero">
       <p class="eyebrow">// 站内搜索</p>
       <h1>查找已收录的好物</h1>
-      <p>支持商品名、品牌、品类、别名与口语场景（如「擦不掉的油」「抽屉乱」）。只展示已收录条目；只有别名相近、用途不同的结果会单独标为「相近」，不计入命中。</p>
+      <p>支持商品名、品牌、品类、别名与口语说法（如「衣物去油」「抽屉乱」），也认拼音和首字母（如「xyqy」「chuwu」）。结果按匹配度排序并标出命中字段；只有用途相近、需要自行核对的条目会单独标为「相近」，不计入命中。</p>
     </section>
-    <div class="search-bar">
+    <form class="search-bar" action="/search/" method="get" role="search">
       <input
         id="search-input"
+        name="q"
         type="search"
-        placeholder="输入关键词，如：指甲刀 / 胶带 / 收纳盒 / 清洁海绵"
+        placeholder="输入关键词，如：指甲刀 / 胶带 / 收纳盒 / 洗衣液"
         aria-label="搜索商品"
         autocomplete="off"
+        enterkeyhint="search"
+        role="combobox"
+        aria-autocomplete="list"
+        aria-expanded="false"
+        aria-controls="search-panels"
       />
+    </form>
+    <div class="search-suggest" id="search-suggest" hidden>
+      <p class="search-suggest-label">// 猜你要找</p>
+      <div class="search-suggest-list" id="search-suggest-list"></div>
     </div>
     <p class="archive-status" id="search-status" aria-live="polite">输入关键词开始筛选</p>
 
@@ -33,142 +44,249 @@ const categories = Object.entries(categoryLabels).map(([key, label]) => ({ key, 
         <h2>站内搜索需要浏览器脚本；可先看榜单页或提名入口</h2>
         <p>直接浏览四个品类：</p>
         <div class="filter-chips">
-          {categories.map((c) => <a href={`/items/c/${c.key}`}>{c.label}</a>)}
+          {categories.map((c) => <a href={`/items/c/${c.key}/`}>{c.label}</a>)}
         </div>
-        <p>也可以看 <a class="text-link" href="/rankings">编辑推荐榜</a>，或<a href={`mailto:${siteConfig.contactEmail}?subject=提名好物`}>提名一件好物</a>。</p>
+        <p>也可以看 <a class="text-link" href="/rankings/">编辑推荐榜</a>，或<a class="text-link" href={`mailto:${siteConfig.contactEmail}?subject=提名好物`}>提名一件好物</a>。</p>
       </div>
     </noscript>
 
     <div class="unmatched-note" id="search-unmatched" role="status" hidden></div>
 
-    <section id="tier-ranked" hidden>
-      <p class="tier-label">// 编辑推荐（打分排序）</p>
-      <div class="item-list" id="results-ranked"></div>
-    </section>
-    <section id="tier-pending" hidden>
-      <p class="tier-label">// 未入选本月推荐</p>
-      <div class="item-list" id="results-pending"></div>
-    </section>
-    <section id="tier-related" hidden>
-      <p class="tier-label">// 相近条目（用途不同，需自行核对）</p>
-      <div class="item-list" id="results-related"></div>
-    </section>
+    <div id="search-panels">
+      <section id="tier-ranked" hidden>
+        <p class="tier-label">// 命中（按匹配度排序）</p>
+        <div class="item-list" id="results-ranked" role="listbox" aria-label="命中结果"></div>
+      </section>
+      <section id="tier-pending" hidden>
+        <p class="tier-label">// 未入选本月首选，但确实相关</p>
+        <div class="item-list" id="results-pending" role="listbox" aria-label="未入选本月首选的结果"></div>
+      </section>
+      <section id="tier-pages" hidden>
+        <p class="tier-label">// 相关页面（清单 / 品类）</p>
+        <div class="page-list" id="results-pages"></div>
+      </section>
+      <section id="tier-related" hidden>
+        <p class="tier-label">// 相近条目（用途不同，需自行核对）</p>
+        <div class="item-list" id="results-related" role="listbox" aria-label="相近条目结果"></div>
+      </section>
+    </div>
 
     <div class="empty-state" id="search-empty" hidden>
       <h2 id="empty-title">没有匹配的收录商品</h2>
-      <p>可以从相近分类继续浏览：</p>
+      <p>换个说法试试，常见口语说法：</p>
+      <div class="filter-chips" id="empty-suggests"></div>
+      <p>也可以从这些分类继续浏览：</p>
       <div class="filter-chips" id="empty-categories">
-        {categories.slice(0, 3).map((c) => <a href={`/items/c/${c.key}`}>{c.label}</a>)}
+        {categories.slice(0, 3).map((c) => <a href={`/items/c/${c.key}/`}>{c.label}</a>)}
       </div>
       <p>或者<a href={`mailto:${siteConfig.contactEmail}?subject=提名好物`}>提名这件好物</a>，附上名称与品牌信息，我们会按选品标准核对。</p>
+      <p><a class="text-link" href="/items/">浏览全部 {totalItems} 件商品 →</a></p>
     </div>
   </div>
 
   <script>
+    import { runSearch, FIELD_LABEL, normalize } from '../lib/search-match.mjs';
+
     const input = document.getElementById('search-input');
     const status = document.getElementById('search-status');
     const tierRanked = document.getElementById('tier-ranked');
     const tierPending = document.getElementById('tier-pending');
     const tierRelated = document.getElementById('tier-related');
+    const tierPages = document.getElementById('tier-pages');
+    const listPages = document.getElementById('results-pages');
     const listRanked = document.getElementById('results-ranked');
     const listPending = document.getElementById('results-pending');
     const listRelated = document.getElementById('results-related');
     const empty = document.getElementById('search-empty');
     const emptyTitle = document.getElementById('empty-title');
+    const emptySuggests = document.getElementById('empty-suggests');
     const unmatched = document.getElementById('search-unmatched');
-    let index = [];
+    const suggestBox = document.getElementById('search-suggest');
+    const suggestList = document.getElementById('search-suggest-list');
+    let index = null;
     let indexReady = false;
+    let indexFailed = false;
 
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-    const card = (it) => `
-      <article class="item-card">
+
+    // 无结果时给的口语说法示例：从意图词表里取，保证点了真能搜到东西
+    function suggestedQueries() {
+      if (!index) return [];
+      const seen = new Set();
+      const out = [];
+      for (const intent of index.intents || []) {
+        const q = (intent.q || [])[0] || '';
+        if (!/[\u4e00-\u9fff]/.test(q) || seen.has(q)) continue;
+        seen.add(q);
+        out.push(q);
+        if (out.length >= 6) break;
+      }
+      return out;
+    }
+
+    function card(row) {
+      const it = row.item;
+      const fieldLabel = FIELD_LABEL[row.field] || '相关字段';
+      return `
+      <article class="item-card" role="option" aria-selected="false">
         <div class="item-card-topline">
           <span class="category-label">${esc(it.categoryLabel)}</span>
           ${it.pickTier === 'primary' ? '<span class="status-badge">本月首选</span>' : it.pickTier === 'alternative' ? '<span class="status-badge">编辑备选</span>' : ''}
         </div>
-        <h2><a href="/items/${esc(it.slug)}"><span class="title-group"><b>${esc(it.brand)}</b> <span class="tt-name">${esc(it.name)}</span></span></a></h2>
-        <p class="item-spec"><span class="item-model">${esc(it.model || '无型号标注')}</span><span>同规格采集价 ${esc(it.price)}${it.countries.length ? ` · ${esc(it.countries.join('、'))}在售` : ''}</span></p>
+        <h2><a class="item-link" tabindex="-1" href="/items/${esc(it.slug)}/"><span class="title-group"><b>${esc(it.brand)}</b> <span class="tt-name">${esc(it.name)}</span></span></a></h2>
+        <p class="search-hit">匹配度 <strong>${row.pct}%</strong> · 命中：${esc(fieldLabel)}</p>
+        <p class="item-spec"><span class="item-model">${esc(it.model || '无型号标注')}</span><span>同规格价 ${esc(it.price)}${it.countries.length ? ` · ${esc(it.countries.join('、'))}在售` : ''}</span></p>
         ${it.suitableFor ? `<p class="item-suitable">适合：${esc(it.suitableFor)}</p>` : ''}
         <div class="item-metrics">
           ${it.pickScore !== null ? `<span>编辑打分 <strong>${it.pickScore}</strong></span>` : ''}
           <span>表态 <strong>${it.sample === 0 ? '样本同步中' : it.sample + ' 人'}</strong></span>
         </div>
       </article>`;
-
-    function setTier(section, list, items) {
-      section.hidden = items.length === 0;
-      list.innerHTML = items.map(card).join('');
     }
 
-    function setRelated(items) {
-      tierRelated.hidden = items.length === 0;
-      listRelated.innerHTML = items.map((it) => `
-        <div class="related-item">
-          ${card(it)}
-          <p class="related-note">${esc(it.relatedNote)}</p>
+    // 页面类结果（清单/品类）单独成卡：窄屏上比混排更容易扫读
+    function pageCard(row) {
+      const p = row.item;
+      return `
+      <article class="page-card">
+        <div class="page-card-topline">
+          <span class="page-kind">${esc(p.typeLabel || '页面')}</span>
+          <span class="page-meta">${esc(p.meta || '')}</span>
+        </div>
+        <h2><a class="item-link" href="${esc(p.url)}">${esc(p.name)} →</a></h2>
+        ${p.summary ? `<p class="page-summary">${esc(p.summary)}</p>` : ''}
+        <p class="search-hit">匹配度 <strong>${row.pct}%</strong> · 命中：${esc(FIELD_LABEL[row.field] || '相关字段')}</p>
+      </article>`;
+    }
+
+    function setPages(rows) {
+      tierPages.hidden = rows.length === 0;
+      listPages.innerHTML = rows.map(pageCard).join('');
+    }
+
+    function setTier(section, list, rows) {
+      section.hidden = rows.length === 0;
+      list.innerHTML = rows.map(card).join('');
+    }
+
+    function setRelated(rows) {
+      tierRelated.hidden = rows.length === 0;
+      listRelated.innerHTML = rows.map((row) => `
+        <div class="related-item" role="presentation">
+          ${card(row)}
+          <p class="related-note">${esc(row.item.relatedNote)}</p>
         </div>`).join('');
     }
 
-    function classify(it, q) {
-      const core = [it.name, it.brand, it.categoryLabel].map((f) => String(f).toLowerCase());
-      const terms = it.terms || [];
-      const coreHit = core.some((f) => f.includes(q));
-      const exactHit = terms.find((t) => t.kind === 'exact' && String(t.term).toLowerCase().includes(q));
-      const relatedHit = terms.find((t) => t.kind === 'related' && String(t.term).toLowerCase().includes(q));
-      if (coreHit || exactHit) return { kind: 'exact' };
-      if (relatedHit) return { kind: 'related', note: relatedHit.note || '用途相近，请先核对规格。' };
-      return null;
+    // 输入建议：最多 5 条直达单品的快捷入口，命中不足时用相近条目补齐
+    function setSuggestions(rows) {
+      if (!rows.length) {
+        suggestBox.hidden = true;
+        suggestList.innerHTML = '';
+        return;
+      }
+      suggestList.innerHTML = rows.slice(0, 5).map((row, i) => `
+        <a href="/items/${esc(row.item.slug)}/" aria-label="打开 ${esc(row.item.brand)} ${esc(row.item.name)}">
+          <span class="search-suggest-rank">${i + 1}</span>
+          <b>${esc(row.item.brand)}</b>
+          <span>${esc(row.item.name)}</span>
+          <span class="search-suggest-pct">${row.pct}%</span>
+        </a>`).join('');
+      suggestBox.hidden = false;
     }
 
-    function search(q) {
-      q = q.trim().toLowerCase();
+    function resetAll() {
+      setTier(tierRanked, listRanked, []);
+      setTier(tierPending, listPending, []);
+      setPages([]);
+      setRelated([]);
+      setSuggestions([]);
+      empty.hidden = true;
       unmatched.hidden = true;
       unmatched.innerHTML = '';
-      if (!indexReady) { status.textContent = '搜索索引载入中…'; return; }
-      if (!q) {
-        setTier(tierRanked, listRanked, []); setTier(tierPending, listPending, []);
-        setRelated([]); empty.hidden = true; status.textContent = '输入关键词开始筛选'; return;
-      }
-      const exact = [];
-      const related = [];
-      index.forEach((it) => {
-        const hit = classify(it, q);
-        if (!hit) return;
-        if (hit.kind === 'exact') exact.push(it);
-        else related.push({ ...it, relatedNote: hit.note });
-      });
-      const ranked = exact.filter((it) => it.pickTier && it.pickTier !== 'none')
-        .sort((a, b) => (a.pickRank ?? 99) - (b.pickRank ?? 99));
-      const pending = exact.filter((it) => !it.pickTier || it.pickTier === 'none');
+      status.textContent = '输入关键词开始筛选';
+    }
+
+    function search(value) {
+      const raw = String(value).trim();
+      // 展示保留用户输入的大小写；匹配用归一化后的串
+      const shown = raw.length > 40 ? `${raw.slice(0, 40)}…` : raw;
+      unmatched.hidden = true;
+      unmatched.innerHTML = '';
+      // 索引失败时保留状态栏里的「重试」按钮，不要覆盖成「载入中」
+      if (!indexReady) { setSuggestions([]); if (!indexFailed) status.textContent = '搜索索引载入中…'; return; }
+      if (!raw) { resetAll(); return; }
+
+      const { rows } = runSearch(raw, index);
+      const isPage = (row) => row.item.kind === 'scene' || row.item.kind === 'category';
+      const exact = rows.filter((row) => !row.relatedOnly && !isPage(row));
+      const pages = rows.filter((row) => !row.relatedOnly && isPage(row));
+      const related = rows.filter((row) => row.relatedOnly && !isPage(row)).map((row) => ({
+        ...row,
+        item: { ...row.item, relatedNote: relatedNoteFor(row.item, normalize(raw)) },
+      }));
+
+      const ranked = exact.filter((row) => row.item.pickTier && row.item.pickTier !== 'none');
+      const pending = exact.filter((row) => !row.item.pickTier || row.item.pickTier === 'none');
       setTier(tierRanked, listRanked, ranked);
       setTier(tierPending, listPending, pending);
+      setPages(pages);
       setRelated(related);
-      empty.hidden = exact.length > 0 || related.length > 0;
-      if (exact.length > 0) {
-        status.textContent = `「${q.trim()}」命中 ${exact.length} 件收录商品`;
+      // 相近条目的匹配度可能高于命中（比如「去油渍」更像找清洁剂），这时把相近区放到前面
+      const panels = document.getElementById('search-panels');
+      const topHit = Math.max(exact[0]?.pct ?? 0, pages[0]?.pct ?? 0);
+      if (related.length && related[0].pct > topHit) panels.insertBefore(tierRelated, tierRanked);
+      else panels.appendChild(tierRelated);
+      // 「猜你要找」只放真正的命中；相近条目只留在下面的相近区，不混进快捷入口
+      setSuggestions([...ranked, ...pending]);
+      empty.hidden = exact.length > 0 || pages.length > 0 || related.length > 0;
+
+      if (exact.length > 0 || pages.length > 0) {
+        if (related.length && related[0].pct > topHit) {
+          status.textContent = `「${shown}」最接近的是相近条目：${related[0].item.name}（${related[0].pct}%），另有 ${exact.length} 件商品、${pages.length} 个页面`;
+        } else {
+          const parts = [];
+          if (exact.length) parts.push(`${exact.length} 件商品`);
+          if (pages.length) parts.push(`${pages.length} 个页面`);
+          status.textContent = `「${shown}」命中 ${parts.join(' + ')} · 最高匹配度 ${topHit}%`;
+        }
       } else if (related.length > 0) {
-        status.textContent = `「${q.trim()}」站内暂未收录，以下为相近条目`;
+        status.textContent = `「${shown}」站内暂未收录同用途商品，以下为相近条目`;
         unmatched.hidden = false;
-        unmatched.innerHTML = `「${esc(q.trim())}」站内暂未收录。最接近的是「${esc(related[0].name)}」——${esc(related[0].relatedNote)}`;
+        unmatched.innerHTML = `「${esc(shown)}」站内暂未收录。最接近的是「${esc(related[0].item.name)}」——${esc(related[0].item.relatedNote)}`;
       } else {
-        status.textContent = `「${q.trim()}」站内暂未收录`;
-        emptyTitle.textContent = `「${q.trim()}」站内暂未收录`;
+        status.textContent = `「${shown}」站内暂未收录`;
+        emptyTitle.textContent = `「${shown}」站内暂未收录`;
+        emptySuggests.innerHTML = suggestedQueries()
+          .map((q) => `<a href="/search/?q=${encodeURIComponent(q)}">${esc(q)}</a>`)
+          .join('');
       }
+    }
+
+    // 相近条目要给一句「差在哪」：优先用命中的那条相近说法，没有再退回通用提示
+    function relatedNoteFor(it, q) {
+      const list = it.relatedTerms || [];
+      const hit = list.find((t) => t.term && q.includes(t.term)) || list.find((t) => t.note);
+      return hit?.note || '用途相近，请先核对规格。';
     }
 
     function loadIndex() {
+      indexFailed = false;
       status.textContent = '搜索索引载入中…';
       fetch('/search-index.json').then((r) => {
         if (!r.ok) throw new Error(String(r.status));
         return r.json();
       }).then((data) => {
-        index = data;
+        index = Array.isArray(data) ? { items: data, vocab: [], intents: [] } : data;
         indexReady = true;
+        indexFailed = false;
         const q = new URLSearchParams(location.search).get('q') || input.value || '';
         input.value = q;
         if (q) search(q);
         else status.textContent = '输入关键词开始筛选';
+        syncOptions();
       }).catch(() => {
+        indexFailed = true;
         status.textContent = '搜索暂时不可用，';
         const retry = document.createElement('button');
         retry.type = 'button';
@@ -180,6 +298,103 @@ const categories = Object.entries(categoryLabels).map(([key, label]) => ({ key, 
     }
 
     loadIndex();
-    input.addEventListener('input', () => search(input.value));
+    input.addEventListener('input', () => {
+      resultsClosed = false;
+      search(input.value);
+      syncOptions();
+    });
+
+    let activeIndex = -1;
+    let activeOptions = [];
+    let resultsClosed = false;
+
+    function applyActive(shouldScroll) {
+      activeOptions.forEach((el, i) => {
+        const on = i === activeIndex;
+        el.setAttribute('aria-selected', on ? 'true' : 'false');
+        el.classList.toggle('is-active', on);
+        if (on && shouldScroll) el.scrollIntoView({ block: 'nearest' });
+      });
+      const current = activeIndex >= 0 ? activeOptions[activeIndex] : null;
+      if (current) {
+        input.setAttribute('aria-activedescendant', current.id);
+        const label = current.querySelector('a')?.textContent?.replace(/\s+/g, ' ').trim() || '';
+        status.textContent = `${activeIndex + 1} / ${activeOptions.length}：${label}，回车打开`;
+      } else {
+        input.removeAttribute('aria-activedescendant');
+      }
+    }
+
+    function syncOptions() {
+      activeOptions = Array.from(document.querySelectorAll('#search-panels [role="option"]'));
+      activeOptions.forEach((el, i) => { el.id = 'search-opt-' + i; });
+      activeIndex = -1;
+      applyActive(false);
+      // combobox 的 aria-controls 指向当前可见的 listbox，而不是外层容器
+      const visibleBox = ['results-ranked', 'results-pending', 'results-related']
+        .map((id) => document.getElementById(id))
+        .find((box) => box && box.children.length > 0 && !box.closest('section[hidden]'));
+      input.setAttribute('aria-controls', visibleBox ? visibleBox.id : 'search-panels');
+      input.setAttribute('aria-expanded', activeOptions.length > 0 && !resultsClosed ? 'true' : 'false');
+    }
+
+    // 无脚本时表单默认 GET /search?q=…；有脚本时拦住刷新，就地筛选并同步 URL
+    const form = input.closest('form');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const q = input.value.trim();
+      if (!q) {
+        status.textContent = '输入关键词开始筛选';
+        input.focus();
+        return;
+      }
+      resultsClosed = false;
+      search(q);
+      syncOptions();
+      try { history.replaceState(null, '', `/search/?q=${encodeURIComponent(q)}`); } catch {}
+    });
+
+    input.addEventListener('keydown', (e) => {
+      // 中文输入法组词中的回车只用于选词，不能当成提交
+      if (e.isComposing || e.keyCode === 229) return;
+      if (e.key === 'Escape') {
+        if (!activeOptions.length && !input.value) return;
+        e.preventDefault();
+        resultsClosed = true;
+        activeIndex = -1;
+        applyActive(false);
+        setSuggestions([]);
+        input.setAttribute('aria-expanded', 'false');
+        tierRanked.hidden = true;
+        tierPending.hidden = true;
+        tierRelated.hidden = true;
+        empty.hidden = true;
+        input.blur();
+        status.textContent = '输入关键词开始筛选';
+        return;
+      }
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp' && e.key !== 'Enter') return;
+      if (resultsClosed) {
+        if (!input.value.trim()) return;
+        resultsClosed = false;
+        search(input.value);
+        syncOptions();
+      }
+      if (!activeOptions.length) return;
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        activeIndex = activeIndex < activeOptions.length - 1 ? activeIndex + 1 : 0;
+        applyActive(true);
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        activeIndex = activeIndex > 0 ? activeIndex - 1 : activeOptions.length - 1;
+        applyActive(true);
+      } else if (e.key === 'Enter') {
+        // 没按方向键时，回车直接打开第一条结果，避免「按了没反应」
+        e.preventDefault();
+        const target = activeOptions[activeIndex >= 0 ? activeIndex : 0];
+        target.querySelector('a')?.click();
+      }
+    });
   </script>
 </BaseLayout>

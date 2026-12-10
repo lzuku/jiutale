@@ -1,10 +1,10 @@
 id: laundry-005
 name: 柠檬衣物除菌液 3L
 brand: 滴露
-model: 滴露 衣物除菌液 柠檬 3L
+model: 衣物除菌液 柠檬 3L
 model_note: 本页只锁柠檬香 3L 单瓶；3L×2、3L×3 套装与 1.8L 经典松木款均不入头条。
 seo_title: 滴露柠檬衣物除菌液 3L：混洗加一盖
-seo_description: 滴露柠檬衣物除菌液 3L，洗衣服时和洗衣液一起加，不用单独浸泡。天猫超市 74.9 元、淘宝 79.9 元；京东优评 99%、清新好闻 7567 条，编辑列为衣物护理备选（74 分）。
+seo_description: 滴露柠檬衣物除菌液 3L，洗衣服时和洗衣液一起加，不用单独浸泡。天猫超市 74.9 元、淘宝 79.9 元，京东 3L 单瓶 58.74 元（需买 2 件并用券）；京东优评 99%、清新好闻 7567 条，编辑列为衣物护理备选（74 分）。
 category: laundry
 price_scope: 柠檬香 3L 单瓶
 test_duration: 30天
@@ -30,9 +30,10 @@ countries:
 price_refs:
   - { platform: "天猫超市", spec: "滴露 柠檬衣服除菌液 3L", scope: headline, price_min: 74.9, price_max: 74.9, checked_at: 2026-11-06, note: "淘宝列表页天猫超市 74.9 元、6 万+人付款" }
   - { platform: "淘宝", spec: "滴露 柠檬衣服除菌液 3L", scope: same-spec, price_min: 79.9, price_max: 79.9, checked_at: 2026-11-06, note: "另一链接 79.9 元、6 万+人付款" }
+  - { platform: "京东", spec: "滴露 衣物除菌液 3L 清新柠檬", scope: same-spec, price_min: 58.74, price_max: 58.74, checked_at: 2026-11-12, note: "什么值得买比价页记录 58.74 元，需买 2 件并用券；单瓶 3L 同规格，非两瓶装" }
   - { platform: "天猫超市", spec: "滴露 柠檬衣物除菌液 3L×2", scope: other-pack, price_min: 149.8, price_max: 149.8, checked_at: 2026-11-06, note: "两瓶装 149.8 元、9 万+人付款" }
 price_gaps:
-  - { spec: "京东自营 3L 单价", note: "未采集，京东页只显示 3L×3 套装且未标价" }
+  - { spec: "京东单瓶直购价", note: "只采到 58.74 元的多件+用券价，单买 1 件的常卖价未记录" }
   - { spec: "有效成分与浓度", note: "未采集，需看包装背标" }
 editor_pick:
   tier: alternative
@@ -104,11 +105,14 @@ reputation:
       note: "销量旁证，不计入口碑方向"
   summary:
     - "天猫超市 74.9 元、淘宝 79.9 元"
+    - "京东 3L 单瓶 58.74 元（需买 2 件并用券）"
     - "京东优评 99%，清新好闻 7567 条"
     - "99.9% 杀菌除螨是品牌官方宣称，本站未实测"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-11-12
+    note: 补京东同规格价：什么值得买比价页记录 3L 清新柠檬 58.74 元，需买 2 件并用券；单瓶 3L 与头条同规格，京东为第二运营方；等级仍 B（缺第三方评分）

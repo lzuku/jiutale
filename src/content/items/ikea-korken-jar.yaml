@@ -1,0 +1,99 @@
+id: cookware-005
+name: 考肯 附盖玻璃罐 1L
+brand: 宜家
+model: KORKEN 考肯 附盖罐 1 公升 货号 30213547
+model_note: 本页只锁 1 公升单只；同系列 0.5L、1.8L、2L 与多件套不入头条。
+seo_title: 宜家考肯玻璃罐 1L：12.99 元密封罐
+seo_description: 宜家 KORKEN 考肯附盖玻璃罐，1 公升单只，带橡胶密封圈与不锈钢扣，宜家中国官网 12.99 元。适合装干货、杂粮、泡菜，编辑列为餐厨具备选（70 分）。
+category: cookware
+price_scope: 1 公升单只
+test_duration: 30天
+suitable_for: 想用十几元买一只带密封圈的玻璃罐、装干货或杂粮的人。
+unsuitable_for: 需要成套礼盒、或要耐高温消毒进烤箱的人。
+pros:
+  - 宜家中国官网 12.99 元/只
+  - 橡胶密封圈加不锈钢扣，可立可叠
+  - 同系列 0.5–2L 多容量，口径通用
+cons:
+  - 单只出售，凑一套要买多只
+  - 中国站无评分，口碑只能参考台湾站
+  - 玻璃耐温差与可消毒方式未标注
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "乐扣乐扣 玻璃保鲜盒 3 件套", price_range: "83.3", note: "京东自营 83.3 元，三件套带扣盖，适合分装冷藏" }
+  - { name: "乐扣乐扣 塑料密封便当盒 1.4L×2", price_range: "47.6", note: "同为密封容器，塑料材质更轻但耐热不如玻璃" }
+aliases: [密封罐, 玻璃罐, 储物罐, 泡菜罐, 宜家罐子, 考肯]
+countries:
+  - { country: "中国", channel: "宜家官网与门店在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "宜家", spec: "KORKEN 考肯 附盖罐 1L", scope: headline, price_min: 12.99, price_max: 12.99, checked_at: 2026-11-09, note: "宜家中国官网 12.99 元/只" }
+price_gaps:
+  - { spec: "玻璃耐温差与可消毒方式", note: "页面未标注，未采集" }
+  - { spec: "密封圈材质与更换件", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-11-09
+  score: 70
+  score_breakdown:
+    price_value:
+      score: 24
+      basis: "12.99 元一只 1L 玻璃密封罐，低于塑料三件套折后单价，属明显低价"
+    durability:
+      score: 18
+      basis: "玻璃罐体耐用，密封圈为易耗件，页面未标更换周期"
+    repurchase:
+      score: 16
+      basis: "可单只补货、按需增加，复购阻力小但频率不高"
+    evidence:
+      score: 12
+      basis: "仅宜家中国官网一个渠道有价，口碑来自台湾站同系列，证据偏弱"
+  reasons:
+    - "宜家官网 12.99 元/只"
+    - "橡胶圈加不锈钢扣密封"
+    - "同系列多容量可选"
+  caveats:
+    - "仅一个价格渠道"
+    - "耐温差未标注"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "宜家官网"
+      url: "https://www.ikea.cn/cn/zh/p/-30213547/"
+      checked_at: 2026-11-09
+      spec: "KORKEN 考肯 附盖罐 1L"
+      sample_basis: "官网页面列出容量 1L、货号 30213547、价格 12.99 元，无评分"
+      stance: unclear
+      independence: independent
+      group: "宜家"
+      confidence: high
+      key_points:
+        - "容量与价格确认"
+      note: "官方参数与价格，不作口碑方向判定"
+    - platform: "宜家台湾站"
+      url: "https://www.ikea.com.tw/zh/collections/korken"
+      checked_at: 2026-11-09
+      spec: "KORKEN 系列 1L"
+      sample_basis: "台湾站同系列 1 公升款显示 4.7 分、473 条评价"
+      stance: pro
+      independence: same-group
+      group: "宜家"
+      confidence: low
+      key_points:
+        - "4.7 分 / 473 条"
+      note: "同一品牌不同市场，按同组计，不额外增加独立来源数"
+  summary:
+    - "宜家中国官网 12.99 元"
+    - "台湾站同系列 4.7 分 / 473 条"
+    - "耐温差与密封圈更换件未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为官网公开价，未实测密封性与耐热
+  - date: 2026-11-12
+    note: 补第二运营方复核：天猫未见宜家官方店同货号在售价，第三方链接未锁 30213547；已检索未找到同规格，维持 C 级

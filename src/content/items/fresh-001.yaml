@@ -31,9 +31,11 @@ price_refs:
   - { platform: "淘宝", spec: "妙洁 密实袋 大小号组合", scope: other-pack, price_min: 25.9, price_max: 25.9, checked_at: 2026-11-06, note: "页面未写清只数，规格不明，仅作旁证" }
 price_gaps:
   - { spec: "40 只组合的具体尺寸分配", note: "检索结果只写大中小组合，未采集各尺寸只数" }
+  - { spec: "40 只组合同规格第二家零售价", note: "2026-11-10 复核：京东 13.9 元为同平台同规格；苏宁在售为 240 只三合一、淘宝 11.70 元规格不同；第二运营方未采集，保持单源" }
+  - { spec: "大中小 40 只同规格第二运营方", note: "2026-11-12 复核：天猫超市为「大中号 40 只」、妙洁开禾专卖店为点断式保鲜袋，均非「大中小 40 只」组合；已检索未找到同规格第二运营方" }
 editor_pick:
   tier: alternative
-  category_rank: 4
+  category_rank: 5
   decided_at: 2026-11-06
   score: 66
   score_breakdown:
@@ -58,6 +60,29 @@ editor_pick:
     - "各尺寸只数未采集"
 updated_at: 2026-11-06
 
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://club.jd.com/repay/100039860106_3680bf9523016e0f3a675aca58ee68f5_1.html"
+      checked_at: 2026-11-10
+      spec: "妙洁 抗菌密封袋组合装 40 只（小 16 + 中 16 + 大 8）"
+      sample_basis: "评价页可见单条 5 分评价；该商品是抗菌密封袋，与本页站立式双链条密实袋不是同一系列，未找到同型号好评率与评价数"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "同品牌 40 只装，但系列不同"
+      note: "规格不同，不计入本页口碑；本页同型号评分未采集"
+  summary:
+    - "京东检索到的 40 只装为抗菌密封袋，与本页站立式双链条不是同一系列"
+    - "未找到本页同规格的好评率与评价数"
+    - "按规则标为未采集，不用同品牌其它系列顶替"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-11-12
+    note: 补第二运营方复核：只找到「大中号 40 只」与点断式保鲜袋，无「大中小 40 只」同规格；已检索未找到，维持 C 级

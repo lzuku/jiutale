@@ -23,6 +23,7 @@ comparisons:
   - { name: 布基胶带, price_range: "8-20", note: "待实测：厚度、手撕与固定场景差异" }
 price_refs:
   - { platform: "京东", spec: "600-CQ33 19mm×32.9m 自营", scope: headline, price_min: 10.01, price_max: 10.01, checked_at: 2026-11-04, note: "京东中采云页直显（标注当前区域不可售）" }
+  - { platform: "淘宝", spec: "3M 600 思高 Scotch 19mm×32.9m 单卷", scope: headline, price_min: 11.0, price_max: 11.0, checked_at: 2026-11-10, note: "淘宝商品页 11.00 元，繁粤办公专营店，800+ 人付款；页面未标价日，按检索日记录" }
   - { platform: "淘宝/天猫", spec: "12.7–19mm×32.9m", scope: cross-spec, price_min: 6, price_max: 9.09, checked_at: 2026-11-04, note: "搜索页多店直显，12.7/19mm 混列" }
   - { platform: "美国亚马逊", spec: "1卷 3/4in×1296in（19mm×32.9m）", scope: same-spec, price_min: 4.92, price_max: 4.92, checked_at: 2026-11-04, note: "美元 USD，同规格，不入人民币带" }
 price_gaps:

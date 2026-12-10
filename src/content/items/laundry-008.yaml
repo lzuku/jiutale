@@ -1,0 +1,103 @@
+id: laundry-008
+name: 衣物柔顺剂 5.2 斤
+brand: 金纺
+model: 纯净温和 5.2斤 瓶装
+model_note: 本页只锁纯净温和香型 5.2 斤（约 2.6kg）单瓶；1kg、2.5kg×2 与 4kg×2 组合装不入头条。
+seo_title: 金纺柔顺剂 5.2 斤：32.9 元的纯净温和款
+seo_description: 金纺衣物调香香氛柔顺护理剂，纯净温和 5.2 斤瓶装，非浓缩、手洗机洗通用、去静电护色，保质期 3 年。苏宁 32.90 元；1kg 单瓶与 2.5kg×2 组合装价格未采到同规格明码。编辑列为衣物护理备选（52 分）。
+category: laundry
+price_scope: 纯净温和 5.2斤 单瓶
+test_duration: 30天
+suitable_for: 机洗为主、想减少静电和褶皱、一次买两三个月用量的人。
+unsuitable_for: 只想买 1kg 小瓶试用、或需要无香型的人。
+pros:
+  - 苏宁 32.90 元的 5.2 斤单瓶，折合每斤约 6.3 元
+  - 非浓缩、手洗机洗通用，去静电与护色
+  - 保质期 3 年，囤一瓶不担心过期
+cons:
+  - 只有苏宁一个平台给 5.2 斤单瓶明码
+  - 非浓缩，单次用量比浓缩型大
+  - 页面没有公开评分与评价数
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "金纺纯净温和 1kg 单瓶", price_range: "15.90", note: "联合利华店铺页 15.90 元，容量 1kg，规格小于本条" }
+  - { name: "金纺 2.5kg×2 组合装", price_range: "48.60", note: "天猫超市 48.60 元，属组合装，折合每斤单价与本条接近" }
+aliases: [柔顺剂, 衣物柔顺剂, 金纺, 护理剂, 防静电柔顺剂, 洗衣柔顺剂]
+countries:
+  - { country: "中国", channel: "苏宁 / 天猫在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "纯净温和 5.2斤 单瓶", scope: headline, price_min: 32.9, price_max: 32.9, checked_at: 2026-11-11, note: "苏宁 32.90 元，参数列 5.2 斤、非浓缩、手洗机洗通用、保质期 3 年" }
+  - { platform: "淘宝", spec: "纯净温和 2.6kg 单瓶", scope: headline, price_min: 29.8, price_max: 29.8, checked_at: 2026-11-12, note: "淘宝专营店 2.6kg（5.2 斤）单瓶 29.80 元、100+ 人付款，与苏宁同规格" }
+  - { platform: "天猫", spec: "金纺 2.5kg×2 组合装", scope: other-pack, price_min: 48.6, price_max: 48.6, checked_at: 2026-11-11, note: "渠道页显示天猫超市 48.60 元，两瓶组合装，规格与本条不同，不入头条" }
+price_gaps:
+  - { spec: "5.2 斤单瓶的京东明码", note: "京东只见到 2.5kg 与 1kg 单瓶，未找到 2.6kg/5.2 斤；淘宝已补 29.80 元" }
+  - { spec: "公开评分", note: "苏宁页面未显示评分与评价数，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 9
+  decided_at: 2026-11-11
+  score: 52
+  score_breakdown:
+    price_value:
+      score: 18
+      basis: "32.90 元折合每斤约 6.3 元，与 2.5kg×2 组合装折算价接近，按「持平」给 18 分"
+    durability:
+      score: 8
+      basis: "柔顺剂属消耗品，保质期 3 年；不做耐用性判断，按规则给低分"
+    repurchase:
+      score: 14
+      basis: "5.2 斤约用两三个月，属中频复购，单价稳定"
+    evidence:
+      score: 12
+      basis: "只有苏宁一个同规格明码，天猫只有组合装，且无公开评分，按量表给 12 分"
+  reasons:
+    - "32.9 元，5.2 斤"
+    - "非浓缩，手洗机洗通用"
+    - "去静电、护色"
+  caveats:
+    - "仅单平台同规格明码"
+    - "非浓缩用量大"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0000000000/12441127473.html"
+      checked_at: 2026-11-11
+      spec: "纯净温和 5.2斤 单瓶"
+      sample_basis: "苏宁 32.90 元；参数列 5.2 斤、非浓缩、手洗机洗、去静电、护色，未显示评价数"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "32.90 元"
+        - "5.2 斤 / 非浓缩"
+      note: "渠道价格与参数，无评价样本"
+    - platform: "天猫"
+      url: "https://mobile-phone.taobao.com/chanpin/093f792d148786754b1b0c7b23a9a752810b45a7d6ca42627d385c86f7110422.html"
+      checked_at: 2026-11-11
+      spec: "金纺 2.5kg×2 组合装"
+      sample_basis: "渠道页显示天猫超市 2.5kg×2 组合装 48.60 元、4000+ 人付款"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "组合装 48.60 元"
+      note: "组合装价格，规格与本条不同，仅作价格旁证"
+  summary:
+    - "苏宁 32.90 元，5.2 斤单瓶"
+    - "天猫只有 2.5kg×2 组合装 48.60 元"
+    - "两处均无公开评分"
+    - "未找到同规格第三方实测，独立运营方 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁商品页与天猫渠道页，未实测留香时长与静电

@@ -31,9 +31,10 @@ price_refs:
   - { platform: "淘宝", spec: "妙洁 PE 保鲜膜 30cm*90m", scope: cross-spec, price_min: 5.9, price_max: 5.9, checked_at: 2026-11-06, note: "90m 大卷 5.90 元，长度不同，不入头条" }
 price_gaps:
   - { spec: "30cm×30m 京东自营价", note: "未采集" }
+  - { spec: "30cm×30m 单卷第二运营方", note: "2026-11-12 复核：京东只有「30米*30cm 送小号15米」组合装，天猫超市为 30cm*135m、苏宁为 25cm*50m*3 卷，均非 30cm×30m 单卷；已检索未找到同规格第二运营方" }
 editor_pick:
   tier: alternative
-  category_rank: 5
+  category_rank: 7
   decided_at: 2026-11-06
   score: 64
   score_breakdown:
@@ -58,6 +59,29 @@ editor_pick:
     - "只有一条同规格价格记录"
 updated_at: 2026-11-06
 
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/6196451e512b74b6c35e.html"
+      checked_at: 2026-11-10
+      spec: "妙洁 大号保鲜膜 30m×30cm 含 15m 小号赠卷"
+      sample_basis: "京东优评页显示 99% 好评度，买家印象「安全有保障」225、「材质一流」93；该 SKU 含 15m 小号赠卷，与本页 30m 单卷不是同一包装"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "99% 好评度（含赠卷 SKU）"
+      note: "包装规格不同（多一卷 15m），不计入本页口碑；本页单卷评分未采集"
+  summary:
+    - "京东优评为 30m×30cm 含 15m 赠卷的组合 SKU"
+    - "与本页 30cm×30m 单卷不是同一包装，按规则不并入"
+    - "本页单卷的同规格评分未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-11-12
+    note: 补第二运营方复核：京东仅组合装（30m+15m）、天猫超市 135m、苏宁 50m*3 卷；无 30cm×30m 单卷，已检索未找到，维持 C 级

@@ -6,8 +6,8 @@ compatibility_date = "2026-11-01"
 
 [[kv_namespaces]]
 binding = "VOTES"
-id = "REPLACE_WITH_KV_ID"
+id = "0852ae921d3b4fd1849dbd240378ff87"
 
 [vars]
-# 生产同域时可不设；绑自定义域名后填 https://jiutale.com
-VOTE_ORIGIN = "https://jiutale.com"
+# 生产同域时可不设；绑自定义域名后填 https://jiutale.net
+VOTE_ORIGIN = "https://jiutale.net"

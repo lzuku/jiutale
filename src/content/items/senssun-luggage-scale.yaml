@@ -1,0 +1,111 @@
+id: travel-005
+name: EL60 行李秤
+brand: 香山
+model: EL60 电子手提秤 50kg/50g 带卷尺
+model_note: 本页只锁 EL60 50kg 量程款；充电款 EP160R 与语音播报款不入头条。
+seo_title: 香山 EL60 行李秤：39 元
+seo_description: 香山 EL60 电子行李秤，量程 50kg、分度 50g，机身带 1m 卷尺。淘宝 39–40 元，1688 58.9 元。适合出发前粗称托运箱，编辑给 69 分。
+category: travel
+price_scope: EL60 50kg
+test_duration: 30天
+suitable_for: 出发前想粗称托运行李、避免机场超重费的人。
+unsuitable_for: 需要 1g 级精度、或要精确压登机 7kg 临界值的人。
+pros:
+  - 淘宝 39–40 元，1688 批发 58.9 元
+  - 50kg 量程覆盖国际托运上限，分度 50g
+  - 机身带 1m 卷尺，可顺带量箱体
+cons:
+  - 50g 分度对 7kg 登机限重偏粗
+  - 京东自营价与评价数未采集
+  - 三个在售价均来自第三方店铺
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "香山 EP160R 充电款手提秤", price_range: "未采集", note: "同品牌充电款，省电池，价格未采集" }
+  - { name: "香山 60kg 语音播报充电款", price_range: "未采集", note: "量程更大、带语音播报，适合大件托运，价格未采集" }
+aliases: [行李秤, 手提秤, 电子秤, 称重器, 香山秤, 旅行秤]
+countries:
+  - { country: "中国", channel: "淘宝 / 1688 在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "淘宝", spec: "香山 EL60 50kg", scope: headline, price_min: 39.0, price_max: 40.0, checked_at: 2026-11-09, note: "两家代理店 39 元与 40 元" }
+  - { platform: "1688", spec: "香山 EL60 50kg", scope: headline, price_min: 58.9, price_max: 58.9, checked_at: 2026-11-09, note: "1688 批发价 58.9 元" }
+price_gaps:
+  - { spec: "京东自营价与评价数", note: "未采集" }
+  - { spec: "电池型号与校准方式", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-11-09
+  score: 69
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "39–40 元买到 50kg 量程带卷尺，低于 1688 批发价之外的多数品牌秤"
+    durability:
+      score: 16
+      basis: "挂钩与传感器为受力件，页面未标过载保护阈值"
+    repurchase:
+      score: 17
+      basis: "行李秤属多年使用的小工具，丢失或电池漏液才更换"
+    evidence:
+      score: 14
+      basis: "淘宝与 1688 两处有价，但均第三方店铺，无评分与官方参数页"
+  reasons:
+    - "淘宝 39–40 元"
+    - "50kg 量程、50g 分度"
+    - "机身带 1m 卷尺"
+  caveats:
+    - "50g 分度偏粗"
+    - "无评分数据"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "淘宝"
+      url: "https://mobile-phone.taobao.com/chanpin/63d75738b03205d3f310edfbf999361492dc0b3366d1dc3f0a4d51b320aad255.html"
+      checked_at: 2026-11-09
+      spec: "香山 EL60 50kg"
+      sample_basis: "页面显示 39 元（88 人付款）与 40 元（100+人付款）两家店"
+      stance: unclear
+      independence: independent
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "两家店在售"
+      note: "仅价格与付款人数，未显示评分"
+    - platform: "香山官网"
+      url: "http://www.senssun.com/product.htm?cscode=1245213&currentpage=0"
+      checked_at: 2026-11-09
+      spec: "香山 EL60"
+      sample_basis: "官网产品页列出 50kg 量程、50g 分度与卷尺结构"
+      stance: unclear
+      independence: independent
+      group: "香山"
+      confidence: high
+      key_points:
+        - "50kg / 50g"
+      note: "官方参数，不作口碑方向判定"
+    - platform: "淘宝"
+      url: "https://www.taobao.com/list/product/%E8%A1%8C%E6%9D%8E%E7%A7%B0%E9%A6%99%E5%B1%B1.htm"
+      checked_at: 2026-11-09
+      spec: "香山 EL60 50kg 行李秤"
+      sample_basis: "淘宝列表页该商品标注 4.8 分，标题含「香山手提秤 EL60 50kg」"
+      stance: pro
+      independence: independent
+      group: "阿里"
+      confidence: medium
+      key_points:
+        - "同型号 EL60、量程 50kg"
+        - "列表页评分 4.8"
+      note: "列表页评分，未进入具体评价内容"
+  summary:
+    - "淘宝 39–40 元、1688 58.9 元"
+    - "50kg 量程、50g 分度、带 1m 卷尺"
+    - "京东价与评分未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测称重误差

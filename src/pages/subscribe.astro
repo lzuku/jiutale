@@ -2,42 +2,41 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { siteConfig } from '../config';
 
-const subject = encodeURIComponent('订阅：就它了 每周一封');
-const body = encodeURIComponent('请保留此邮件作为订阅请求，我们会把你加入每周一封的名单。\n\n（如不想继续收到，直接回复「退订」即可。）');
+const subject = encodeURIComponent('联系：就它了');
+const body = encodeURIComponent('想聊的选品、纠错、提名或数据问题写在这里。\n\n（本站不设邮件列表，也不会把你加入定期推送；这是编辑的人工信箱。）');
 const mailto = `mailto:${siteConfig.contactEmail}?subject=${subject}&body=${body}`;
 ---
 
 <BaseLayout
-  title="订阅"
-  description={`${siteConfig.brand}每周一封邮件：本周结论、复评结果与纠错记录。随时退订。`}
+  title="联系编辑"
+  description={`${siteConfig.brand}：选品讨论、纠错、提名或数据问题，直接写信给编辑。本站不设邮件列表，也不发送定期推送。`}
 >
   <div class="container">
     <section class="page-hero">
-      <p class="eyebrow">// 每周一封</p>
-      <h1>订阅每周一封</h1>
-      <p>每周一封，只写这周发生了什么：结论有无变化、哪些条目完成复评、收到并处理了哪些纠错。没有促销，没有联盟链接。</p>
+      <p class="eyebrow">// 联系</p>
+      <h1>写信给编辑</h1>
+      <p>想聊选品、指出错误、提名一件好物，或对某个打分有疑问，直接写信给编辑。本站不设邮件列表，也不发送定期邮件；所有站点变更都记在更新日志里。</p>
     </section>
 
     <section class="method-block" aria-labelledby="sub-how">
-      <h2 id="sub-how"><span class="method-index">01</span>怎么订阅</h2>
-      <p>本站不收集邮箱、不建订阅名单，只用邮件客户端发一封订阅请求。点下面的按钮，邮件主题已填好为「订阅：就它了 每周一封」。</p>
-      <p><a class="button button-primary" href={mailto}>用邮件订阅</a></p>
-      <p class="fine-print">如果你的邮件客户端没有弹出，可手动发送到 {siteConfig.contactEmail}，主题写「订阅：就它了 每周一封」。</p>
+      <h2 id="sub-how"><span class="method-index">01</span>怎么写信</h2>
+      <p>点下面的邮箱地址，邮件主题已填好为「联系：就它了」；也可以复制地址，用你惯用的邮箱发送。本站没有订阅表单，也不会在网站上保存你的邮箱。</p>
+      <p><a class="text-link" href={mailto}>{siteConfig.contactEmail}</a></p>
+      <p class="fine-print">如果链接没有唤起邮件客户端，请手动发送到 {siteConfig.contactEmail}，主题写「联系：就它了」。</p>
     </section>
 
     <section class="method-block" aria-labelledby="sub-freq">
-      <h2 id="sub-freq"><span class="method-index">02</span>频率与退订</h2>
+      <h2 id="sub-freq"><span class="method-index">02</span>会怎么处理</h2>
       <ul>
-        <li>每周一封，固定在工作日发送；没有更新时也会说明「本周无变化」。</li>
-        <li>随时退订：直接回复任意一封邮件写「退订」，下一个发送周期前生效。</li>
-        <li>订阅名单只存在于邮件往来中，不在网站上留档；退订后不再收到任何邮件。</li>
-        <li>邮件内容与站内一致，不含购买链接、不含厂商投放。</li>
+        <li>编辑人工阅读与回复，通常 3 个工作日内回信；不设自动回复，也不发营销邮件。</li>
+        <li>纠错会按公示口径在 48 小时内核查，结论记在<a class="text-link" href="/corrections/">纠错与核查记录</a>。</li>
+        <li>提名与选品讨论不会自动改变榜单；采用与否只看公开标准。</li>
       </ul>
     </section>
 
     <section class="method-block" aria-labelledby="sub-alt">
-      <h2 id="sub-alt"><span class="method-index">03</span>不想收邮件</h2>
-      <p>可以改用 RSS：<a class="text-link" href="/rss.xml">/rss.xml</a>，或用浏览器的「关注站点更新」。两者内容相同，都不需要留下邮箱。</p>
+      <h2 id="sub-alt"><span class="method-index">03</span>只想看更新</h2>
+      <p>不想写信也可以：订阅 <a class="text-link" href="/rss.xml">RSS</a>（标题 + 一句摘要，点开看全文），或直接看<a class="text-link" href="/changelog/">更新日志</a>。两者都不需要留下邮箱。</p>
     </section>
   </div>
 </BaseLayout>

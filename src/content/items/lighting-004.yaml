@@ -1,0 +1,106 @@
+id: lighting-004
+name: 感应夜灯 2
+brand: 米家
+model: MJYD04YL 双档亮度
+model_note: 本页只锁米家感应夜灯 2 标准版；蓝牙版与夜灯 3 不入头条。
+seo_title: 米家感应夜灯 2：49 元的磁吸款
+seo_description: 米家感应夜灯 2，人体红外 + 光感双感应、120° 感应角、双档亮度、360° 磁吸旋转，三节 5 号电池供电。苏宁 49 元，页面 0 条评价；小米商城参数页标色温 2700K、额定功率 0.25W。编辑列为照明备选（50 分）。
+category: lighting
+price_scope: 感应夜灯 2 单只
+test_duration: 30天
+suitable_for: 起夜、走廊或衣柜补光，不想布线的人。
+unsuitable_for: 需要持续照明、或卫生间等潮湿环境的人。
+pros:
+  - 苏宁 49 元，单价低
+  - 人体红外 + 光感双感应，双档亮度
+  - 磁吸结构可 360° 旋转，免布线
+cons:
+  - 三节 5 号电池供电，需定期换电池
+  - 页面注明不防水，只适合室内
+  - 功率口径不一致：苏宁 0.4W，小米商城 0.25W
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "米家夜灯 3", price_range: "49.9", note: "淘宝 49.9 元，充电款，定位更新" }
+  - { name: "米家插电夜灯", price_range: "27", note: "苏宁 27 元，插座直插，光感单感应" }
+aliases: [夜灯, 感应夜灯, 小夜灯, 起夜灯, 米家夜灯, 磁吸夜灯]
+countries:
+  - { country: "中国", channel: "苏宁 / 小米商城在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "米家感应夜灯 2 单只", scope: headline, price_min: 49, price_max: 49, checked_at: 2026-11-11, note: "苏宁页面 49.00 元，评价 0 条，参数列 0.4W、双色可调" }
+price_gaps:
+  - { spec: "第二平台价格", note: "小米商城参数页未标价，只取到规格，未采集到售价" }
+  - { spec: "电池续航实测", note: "页面只给标称，未采集实测数据" }
+  - { spec: "功率口径", note: "苏宁 0.4W、小米商城 0.25W，未确认哪个准确" }
+  - { spec: "同型号第二运营方", note: "2026-11-12 复核：小米商城 49 元页为 MJYD02YL（标准版），本页标注 MJYD04YL；有品、淘宝在售为夜灯 3/4 等其他型号；已检索未找到同型号第二运营方" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-11
+  score: 50
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "49 元落在感应夜灯常见价位，单价低，按「持平偏低」给 20 分"
+    durability:
+      score: 10
+      basis: "无本站实测，只有页面参数，按规则给 10 分"
+    repurchase:
+      score: 10
+      basis: "需定期更换三节 5 号电池，属有持续耗材、成本较低"
+    evidence:
+      score: 10
+      basis: "只有一个平台价格、0 条评价，小米商城只有参数，按量表给 10 分"
+  reasons:
+    - "49 元"
+    - "双感应 + 双档"
+    - "磁吸免布线"
+  caveats:
+    - "电池供电"
+    - "不防水"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0000000000/000000012432841892.html"
+      checked_at: 2026-11-11
+      spec: "米家感应夜灯 2 MJYD04YL"
+      sample_basis: "商品页 49.00 元，评价 0 条；参数列 0.4W、双色可调、磁吸结构"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "49.00 元"
+        - "评价 0 条"
+      note: "官方渠道价格与参数，不作口碑方向判定"
+    - platform: "小米商城"
+      url: "https://www.mi.com/nightlight/specs"
+      checked_at: 2026-11-11
+      spec: "米家感应夜灯 2"
+      sample_basis: "参数页列色温 2700K、低档 0.7lm / 高档 3.8lm、额定功率 0.25W、人体红外 + 光感、三节 5 号电池、不防水"
+      tier: "T1"
+      stance: unclear
+      independence: same-group
+      group: "小米"
+      confidence: high
+      key_points:
+        - "2700K"
+        - "0.25W"
+      note: "官方参数页未标价，只作规格旁证；与苏宁页面功率标注不一致"
+  summary:
+    - "苏宁 49 元，0 条评价"
+    - "双感应、双档亮度、磁吸旋转"
+    - "电池供电、不防水"
+    - "功率 0.4W / 0.25W 两个口径，未确认"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁页面，小米商城只提供参数，未实测感应距离与续航
+  - date: 2026-11-12
+    note: 补第二运营方复核：小米商城 49 元页型号为 MJYD02YL，与本页 MJYD04YL 不同；未找到同型号价，维持 C 级

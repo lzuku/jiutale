@@ -1,0 +1,298 @@
+---
+import type { Item, ItemEntry } from '../../lib/items';
+
+interface RadarAxis {
+  key: 'price_value' | 'durability' | 'repurchase' | 'evidence' | 'price_rank';
+  label: string;
+  plain: string;
+  caution?: string;
+  computed?: boolean;
+}
+
+interface RadarPoint {
+  x: number;
+  y: number;
+}
+
+interface RadarLabelPos {
+  nameX: number;
+  nameY: number;
+  valueX: number;
+  valueY: number;
+  missingY: number;
+  anchor: 'middle' | 'start' | 'end';
+  leader: { x1: number; y1: number; x2: number; y2: number };
+}
+
+interface RadarRow {
+  label: string;
+  plain: string;
+  caution?: string;
+  computed?: boolean;
+  mine: string;
+  theirs: string;
+  diff: string;
+  mineBasis: string;
+  theirsBasis: string;
+  mineShort: string;
+  theirsShort: string;
+  diffNumber: number | null;
+  barLeft: number | null;
+  barWidth: number | null;
+  barDir: 'right' | 'left' | 'none';
+}
+
+interface RadarSeries {
+  pts: ({ x: number; y: number; v: number } | null)[];
+  segments: { x1: number; y1: number; x2: number; y2: number }[];
+  complete: boolean;
+  points: string;
+}
+
+interface RadarPeer {
+  entry: ItemEntry;
+  series: RadarSeries;
+  summary: string;
+  rows: RadarRow[];
+}
+
+interface Props {
+  item: Item;
+  entry: ItemEntry;
+  pick: NonNullable<Item['editor_pick']>;
+  radarPeers: RadarPeer[];
+  radarDefault: ItemEntry;
+  radarCurrent: RadarSeries;
+  radarAria: string;
+  radarOptionLabel: (e: ItemEntry) => string;
+  radarRing: (value: number) => string;
+  radarPoint: (i: number, value: number) => RadarPoint;
+  radarLabelPos: RadarLabelPos[];
+  radarAxisDisplay: (target: ItemEntry, axis: RadarAxis) => string;
+  truncateText: (text: string, max?: number) => string;
+  RADAR_AXES: RadarAxis[];
+  RADAR_CX: number;
+  RADAR_CY: number;
+}
+
+const {
+  item,
+  entry,
+  pick,
+  radarPeers,
+  radarDefault,
+  radarCurrent,
+  radarAria,
+  radarOptionLabel,
+  radarRing,
+  radarPoint,
+  radarLabelPos,
+  radarAxisDisplay,
+  truncateText,
+  RADAR_AXES,
+  RADAR_CX,
+  RADAR_CY,
+} = Astro.props;
+---
+
+      <section class="item-section" aria-labelledby="radar-title">
+        <div class="item-section-heading"><span class="section-number">07</span><h2 id="radar-title">五项对比（雷达图）</h2></div>
+        <div class="item-section-content" data-radar data-base-name={`${item.brand} ${item.name}`}>
+          <div class="radar-controls">
+            <label for="radar-compare">对比对象</label>
+            <select id="radar-compare" data-radar-select>
+              {radarPeers.map(({ entry: peer, summary }) => (
+                <option value={peer.id} selected={peer.id === radarDefault!.id} data-full-label={radarOptionLabel(peer)} data-short-label={`${peer.data.brand} ${peer.data.name}`} data-score={peer.data.editor_pick!.score} data-summary={summary}>{radarOptionLabel(peer)}</option>
+              ))}
+            </select>
+            <span class="fine-print radar-control-note">只列同品类、且已有四维打分的条目；价格位次用已采集的同规格价计算。</span>
+          </div>
+          <div class="radar-panel">
+            <span class="radar-corner" aria-hidden="true"></span>
+            <span class="radar-corner" aria-hidden="true"></span>
+            <span class="radar-corner" aria-hidden="true"></span>
+            <span class="radar-corner" aria-hidden="true"></span>
+            <div class="radar-hud-head">
+              <span class="radar-hud-tag">同品类对比</span>
+              <span class="radar-hud-item"><i>[ 本页 ]</i><b>{item.name}</b><em>{pick!.score}</em></span>
+              <span class="radar-hud-item"><i>[ 对比 ]</i><b><span data-radar-peer-name>{radarDefault!.data.name}</span></b><em data-radar-peer-score>{radarDefault!.data.editor_pick!.score}</em></span>
+            </div>
+            <div class="radar-body">
+              <div class="radar-summary-block">
+                <p class="radar-hud-label">差异摘要</p>
+                <p class="radar-hud-summary" aria-live="polite" data-radar-summary>{radarPeers.find((p) => p.entry.id === radarDefault!.id)!.summary}</p>
+                <p class="radar-hud-foot">只陈述数值差：差值小于 2 分写「接近」；价格位次只表示同类中的相对位置，不代表好坏。</p>
+              </div>
+              <figure class="radar-figure radar-chart">
+                <svg viewBox="0 0 680 500" role="img" aria-label={radarAria} data-radar-svg>
+                  {[5, 10, 15, 20, 25].map((step) => (
+                    <polygon class:list={['radar-grid-ring', { 'radar-grid-ring--outer': step === 25 }]} points={radarRing(step)} />
+                  ))}
+                  {RADAR_AXES.map((axis, i) => {
+                    const p = radarPoint(i, 25);
+                    return <line class="radar-axis-line" x1={RADAR_CX} y1={RADAR_CY} x2={p.x} y2={p.y} />;
+                  })}
+                  {[5, 10, 15, 20, 25].map((step) => {
+                    const p = radarPoint(0, step);
+                    return <text class="radar-tick" x={p.x + 7} y={p.y + 3} text-anchor="start">{step}</text>;
+                  })}
+                  {RADAR_AXES.map((axis, i) => {
+                    const pos = radarLabelPos[i];
+                    const leader = pos.leader;
+                    return (
+                      <g class="radar-axis">
+                        <line class="radar-leader" x1={leader.x1} y1={leader.y1} x2={leader.x2} y2={leader.y2} />
+                        <text class="radar-axis-label" x={pos.nameX} y={pos.nameY} text-anchor={pos.anchor}>{axis.label}</text>
+                        <text class="radar-axis-value" x={pos.valueX} y={pos.valueY} text-anchor={pos.anchor}>{radarAxisDisplay(entry, axis)}</text>
+                      </g>
+                    );
+                  })}
+                  {radarPeers.map(({ entry: peer, series }) => (
+                    <g class:list={['radar-series', 'radar-series--peer', { 'is-hidden': peer.id !== radarDefault!.id }]} data-peer-group={peer.id}>
+                      {series.complete ? (
+                        <polygon points={series.points} />
+                      ) : (
+                        series.segments.map((s) => <line x1={s.x1} y1={s.y1} x2={s.x2} y2={s.y2} />)
+                      )}
+                      {series.pts.map((p) => (p ? <circle cx={p.x} cy={p.y} r="3" /> : null))}
+                      {series.pts.map((p, i) => {
+                        const pos = radarLabelPos[i];
+                        return p ? null : <text class="radar-missing" x={pos.valueX} y={pos.missingY} text-anchor={pos.anchor}>对比未采集</text>;
+                      })}
+                    </g>
+                  ))}
+                  <g class="radar-series radar-series--current">
+                    {radarCurrent!.complete ? (
+                      <>
+                        <polygon class="radar-glow" points={radarCurrent!.points} />
+                        <polygon class="radar-area" points={radarCurrent!.points} />
+                      </>
+                    ) : (
+                      radarCurrent!.segments.map((s) => <line x1={s.x1} y1={s.y1} x2={s.x2} y2={s.y2} />)
+                    )}
+                    {radarCurrent!.pts.map((p) => (p ? <circle cx={p.x} cy={p.y} r="3" /> : null))}
+                    {radarCurrent!.pts.map((p, i) => {
+                      const pos = radarLabelPos[i];
+                      return p ? null : <text class="radar-missing" x={pos.valueX} y={pos.missingY} text-anchor={pos.anchor}>本页未采集</text>;
+                    })}
+                  </g>
+                </svg>
+                <figcaption class="radar-hud-legend">
+                  <span><i class="radar-swatch radar-swatch--current" aria-hidden="true"></i>本页：{item.brand}</span>
+                  <span><i class="radar-swatch radar-swatch--peer" aria-hidden="true"></i>对比：<span data-radar-peer-name-short>{radarDefault!.data.brand}</span></span>
+                  <span class="radar-hud-legend-note">轴从 0 起；虚线表示该侧未采集，不补值</span>
+                </figcaption>
+              </figure>
+              <div class="radar-diff-block">
+                <p class="radar-hud-label">五项差值</p>
+                <p class="table-scroll-hint radar-diff-hint">← 左右滑动查看全部列 →</p>
+                <div class="radar-diff-scroll">
+                {radarPeers.map(({ entry: peer, rows }) => (
+                  <table class="radar-diff-table" data-peer-diff={peer.id} class:list={{ 'is-hidden': peer.id !== radarDefault!.id }}>
+                    <caption>
+                      本页 {item.brand} {item.name} 与 {peer.data.brand} {peer.data.name} 的五项差值：维度 / 本页值 / 对比值 / 差值 / 差幅条。差值正负为本页减对比；价格位次是计算结果，不是评分项，只表示同类中的相对位置。
+                    </caption>
+                    <thead>
+                      <tr><th scope="col">维度</th><th scope="col">本页</th><th scope="col">对比</th><th scope="col">差值</th><th scope="col">差幅</th></tr>
+                    </thead>
+                    <tbody>
+                      {rows.map((row) => (
+                        <tr>
+                          <th scope="row">
+                            <span class="rd-name">{row.label}{row.computed && <em>计算</em>}</span>
+                          </th>
+                          <td class="rd-num" data-label="本页">{row.mineShort}</td>
+                          <td class="rd-num" data-label="对比">{row.theirsShort}</td>
+                          <td class="rd-num rd-diff" data-label="差值">{row.diff}</td>
+                          <td class="rd-bar-cell" data-label="差幅">
+                            {row.barLeft === null ? (
+                              <span class="rd-bar-na">未采集</span>
+                            ) : (
+                              <span class="rd-bar" aria-hidden="true"><i style={`left:${row.barLeft}%;width:${row.barWidth}%`}></i></span>
+                            )}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                ))}
+                </div>
+                <p class="radar-hud-note">公开证据 = 本页证据充分度，不代表产品性能。价格位次 = 同类同规格价的排序结果，不是评分项。缺失分项不补 0、不补均值。</p>
+              </div>
+            </div>
+          </div>
+          <p class="fine-print">四个评分轴来自本页「编辑打分」的拆解，每项 0–25，四项之和即编辑打分；价格位次按同类同规格价区间的中位值升序排列，最便宜为第 1 位，再折算到 0–25 仅用于同图展示。比较前提：同品类、规格尽量相近；规格差异较大时只看方向，不作好坏判断。</p>
+          <div class="radar-tables">
+            {radarPeers.map(({ entry: peer, rows }) => (
+              <div class="table-wrap radar-table-wrap" data-peer-table={peer.id} class:list={{ 'is-hidden': peer.id !== radarDefault!.id }}>
+                <table class="radar-table">
+                  <caption>本页 {item.brand} {item.name} 与 {peer.data.brand} {peer.data.name} 的五项对照：本页值 / 对比值 / 差值 / 依据摘要。价格位次是计算结果，不是评分项；价格位次只表示同类中的相对位置，不代表好坏。任一维数值相同时，不标注为差异。</caption>
+                  <thead><tr><th scope="col">维度</th><th scope="col">本页 {item.brand}</th><th scope="col">对比对象</th><th scope="col">差值</th><th scope="col">本页依据</th><th scope="col">对比依据</th></tr></thead>
+                  <tbody>
+                    {rows.map((row) => (
+                      <tr>
+                        <th scope="row">
+                          <span>{row.label}{row.computed && <small class="radar-dim-caution">计算结果，不是评分项</small>}</span>
+                          <span class="radar-plain">{row.plain}</span>
+                        </th>
+                        <td>{row.mine}</td>
+                        <td>{row.theirs}</td>
+                        <td class="radar-diff">{row.diff}</td>
+                        <td class="radar-basis">
+                          <span>{truncateText(row.mineBasis)}</span>
+                          {row.mineBasis.length > 42 && <details><summary>展开</summary><span>{row.mineBasis}</span></details>}
+                        </td>
+                        <td class="radar-basis">
+                          <span>{truncateText(row.theirsBasis)}</span>
+                          {row.theirsBasis.length > 42 && <details><summary>展开</summary><span>{row.theirsBasis}</span></details>}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    <script is:inline>
+      (function () {
+        var root = document.querySelector('[data-radar]');
+        if (!root) return;
+        var select = root.querySelector('[data-radar-select]');
+        if (!select) return;
+        var svg = root.querySelector('[data-radar-svg]');
+        var summary = root.querySelector('[data-radar-summary]');
+        var peerName = root.querySelector('[data-radar-peer-name]');
+        var peerBrand = root.querySelector('[data-radar-peer-name-short]');
+        var peerScore = root.querySelector('[data-radar-peer-score]');
+        var baseName = root.getAttribute('data-base-name') || '本页';
+        var groups = root.querySelectorAll('[data-peer-group]');
+        var tables = root.querySelectorAll('[data-peer-table]');
+        var diffs = root.querySelectorAll('[data-peer-diff]');
+        function apply() {
+          var id = select.value;
+          var opt = select.options[select.selectedIndex];
+          var label = opt ? opt.getAttribute('data-full-label') || opt.textContent || '' : '';
+          var short = opt ? opt.getAttribute('data-short-label') || '' : '';
+          var score = opt ? opt.getAttribute('data-score') || '' : '';
+          var text = opt ? opt.getAttribute('data-summary') || '' : '';
+          Array.prototype.forEach.call(groups, function (g) {
+            g.classList.toggle('is-hidden', g.getAttribute('data-peer-group') !== id);
+          });
+          Array.prototype.forEach.call(tables, function (t) {
+            t.classList.toggle('is-hidden', t.getAttribute('data-peer-table') !== id);
+          });
+          Array.prototype.forEach.call(diffs, function (t) {
+            t.classList.toggle('is-hidden', t.getAttribute('data-peer-diff') !== id);
+          });
+          if (peerName) peerName.textContent = short;
+          if (peerBrand) peerBrand.textContent = short.split(' ')[0] || short;
+          if (peerScore) peerScore.textContent = score;
+          if (summary) summary.textContent = text;
+          if (svg) svg.setAttribute('aria-label', '五轴雷达图：本页 ' + baseName + ' 与 ' + label + ' 对比。四个评分轴各 0 到 25 分；价格位次是按同类同规格价计算的结果，不是评分项，越靠外越便宜。公开证据表示本页证据充分度，不代表产品性能。具体数值与差值见图中下方表格。' + text);
+        }
+        select.addEventListener('change', apply);
+        apply();
+      })();
+    </script>

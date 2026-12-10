@@ -107,7 +107,7 @@ countries:
   - { country: "美国", channel: "Walmart.com、Target、Lowe's 在售同系列", as_of: "2026-11" }
 editor_pick:
   tier: alternative
-  category_rank: 2
+  category_rank: 3
   decided_at: 2026-11-06
   score: 70
   score_breakdown:
@@ -132,7 +132,9 @@ updated_at: 2026-11-06
 
 aliases: [保鲜袋, 密封袋, 冷冻袋, 密实袋, 自封袋, 拉链保鲜袋, 保鲜袋大号]
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-06
     note: 收录完成，价格取比价页记录，口碑取自三个海外零售站，未实测
+  - date: 2026-11-12
+    note: 补第二运营方复核：京东只见组合装与其他只数，未找到 152 只（4×38）同规格明码；已检索未找到，维持现状

@@ -84,7 +84,7 @@ reputation:
       confidence: low
       key_points:
         - "6 枚装券后 106.03 元"
-      note: "仅价格记录，不计入口碑方向"
+      note: "仅价格记录，不计入口碑方向；未找到可公开核对的页面（2026-11-12 复核）"
     - platform: "碧然德中国官网"
       url: "https://www.brita.cn/water-filter-system/water-filter-cartridges/maxtra-universal-plus-pack-6-cartridges"
       checked_at: 2026-11-06

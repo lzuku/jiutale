@@ -1,0 +1,89 @@
+---
+import {
+  formatDate,
+  priceScopeLabels,
+  sourceDescriptions,
+  sourceLabels,
+  type Item,
+  type PriceSourceLink,
+} from '../../lib/items';
+
+interface Props {
+  item: Item;
+  priceSources: PriceSourceLink[];
+  isRumorRef: (r: { note?: string }) => boolean;
+  refCurrency: (r: { note?: string }) => string;
+  hasRumorRef: boolean;
+}
+
+const { item, priceSources, isRumorRef, refCurrency, hasRumorRef } = Astro.props;
+---
+
+    <section class="item-section" aria-labelledby="price-refs-title">
+      <div class="item-section-heading"><span class="section-number">09</span><h2 id="price-refs-title">各平台参考价（按规格分行）</h2><a class="how-link" href="/standards/#price">这是怎么算的</a></div>
+      <div class="item-section-content">
+        {item.price_refs.length > 0 ? (
+          <div class="table-wrap">
+            <table class="price-refs-table">
+              <thead><tr><th scope="col">平台</th><th scope="col">规格</th><th scope="col">口径</th><th scope="col">参考价区间</th><th scope="col">查询日期</th><th scope="col">备注</th></tr></thead>
+              <tbody>
+                {item.price_refs.map((r, i) => {
+                  const srcLink = priceSources[i];
+                  return (
+                  <tr class:list={[{ 'price-ref-rumor': isRumorRef(r) }]}>
+                    <td class="price-ref-platform">
+                      <span>{r.platform}</span>
+                      {srcLink?.url ? (
+                        <a
+                          class="source-link price-src-link"
+                          href={srcLink.url}
+                          target="_blank"
+                          rel="nofollow sponsored noopener noreferrer"
+                          aria-label={`${r.platform}：打开来源页（外部链接，新窗口打开）`}
+                        >打开来源页<span class="ext-mark" aria-hidden="true">↗</span></a>
+                      ) : srcLink?.repeat ? (
+                        <span class="price-src-missing">来源页同上</span>
+                      ) : (
+                        <span class="price-src-missing">暂无价格来源链接</span>
+                      )}
+                    </td>
+                    <td>{r.spec}</td>
+                    <td class="price-scope-cell">{priceScopeLabels[r.scope]}</td>
+                    <td class="price-ref-price">{r.scope === 'cross-spec' ? '不单列' : `${refCurrency(r)}${r.price_min} ~ ${refCurrency(r)}${r.price_max}`}</td>
+                    <td class="price-ref-date">{formatDate(r.checked_at)}</td>
+                    <td class="price-ref-note">{r.note ?? '未标注'}</td>
+                  </tr>
+                  );
+                })}
+                {item.price_gaps.map((gap) => (
+                  <tr class="price-gap-row">
+                    <td>—</td>
+                    <td>{gap.spec}</td>
+                    <td class="price-scope-cell">未采集 · 不参与</td>
+                    <td class="price-ref-price">未采集</td>
+                    <td>—</td>
+                    <td class="price-ref-note">{gap.note ?? '未采集到公开价，留空不猜'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <p>平台参考价收集中，等待可核验的价格记录。同规格价见上方「同规格价与采集日期」。</p>
+        )}
+        {item.price_refs.length > 0 && (
+          <p class="price-src-disclosure">链接指向平台公开页面，仅供核对价格，不构成购买建议；本站不参与交易，也不收取佣金。</p>
+        )}
+        <p class="fine-print">每行只对应一个规格；「跨规格混合」行是采集页把多个规格放在同一条区间，无法拆分，因此不参与同规格价格带，也不据此合成新区间。「未采集」表示该规格没有可核验的公开价，不估价、不留空。{hasRumorRef && '标注"转述"的价格来自第三方比价/爆料页面，非本站直采，请以平台页面为准。'}</p>
+      </div>
+    </section>
+
+    <section class="item-section" aria-labelledby="source-title">
+      <div class="item-section-heading"><span class="section-number">10</span><h2 id="source-title">来源披露</h2></div>
+      <div class="item-section-content">
+        <p><strong>来源：{sourceLabels[item.source]}</strong></p>
+        <p>{sourceDescriptions[item.source]}</p>
+        <p class="fine-print">本站不参与交易，也不收取佣金；价格与来源链接仅供核对。</p>
+        <p class="fine-print">价格为采集日快照，随活动与会员权益变动，仅供比较参考。</p>
+      </div>
+    </section>

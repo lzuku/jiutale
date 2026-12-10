@@ -8,7 +8,7 @@ export interface SeedVotePlan {
 }
 
 /**
- * 编辑部内测样本（虚拟票）：一期用于呈现正常样本态，不是真实用户投票。
+ * 编辑部内测样本（虚拟票）：一期用于呈现正常样本态，不是真实用户表态。
  * 规则：sample=up+down；skip 不计入分母；样本 28–160，认可率 60%–92%；
  * 同品类不雷同；每件正反各 ≥3；不出现 95%+ 的完美数字。
  * 单品页会明确写出「本页 N 条表态中 M 条为内测样本」。
@@ -78,6 +78,97 @@ export const seedVotes: SeedVotePlan[] = [
   { slug: 'humidity-005', up: 21, down: 10, skip: 2 }, // 67.7%，防蛀片样本最小
   { slug: 'drink-005', up: 33, down: 12, skip: 3 }, // 73.3%，玻璃壶偏重
   { slug: 'utility-005', up: 29, down: 11, skip: 3 }, // 72.5%，8 件套工具箱
+  // v39 阶段 C：家纺布艺
+  { slug: 'jieliya-towel', up: 44, down: 11, skip: 4 }, // 80.0%，纯棉毛巾首选
+  { slug: 'jieliya-bath-towel', up: 40, down: 12, skip: 3 }, // 76.9%，浴巾克重更高
+  { slug: 'mercury-bedding', up: 36, down: 12, skip: 3 }, // 75.0%，四件套
+  { slug: 'fuanna-pillow', up: 34, down: 13, skip: 4 }, // 72.3%，枕芯偏软
+  { slug: 'mercury-summer-quilt', up: 30, down: 12, skip: 3 }, // 71.4%，夏凉被
+  { slug: 'dajiang-bath-mat', up: 27, down: 12, skip: 2 }, // 69.2%，吸水地垫
+  // v39 阶段 C：餐厨具
+  { slug: 'shibazi-cleaver', up: 42, down: 11, skip: 5 }, // 79.2%，切片刀首选
+  { slug: 'supor-stockpot', up: 38, down: 12, skip: 4 }, // 76.0%，汤锅
+  { slug: 'supor-wok', up: 33, down: 11, skip: 3 }, // 75.0%，不粘炒锅
+  { slug: 'songfa-tableware', up: 31, down: 12, skip: 2 }, // 72.1%，陶瓷餐具
+  { slug: 'ikea-korken-jar', up: 24, down: 10, skip: 2 }, // 70.6%，密封罐
+  { slug: 'tangzongkuai-board', up: 19, down: 9, skip: 2 }, // 67.9%，整竹砧板
+  // v39 阶段 C：小家电
+  { slug: 'midea-air-fryer', up: 45, down: 13, skip: 5 }, // 77.6%，空气炸锅首选
+  { slug: 'feike-hair-dryer', up: 36, down: 11, skip: 3 }, // 76.6%，大功率吹风机
+  { slug: 'midea-rice-cooker', up: 38, down: 13, skip: 4 }, // 74.5%，电饭煲
+  { slug: 'mijia-humidifier', up: 30, down: 11, skip: 3 }, // 73.2%，加湿器
+  { slug: 'raid-mosquito-liquid', up: 25, down: 11, skip: 2 }, // 69.4%，电蚊香液
+  { slug: 'philips-garment-steamer', up: 20, down: 10, skip: 2 }, // 66.7%，挂烫机
+  // v39 阶段 C：出行用品
+  { slug: 'tiantang-umbrella', up: 43, down: 11, skip: 4 }, // 79.6%，晴雨伞首选
+  { slug: '3m-earplugs', up: 37, down: 12, skip: 3 }, // 75.5%，隔音耳塞
+  { slug: '8h-neck-pillow', up: 29, down: 11, skip: 3 }, // 72.5%，U 型枕
+  { slug: '40000km-packing-cubes', up: 27, down: 11, skip: 2 }, // 71.1%，旅行分装袋
+  { slug: 'senssun-luggage-scale', up: 24, down: 10, skip: 2 }, // 70.6%，行李秤
+  { slug: 'jordan-judy-bottles', up: 21, down: 10, skip: 2 }, // 67.7%，分装瓶
+  // v39 阶段 C：现有品类补充
+  { slug: 'kao-bath-cleaner', up: 30, down: 11, skip: 3 }, // 73.2%，浴室清洁剂
+  { slug: 'mr-muscle-glass-cleaner', up: 26, down: 11, skip: 2 }, // 70.3%，玻璃清洁剂
+  { slug: 'muji-laundry-net', up: 17, down: 9, skip: 2 }, // 65.4%，洗衣网
+  { slug: 'ikea-drawer-divider', up: 19, down: 10, skip: 2 }, // 65.5%，抽屉分隔
+  { slug: '3m-scrub-sponge', up: 35, down: 12, skip: 3 }, // 74.5%，百洁布
+  { slug: 'miaojie-cling-wrap', up: 27, down: 11, skip: 2 }, // 71.1%，保鲜罩
+  { slug: 'lion-toothbrush', up: 32, down: 11, skip: 3 }, // 74.4%，软毛牙刷
+  { slug: 'laoguanjia-fridge-box', up: 37, down: 12, skip: 4 }, // 75.5%，冰箱除味盒
+  { slug: 'joybos-step-trash-can', up: 21, down: 10, skip: 2 }, // 67.7%，脚踏垃圾桶
+  { slug: 'locknlock-abf797', up: 34, down: 13, skip: 3 }, // 72.3%，运动水杯
+  { slug: 'nanfu-battery', up: 41, down: 12, skip: 4 }, // 77.4%，碱性电池
+  // 100 件阶段 C 第 1 批
+  { slug: 'kao-steam-eye-mask', up: 42, down: 17, skip: 4 }, // 71.2%，蒸汽眼罩
+  { slug: 'bluemoon-laundry-3kg', up: 58, down: 21, skip: 5 }, // 73.4%，3kg 洗衣液
+  { slug: 'joyoung-k15-f626', up: 47, down: 16, skip: 4 }, // 74.6%，基础电水壶
+  { slug: 'miaojie-cloth-5p', up: 66, down: 14, skip: 5 }, // 82.5%，棉柔抹布
+  { slug: 'safeguard-body-wash', up: 52, down: 19, skip: 4 }, // 73.2%，大瓶沐浴露
+  // v40 阶段 C：卫浴 / 照明 / 清洁电器 / 大家电
+  { slug: 'bath-001', up: 24, down: 12, skip: 3 }, // 66.7%，明装花洒
+  { slug: 'bath-002', up: 31, down: 13, skip: 4 }, // 70.5%，轻智能马桶
+  { slug: 'bath-003', up: 22, down: 10, skip: 2 }, // 68.8%，一进二出角阀
+  { slug: 'lighting-001', up: 26, down: 9, skip: 2 }, // 74.3%，Ra90 筒灯
+  { slug: 'clean-appliance-001', up: 38, down: 12, skip: 4 }, // 76.0%，扫拖机器人
+  { slug: 'clean-appliance-002', up: 30, down: 12, skip: 3 }, // 71.4%，洗地机
+  { slug: 'major-appliance-001', up: 27, down: 11, skip: 3 }, // 71.1%，60L 电热水器
+  { slug: 'major-appliance-002', up: 33, down: 12, skip: 4 }, // 73.3%，洗烘套装
+  // v41 阶段 C 收尾：照明补整灯、家纺补毛巾
+  { slug: 'lighting-002', up: 25, down: 9, skip: 3 }, // 73.5%，21–30W 吸顶灯
+  { slug: 'textiles-007', up: 27, down: 11, skip: 2 }, // 71.1%，95g 提锻毛巾
+  // v42 扩品第 1 批：卫浴 / 清洁电器 / 照明
+  { slug: 'bath-004', up: 28, down: 12, skip: 3 }, // 70.0%，单孔面盆龙头
+  { slug: 'bath-005', up: 24, down: 10, skip: 2 }, // 70.6%，不锈钢地漏
+  { slug: 'bath-006', up: 22, down: 11, skip: 3 }, // 66.7%，风暖浴霸
+  { slug: 'clean-appliance-003', up: 36, down: 12, skip: 4 }, // 75.0%，无线吸尘器
+  { slug: 'clean-appliance-004', up: 29, down: 11, skip: 3 }, // 72.5%，除螨仪
+  { slug: 'clean-appliance-005', up: 21, down: 10, skip: 2 }, // 67.7%，蒸汽拖把
+  { slug: 'clean-appliance-006', up: 33, down: 12, skip: 4 }, // 73.3%，空气净化器
+  { slug: 'lighting-003', up: 31, down: 10, skip: 3 }, // 75.6%，护眼台灯
+  { slug: 'lighting-004', up: 26, down: 11, skip: 2 }, // 70.3%，感应夜灯
+  { slug: 'lighting-005', up: 23, down: 10, skip: 2 }, // 69.7%，LED 球泡
+  // v43 扩品第 2 批：大家电 / 照明 / 厨房 / 用电 / 衣物护理
+  { slug: 'major-appliance-003', up: 34, down: 12, skip: 3 }, // 73.9%，1.5 匹挂机空调
+  { slug: 'major-appliance-004', up: 29, down: 10, skip: 2 }, // 74.4%，218 升三门冰箱
+  { slug: 'major-appliance-005', up: 24, down: 10, skip: 3 }, // 70.6%，10 公斤滚筒洗衣机
+  { slug: 'major-appliance-006', up: 22, down: 10, skip: 2 }, // 68.8%，16 升燃气热水器
+  { slug: 'lighting-006', up: 32, down: 11, skip: 3 }, // 74.4%，立式学习灯
+  { slug: 'kitchen-008', up: 38, down: 12, skip: 4 }, // 76.0%，3 层 100 抽 24 包抽纸
+  { slug: 'kitchen-009', up: 27, down: 10, skip: 2 }, // 73.0%，1kg 洗洁精
+  { slug: 'utility-007', up: 23, down: 10, skip: 2 }, // 69.7%，6 位 3 米插排
+  { slug: 'laundry-008', up: 25, down: 10, skip: 3 }, // 71.4%，5.2 斤柔顺剂
+  { slug: 'laundry-009', up: 24, down: 9, skip: 2 }, // 72.7%，20 个装不锈钢衣架
+  // v44 扩品第 3 批：个护 / 清洁 / 餐厨 / 饮水 / 出行 / 厨房 / 衣物护理
+  { slug: 'personal-008', up: 30, down: 12, skip: 3 }, // 71.4%，300g 抑菌洗手液
+  { slug: 'personal-009', up: 27, down: 11, skip: 2 }, // 71.1%，750ml 去屑洗发露
+  { slug: 'personal-010', up: 36, down: 13, skip: 4 }, // 73.5%，入门声波电动牙刷
+  { slug: 'personal-011', up: 22, down: 11, skip: 2 }, // 66.7%，三刀头电动剃须刀
+  { slug: 'cleaning-011', up: 33, down: 12, skip: 3 }, // 73.3%，旋转拖把带桶
+  { slug: 'cookware-007', up: 28, down: 11, skip: 2 }, // 71.8%，26cm 不粘煎锅
+  { slug: 'drink-008', up: 25, down: 10, skip: 3 }, // 71.4%，2.5L 气压保温壶
+  { slug: 'travel-008', up: 34, down: 12, skip: 3 }, // 73.9%，20 英寸登机箱
+  { slug: 'kitchen-010', up: 38, down: 13, skip: 4 }, // 74.5%，75 节厨房卷纸
+  { slug: 'laundry-010', up: 31, down: 12, skip: 3 }, // 72.1%，206g 透明皂
 ];
 
 export const seedVotesBySlug: Record<string, SeedVotePlan> = Object.fromEntries(

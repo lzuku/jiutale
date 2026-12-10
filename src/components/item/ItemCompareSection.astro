@@ -1,0 +1,97 @@
+---
+import { categoryLabels, formatDate, type getPriceHeadline, type Item, type ItemEntry } from '../../lib/items';
+
+interface Props {
+  item: Item;
+  price: ReturnType<typeof getPriceHeadline>;
+  pick: Item['editor_pick'];
+  peers: ItemEntry[];
+  peerTotal: number;
+  altPeers: ItemEntry[];
+  peerScore: (e: ItemEntry) => string | number;
+  peerTier: (e: ItemEntry) => string;
+  peerDiff: (e: ItemEntry) => string;
+}
+
+const { item, price, pick, peers, peerTotal, altPeers, peerScore, peerTier, peerDiff } = Astro.props;
+---
+
+    <section class="item-section" aria-labelledby="why-this-one-title">
+      <div class="item-section-heading"><span class="section-number">11</span><h2 id="why-this-one-title">同品类里为什么是它</h2></div>
+      <div class="item-section-content">
+        <p>以下只做站内已收录条目的同类对照，不引用站外候选池。</p>
+        {peers.length > 0 ? (
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">同品类其它条目</th><th scope="col">编辑打分</th><th scope="col">一句话差异</th></tr></thead>
+              <tbody>
+                {peers.map((peer) => (
+                  <tr>
+                    <td><a class="source-link" href={`/items/${peer.id}/`}>{peer.data.brand} {peer.data.name}</a>（{peerTier(peer)}）</td>
+                    <td>{peerScore(peer)} / 100</td>
+                    <td>{peerDiff(peer)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <p>本品类站内暂无其它已收录条目。</p>
+        )}
+        <p><strong>本件排位：</strong>{pick ? `本件排第 ${pick.category_rank} 位，理由：${pick.reasons[0]}` : '本件暂未进入本月首选，排序依据见方法论。'}</p>
+        <p><strong>同品类备选更适合谁：</strong>{altPeers.length > 0 ? altPeers.map((peer) => `${peer.data.brand} ${peer.data.name}（${peer.data.suitable_for}）`).join('；') : '本品类站内暂无备选记录。'}</p>
+        <p class="fine-print">本页对比基于站内已收录的 {peerTotal} 件；未收录的候选池暂无记录。</p>
+        <nav class="related-cats" aria-label="相关品类">
+          <span>相关品类：</span>
+          <a class="text-link" href={`/items/c/${item.category}/`}>{categoryLabels[item.category]}全部收录</a>
+          {Object.keys(categoryLabels)
+            .filter((key) => key !== item.category)
+            .slice(0, 3)
+            .map((key) => (
+              <a class="text-link" href={`/items/c/${key}/`}>{categoryLabels[key]}</a>
+            ))}
+        </nav>
+      </div>
+    </section>
+
+    <section class="item-section" aria-labelledby="comparison-title">
+      <div class="item-section-heading"><span class="section-number">12</span><h2 id="comparison-title">同价位对比表</h2></div>
+      <div class="item-section-content">
+        <p>以下用于确定后续横向核对方向，不代表已完成横评。</p>
+        <div class="table-wrap">
+          <table>
+
+            <thead><tr><th scope="col">对比对象</th><th scope="col">参考价格带</th><th scope="col">待核对事项</th></tr></thead>
+            <tbody>
+              <tr><td>{item.name}（本条）</td><td>{price ? `¥${price.text}（${price.scope}）` : '未采集'}</td><td>观察点：建立统一场景下的使用记录</td></tr>
+              {item.comparisons.map((comparison) => (
+                <tr><td>{comparison.name}</td><td>¥{comparison.price_range}</td><td>{comparison.note}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="item-section" aria-labelledby="countries-title">
+      <div class="item-section-heading"><span class="section-number">13</span><h2 id="countries-title">多国在售与推荐依据</h2></div>
+      <div class="item-section-content">
+        {item.countries.length > 0 ? (
+          <>
+            <p>以下为可核验的在售/陈列记录，按采集时间标注，不构成推荐结论。</p>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th scope="col">国家/地区</th><th scope="col">渠道与依据</th><th scope="col">采集时间</th></tr></thead>
+                <tbody>
+                  {item.countries.map((c) => <tr><td>{c.country}</td><td>{c.channel}</td><td>{c.as_of}</td></tr>)}
+                </tbody>
+              </table>
+            </div>
+          </>
+        ) : (
+          <p>在售来源核对中。我们正在核对这件商品在不同市场的上架情况。</p>
+        )}
+      </div>
+    </section>
+
+    <p class="fine-print item-signoff">编辑：就它了 · 数据核对：{formatDate(item.updated_at)} · 信息有误？<a href="/corrections/">提交纠错</a>，48 小时内核查并公开结果。</p>

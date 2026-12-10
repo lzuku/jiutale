@@ -1,0 +1,102 @@
+id: bath-003
+name: 一进二出角阀 4分
+brand: 九牧
+model: 74093-706/1B-1 一进二出 4分 黄铜
+model_note: 本页只锁 74093-706/1B-1 一进二出双控款；五只装 44098/74098 与单冷普通款不入头条。
+seo_title: 九牧 74093 角阀：50 元的一进二出双控款
+seo_description: 九牧 74093-706/1B-1 黄铜镀铬角阀，4 分口径、陶瓷阀芯、脱管自动止水、一进二出双控，适配马桶+喷枪两路。苏宁到手价 50 元，淘宝旗舰店 58.6 元。编辑列为卫浴备选（55 分）。
+category: bath
+price_scope: 74093-706/1B-1 单只 4分 一进二出
+test_duration: 30天
+suitable_for: 马桶旁要同时接马桶进水和喷枪、又不想再开一个出水口的人。
+unsuitable_for: 只需要普通单出水角阀，或管径是 6 分的老房。
+pros:
+  - 苏宁到手价 50 元、淘宝旗舰店 58.6 元，两处可核
+  - 黄铜镀铬 + 陶瓷阀芯，页面标脱管自动止水
+  - 一进二出双控，马桶与喷枪可共用一路进水
+cons:
+  - 4 分口径，6 分管路需另配转接
+  - 只有商品页参数，没有公开评分
+  - 单只价格高于普通角阀，凑数买并不便宜
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "九牧 44098/74098 角阀五只装", price_range: "229.90", note: "苏宁页面 229.90 元，5 只装折合 45.98 元/只，但是普通冷热款，不是一进二出" }
+  - { name: "九牧 74098 单冷角阀", price_range: "未采集", note: "同品牌单冷款，功能少于本条，未采集到同规格价格" }
+aliases: [角阀, 三角阀, 八字阀, 止水阀, 一进二出角阀, 九牧角阀]
+countries:
+  - { country: "中国", channel: "苏宁 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "九牧 74093-706/1B-1 一进二出 4分", scope: headline, price_min: 50, price_max: 50, checked_at: 2026-11-10, note: "苏宁品牌页标「到手价 50.00 元」，商品页写明迷你省空间、脱管自动止水" }
+  - { platform: "淘宝", spec: "九牧 74093-706/1B-1 一进二出 4分", scope: headline, price_min: 58.6, price_max: 58.6, checked_at: 2026-11-10, note: "九牧卫浴陶瓷旗舰店商品页 58.6 元，参数区标系列 74093-706/1B-1" }
+price_gaps:
+  - { spec: "单只重量与阀体铜含量", note: "两平台页面均未标注，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-10
+  score: 55
+  score_breakdown:
+    price_value:
+      score: 15
+      basis: "50–58.6 元/只，高于普通角阀，但一进二出双控省一个出水口，按「偏高但有额外价值」给 15 分"
+    durability:
+      score: 10
+      basis: "黄铜阀体 + 陶瓷阀芯来自页面描述，本站未实测，按规则封顶 10 分"
+    repurchase:
+      score: 20
+      basis: "角阀属耐用品，无耗材；漏水才需更换，长期成本可接受"
+    evidence:
+      score: 10
+      basis: "两个平台同型号价可核，但没有公开评分与评价数，按量表只给 10 分"
+  reasons:
+    - "50 元到手价，两平台同型号可核"
+    - "一进二出，马桶和喷枪共用一路"
+    - "脱管自动止水，陶瓷阀芯"
+  caveats:
+    - "只有 4 分口径"
+    - "无公开评分"
+updated_at: 2026-11-10
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://m.suning.com/brand/3246-456037-0.html"
+      checked_at: 2026-11-10
+      spec: "74093-706/1B-1 4分"
+      sample_basis: "品牌页标到手价 50.00 元，写迷你省空间、脱管自动止水、加长螺纹"
+      sample_note: "页面未展示评分与评价数"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: medium
+      key_points:
+        - "到手价 50.00 元"
+      note: "官方渠道价格，不作口碑方向判定"
+    - platform: "淘宝"
+      url: "https://pcdetail.taobao.com/ZjgxcXM0bWF2ZnR3WSszWHk5aEtoZz09.html"
+      checked_at: 2026-11-10
+      spec: "74093-706/1B-1 一进二出"
+      sample_basis: "商品页 58.6 元，参数区品牌 JOMOO/九牧、系列 74093-706/1B-1"
+      sample_note: "页面未展示评分与评价数"
+      stance: unclear
+      independence: independent
+      group: "淘宝"
+      confidence: medium
+      key_points:
+        - "58.6 元"
+      note: "旗舰店价格旁证，未展示评分"
+  summary:
+    - "苏宁到手价 50 元，淘宝 58.6 元"
+    - "一进二出、4 分、陶瓷阀芯"
+    - "两平台均无公开评分与评价数；京东本型号评价表头显示 5 分/0 条，判为无效"
+    - "未找到 T3 专业评测，独立运营方 2 个，未达 5 源目标"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-10
+review_log:
+  - date: 2026-11-10
+    note: 新增收录；价格取自苏宁品牌页与淘宝旗舰店商品页，未实测密封与开关寿命
+  - date: 2026-11-10
+    note: 试点补源未果：京东本型号评价数 0、淘宝相似型号 74094 不替代、关键词页触发验证码；如实保留 2 源

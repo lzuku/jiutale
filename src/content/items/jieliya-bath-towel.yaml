@@ -1,0 +1,110 @@
+id: textiles-002
+name: 纯棉浴巾 140×70cm
+brand: 洁丽雅
+model: 春日花语系列 100% 棉 10A 抑菌浴巾 140×70cm
+model_note: 本页只锁 140×70cm 单条；同品牌天山雪绒 60 支与儿童浴巾均不入头条。
+seo_title: 洁丽雅纯棉浴巾 140×70：70 元双平台同价
+seo_description: 洁丽雅春日花语 100% 棉浴巾，140×70cm 可裹身，10A 抑菌标注。天猫与京东同为 70 元，京东优评 97% 好评度。适合要品牌与抗菌标注的日常家用，编辑列为家纺布艺备选（77 分）。
+category: textiles
+price_scope: 140×70cm 单条
+test_duration: 30天
+suitable_for: 想买一条能裹住身体的纯棉浴巾、看重抗菌标注的人。
+unsuitable_for: 只按克重挑浴巾、或想用 30 元解决的人。
+pros:
+  - 天猫 70 元、京东 70 元，两个主渠道同价
+  - 140×70cm 可裹身，页面标 100% 棉与 10A 抑菌
+  - 京东优评该规格好评度 97%
+cons:
+  - 买家印象出现「有点起毛」「洗过后有点硬」
+  - 克重未标注，厚薄只能按评价判断
+  - 得物同款标 150 元，渠道价差超过一倍
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "三利 3442 浴巾 70×140cm 270g", price_range: "29.9", note: "同尺寸、明标 270g，价格不到洁丽雅一半，适合先看克重的人" }
+  - { name: "洁丽雅 天山雪绒 60 支浴巾", price_range: "109", note: "同品牌高支款，价格高 39 元，规格与本页不同" }
+aliases: [浴巾, 大毛巾, 洗澡巾, 洁丽雅浴巾, 纯棉浴巾, 抑菌浴巾]
+countries:
+  - { country: "中国", channel: "天猫 / 京东 / 得物在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "天猫", spec: "洁丽雅 春日花语 140×70cm 浴巾", scope: headline, price_min: 70.0, price_max: 70.0, checked_at: 2026-11-09, note: "识货聚合页记录天猫渠道 70 元" }
+  - { platform: "京东", spec: "洁丽雅 春日花语 140×70cm 浴巾", scope: headline, price_min: 70.0, price_max: 70.0, checked_at: 2026-11-09, note: "识货聚合页记录京东渠道 70 元" }
+  - { platform: "得物", spec: "洁丽雅 春日花语 140×70cm 浴巾", scope: same-spec, price_min: 150.0, price_max: 150.0, checked_at: 2026-11-09, note: "同规格但价差过大，不并入头条区间" }
+price_gaps:
+  - { spec: "克重", note: "商品页未标注，未采集" }
+  - { spec: "是否可烘干", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-09
+  score: 77
+  score_breakdown:
+    price_value:
+      score: 18
+      basis: "天猫与京东同为 70 元，比三利 270g 款贵 40 元，价格优势一般"
+    durability:
+      score: 19
+      basis: "100% 棉、140×70cm 常规厚度；评价提到起毛与洗后偏硬，耐久只能给中上"
+    repurchase:
+      score: 18
+      basis: "浴巾更换频率低于面巾，通常按年换，复购理由中等"
+    evidence:
+      score: 22
+      basis: "天猫、京东两个主渠道同规格同价，京东优评 97% 好评度，规格参数齐全"
+  reasons:
+    - "天猫与京东同为 70 元"
+    - "140×70cm 可裹身，标 10A 抑菌"
+    - "京东优评 97% 好评度"
+  caveats:
+    - "克重未标注"
+    - "评价提到起毛与偏硬"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "京东优评"
+      url: "http://yp.jd.com/15248213db05de0a67c79.html"
+      checked_at: 2026-11-09
+      spec: "洁丽雅 纯棉 10A 抗菌防螨 140×70cm 大浴巾"
+      sample_basis: "京东优评页显示该规格好评度 97%，买家印象含「有点起毛」「洗过后有点硬」"
+      stance: mixed
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "97% 好评度"
+        - "起毛、偏硬为高频负面印象"
+    - platform: "识货"
+      url: "https://m.shihuo.cn/page/supplierList/3079057563?id=8451798&sku_id=3079057563"
+      checked_at: 2026-11-09
+      spec: "洁丽雅 春日花语 140×70cm"
+      sample_basis: "页面汇总天猫 70 元、京东 70 元、得物 150 元"
+      stance: unclear
+      independence: independent
+      group: "识货"
+      confidence: medium
+      key_points:
+        - "双主渠道同价"
+      note: "比价聚合页，不作口碑方向判定"
+  divergences:
+    - topic: "洗后手感"
+      why: "好评集中在吸水和尺寸，负面印象集中在起毛与偏硬，可能与洗涤方式和水质有关"
+      confidence: medium
+      sides:
+        - platform: "京东优评"
+          claim: "吸水好、尺寸够大"
+          basis: "好评印象集中在吸水与包裹感"
+        - platform: "京东优评"
+          claim: "洗后有点硬、轻微起毛"
+          basis: "买家印象词条直接出现"
+  summary:
+    - "天猫 70 元、京东 70 元、得物 150 元"
+    - "京东优评 97% 好评度"
+    - "克重与烘干说明未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格与好评度为公开页面记录，未实测吸水量与掉毛

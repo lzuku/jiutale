@@ -1,0 +1,98 @@
+id: humidity-006
+name: 冰箱除味盒 140g×2
+brand: 老管家
+model: 冰箱除味剂 活性炭加茶多酚 140g×2 盒
+model_note: 本页只锁 140g×2；同系列 140g×3、120g×2 柚子香与 150g 椰壳炭不入头条。
+seo_title: 老管家冰箱除味盒 2 盒：14.06 元
+seo_description: 老管家冰箱除味剂 140g×2，活性炭加茶多酚。天猫超市 14.06 元、京东面价 18.8 元，京东 99% 好评、20 万+ 评价。适合冰箱轻微串味，编辑给 75 分。
+category: humidity
+price_scope: 140g×2 盒
+test_duration: 30天
+suitable_for: 冰箱有轻微串味、想低成本定期换的人。
+unsuitable_for: 重异味、或需要杀菌认证的场景。
+pros:
+  - 天猫超市 14.06 元，折 7.03 元/盒
+  - 活性炭加茶多酚双成分，页面标消臭保鲜
+  - 京东 99% 好评、20 万+ 人评价
+cons:
+  - 京东 2.9 元是首购秒杀价，并非常态
+  - 同品牌 120g、140g、150g 多规格混售，比价要锁 140g×2
+  - 单盒使用天数未标注
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "网易严选 冰箱除味剂 清新绿茶 160g", price_range: "12.97", note: "天猫超市 12.97 元单盒，容量更大，价格低 1.09 元" }
+  - { name: "蔬果园 冰箱除味剂 3 盒", price_range: "27.26", note: "天猫超市 27.26 元三盒，折 9.09 元/盒，比老管家贵" }
+aliases: [冰箱除味, 冰箱除味盒, 除味剂, 活性炭除味, 冰箱异味, 老管家]
+countries:
+  - { country: "中国", channel: "天猫超市 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "天猫", spec: "老管家 140g×2", scope: headline, price_min: 14.06, price_max: 14.8, checked_at: 2026-11-09, note: "88VIP 14.06 元，页面另标 14.80 元" }
+  - { platform: "京东", spec: "老管家 140g×2", scope: headline, price_min: 18.8, price_max: 18.8, checked_at: 2026-11-09, note: "面价 18.8 元，首购秒杀 2.9 元不并入区间" }
+price_gaps:
+  - { spec: "单盒使用天数", note: "页面未标注，未采集" }
+  - { spec: "吸附量检测数据", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-11-09
+  score: 75
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "14.06 元两盒，折 7.03 元/盒，低于蔬果园 9.09 元/盒"
+    durability:
+      score: 14
+      basis: "吸附式除味盒为持续消耗品，饱和后失效，页面未标使用天数"
+    repurchase:
+      score: 22
+      basis: "冰箱除味需按月换，属定期补货耗材"
+    evidence:
+      score: 17
+      basis: "天猫与京东两处同规格有价，京东 99% 好评、20 万+ 评价"
+  reasons:
+    - "天猫 14.06 元两盒"
+    - "活性炭加茶多酚"
+    - "京东 99% 好评、20 万+ 评价"
+  caveats:
+    - "京东 2.9 元为秒杀价"
+    - "使用天数未标"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://item.jd.com/100279484982.html"
+      checked_at: 2026-11-09
+      spec: "老管家 140g×2"
+      sample_basis: "商品页显示 20 万+ 人评价，好评率 99%"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: high
+      key_points:
+        - "99% 好评率"
+        - "20 万+ 评价"
+    - platform: "天猫超市"
+      url: "https://zhekou.manmanbuy.com/m/tag/bingxiangchuweiji"
+      checked_at: 2026-11-09
+      spec: "老管家 140g×2"
+      sample_basis: "页面记录 14.06 元（88VIP）与 10 万+ 人付款"
+      stance: unclear
+      independence: independent
+      group: "阿里巴巴"
+      confidence: medium
+      key_points:
+        - "10 万+ 人付款"
+      note: "价格与销量旁证"
+  summary:
+    - "天猫 14.06 元、京东面价 18.8 元"
+    - "140g×2，活性炭加茶多酚"
+    - "使用天数与吸附量未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测除味持续天数

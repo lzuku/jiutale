@@ -1,0 +1,104 @@
+id: cleaning-011
+name: 双驱动旋转拖把套装
+brand: 美丽雅
+model: 40cm 带桶 2 拖头
+model_note: 本页只锁 40cm 桶 + 2 个拖头的基础套装；绿行星五拖布版与免手洗平板款不入头条。
+seo_title: 美丽雅旋转拖把 40cm：101 元的免手洗套装
+seo_description: 美丽雅双驱动旋转拖把套装，40cm 桶、2 个拖头，免手洗甩干。京东自营约 101.05 元（需 PLUS），1688 一套起订 76.44 元。编辑列清洁工具备选（67 分）。
+category: cleaning
+price_scope: 40cm 桶 + 2 拖头
+test_duration: 30天
+suitable_for: 家里地面以瓷砖、木地板为主，想省手洗拖布步骤的人。
+unsuitable_for: 需要蒸汽杀菌、或只想买替换拖头的人。
+pros:
+  - 京东自营约 101.05 元，双驱动甩干省力
+  - 1688 一套起订 76.44 元，可作价格下限参考
+  - 2 个拖头可轮换，桶身 40cm 覆盖常规户型
+cons:
+  - 101.05 元需京东 PLUS，普通用户到手价更高
+  - 旋转桶占地方，小卫生间收纳不便
+  - 未找到同型号第三方耐用性实测
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "美丽雅 绿行星旋转拖把 40cm 共 5 张拖布", price_range: "229.00", note: "京东 229 元、券后 189 元，拖布更多，属另一系列" }
+  - { name: "美丽雅 乐动旋转拖把 双拖头", price_range: "22.90", note: "淘宝 22.90 元为无桶替换装，与本条带桶套装不可直接比价" }
+aliases: [拖把, 旋转拖把, 免手洗拖把, 拖把桶, 美丽雅拖把, 甩水拖把]
+countries:
+  - { country: "中国", channel: "京东 / 1688 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "40cm 带桶 2 拖头", scope: headline, price_min: 101.05, price_max: 101.05, checked_at: 2026-11-11, note: "慢慢买记录京东自营 101.05 元（需京东 PLUS），2026-11-10 抓取" }
+  - { platform: "1688", spec: "40cm 带桶 2 拖头", scope: same-spec, price_min: 76.44, price_max: 76.44, checked_at: 2026-11-11, note: "1688 一套起订 76.44 元，批发渠道" }
+price_gaps:
+  - { spec: "苏宁 / 天猫同规格", note: "苏宁与天猫未找到 40cm 带桶套装明码价，保持两源" }
+  - { spec: "耐用性实测", note: "未见同型号第三方甩干与杆体耐用实测，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-11-11
+  score: 67
+  score_breakdown:
+    price_value:
+      score: 19
+      basis: "101 元带桶套装处同档中位，1688 76 元可印证下限，给 19 分"
+    durability:
+      score: 16
+      basis: "桶体与杆体为塑料加不锈钢，拖头可换，无拆解数据，给 16 分"
+    repurchase:
+      score: 17
+      basis: "桶体可用数年，拖头半年到一年更换，属中低频复购"
+    evidence:
+      score: 15
+      basis: "京东与 1688 两个运营方可核，缺第三方实测与评价样本，给 15 分"
+  reasons:
+    - "约 101 元，40cm 带桶双驱动"
+    - "2 拖头可轮换"
+  caveats:
+    - "需 PLUS 才有 101 元"
+    - "桶体占空间"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://zhekou.manmanbuy.com/m/tag/tuobataozhuang"
+      checked_at: 2026-11-11
+      spec: "40cm 带桶 2 拖头"
+      sample_basis: "慢慢买记录京东自营 101.05 元，需京东 PLUS"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "101.05 元"
+        - "需 PLUS"
+      note: "比价页转述，未进入商详核对"
+    - platform: "1688"
+      url: "https://s.1688.com/kq/-C3C0C0F6D1C5D0FDD7AACDCFB0D1.html"
+      checked_at: 2026-11-11
+      spec: "40cm 带桶 2 拖头"
+      sample_basis: "1688 列表显示一套起订 76.44 元，另有 59 元报价"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "1688"
+      confidence: low
+      key_points:
+        - "76.44 元一套起订"
+      note: "批发平台报价，仅作价格旁证"
+  summary:
+    - "京东自营约 101.05 元（需 PLUS）"
+    - "1688 一套起订 76.44 元"
+    - "1688 为批发渠道不计运营方，零售运营方 1 个，证据等级 C"
+    - "2026-11-12 已检索苏宁/天猫，未找到同规格第三独立来源"
+    - "未找到第三方耐用性实测"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自慢慢买与 1688 列表页，未实测甩干效果与杆体强度
+  - date: 2026-11-12
+    note: 补第二运营方复核：淘宝 208 元未标 2 个拖头，京东 21.31 元不带桶；已检索未找到 40cm 带桶 2 头同套装，维持 C 级

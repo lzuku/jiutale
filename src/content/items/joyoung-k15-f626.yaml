@@ -1,0 +1,98 @@
+id: drink-007
+name: K15-F626 电水壶 1.5L
+brand: 九阳
+model: K15-F626 电热水壶 1.5L 双层防烫 304 不锈钢
+model_note: 本页只锁 K15-F626 1.5L；九阳同容量还有 K15FD-W112 等型号，价格不并入头条。
+seo_title: 九阳 K15-F626 电水壶 1.5L：54.9 元起
+seo_description: 九阳 K15-F626 电水壶，1.5L、304 不锈钢内胆、双层防烫，淘宝 54.90 元、苏宁 89.00 元。适合两口之家日常烧水，编辑列为饮水备选（60 分）。
+category: drink
+price_scope: K15-F626 1.5L
+test_duration: 30天
+suitable_for: 两口之家、想买一只基础款电水壶、看重双层防烫的人。
+unsuitable_for: 需要保温或控温、以及要一次烧 2L 以上的人。
+pros:
+  - 淘宝 54.90 元，1.5L 基础款里价格低
+  - 304 不锈钢内胆，双层防烫
+  - 自动断电，日常烧水够用
+cons:
+  - 苏宁 89.00 元，与淘宝价差 34 元
+  - 无保温、无控温，只能烧开
+  - 只有一家苏宁商家页标 100% 好评率，评价量不明
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "美的 MK-SH15 电水壶 1.5L", price_range: "已收录", note: "同为 1.5L 基础电水壶，区别在品牌与渠道价" }
+  - { name: "碧然德 滤水壶", price_range: "已收录", note: "滤水壶负责过滤，电水壶负责烧开，常配合使用" }
+aliases: [电水壶, 烧水壶, 开水壶, 九阳电水壶, 304电水壶, 双层防烫]
+countries:
+  - { country: "中国", channel: "淘宝 / 苏宁在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "淘宝", spec: "Joyoung/九阳 K15-F626 1.5L", scope: headline, price_min: 54.90, price_max: 54.90, checked_at: 2026-11-10, note: "小家电集采之家商品页 54.90 元，9 人付款" }
+  - { platform: "苏宁易购", spec: "九阳 K15-F626 1.5L 蓝色萌宠", scope: headline, price_min: 89.00, price_max: 89.00, checked_at: 2026-11-10, note: "苏宁商家页 89.00 元，标注好评率 100%，评价量未显示" }
+  - { platform: "苏宁易购", spec: "九阳 K15-F626 1.5L", scope: same-spec, price_min: 62.40, price_max: 62.40, checked_at: 2026-11-10, note: "同一型号另一商家 62.40 元，说明 89 元并非最低渠道价" }
+price_gaps:
+  - { spec: "K15-F626 京东自营当前价", note: "未采集，京东商品页价格未渲染" }
+  - { spec: "实测烧水时间与壶身温度", note: "本站未实测，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 8
+  decided_at: 2026-11-10
+  score: 60
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "1.5L 单只 54.90–89.00 元，基础款电水壶常态区间内，按持平给 20 分"
+    durability:
+      score: 10
+      basis: "家电耐久需长期通电使用才能判断；本站未实测，按打分规则封顶 10 分"
+    repurchase:
+      score: 15
+      basis: "电水壶属耐用品，正常使用寿命长，复购频率低，给 15 分"
+    evidence:
+      score: 15
+      basis: "两个平台同型号价可核，苏宁有商家标 100% 好评率但无评价量，按单一好评率给 15 分"
+  reasons:
+    - "淘宝 54.90 元，1.5L 基础款低价"
+    - "304 不锈钢内胆 + 双层防烫"
+    - "自动断电，操作简单"
+  caveats:
+    - "两平台价差 34 元，89 元不是最低渠道价"
+    - "无保温与控温"
+updated_at: 2026-11-10
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/sellers/126964277.html"
+      checked_at: 2026-11-10
+      spec: "K15-F626 1.5L"
+      sample_basis: "商家页标注好评率 100%，未显示评价条数"
+      stance: pro
+      independence: independent
+      group: "苏宁"
+      confidence: low
+      key_points:
+        - "好评率 100%（无评价量）"
+      note: "好评率缺少评价量支撑，只能作弱旁证"
+    - platform: "淘宝"
+      checked_at: 2026-11-10
+      spec: "K15-F626 1.5L"
+      sample_basis: "商品列表显示 54.90 元、9 人付款，未展示评分"
+      stance: unclear
+      independence: independent
+      group: "淘宝"
+      confidence: low
+      key_points:
+        - "54.90 元"
+      note: "仅价格证据，不作口碑方向判定；未找到可公开核对的页面（2026-11-12 复核）"
+  summary:
+    - "淘宝 54.90 元，苏宁 89.00 元"
+    - "苏宁商家页 100% 好评率，无评价量"
+    - "未实测烧水时间与壶身温度"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-10
+review_log:
+  - date: 2026-11-10
+    note: 新增收录；价格为两平台商品页快照，未实测烧水与防烫表现

@@ -1,0 +1,108 @@
+id: personal-010
+name: 声波电动牙刷 HX3216
+brand: 飞利浦
+model: HX3216/01 白色
+model_note: 本页只锁 HX3216/01 单手柄单刷头；HX3216/13 湖蓝、HX3216/31 薄荷绿为配色差异，HX3226 为另一型号。
+seo_title: 飞利浦 HX3216 电动牙刷：149 元起的基础声波款
+seo_description: 飞利浦 Sonicare Elite+ HX3216/01 声波电动牙刷，单一模式、2 分钟计时，京东比价 149 元、官方建议零售价 219 元。适合从手动牙刷过渡。编辑列个护备选（67 分）。
+category: personal
+price_scope: HX3216/01 单手柄 + 1 刷头
+test_duration: 30天
+suitable_for: 第一次用电动牙刷、预算两百元以内、只要基础清洁的人。
+unsuitable_for: 需要多档模式、压力感应或牙龈护理模式的人。
+pros:
+  - 京东比价 149 元，官方建议零售价 219 元，价差可核
+  - 单一模式 + 2 分钟计时，上手没有学习成本
+  - 感应充电，官方标称续航约 10 天
+cons:
+  - 只有一种清洁模式，没有敏感/美白档
+  - 刷头是长期耗材，原装刷头单价不低
+  - 149 元来自比价页转述，未进入京东商详核对
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "飞利浦 HX3226", price_range: "160.00", note: "淘宝列表 160 元，型号更高一档，与本条不可直接比价" }
+  - { name: "飞利浦 HX3216/31 薄荷绿", price_range: "130.00", note: "苏宁专卖店价格区间 130 元起，为配色差异版本，未入头条" }
+aliases: [电动牙刷, 声波牙刷, 飞利浦牙刷, 飞利浦电动牙刷, HX3216, 入门电动牙刷]
+countries:
+  - { country: "中国", channel: "京东 / 苏宁 / 飞利浦官网在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "HX3216/01 单手柄", scope: headline, price_min: 149, price_max: 149, checked_at: 2026-11-11, note: "ZOL 全网比价记录京东 149 元，未进入京东商详复核" }
+  - { platform: "飞利浦官网", spec: "HX3216/01 单手柄", scope: same-spec, price_min: 219, price_max: 219, checked_at: 2026-11-11, note: "官方建议零售价 219 元，非成交价" }
+  - { platform: "苏宁易购", spec: "HX3216/31 薄荷绿", scope: other-model, price_min: 130, price_max: 130, checked_at: 2026-11-11, note: "苏宁专卖店价格区间 130 元起，配色不同" }
+price_gaps:
+  - { spec: "HX3216/01 第二运营方", note: "苏宁只有 /31 配色报价，京东仅比价页转述，未采到第二处同配色明码价" }
+  - { spec: "刷头更换成本", note: "原装刷头单价未采集，长期成本无法核算" }
+editor_pick:
+  tier: alternative
+  category_rank: 7
+  decided_at: 2026-11-11
+  score: 67
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "149 元低于官方 219 元建议价，处入门声波款低位，给 20 分"
+    durability:
+      score: 16
+      basis: "机身感应充电、无机械按键，官方标称续航 10 天，未拆机，封顶 16 分"
+    repurchase:
+      score: 16
+      basis: "机身可用数年，刷头每三个月更换，属低频整机复购"
+    evidence:
+      score: 15
+      basis: "官网建议价与比价页京东价可交叉，但缺少商详与评价样本，给 15 分"
+  reasons:
+    - "149 元，入门声波款"
+    - "单模式 + 2 分钟计时"
+    - "官方建议价 219 元可对照"
+  caveats:
+    - "京东价来自比价页"
+    - "刷头为持续耗材"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "飞利浦官网"
+      url: "https://www.philips.com.cn/c-p/HX3216_01/elite-plus-sonic-electric-toothbrush/overview"
+      checked_at: 2026-11-11
+      spec: "HX3216/01"
+      sample_basis: "官网标注建议零售价 219 元，含 1 种模式、1 个刷头"
+      sample_note: "官方参数页，无用户评价样本"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "飞利浦官网"
+      confidence: high
+      key_points:
+        - "建议零售价 219 元"
+        - "1 种模式"
+      note: "官方参数与建议价，不构成口碑证据"
+    - platform: "ZOL 中关村在线"
+      url: "https://wap.zol.com.cn/1372/1371130/extraprice_9999.html"
+      checked_at: 2026-11-11
+      spec: "HX3216/01"
+      sample_basis: "比价页记录京东 149 元，参考价区间 159–169 元"
+      tier: "T3"
+      stance: unclear
+      independence: independent
+      group: "ZOL"
+      confidence: medium
+      key_points:
+        - "京东 149 元"
+        - "参考价 159–169 元"
+      note: "第三方比价转述，未进入商详复核"
+  summary:
+    - "官方建议零售价 219 元"
+    - "京东比价 149 元"
+    - "苏宁仅有 /31 配色 130 元起"
+    - "独立运营方 1 个（京东），证据等级 C"
+    - "2026-11-12 已检索天猫/1688/苏宁，未找到同配色第三独立来源"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自官网建议价与 ZOL 比价页，未实测清洁效果与续航
+  - date: 2026-11-12
+    note: 补第二运营方复核：飞利浦官网 HX3216/01 只给建议零售价 219 元，淘宝 HX3216/HX3226 混列 155 元未锁版本；已检索未找到可确认同型号成交价，维持 C 级

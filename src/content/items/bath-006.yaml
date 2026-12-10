@@ -1,0 +1,96 @@
+id: bath-006
+name: 风暖浴霸 S10M
+brand: 奥普
+model: S10M 2800W 无线遥控
+model_note: 本页只锁 S10M 风暖款；G10 与灯暖款不入头条。
+seo_title: 奥普 S10M 风暖浴霸：599 元的摆页款
+seo_description: 奥普 S10M 风暖浴霸，吸顶嵌入式，2800W 强弱两档、长摆页广角送风、180m³/h 换气、无线遥控并支持小爱语音，整机 3 年质保。苏宁 599 元，京东同型号含国补 361.42 元（11-10），两处页面均 0 条评价。编辑列为卫浴备选（55 分）。
+category: bath
+price_scope: S10M 风暖 单机
+test_duration: 30天
+suitable_for: 有集成吊顶、想换掉灯暖浴霸、需要遥控与换气的人。
+unsuitable_for: 没有吊顶预留位，或需要照明主灯的人。
+pros:
+  - 苏宁 599 元，属风暖浴霸入门价位
+  - 强弱两档 + 长摆页，页面标 180m³/h 换气
+  - 无线遥控 + 小爱语音，整机 3 年质保
+cons:
+  - 页面 0 条评价，没有评分可核
+  - 京东 361.42 元是含国补到手价，非日常面价
+  - 吸顶嵌入式，需要吊顶开孔与预留线路
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "奥普 G10 风暖浴霸", price_range: "1398", note: "淘宝旗舰店 1398 元，定位高于本条" }
+  - { name: "奥普 S10M 京东含国补价", price_range: "361.42", note: "11-10 慢慢买记录，京东活动价含国补后 361.42 元，同型号 2800W 遥控" }
+aliases: [浴霸, 风暖浴霸, 集成吊顶浴霸, 奥普浴霸, 浴室取暖器, 暖风机]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "奥普 S10M 风暖 单机", scope: headline, price_min: 599, price_max: 599, checked_at: 2026-11-11, note: "苏宁页面 599.00 元，参数列吸顶嵌入式、整机 3 年质保，评价 0 条" }
+  - { platform: "京东（经慢慢买）", spec: "奥普 S10M 遥控 2800W 大功率", scope: same-spec, price_min: 361.42, price_max: 361.42, checked_at: 2026-11-12, note: "慢慢买 11-10 19:32 记录京东活动价，含国补后 361.42 元；同型号 S10M、2800W、遥控，未标是否含安装辅材" }
+price_gaps:
+  - { spec: "京东日常面价", note: "只采到 11-10 含国补到手价 361.42 元，页面面价与是否需领券未记录" }
+  - { spec: "淘宝 S10M 同规格价", note: "2026-11-12 复核：淘宝列表页 S10M 报价 998 元与 1198 元，均未标功率与套装内容，无法确认与苏宁 2800W 同规格，未采信" }
+  - { spec: "商品评分", note: "苏宁该商品 0 条评价，未取到评分" }
+  - { spec: "实际升温时间与噪音", note: "页面未给测试条件与数值，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-11
+  score: 55
+  score_breakdown:
+    price_value:
+      score: 15
+      basis: "599 元落在风暖浴霸入门价位，但只有单平台价、无法横向对照，给 15 分"
+    durability:
+      score: 10
+      basis: "3 年质保来自页面，本站未实测，按规则封顶 10 分"
+    repurchase:
+      score: 20
+      basis: "浴霸属耐用品，无固定耗材，长期只需清洁与检修"
+    evidence:
+      score: 10
+      basis: "苏宁 599 元与京东 361.42 元（含国补）两个价格来源，但两处均 0 条评价，按「无评分样本」档给 10 分"
+  reasons:
+    - "599 元，风暖入门价"
+    - "长摆页 + 180m³/h 换气"
+    - "遥控与小爱语音，3 年质保"
+  caveats:
+    - "0 条评价，无评分"
+    - "京东当前价未复核"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://www.suning.com/item/0000000000/12439875790.html"
+      checked_at: 2026-11-11
+      spec: "奥普 S10M 风暖"
+      sample_basis: "商品页 599.00 元，参数列吸顶嵌入式、智能 App/遥控/触摸控制、3 年质保，评价 0 条"
+      sample_note: "页面未展示评分与评价方向，只有 0 条评价"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "599.00 元"
+        - "评价 0 条"
+      note: "官方渠道价格与参数，不作口碑方向判定"
+  summary:
+    - "苏宁 599 元"
+    - "京东 S10M 遥控 2800W 含国补 361.42 元（11-10 记录）"
+    - "吸顶嵌入式，强弱两档，180m³/h 换气"
+    - "页面 0 条评价，无评分；两个运营方均无评分样本"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁页面，京东历史价过旧未采用，未实测升温与噪音
+  - date: 2026-11-12
+    note: 补第二运营方复核：淘宝有 S10M 报价但未标功率与套装，无法确认同规格；京东当前价仍未复核，维持 C 级
+  - date: 2026-11-12
+    note: 补京东同规格价：慢慢买 11-10 记录 S10M 遥控 2800W 含国补 361.42 元，第二运营方成立；两处均无评分，等级仍 C

@@ -15,8 +15,27 @@ const items = defineCollection({
     seo_title: z.string().optional(),
     /** 单品页 SEO 描述：逐条手写，写清是什么、适合谁、价格与编辑结论 */
     seo_description: z.string().optional(),
-    category: z.enum(['cleaning', 'laundry', 'storage', 'kitchen', 'fresh', 'personal', 'humidity', 'waste', 'drink', 'utility']),
-    /** 头条价格带的采集口径：只覆盖这一个规格，默认与 model 相同 */
+    category: z.enum([
+      'cleaning',
+      'laundry',
+      'storage',
+      'kitchen',
+      'fresh',
+      'personal',
+      'humidity',
+      'waste',
+      'drink',
+      'utility',
+      'textiles',
+      'cookware',
+      'appliance',
+      'travel',
+      'bath',
+      'lighting',
+      'clean-appliance',
+      'major-appliance',
+    ]),
+    /** 同规格价格带的采集口径：只覆盖这一个规格，默认与 model 相同 */
     price_scope: z.string().optional(),
     test_duration: z.string(),
     suitable_for: z.string(),
@@ -47,7 +66,7 @@ const items = defineCollection({
     price_refs: z.array(z.object({
       platform: z.string(),
       spec: z.string(),
-      /** headline=参与头条价格带（同规格）；same-spec=同规格但币种/口径不入头条；cross-spec=跨规格混合，不合成区间；other-model=非同型号 */
+      /** headline=参与同规格价格带（同规格）；same-spec=同规格但币种/口径不入头条；cross-spec=跨规格混合，不合成区间；other-model=非同型号 */
       scope: z.enum(['headline', 'same-spec', 'other-pack', 'cross-spec', 'other-model']).default('same-spec'),
       price_min: z.number().nonnegative(),
       price_max: z.number().nonnegative(),
@@ -79,6 +98,12 @@ const items = defineCollection({
         group: z.string().optional(),
         /** 规格/型号，用于避免跨规格合并评分 */
         spec: z.string().optional(),
+        /** 来源层级 T1–T4（见 launch/来源披露规范.md）；缺省时按平台映射推断 */
+        tier: z.enum(['T1', 'T2', 'T3', 'T4']).optional(),
+        /** 是否激励评价：yes/no/unknown；缺省时页面显示「未标注」 */
+        incentivized: z.enum(['yes', 'no', 'unknown']).optional(),
+        /** 样本口径补充说明；缺省时页面显示「未采集」 */
+        sample_note: z.string().min(1).optional(),
         confidence: z.enum(['high', 'medium', 'low']).optional(),
         key_points: z.array(z.string()).default([]),
         note: z.string().optional(),

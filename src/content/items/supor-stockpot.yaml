@@ -1,0 +1,100 @@
+id: cookware-004
+name: 304 不锈钢汤锅 20cm
+brand: 苏泊尔
+model: 小红圈 304 不锈钢汤锅 ST20H1 20cm 复底
+model_note: 本页只锁 ST20H1 20cm；同品牌 316L 双耳汤锅与带蒸格款不入头条。
+seo_title: 苏泊尔 ST20H1 汤锅 20cm：52 元起
+seo_description: 苏泊尔小红圈 ST20H1 304 不锈钢汤锅，20cm 三层复底，燃气灶与电磁炉通用。苏宁 79 元、淘宝 52 元、1688 64.6 元。适合 1–2 人煮面炖汤，编辑列为餐厨具备选（76 分）。
+category: cookware
+price_scope: ST20H1 20cm
+test_duration: 30天
+suitable_for: 1–2 人家庭煮面、炖汤，想用不挑炉具的不锈钢锅的人。
+unsuitable_for: 需要大容量、要蒸格，或只想买不粘锅的人。
+pros:
+  - 苏宁 79 元、淘宝 52 元、1688 64.6 元
+  - 304 不锈钢加钢铝钢三层复底，燃气与电磁炉通用
+  - 20cm 口径，官网参数写明复底结构
+cons:
+  - 京东自营同型号价未采集
+  - 容量升数与锅深未标注
+  - 苏宁好评率 100% 来自单店，评价数未显示
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "双立人 不锈钢深烧锅 20cm", price_range: "307", note: "同为 20cm 不锈钢锅，京东 307 元，价格接近四倍" }
+  - { name: "苏泊尔 316L 双耳汤锅 20cm", price_range: "107.89", note: "同为 20cm，316L 材质，天猫超市 107.89 元，贵约 30 元" }
+aliases: [汤锅, 不锈钢锅, 奶锅, 苏泊尔汤锅, 20cm汤锅, 复底锅]
+countries:
+  - { country: "中国", channel: "苏宁 / 淘宝 / 1688在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁", spec: "苏泊尔 ST20H1 20cm", scope: headline, price_min: 79.0, price_max: 79.0, checked_at: 2026-11-09, note: "苏宁专营店标价 79 元" }
+  - { platform: "淘宝", spec: "苏泊尔 ST20H1 20cm", scope: headline, price_min: 52.0, price_max: 52.0, checked_at: 2026-11-09, note: "淘宝渠道 52 元" }
+  - { platform: "1688", spec: "苏泊尔 ST20H1 20cm", scope: headline, price_min: 64.6, price_max: 64.6, checked_at: 2026-11-09, note: "1688 批发价 64.6 元" }
+price_gaps:
+  - { spec: "容量升数与锅深", note: "页面未标注，未采集" }
+  - { spec: "锅体重量", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-11-09
+  score: 76
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "52–79 元买到 20cm 304 复底锅，远低于双立人 307 元与 316L 款 107.89 元"
+    durability:
+      score: 21
+      basis: "304 不锈钢加三层复底，无涂层可长期使用，锅底受热均匀性依赖复底工艺"
+    repurchase:
+      score: 15
+      basis: "汤锅属多年使用，家庭通常一两只，复购频率低"
+    evidence:
+      score: 18
+      basis: "苏宁、淘宝、1688 三处同型号有价，但京东自营缺价，评价数不足"
+  reasons:
+    - "苏宁 79 元、淘宝 52 元"
+    - "304 不锈钢三层复底"
+    - "20cm，燃气与电磁炉通用"
+  caveats:
+    - "容量升数未标注"
+    - "京东自营价缺"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "苏宁"
+      url: "https://www.suning.com/item/0070226792/12350691331.html"
+      checked_at: 2026-11-09
+      spec: "苏泊尔 ST20H1 20cm"
+      sample_basis: "专营店页面显示 79 元与店铺好评率 100%，评价数未显示"
+      stance: pro
+      independence: independent
+      group: "苏宁"
+      confidence: low
+      key_points:
+        - "店铺好评率 100%"
+      note: "单店好评率，代表性有限"
+    - platform: "苏泊尔官网"
+      url: "https://www.supor.com.cn/product/index/7/17.html"
+      checked_at: 2026-11-09
+      spec: "苏泊尔 ST20H1"
+      sample_basis: "官网产品页写明 20cm、304 不锈钢、钢铝钢三层复底"
+      stance: unclear
+      independence: independent
+      group: "苏泊尔"
+      confidence: high
+      key_points:
+        - "304 不锈钢"
+        - "三层复底"
+      note: "官方参数，不作口碑方向判定"
+  summary:
+    - "苏宁 79 元、淘宝 52 元、1688 64.6 元"
+    - "304 不锈钢三层复底，官网参数确认"
+    - "容量升数与重量未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测导热均匀性与手柄温度

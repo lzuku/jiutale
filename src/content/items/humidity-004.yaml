@@ -28,14 +28,14 @@ countries:
 price_refs:
   - { platform: "天猫", spec: "绿之源 360 升级版活性炭 12kg", scope: headline, price_min: 98.02, price_max: 98.02, checked_at: 2026-11-05, note: "慢慢买记录天猫旗舰店 98.02 元/件，需 88VIP 消费券且 2 件起" }
   - { platform: "京东", spec: "绿之源 360 升级版活性炭 12kg", scope: headline, price_min: 153.9, price_max: 153.9, checked_at: 2026-11-06, note: "慢慢买品牌页记录京东 153.9 元，未标注是否需券" }
-  - { platform: "京东", spec: "绿之源 活性炭 12kg 360", scope: same-spec, price_min: 71.9, price_max: 71.9, checked_at: 2026-03-31, note: "历史低价记录 71.9 元，含首购优惠；已过期，仅作波动参考" }
   - { platform: "苏宁", spec: "绿之源 净化王改性活性炭 1kg×10 盒", scope: cross-spec, price_min: 198.8, price_max: 198.8, checked_at: 2026-11-06, note: "1kg×10 盒/箱，非 12kg 炭包，不入头条" }
 price_gaps:
   - { spec: "12kg 官方建议零售价", note: "未在检索结果中给出，未采集" }
+  - { spec: "12kg 同规格历史低价复核", note: "2026-03-31 的 71.9 元（含首购优惠）已超 90 天，移出价格表；当前同规格价以天猫 98.02 / 京东 153.9 为准" }
   - { spec: "碘值或比表面积", note: "品牌页面未给出，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 4
+  category_rank: 5
   decided_at: 2026-11-06
   score: 66
   score_breakdown:
@@ -50,7 +50,7 @@ editor_pick:
       basis: "新房除味属阶段性需求，复购周期长；12kg 一次覆盖多房间"
     evidence:
       score: 19
-      basis: "京东 99% 好评度 + 京东/天猫两个渠道价；独立运营方 2 个，证据 A 级"
+      basis: "京东 99% 好评度 + 京东/天猫两个渠道价；独立运营方 2 个，证据 B 级"
   reasons:
     - "12kg 大箱，柜子、抽屉、新车都能分装"
     - "京东优评 99%，买家印象集中在吸力与除味"
@@ -85,7 +85,7 @@ reputation:
       confidence: low
       key_points:
         - "凑单价 98.02 元/件"
-      note: "仅价格，不计入口碑方向"
+      note: "仅价格，不计入口碑方向；未找到可公开核对的页面（2026-11-12 复核）"
     - platform: "京东"
       checked_at: 2026-11-06
       spec: "绿之源 360 升级版活性炭 12kg"
@@ -97,7 +97,7 @@ reputation:
       key_points:
         - "当前 153.9 元"
         - "历史低价 71.9 元"
-      note: "仅价格，不计入口碑方向"
+      note: "仅价格，不计入口碑方向；未找到可公开核对的页面（2026-11-12 复核）"
   summary:
     - "天猫凑单 98.02 元、京东 153.9 元，价差近 56 元"
     - "京东优评 99%，但评价总数不可见"

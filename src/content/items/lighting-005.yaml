@@ -1,0 +1,90 @@
+id: lighting-005
+name: LED 球泡 9W E27
+brand: 欧普照明
+model: 9W E27 三色调光
+model_note: 本页只锁 9W E27 三色调光款；3W、5W 与 E14 小螺口不入头条。
+seo_title: 欧普 9W LED 球泡：15.5 元的 E27 三色款
+seo_description: 欧普照明 9W LED 球泡，E27 大螺口、三色调光、自然光 3300–5000K、官方旗舰店 3 年质保。苏宁高显指款 15.50 元，另一卖家 12.90 元；淘宝同规格 14.40 元。编辑列为照明备选（50 分）。
+category: lighting
+price_scope: 9W E27 三色调光 单只
+test_duration: 30天
+suitable_for: 家里 E27 灯座换灯泡，想要三色可调、单只十几元的人。
+unsuitable_for: E14 小螺口灯具，或需要智能调光联动的人。
+pros:
+  - 12.9–15.5 元，单价低
+  - 9W 三色可调，E27 通用螺口
+  - 官方旗舰店标 3 年质保
+cons:
+  - 页面功率栏写 0–39W，与标题 9W 口径不一致
+  - 淘宝同规格只有列表页，未取得单品直达链接
+  - 无评分，未找到实测显色数据
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "欧普 5W E14 球泡", price_range: "62.5", note: "苏宁 62.50 元，小螺口，规格与价格都不同" }
+  - { name: "欧普 3W E27 球泡", price_range: "未采集", note: "同系列低功率款，当前价格未采集" }
+aliases: [LED灯泡, 球泡灯, 灯泡, E27灯泡, 三色灯泡, 欧普灯泡]
+countries:
+  - { country: "中国", channel: "苏宁 / 淘宝在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "苏宁易购", spec: "欧普 9W E27 三色调光 单只", scope: headline, price_min: 15.5, price_max: 15.5, checked_at: 2026-11-11, note: "官方旗舰店「高显指款 9 瓦 E27 三色调光」15.50 元，标 3 年质保" }
+  - { platform: "苏宁易购", spec: "欧普 球泡 5 代 9W E27 调光调色 单只", scope: headline, price_min: 12.9, price_max: 12.9, checked_at: 2026-11-11, note: "苏宁商家报价页 12.90 元，同平台另一卖家" }
+  - { platform: "淘宝", spec: "欧普 9W E27 三色变光 单只", scope: headline, price_min: 14.4, price_max: 14.4, checked_at: 2026-11-11, note: "淘宝列表页 14.40 元、300+ 人付款；未取得单品直达链接" }
+price_gaps:
+  - { spec: "淘宝单品链接", note: "只取到列表页价格，未找到可确认指向该 SKU 的详情页，来源 url 留空" }
+  - { spec: "实测色温与显色指数", note: "页面只给标称，未采集实测数据" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-11-11
+  score: 50
+  score_breakdown:
+    price_value:
+      score: 15
+      basis: "12.9–15.5 元单只价低，但同系列规格多、价格差异大，按「持平」给 15 分"
+    durability:
+      score: 10
+      basis: "无本站实测，只有页面标称 3 年质保，按规则给 10 分"
+    repurchase:
+      score: 15
+      basis: "LED 球泡寿命长、无固定耗材，按耐用品给 15 分"
+    evidence:
+      score: 10
+      basis: "两个平台价格可核，但无评分、无评价数，按量表给 10 分"
+  reasons:
+    - "12.9 元起，单价低"
+    - "9W 三色，E27 通用"
+    - "官方旗舰店 3 年质保"
+  caveats:
+    - "功率栏口径不一致"
+    - "淘宝无单品链接"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "苏宁易购"
+      url: "https://m.suning.com/product/0070067450/000000012432950398.html"
+      checked_at: 2026-11-11
+      spec: "欧普 9W E27 三色调光"
+      sample_basis: "官方旗舰店页面 15.50 元，参数列 E27、自然光 3300–5000K、3 年质保，未展示评分"
+      tier: "T2"
+      stance: unclear
+      independence: independent
+      group: "苏宁"
+      confidence: high
+      key_points:
+        - "15.50 元"
+        - "E27 / 三色调光"
+      note: "官方渠道价格与参数，不作口碑方向判定"
+  summary:
+    - "苏宁 15.5 元 / 12.9 元两个卖家，淘宝 14.4 元"
+    - "9W、E27、三色调光"
+    - "功率栏标 0–39W，与标题 9W 不一致"
+    - "无评分，独立运营方 2 个（苏宁、淘宝）"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-11
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格取自苏宁两个卖家页面与淘宝列表页，淘宝无单品链接，未实测色温与显色

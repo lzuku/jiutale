@@ -1,0 +1,99 @@
+id: appliance-001
+name: 5L 可视空气炸锅
+brand: 美的
+model: MF-KZC5089 5L 触控空气炸锅 1550W
+model_note: 本页只锁 KZC5089 5L 触控款；同品牌 KZE5089 双旋钮款与 5.5L 传闻规格不入头条。
+seo_title: 美的 KZC5089 空气炸锅 5L：209 元
+seo_description: 美的 MF-KZC5089 空气炸锅，5L、1550W、可视炸窗、三档风力。美的商城 209 元、苏宁自营 256.2 元。适合 3–5 人家庭，编辑列为小家电首选（77 分）。
+category: appliance
+price_scope: KZC5089 5L 触控款
+test_duration: 30天
+suitable_for: 3–5 人家庭，想少油做薯条、鸡翅、复热的人。
+unsuitable_for: 1–2 人小家庭、或需要蒸汽嫩烤功能的人。
+pros:
+  - 美的商城 209 元、苏宁自营 256.2 元
+  - 5L、1550W，带可视炸窗与三档风力
+  - 苏宁页面可见 CCC 认证编号栏
+cons:
+  - 净重 4.4kg，占台面
+  - 1688 页面写机械式，与官方触控描述冲突
+  - 无蒸汽实测数据，容量对 1–2 人偏大
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "美的 MF-KZE5089 5L 双旋钮", price_range: "179", note: "同为 5L，旋钮款便宜 30 元，没有可视窗" }
+  - { name: "九阳 KL45-VF501 4.5L 1400W", price_range: "130", note: "容量小 0.5L，京东 130 元，适合 2–3 人" }
+aliases: [空气炸锅, 炸锅, 美的空气炸锅, 5L炸锅, 可视炸锅, 无油锅]
+countries:
+  - { country: "中国", channel: "美的商城 / 苏宁 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "美的商城", spec: "美的 KZC5089 5L 触控款", scope: headline, price_min: 209.0, price_max: 209.0, checked_at: 2026-11-09, note: "美的商城限时 209 元，页面标原价 249 元" }
+  - { platform: "苏宁", spec: "美的 KZC5089 5L 触控款", scope: headline, price_min: 256.2, price_max: 256.2, checked_at: 2026-11-09, note: "苏宁自营 256.2 元" }
+price_gaps:
+  - { spec: "额定容量实测与炸篮涂层", note: "页面未标涂层类型，未采集" }
+  - { spec: "噪音值", note: "未采集" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-09
+  score: 77
+  score_breakdown:
+    price_value:
+      score: 19
+      basis: "209–256 元买 5L 可视款，比同容量旋钮款贵 30 元，低于多数进口品牌"
+    durability:
+      score: 18
+      basis: "1550W 加热管加风扇结构成熟，炸篮涂层与清洗方式决定寿命，涂层未标"
+    repurchase:
+      score: 16
+      basis: "空气炸锅属 3–5 年使用的厨房电器，复购频率低"
+    evidence:
+      score: 24
+      basis: "美的商城与苏宁两处同型号价格可核，苏宁自营好评率 100%，CCC 栏可见"
+  reasons:
+    - "美的商城 209 元"
+    - "5L 带可视炸窗"
+    - "苏宁自营好评率 100%"
+  caveats:
+    - "4.4kg 偏重"
+    - "容量对 1–2 人偏大"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "苏宁"
+      url: "https://www.suning.com/item/0000000000/12439990456.html"
+      checked_at: 2026-11-09
+      spec: "美的 KZC5089 5L"
+      sample_basis: "苏宁自营页面显示好评率 100%，评价数未标，另列 CCC 认证栏"
+      stance: pro
+      independence: independent
+      group: "苏宁"
+      confidence: medium
+      key_points:
+        - "好评率 100%"
+        - "CCC 认证栏"
+      note: "评价数未显示，代表性有限"
+    - platform: "美的商城"
+      url: "https://www.midea.cn/#/detail?skuId=14454"
+      checked_at: 2026-11-09
+      spec: "美的 KZC5089 5L"
+      sample_basis: "商城页面列出 209 元、5L、1550W、可视窗与三档风力"
+      stance: unclear
+      independence: independent
+      group: "美的"
+      confidence: high
+      key_points:
+        - "5L / 1550W"
+      note: "官方参数与价格，不作口碑方向判定"
+  summary:
+    - "美的商城 209 元、苏宁自营 256.2 元"
+    - "5L、1550W、可视炸窗"
+    - "炸篮涂层与噪音值未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测温控与噪音

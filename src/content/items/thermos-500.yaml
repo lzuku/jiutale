@@ -80,7 +80,8 @@ reputation:
         - "参数页标注 304 不锈钢内胆与弹盖结构"
       note: "好评率 100% 与 18 条差评并存，口径见分歧条目"
     - platform: "京东优评"
-      checked_at: 2026-11-06
+      url: "https://item.jd.com/2669346.html"
+      checked_at: 2026-11-11
       spec: "膳魔师 JNL-502 500ml"
       sample_basis: "页面显示 99% 好评度；买家印象为容量足够 19、保温性好 19、做工精致 14、颜值颇高 7、高端大气 7"
       stance: pro
@@ -92,7 +93,8 @@ reputation:
         - "印象计数为单条 SKU 聚合，未标注评价总数"
       note: "未显示评价总数，样本量不可核"
     - platform: "Tokopedia"
-      checked_at: 2026-11-06
+      url: "https://www.tokopedia.com/thermos/thermos-tumbler-one-push-ultra-light-cp-pink-500ml-jnl-502-cp-1"
+      checked_at: 2026-11-11
       spec: "JNL-502-CP（同型号不同配色）"
       score: 4.9
       review_count: 132
@@ -131,7 +133,9 @@ reputation:
     - "三个独立运营方来源同向，但差评里的胶皮味与大促渠道价差需注意"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-11-11
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格与口碑来自公开页面，保温时长为厂商标称，未实测
+  - date: 2026-11-11
+    note: 补京东优评与 Tokopedia 商品页 url；Tokopedia 4.9/5、132 评分复核一致

@@ -1,0 +1,90 @@
+id: laundry-009
+name: 实心不锈钢衣架 20 个装
+brand: 京东京造
+model: 实心不锈钢 20个装
+model_note: 本页只锁实心不锈钢 20 个装；防滑款、塑料款与 10 个装不入头条。
+seo_title: 京东京造实心不锈钢衣架：39.9 元 20 个
+seo_description: 京东京造实心不锈钢衣架 20 个装，京东自营 39.9 元，商品好评率 98%。页面未列单只尺寸与承重，适合换掉变形塑料衣架的人。编辑列为衣物护理备选（52 分）。
+category: laundry
+price_scope: 实心不锈钢 20个装
+test_duration: 30天
+suitable_for: 想换掉易变形的塑料衣架、晾晒较厚外套的人。
+unsuitable_for: 需要植绒防滑、肩部加宽或儿童小号衣架的人。
+pros:
+  - 京东自营 39.9 元 20 个，单只约 2 元
+  - 实心不锈钢，比塑料衣架耐晒耐折
+  - 京东商品好评率 98%
+cons:
+  - 页面未列单只长度、直径与承重
+  - 不锈钢细杆在风大的阳台可能滑落
+  - 只有京东一个平台的价格记录
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "京东京造防滑衣架 20 个装", price_range: "未采集", note: "同品牌植绒防滑款，价格未采集，材质与本条不同" }
+  - { name: "普通塑料衣架 20 个装", price_range: "未采集", note: "价格未采集，塑料款耐晒性差，不可按不锈钢款比较" }
+aliases: [衣架, 不锈钢衣架, 晾衣架, 京东京造衣架, 实心衣架, 20个装衣架]
+countries:
+  - { country: "中国", channel: "京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "京东", spec: "实心不锈钢 20个装", scope: headline, price_min: 39.9, price_max: 39.9, checked_at: 2026-11-11, note: "什么值得买 09-14 爆料记录京东自营 39.9 元，下单 1 件实付 39.9 元；页面未标年份" }
+price_gaps:
+  - { spec: "京东单品页当前价", note: "爆料页只给跳转链接，未打开京东单品页核对当前库存与价格" }
+  - { spec: "单只尺寸与承重", note: "爆料页与商品标题均未列，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 10
+  decided_at: 2026-11-11
+  score: 52
+  score_breakdown:
+    price_value:
+      score: 16
+      basis: "39.9 元 20 个，单只约 2 元，不锈钢材质里价格正常，但没有第二平台可比"
+    durability:
+      score: 10
+      basis: "实心不锈钢来自商品标题，线径与焊点未实测，按规则封顶 10 分"
+    repurchase:
+      score: 15
+      basis: "衣架属长期用品，正常使用可用多年，复购频率低"
+    evidence:
+      score: 11
+      basis: "京东好评率 98% 来自爆料页转述，未打开单品页，按量表给 11 分"
+  reasons:
+    - "39.9 元 20 个"
+    - "实心不锈钢"
+    - "京东好评率 98%"
+  caveats:
+    - "尺寸与承重未列"
+    - "未开京东单品页"
+updated_at: 2026-11-11
+
+reputation:
+  sources:
+    - platform: "什么值得买"
+      url: "https://www.smzdm.com/p/182307816/"
+      checked_at: 2026-11-11
+      spec: "京东京造 实心不锈钢衣架 20 个装"
+      sample_basis: "爆料页记录京东自营 39.9 元，商品好评率 98%，100% 值友认为值（2 票）"
+      tier: "T3"
+      stance: pro
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "39.9 元"
+        - "好评率 98%"
+      note: "好评率为爆料页转述京东商品页，未独立核验"
+  summary:
+    - "京东自营 39.9 元 20 个"
+    - "爆料页转述好评率 98%"
+    - "尺寸、承重均未列"
+    - "未找到同规格第三方实测，独立运营方 1 个（价格与口碑均经同一爆料页）"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-12
+review_log:
+  - date: 2026-11-11
+    note: 新增收录；价格与好评率取自什么值得买爆料页，未打开京东单品页，未实测承重与防滑
+  - date: 2026-11-12
+    note: 补第二运营方复核：淘宝按单只或 10 只卖，未锁 20 个装；已检索未找到同规格，维持 C 级

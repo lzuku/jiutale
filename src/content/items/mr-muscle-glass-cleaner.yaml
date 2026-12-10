@@ -1,0 +1,111 @@
+id: cleaning-009
+name: 玻璃清洁剂 500g
+brand: 威猛先生
+model: 玻璃清洁剂 500g 喷雾
+model_note: 本页只锁 500g 单瓶；500g+420g 组合装与袋装不入头条。
+seo_title: 威猛先生玻璃清洁剂 500g：15.2 元起
+seo_description: 威猛先生玻璃清洁剂 500g，主打不留水痕，可用于窗户、浴室玻璃与镜面。淘宝苏宁店 29.9 元、1688 15.2 元，京东累计 50 万+ 评价。适合擦窗与镜面，编辑给 69 分。
+category: cleaning
+price_scope: 500g 喷雾单瓶
+test_duration: 30天
+suitable_for: 擦窗、浴室玻璃、镜面，想少留水痕的人。
+unsuitable_for: 需要杀菌或去重油污的场景。
+pros:
+  - 1688 15.2 元、淘宝苏宁店 29.9 元
+  - 标题直接写明窗户与浴室玻璃两类场景
+  - 京东累计 50 万+ 人评价
+cons:
+  - 中国版页面未标成分
+  - 京东单瓶价未直读，只见到 3 瓶装 43.9 元
+  - 与 420g 袋装混售，比价要锁 500g
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "花王 魔术灵玻璃清洁剂 500ml", price_range: "28–40", note: "同容量，拼多多 28 元、京东 40 元，比威猛 1688 价贵" }
+  - { name: "威猛先生 500g+420g 组合装", price_range: "29.9", note: "苏宁 29.9 元，含 420g 袋装，规格不同不能直接比单价" }
+aliases: [玻璃清洁剂, 擦窗, 玻璃水, 威猛先生, 镜面清洁, 车窗清洁]
+countries:
+  - { country: "中国", channel: "淘宝 / 1688 / 京东在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "1688", spec: "威猛先生 500g 单瓶", scope: headline, price_min: 15.2, price_max: 15.2, checked_at: 2026-11-09, note: "1688 15.2 元，成交 135 瓶" }
+  - { platform: "淘宝", spec: "威猛先生 500g 单瓶", scope: headline, price_min: 29.9, price_max: 29.9, checked_at: 2026-11-09, note: "淘宝苏宁易购官方旗舰店 29.9 元" }
+price_gaps:
+  - { spec: "成分表", note: "中国版未标注，未采集" }
+  - { spec: "京东单瓶价", note: "只见到 3 瓶装，单瓶未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-11-09
+  score: 69
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "1688 15.2 元与淘宝 29.9 元差距大，按 1688 价属同容量低价"
+    durability:
+      score: 15
+      basis: "液体清洁剂按次消耗，单瓶 500g 约擦 8–10 面窗"
+    repurchase:
+      score: 21
+      basis: "擦窗与镜面属周期性家务，用完即补，复购路径清楚"
+    evidence:
+      score: 12
+      basis: "两个渠道同规格有价，京东 50 万+ 评价但好评率未采集，缺独立评分"
+  reasons:
+    - "1688 15.2 元"
+    - "可擦窗与浴室玻璃"
+    - "京东 50 万+ 人评价"
+  caveats:
+    - "成分未标"
+    - "京东单瓶价缺"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://item.jd.com/237557.html"
+      checked_at: 2026-11-09
+      spec: "威猛先生 玻璃清洁剂 500g"
+      sample_basis: "商品页显示 50 万+ 人评价，好评率未显示"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: medium
+      key_points:
+        - "50 万+ 评价"
+      note: "评价量旁证，方向未判定"
+    - platform: "1688"
+      url: "https://tw.1688.com/item/-CDFEC3CDCFC8C9FAB2A3C1A7C7E5CFB4BCC1.html"
+      checked_at: 2026-11-09
+      spec: "威猛先生 500g 单瓶"
+      sample_basis: "页面显示 15.2 元、成交 135 瓶"
+      stance: unclear
+      independence: independent
+      group: "阿里巴巴"
+      confidence: low
+      key_points:
+        - "15.2 元"
+      note: "价格与成交旁证"
+    - platform: "什么值得买"
+      url: "https://www.smzdm.com/p/182718705/"
+      checked_at: 2026-11-09
+      spec: "威猛先生 玻璃清洁剂 500g 单瓶"
+      sample_basis: "爆料页记录京东自营该商品好评率 99%"
+      stance: pro
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "同规格 500g 单瓶"
+        - "页面记录 99% 好评率"
+      note: "好评率来自爆料页转述，未直读京东评价页"
+  summary:
+    - "1688 15.2 元、淘宝 29.9 元"
+    - "500g 喷雾，窗户与浴室玻璃"
+    - "成分与京东单瓶价未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；价格为公开页面记录，未实测水痕与去污力

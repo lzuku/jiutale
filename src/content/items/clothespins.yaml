@@ -28,10 +28,11 @@ price_refs:
 price_gaps:
   - { spec: "20 只装", note: "在售，未采集到分开报价" }
   - { spec: "24 只装", note: "在售，未采集到分开报价" }
+  - { spec: "40 只两袋第二家零售价", note: "2026-11-10 复核：识货天猫 10.00 元为大小混装、什么值得买 11.12 元未标平台；同规格第二运营方未采集，保持单源" }
 
 editor_pick:
   tier: alternative
-  category_rank: 5
+  category_rank: 8
   decided_at: 2026-11-04
   score: 55
   score_breakdown:
@@ -115,7 +116,9 @@ reputation:
 countries:
   - { country: "中国", channel: "京东/拼多多官方在售", as_of: "2026-11" }
   - { country: "美国", channel: "经销商 iHome-houseware 在售", as_of: "2026-11" }
-last_reviewed_at: 2026-11-04
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-04
     note: 收录完成，未实测
+  - date: 2026-11-12
+    note: 补第二运营方复核：淘宝/1688 为 20 个装或其他数量，未锁 40 只两袋；已检索未找到同规格，维持 C 级

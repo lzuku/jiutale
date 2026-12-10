@@ -24,10 +24,13 @@ comparisons:
 price_refs:
   - { platform: "京东（工品汇）", spec: "62312 PH2×100mm", scope: headline, price_min: 18.9, price_max: 18.9, checked_at: 2026-11-04, note: "页面直显工品价" }
   - { platform: "淘宝/天猫", spec: "A系列小规格（62202/62302等）", scope: other-model, price_min: 7, price_max: 7, checked_at: 2026-11-04, note: "列表价起价，非 62312" }
+  - { platform: "苏宁易购", spec: "世达 62312 十字螺丝刀 #2*100MM", scope: same-spec, price_min: 21.25, price_max: 21.25, checked_at: 2026-11-12, note: "苏宁自营页面标 21.25 元，型号 62312、#2*100MM，与头条同规格；单商家在售" }
+price_gaps:
+  - { spec: "62312 京东当前常卖价", note: "头条 18.9 元为工品汇页面价，京东商城页当前价未单独复核" }
 
 editor_pick:
   tier: alternative
-  category_rank: 5
+  category_rank: 6
   decided_at: 2026-11-04
   score: 60
   score_breakdown:
@@ -103,7 +106,9 @@ countries:
   - { country: "马来西亚", channel: "DK Tools 在售 62312", as_of: "2026-11" }
   - { country: "英国", channel: "BestPriced UK 在售 62312", as_of: "2026-11" }
   - { country: "越南", channel: "thietbi24h 在售 62312", as_of: "2026-11" }
-last_reviewed_at: 2026-11-04
+last_reviewed_at: 2026-11-12
 review_log:
   - date: 2026-11-04
     note: 收录完成，未实测
+  - date: 2026-11-12
+    note: 补苏宁同规格价：62312 十字螺丝刀 #2*100MM 21.25 元，苏宁自营在售，第二运营方成立；等级仍 B（仍无商品级评分）

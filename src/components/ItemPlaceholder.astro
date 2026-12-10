@@ -1,4 +1,6 @@
 ---
+import type { Brandmark } from '../data/brandmarks';
+
 interface ItemImage {
   src: string;
   alt: string;
@@ -15,9 +17,11 @@ interface Props {
   name: string;
   categoryLabel: string;
   image?: ItemImage;
+  /** 合法字标：无实拍图时用它替代信息面板 */
+  brandmark?: Brandmark;
 }
 
-const { brand, model, name, categoryLabel, image } = Astro.props;
+const { brand, model, name, categoryLabel, image, brandmark } = Astro.props;
 const shortName = categoryLabel && name.startsWith(categoryLabel) ? name.slice(categoryLabel.length).trim() : name;
 const categoryLine = shortName ? `${categoryLabel} · ${shortName}` : categoryLabel;
 ---
@@ -32,6 +36,7 @@ const categoryLine = shortName ? `${categoryLabel} · ${shortName}` : categoryLa
         height={image.height}
         loading="lazy"
         decoding="async"
+        onerror="this.hidden = true; const f = this.closest('.item-ph'); f.querySelector('.item-ph-credit').hidden = true; f.querySelector('.ph-inner-fallback').hidden = false;"
       />
       <figcaption class="item-ph-credit">
         图：{image.source_url
@@ -39,6 +44,35 @@ const categoryLine = shortName ? `${categoryLabel} · ${shortName}` : categoryLa
           : image.credit} · {image.license}
         {image.source_url && <span class="ph-credit-hint">（点击查看原始文件与许可）</span>}
       </figcaption>
+      <div class="ph-inner ph-inner-fallback" hidden role="img" aria-label={`${brand} ${model} 图片加载失败，改用文字占位`}>
+        <span class="ph-kicker">图片暂时没加载出来</span>
+        <strong class="ph-brand">{brand}</strong>
+        <span class="ph-model">{model}</span>
+        <span class="ph-cat">{categoryLine}</span>
+      </div>
+    </>
+  ) : brandmark ? (
+    <>
+      <div class="ph-brandmark">
+        <img
+          src={brandmark.src}
+          alt={brandmark.alt}
+          width={brandmark.width}
+          height={brandmark.height}
+          loading="lazy"
+          decoding="async"
+          onerror="this.parentElement.hidden = true; const f = this.closest('.item-ph'); f.querySelector('.item-ph-credit').hidden = true; f.querySelector('.ph-inner-fallback').hidden = false;"
+        />
+      </div>
+      <figcaption class="item-ph-credit">
+        标识：{brandmark.credit} · {brandmark.license}
+      </figcaption>
+      <div class="ph-inner ph-inner-fallback" hidden role="img" aria-label={`${brand} ${model} 标识加载失败，改用文字占位`}>
+        <span class="ph-kicker">标识暂时没加载出来</span>
+        <strong class="ph-brand">{brand}</strong>
+        <span class="ph-model">{model}</span>
+        <span class="ph-cat">{categoryLine}</span>
+      </div>
     </>
   ) : (
     <div class="ph-inner" role="img" aria-label={`${brand} ${model} 图片占位，官方图待授权`}>

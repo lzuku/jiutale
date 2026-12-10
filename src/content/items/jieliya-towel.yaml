@@ -1,0 +1,113 @@
+id: textiles-001
+name: 新疆长绒棉毛巾 2 条装
+brand: 洁丽雅
+model: 甄选新疆长绒棉加厚抗菌毛巾 2 条组合装 74×34cm
+model_note: 本页只锁 74×34cm 两条装；4 条装、72×34cm 110g 款与抑菌系列均不入头条。
+seo_title: 洁丽雅长绒棉毛巾 2 条装：30 元档加大面巾
+seo_description: 洁丽雅甄选新疆长绒棉毛巾 2 条组合装，74×34cm 加大面巾。天猫 30 元、京东 34 元、拼多多 28 元；京东同系列好评度 98%。适合想低价囤面巾的家庭，编辑列为家纺布艺首选（80 分）。
+category: textiles
+price_scope: 74×34cm 两条装
+test_duration: 30天
+suitable_for: 想用 30 元上下囤两条加大面巾、洗脸和擦手分开用的人。
+unsuitable_for: 必须知道单条克重、或只买一条试水的人。
+pros:
+  - 天猫 30 元、京东 34 元、拼多多 28 元，折 14–17 元/条
+  - 74×34cm 属加大面巾，两条装可分洗脸与擦手
+  - 天猫官方店该款累计已售 5000+
+cons:
+  - 页面未标单条克重，厚度只能参考评价描述
+  - 同款在得物标 70 元，渠道价差 28–70 元
+  - 识货该 SKU 月销显示 0，近月动销无法判断
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "三利 纯棉 A 类毛巾 34×74cm 105g 2 条装", price_range: "19.9", note: "同为两条装加大面巾，页面明标 105g，比洁丽雅便宜约 10 元" }
+  - { name: "洁丽雅 抑菌毛巾 4 条装 74×34cm 110g/条", price_range: "69 起", note: "四条装、标明 110g/条，单价约 17 元，适合一次换新全家" }
+aliases: [毛巾, 面巾, 洗脸巾, 洁丽雅毛巾, 两条装毛巾, 长绒棉毛巾]
+countries:
+  - { country: "中国", channel: "天猫 / 京东 / 拼多多在售", as_of: "2026-11" }
+price_refs:
+  - { platform: "天猫", spec: "洁丽雅 新疆长绒棉 2 条装 74×34cm", scope: headline, price_min: 30.0, price_max: 30.0, checked_at: 2026-11-09, note: "识货聚合页记录天猫渠道 30 元" }
+  - { platform: "京东", spec: "洁丽雅 新疆长绒棉 2 条装 74×34cm", scope: headline, price_min: 34.0, price_max: 34.0, checked_at: 2026-11-09, note: "识货聚合页记录京东渠道 34 元" }
+  - { platform: "拼多多", spec: "洁丽雅 新疆长绒棉 2 条装 74×34cm", scope: headline, price_min: 28.0, price_max: 28.0, checked_at: 2026-11-09, note: "识货聚合页记录拼多多渠道 28 元" }
+price_gaps:
+  - { spec: "单条克重", note: "商品标题与参数页均未标注，未采集" }
+  - { spec: "商品条码与执行标准", note: "未采集" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-11-09
+  score: 80
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "28–34 元两条装，折 14–17 元/条，低于三利 105g 两条装以外的多数同尺寸款"
+    durability:
+      score: 17
+      basis: "长绒棉加厚款，页面未标克重；毛巾属 3–6 个月更换的消耗品，耐久不拉高"
+    repurchase:
+      score: 22
+      basis: "面巾是高频更换品，两条装降低单条试错成本，复购理由直接"
+    evidence:
+      score: 21
+      basis: "天猫、京东、拼多多三渠道同规格价可核；京东同系列 98% 好评，非同款已注明"
+  reasons:
+    - "三条渠道同规格价 28–34 元"
+    - "74×34cm 加大面巾，两条装分用"
+    - "京东同系列好评度 98%"
+  caveats:
+    - "单条克重未标注"
+    - "得物同款标 70 元，价差大"
+updated_at: 2026-11-09
+
+reputation:
+  sources:
+    - platform: "识货"
+      url: "https://m.shihuo.cn/page/goodsDetail/5454679?goodsId=5454679&skuId=425867269"
+      checked_at: 2026-11-09
+      spec: "洁丽雅 2 条组合装 74×34cm"
+      sample_basis: "页面汇总天猫 30 元、京东 34 元、拼多多 28 元，并显示品牌官方店已售 5000+"
+      stance: unclear
+      independence: independent
+      group: "识货"
+      confidence: medium
+      key_points:
+        - "三渠道同规格价"
+        - "官方店累计已售 5000+"
+      note: "比价聚合页，不作口碑方向判定"
+    - platform: "京东"
+      url: "https://yp.jd.com/1672133445dd134630f1.html"
+      checked_at: 2026-11-09
+      spec: "洁丽雅 新疆全棉 135g 加厚 2 条装（非同款）"
+      sample_basis: "京东优评页显示该 2 条装好评度 98%"
+      stance: unclear
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "98% 好评度"
+      note: "好评度来自 135g 款，与本页 74×34cm 款非同款，只作同品牌做工旁证"
+    - platform: "京东优评"
+      url: "http://yp.jd.com/1620302be17fe23e7763.html"
+      checked_at: 2026-11-09
+      spec: "洁丽雅 新疆长绒棉 A 类毛巾 2 条装（页面未标尺寸）"
+      sample_basis: "京东优评页列出「洁丽雅 新疆长绒棉A类毛巾2条装」，标注 98% 好评度"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "同系列 2 条装好评度 98%"
+        - "页面未标 74×34cm，尺寸按列表页记录"
+      note: "型号为同系列 2 条装，具体尺寸未在评价页标注，按低置信度计入"
+  summary:
+    - "天猫 30 元、京东 34 元、拼多多 28 元"
+    - "官方店累计已售 5000+，近月动销未显示"
+    - "单条克重、执行标准未采集"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-11-09
+review_log:
+  - date: 2026-11-09
+    note: 新增收录；三个渠道同规格价为公开页面记录，未实测吸水与掉毛
