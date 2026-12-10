@@ -1,4 +1,4 @@
-import { getTestStatus, type ItemEntry } from './items';
+import { getScoreSplit, getTestStatus, type ItemEntry } from './items';
 
 export type QaEntry = { q: string; a: string };
 
@@ -31,18 +31,19 @@ export function buildItemQa({
   const test = getTestStatus(item);
   const tierShort = pick
     ? pick.tier === 'primary'
-      ? '本月首选'
+      ? '暂定首选'
       : pick.tier === 'alternative'
         ? '编辑备选'
-        : '未入选本月首选'
-    : '未入选本月首选';
+        : '未列为首选'
+    : '未列为首选';
   const why = pick?.reasons.find((reason) => !PRICE_REASON.test(reason)) ?? '';
+  const split = getScoreSplit(pick);
   const qa: QaEntry[] = [];
 
   qa.push({
     q: `${item.brand} ${item.name}值得买吗？`,
     a: pick
-      ? `${tierShort}，编辑打分 ${pick.score}/100。${why ? `${why}。` : ''}证据等级 ${evidence.tier}。`
+      ? `${tierShort}，产品分 ${split!.productScore}/${split!.productMax}，证据可信度 ${split!.evidenceScore}/${split!.evidenceMax}。${why ? `${why}。` : ''}证据等级 ${evidence.tier}。`
       : `本期未进入推荐位（证据等级 ${evidence.tier}），详见上方结论块。`,
   });
 
@@ -59,11 +60,11 @@ export function buildItemQa({
   const top = dims.length ? dims.reduce((a, b) => (b.score > a.score ? b : a)) : null;
   const low = dims.length ? dims.reduce((a, b) => (b.score < a.score ? b : a)) : null;
   qa.push({
-    q: '和同品类其他款差在哪？',
+    q: '和站内宽品类其他条目差在哪？',
     a:
       top && low
-        ? `四项打分里「${top.label}」${top.score}/25 最高，「${low.label}」${low.score}/25 最低；同品类收录 ${peerTotal} 件，逐项对比见${radarEnabled ? '第 07 节对比表' : '第 11 节对比表'}。`
-        : `同品类收录 ${peerTotal} 件，逐项对比见${radarEnabled ? '第 07 节对比表' : '第 11 节对比表'}。`,
+        ? `四项打分里「${top.label}」${top.score}/25 最高，「${low.label}」${low.score}/25 最低（公开证据为可信度，不计入产品分）；站内宽品类收录 ${peerTotal} 件，同型横评待补，逐项对照见${radarEnabled ? '第 07 节对比表' : '第 11 节对比表'}。`
+        : `站内宽品类收录 ${peerTotal} 件，同型横评待补，逐项对照见${radarEnabled ? '第 07 节对比表' : '第 11 节对比表'}。`,
   });
 
   qa.push({

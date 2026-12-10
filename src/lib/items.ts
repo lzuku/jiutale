@@ -233,7 +233,7 @@ export function needsReview(votes: { sample: number; up: number; down: number })
 /** 印证徽章：表态不改变排序，只展示表态状态 */
 export function getEndorsementBadge(votes: { sample: number; up: number; down: number }) {
   if (needsReview(votes)) return { stage: 'review' as const, label: '复核中' };
-  if (votes.sample === 0) return { stage: 'pending' as const, label: '样本同步中' };
+  if (votes.sample === 0) return { stage: 'pending' as const, label: '真实表态积累中' };
   if (votes.sample < REVIEW_MIN_SAMPLE) return { stage: 'voting' as const, label: `已有 ${votes.sample} 人表态` };
   const rate = Math.round((votes.up / (votes.up + votes.down)) * 1000) / 10;
   return { stage: 'reached' as const, label: `${votes.sample} 人表态 · ${rate}% 认可` };
@@ -242,12 +242,27 @@ export function getEndorsementBadge(votes: { sample: number; up: number; down: n
 /** 票数双显：不足 10 人只显绝对票数；满 10 人加百分比 */
 export function formatVoteCounts(votes: { sample: number; up: number; down: number }) {
   const rated = votes.up + votes.down;
-  if (votes.sample === 0) return '样本同步中';
+  if (votes.sample === 0) return '真实表态积累中';
   if (votes.sample < REVIEW_MIN_SAMPLE || rated === 0) {
     return `已有 ${votes.sample} 人表态`;
   }
   const rate = Math.round((votes.up / rated) * 1000) / 10;
   return `${votes.sample} 人表态 · ${rate}% 认可（${votes.up} 认可 / ${votes.down} 不认可）`;
+}
+
+/**
+ * 产品分与证据可信度拆分：公开证据只说明本页证据够不够，不代表产品好坏，
+ * 因此不计入产品分。产品分满分 75，证据可信度满分 25；旧 total score 仅作兼容保留。
+ */
+export function getScoreSplit(pick: Item['editor_pick']) {
+  if (!pick) return null;
+  const b = pick.score_breakdown;
+  return {
+    productScore: b.price_value.score + b.durability.score + b.repurchase.score,
+    productMax: 75,
+    evidenceScore: b.evidence.score,
+    evidenceMax: 25,
+  };
 }
 
 /** 按品类取编辑推荐（primary 在前，其余按 category_rank 升序） */
@@ -257,18 +272,19 @@ export function getPicksByCategory(items: ItemEntry[], category: Category) {
     .sort((a, b) => (a.data.editor_pick!.category_rank ?? 99) - (b.data.editor_pick!.category_rank ?? 99));
 }
 
-/** 全部本月首选（每品类 1 件） */
+/** 全部暂定首选（每品类 1 件） */
 export function getPrimaryPicks(items: ItemEntry[]) {
   return items.filter((e) => e.data.editor_pick?.tier === 'primary');
 }
 
-/** 品类结论导语：本月首选 + 备选用数 + 表态边界 */
+/** 品类结论导语：暂定首选 + 备选用数 + 表态边界 */
 export function getCategoryLead(entries: ItemEntry[]) {
   const picks = entries
     .filter((e) => e.data.editor_pick && e.data.editor_pick.tier !== 'none')
     .sort((a, b) => a.data.editor_pick!.category_rank - b.data.editor_pick!.category_rank);
   const primary = picks.find((e) => e.data.editor_pick!.tier === 'primary');
   const altCount = picks.length - (primary ? 1 : 0);
-  if (!primary) return `${entries.length} 件候选，本月首选评审中。表态仅作印证，不改变排序。`;
-  return `本月首选：${primary.data.brand} ${primary.data.name}（编辑打分 ${primary.data.editor_pick!.score}）。备选 ${altCount} 件。表态仅作印证，不改变排序。`;
+  if (!primary) return `${entries.length} 件候选，暂定首选评审中。表态仅作印证，不改变排序。`;
+  const split = getScoreSplit(primary.data.editor_pick)!;
+  return `暂定首选：${primary.data.brand} ${primary.data.name}（产品分 ${split.productScore}/${split.productMax}，证据可信度 ${split.evidenceScore}/${split.evidenceMax}）。备选 ${altCount} 件。表态仅作印证，不改变排序。`;
 }

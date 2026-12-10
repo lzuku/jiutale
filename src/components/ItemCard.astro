@@ -1,6 +1,6 @@
 ---
 import type { ItemEntry } from '../lib/items';
-import { categoryLabels, formatMonthDay, formatVoteCounts, getEndorsementBadge, getModelLabel, getPriceHeadline, isPriceStale } from '../lib/items';
+import { categoryLabels, formatMonthDay, formatVoteCounts, getEndorsementBadge, getModelLabel, getPriceHeadline, getScoreSplit, isPriceStale } from '../lib/items';
 import EvidenceBar from './EvidenceBar.astro';
 import { getEvidenceTier, getSourceTag } from '../lib/reputation';
 import { brandmarks } from '../data/brandmarks';
@@ -21,8 +21,9 @@ const price = getPriceHeadline(item);
 const priceStale = price ? isPriceStale(price.date) : false;
 const hasVotes = item.votes.sample > 0;
 const tier = item.editor_pick && item.editor_pick.tier !== 'none' ? item.editor_pick.tier : null;
-const tierLabel = tier === 'primary' ? '本月首选' : tier === 'alternative' ? '编辑备选' : '';
+const tierLabel = tier === 'primary' ? '暂定首选' : tier === 'alternative' ? '编辑备选' : '';
 const evidence = getEvidenceTier(item);
+const scoreSplit = getScoreSplit(item.editor_pick);
 const brandmark = brandmarks[entry.id];
 ---
 
@@ -119,9 +120,9 @@ const brandmark = brandmarks[entry.id];
       {item.suitable_for && <p class="item-suitable">适合：{item.suitable_for}</p>}
       <EvidenceBar entry={entry} />
       <a class:list={['source-tag', `source-tag-${sourceTag.kind}`]} href={sourceTag.href}>{sourceTag.label}</a>
-      <div class="item-metrics" aria-label="编辑打分与表态信息">
+      <div class="item-metrics" aria-label="产品分、证据可信度与表态信息">
         {tier && (
-          <span>编辑打分 <strong>{item.editor_pick!.score}</strong></span>
+          <span>产品分 <strong>{scoreSplit!.productScore}/{scoreSplit!.productMax}</strong> · 证据可信度 <strong>{scoreSplit!.evidenceScore}/{scoreSplit!.evidenceMax}</strong></span>
         )}
         <span data-live-counts><span data-live-counts-text>{formatVoteCounts(item.votes)}</span></span>
         <span data-live-sample-cell hidden={!hasVotes}>样本 <strong data-live-sample>{hasVotes ? `N=${item.votes.sample}` : ''}</strong></span>

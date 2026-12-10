@@ -10,6 +10,7 @@ import {
   getItems,
   getPicksByCategory,
   getPriceHeadline,
+  getScoreSplit,
   sortByUpdated,
   type Category,
 } from '../lib/items';
@@ -39,7 +40,7 @@ const rankingSchema = {
 <BaseLayout
   title="编辑推荐榜"
   schema={rankingSchema}
-  description="每个品类按公开四维标准选出本月首选与备选；表态用于印证与复核，不改变推荐排序。打分拆解全部公开。"
+  description="每个宽品类按公开标准给出暂定首选与备选；未实测、未同型横评前只是编辑暂定结论。表态只计真实用户，用于印证与复核，不改变推荐排序。"
 >
   <header class="page-band">
     <div class="container page-band-inner">
@@ -53,26 +54,27 @@ const rankingSchema = {
       <div class="section-head">
         <div class="stitle">
           <span class="stitle-en">// 一屏结论</span>
-          <h2 class="stitle-cn" id="rank-summary-title">18 个品类，本月首选一览</h2>
+          <h2 class="stitle-cn" id="rank-summary-title">18 个品类，暂定首选一览</h2>
         </div>
       </div>
       <div class="table-wrap">
         <table class="rank-summary-table">
-          <thead><tr><th scope="col">品类</th><th scope="col">本月首选</th><th scope="col">同规格价</th><th scope="col">编辑打分</th><th scope="col">证据</th></tr></thead>
+          <thead><tr><th scope="col">品类</th><th scope="col">暂定首选</th><th scope="col">同规格价</th><th scope="col">产品分 / 证据可信度</th><th scope="col">证据</th></tr></thead>
           <tbody>
             {categories.map((category) => {
               const primary = getPicksByCategory(items, category).find((entry) => entry.data.editor_pick!.tier === 'primary');
               if (!primary) {
-                return <tr><td>{categoryLabels[category]}</td><td colspan="4">本月首选评审中</td></tr>;
+                return <tr><td>{categoryLabels[category]}</td><td colspan="4">暂定首选评审中</td></tr>;
               }
               const p = getPriceHeadline(primary.data);
               const ev = getEvidenceTier(primary.data);
+              const split = getScoreSplit(primary.data.editor_pick)!;
               return (
                 <tr>
                   <td>{categoryLabels[category]}</td>
                   <td><a href={`/items/${primary.id}/`}>{primary.data.brand} {primary.data.name}</a></td>
                   <td class="num">{p ? `¥${p.text}` : '未采集'}</td>
-                  <td class="num">{primary.data.editor_pick!.score}</td>
+                  <td class="num">{split.productScore}/{split.productMax} · {split.evidenceScore}/{split.evidenceMax}</td>
                   <td><span class:list={['evidence-badge', `evidence-badge--${ev.tier.toLowerCase()}`]}>{ev.label}</span></td>
                 </tr>
               );
@@ -83,7 +85,7 @@ const rankingSchema = {
     </section>
     <aside class="method-note" aria-label="推荐口径">
       <strong>推荐口径</strong>
-      <p>18 个品类用同一套四维打分（价格与规格、耐用与做工、复购与耗材、公开证据，各 25 分），最高分为本月首选；表态只作印证、不改变排序，样本满 10 且认可率低于 40% 自动进入复核。价格为采集日快照，本站不参与交易、不接受付费上榜。<a href="/standards/#editor-pick">看完整方法论</a></p>
+      <p>18 个宽品类用同一套打分：产品分由价格与规格、耐用与做工、复购与耗材三项组成（满分 75），公开证据单列为证据可信度（满分 25，不计入产品分）。暂定首选是未实测、未同型横评前的编辑暂定结论；表态只计真实用户，只作印证、不改变排序，样本满 10 且认可率低于 40% 自动进入复核。价格为采集日快照，本站不参与交易、不接受付费上榜。<a href="/standards/#editor-pick">看完整方法论</a></p>
       {siteConfig.seedSample && <p class="seed-note">{siteConfig.seedLabel}</p>}
       <p><button type="button" class="button button-secondary" data-copy-link>复制本页链接</button></p>
     </aside>
@@ -95,19 +97,20 @@ const rankingSchema = {
       const visibleAlts = alternatives.slice(0, ALT_PREVIEW);
       const foldedAlts = alternatives.slice(ALT_PREVIEW);
       const primaryEvidence = primary ? getEvidenceTier(primary.data) : null;
+      const primarySplit = primary ? getScoreSplit(primary.data.editor_pick) : null;
       return (
         <section class="ranking-block" aria-labelledby={`pick-${category}`}>
           <div class="section-head">
             <div class="stitle">
               <span class="stitle-en">// {categoryLabels[category]}</span>
-              <h2 class="stitle-cn" id={`pick-${category}`}>{categoryLabels[category]} · 本月首选{decidedAt ? <small class="pick-decided">评定于 {formatDate(decidedAt)}</small> : null}<svg class="stitle-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" fill="none" stroke-width="1.5" /></svg></h2>
+              <h2 class="stitle-cn" id={`pick-${category}`}>{categoryLabels[category]} · 暂定首选{decidedAt ? <small class="pick-decided">评定于 {formatDate(decidedAt)}</small> : null}<svg class="stitle-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" fill="none" stroke-width="1.5" /></svg></h2>
             </div>
             <a class="text-link" href={`/items/c/${category}/`}>该品类全部收录</a>
           </div>
           {primary ? (
             <article class="pick-primary corner-frame" data-live-slug={primary.id}>
               <div class="pick-primary-main">
-                <span class="pick-tier">本月首选 · 品类第 1</span>
+                <span class="pick-tier">暂定首选 · 编辑顺位第 1 · 同型横评待补</span>
                 <span class:list={['evidence-badge', `evidence-badge--${primaryEvidence!.tier.toLowerCase()}`]}>{primaryEvidence!.label}</span>
                 <h3><a href={`/items/${primary.id}/`}><span class="title-group"><b>{primary.data.brand}</b> <span class="tt-name">{primary.data.name}</span></span></a></h3>
                 <p class="pick-spec"><span class="item-model">{primary.data.model}</span></p>
@@ -119,7 +122,7 @@ const rankingSchema = {
                   <p class="pick-caveats">慎入点：{primary.data.editor_pick!.caveats.join('；')}</p>
                 )}
                 <p class="pick-score-line">
-                  <strong>{primary.data.editor_pick!.score}</strong> 编辑打分
+                  产品分 <strong>{primarySplit!.productScore}/{primarySplit!.productMax}</strong> · 证据可信度 <strong>{primarySplit!.evidenceScore}/{primarySplit!.evidenceMax}</strong>
                   {primary.data.test_status !== 'tested' && <small>依据：公开证据与口碑</small>}
                 </p>
                 <p class="pick-live" data-live-counts><span data-live-counts-text>{formatVoteCounts(primary.data.votes)}</span></p>
@@ -130,13 +133,13 @@ const rankingSchema = {
                     <div class="bd-row"><dt>价格与规格 <strong>{primary.data.editor_pick!.score_breakdown.price_value.score} / 25</strong></dt><dd class="bd-basis">{primary.data.editor_pick!.score_breakdown.price_value.basis}</dd></div>
                     <div class="bd-row"><dt>耐用与做工 <strong>{primary.data.editor_pick!.score_breakdown.durability.score} / 25</strong></dt><dd class="bd-basis">{primary.data.editor_pick!.score_breakdown.durability.basis}</dd></div>
                     <div class="bd-row"><dt>复购与耗材 <strong>{primary.data.editor_pick!.score_breakdown.repurchase.score} / 25</strong></dt><dd class="bd-basis">{primary.data.editor_pick!.score_breakdown.repurchase.basis}</dd></div>
-                    <div class="bd-row"><dt>公开证据 <strong>{primary.data.editor_pick!.score_breakdown.evidence.score} / 25</strong></dt><dd class="bd-basis">{primary.data.editor_pick!.score_breakdown.evidence.basis}</dd></div>
+                    <div class="bd-row"><dt>公开证据（可信度，不计入产品分） <strong>{primary.data.editor_pick!.score_breakdown.evidence.score} / 25</strong></dt><dd class="bd-basis">{primary.data.editor_pick!.score_breakdown.evidence.basis}</dd></div>
                   </dl>
                 </details>
               </div>
             </article>
           ) : (
-            <p class="section-desc">本月首选评审中。</p>
+            <p class="section-desc">暂定首选评审中。</p>
           )}
           {visibleAlts.length > 0 && (
             <div class="pick-alt-list">
@@ -146,10 +149,10 @@ const rankingSchema = {
                 return (
                   <article class="pick-alt" data-live-slug={entry.id}>
                     <div class="pick-alt-head">
-                      <span class="pick-tier pick-tier-alt">备选 · 品类第 {pick.category_rank}</span>
+                      <span class="pick-tier pick-tier-alt">备选 · 编辑顺位第 {pick.category_rank}</span>
                       <span class:list={['evidence-badge', `evidence-badge--${ev.tier.toLowerCase()}`]}>{ev.label}</span>
                       <h3><a href={`/items/${entry.id}/`}><span class="title-group"><b>{entry.data.brand}</b> <span class="tt-name">{entry.data.name}</span></span></a></h3>
-                      <span class="pick-alt-score">编辑打分 <strong>{pick.score}</strong></span>
+                      <span class="pick-alt-score">产品分 <strong>{getScoreSplit(pick)!.productScore}/{getScoreSplit(pick)!.productMax}</strong> · 证据可信度 <strong>{getScoreSplit(pick)!.evidenceScore}/{getScoreSplit(pick)!.evidenceMax}</strong></span>
                     </div>
                     <p class="pick-spec"><span class="item-model">{entry.data.model}</span></p>
                     {entry.data.suitable_for && <p class="pick-suitable">适合：{entry.data.suitable_for}</p>}
@@ -162,7 +165,7 @@ const rankingSchema = {
                         <div class="bd-row"><dt>价格与规格 <strong>{pick.score_breakdown.price_value.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.price_value.basis}</dd></div>
                         <div class="bd-row"><dt>耐用与做工 <strong>{pick.score_breakdown.durability.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.durability.basis}</dd></div>
                         <div class="bd-row"><dt>复购与耗材 <strong>{pick.score_breakdown.repurchase.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.repurchase.basis}</dd></div>
-                        <div class="bd-row"><dt>公开证据 <strong>{pick.score_breakdown.evidence.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.evidence.basis}</dd></div>
+                        <div class="bd-row"><dt>公开证据（可信度，不计入产品分） <strong>{pick.score_breakdown.evidence.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.evidence.basis}</dd></div>
                       </dl>
                       {pick.caveats.length > 0 && <p class="pick-caveats">慎入点：{pick.caveats.join('；')}</p>}
                     </details>
@@ -181,10 +184,10 @@ const rankingSchema = {
                   return (
                     <article class="pick-alt" data-live-slug={entry.id}>
                       <div class="pick-alt-head">
-                        <span class="pick-tier pick-tier-alt">备选 · 品类第 {pick.category_rank}</span>
+                        <span class="pick-tier pick-tier-alt">备选 · 编辑顺位第 {pick.category_rank}</span>
                         <span class:list={['evidence-badge', `evidence-badge--${ev.tier.toLowerCase()}`]}>{ev.label}</span>
                         <h3><a href={`/items/${entry.id}/`}><span class="title-group"><b>{entry.data.brand}</b> <span class="tt-name">{entry.data.name}</span></span></a></h3>
-                        <span class="pick-alt-score">编辑打分 <strong>{pick.score}</strong></span>
+                        <span class="pick-alt-score">产品分 <strong>{getScoreSplit(pick)!.productScore}/{getScoreSplit(pick)!.productMax}</strong> · 证据可信度 <strong>{getScoreSplit(pick)!.evidenceScore}/{getScoreSplit(pick)!.evidenceMax}</strong></span>
                       </div>
                       <p class="pick-spec"><span class="item-model">{entry.data.model}</span></p>
                       {entry.data.suitable_for && <p class="pick-suitable">适合：{entry.data.suitable_for}</p>}
@@ -197,7 +200,7 @@ const rankingSchema = {
                           <div class="bd-row"><dt>价格与规格 <strong>{pick.score_breakdown.price_value.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.price_value.basis}</dd></div>
                           <div class="bd-row"><dt>耐用与做工 <strong>{pick.score_breakdown.durability.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.durability.basis}</dd></div>
                           <div class="bd-row"><dt>复购与耗材 <strong>{pick.score_breakdown.repurchase.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.repurchase.basis}</dd></div>
-                          <div class="bd-row"><dt>公开证据 <strong>{pick.score_breakdown.evidence.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.evidence.basis}</dd></div>
+                          <div class="bd-row"><dt>公开证据（可信度，不计入产品分） <strong>{pick.score_breakdown.evidence.score} / 25</strong></dt><dd class="bd-basis">{pick.score_breakdown.evidence.basis}</dd></div>
                         </dl>
                         {pick.caveats.length > 0 && <p class="pick-caveats">慎入点：{pick.caveats.join('；')}</p>}
                       </details>

@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getItems, getPriceHeadline, priceScopeLabels, categoryLabels } from '../../lib/items';
+import { getItems, getPriceHeadline, getScoreSplit, priceScopeLabels, categoryLabels } from '../../lib/items';
 import { getEvidenceTier } from '../../lib/reputation';
 import { scenes } from '../../data/scenes';
 
@@ -33,7 +33,7 @@ const rows = scene.slugs.map((slug) => {
     scope: price ? priceScopeLabels.headline : '',
     date: price ? dateOnly(price.date) : '',
     min: price?.min ?? null,
-    score: pick?.score ?? null,
+    split: getScoreSplit(pick),
     tier: evidence.tier,
     why,
   };
@@ -86,7 +86,7 @@ const schema = [listSchema];
           <p class="row-meta">
             {row.scope && <span>{row.scope}</span>}
             {row.date && <span>采集日期 {row.date}</span>}
-            {row.score !== null && <span>编辑打分 {row.score}</span>}
+            {row.split && <span>产品分 {row.split.productScore}/{row.split.productMax} · 证据可信度 {row.split.evidenceScore}/{row.split.evidenceMax}</span>}
             <span>证据 {row.tier}</span>
             <span><a href={`/items/c/${row.category}/`}>{row.categoryLabel}</a></span>
             <span class="row-model">{row.model}</span>

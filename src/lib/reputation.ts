@@ -193,7 +193,7 @@ export interface EvidenceTierView {
   /** 独立来源数：口碑来源按运营方去重 + 同规格价格平台 */
   sourceCount: number;
   label: string;
-  /** C 级必须带一句中性说明；A/B 为空 */
+  /** C 级必须带一句中性说明；被新规则封顶的 B 级说明封顶原因；其余为空 */
   note: string;
 }
 
@@ -221,8 +221,10 @@ function operatorKey(name: string): string {
  * - 口碑来源只计有方向的（pro/con/mixed），按 group 去重；官方参数页（unclear）不计。
  * - 同规格价格按平台去重，每个平台算 1 个可核来源。
  * - 口碑与价格先归一到运营方再合并去重（苏宁口碑 + 苏宁价格 = 1 源）。
- * - A = ≥3 且同规格价格可核；B = 2；C = ≤1 或仅官方参数。
- * 这样 15 件旧数据无需改库，也不会出现页面等级与来源表互相打架。
+ * - A = ≥3、同规格价格可核、有 T2/T3 且非全 T4，并同时满足：至少 2 个独立
+ *   运营方的有方向口碑来源，且不存在正反方向分歧（pro 与 con 并存即封顶 B）。
+ * - B = 2，或满足旧 A 条件但被方向来源不足 / 正反分歧封顶；C = ≤1 或仅官方参数。
+ * 这样旧数据无需改库，也不会出现页面等级与来源表互相打架。
  */
 export function getEvidenceTier(item: Item): EvidenceTierView {
   const agg = getReputationAggregate(item);
@@ -240,25 +242,48 @@ export function getEvidenceTier(item: Item): EvidenceTierView {
   // 全是社区分享（T4）的条目不能升到 A：条数再多也只作方向性线索
   const allCommunity = agg.sources.length > 0 && agg.sources.every((s) => s.tier === 'T4');
   const hasVerifiableTier = agg.sources.some((s) => s.tier === 'T2' || s.tier === 'T3');
+  // A 级方向门槛：有方向口碑按运营方去重；正反并存说明证据本身未收敛，不能给 A
+  const directionalOperators = new Set(
+    agg.sources
+      .filter((s) => s.stance === 'pro' || s.stance === 'con' || s.stance === 'mixed')
+      .map((s) => operatorKey(s.group ?? s.platform)),
+  );
+  const proOperators = new Set(
+    agg.sources.filter((s) => s.stance === 'pro').map((s) => operatorKey(s.group ?? s.platform)),
+  );
+  const conOperators = new Set(
+    agg.sources.filter((s) => s.stance === 'con').map((s) => operatorKey(s.group ?? s.platform)),
+  );
+  const hasDirectionDivergence = proOperators.size > 0 && conOperators.size > 0;
+  const meetsLegacyA = sourceCount >= 3 && hasHeadline && hasVerifiableTier && !allCommunity;
+  const cappedReasons: string[] = [];
+  if (meetsLegacyA && directionalOperators.size < 2) {
+    cappedReasons.push(`有方向的独立口碑来源仅 ${directionalOperators.size} 个（A 级需至少 2 个）`);
+  }
+  if (meetsLegacyA && hasDirectionDivergence) {
+    cappedReasons.push('口碑来源存在正反方向分歧');
+  }
 
   let tier: EvidenceTier = 'C';
-  if (sourceCount >= 3 && hasHeadline && hasVerifiableTier && !allCommunity) tier = 'A';
+  if (meetsLegacyA && cappedReasons.length === 0) tier = 'A';
   else if (sourceCount >= 2) tier = 'B';
 
   const label =
     tier === 'A'
-      ? '证据 A · 3 源可核'
+      ? `证据 A · ${sourceCount} 源可核`
       : tier === 'B'
-        ? sourceCount >= 3
+        ? sourceCount >= 3 && !hasHeadline
           ? `证据 B · ${sourceCount} 源（价格待核）`
           : `证据 B · ${sourceCount} 源可核`
         : '证据 C · 基础收录';
   const note =
     tier === 'C'
       ? '本条目前仅有官方参数与单一来源，结论待更多使用反馈印证。'
-      : allCommunity
-        ? '以上来源以社区分享为主，只作方向性线索，不单独支撑结论。'
-        : '';
+      : cappedReasons.length > 0
+        ? `证据封顶 B：${cappedReasons.join('；')}，待补证后重新评定。`
+        : allCommunity
+          ? '以上来源以社区分享为主，只作方向性线索，不单独支撑结论。'
+          : '';
 
   return { tier, sourceCount, label, note };
 }

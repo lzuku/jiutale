@@ -3,6 +3,7 @@ import {
   categoryLabels,
   getItems,
   getPriceHeadline,
+  getScoreSplit,
   getTestStatus,
   priceScopeLabels,
 } from '../../lib/items';
@@ -20,13 +21,14 @@ export const GET: APIRoute = async () => {
     const price = getPriceHeadline(item);
     const evidence = getEvidenceTier(item);
     const pick = item.editor_pick;
+    const split = getScoreSplit(pick);
     const tierShort = pick
       ? pick.tier === 'primary'
-        ? '本月首选'
+        ? '暂定首选'
         : pick.tier === 'alternative'
           ? '编辑备选'
-          : '未入选本月首选'
-      : '未入选本月首选';
+          : '未列为首选'
+      : '未列为首选';
     const why = pick?.reasons.find((reason) => !PRICE_REASON.test(reason)) ?? '';
     const repPlatforms = (item.reputation?.sources ?? [])
       .filter((source) => source.stance === 'pro' || source.stance === 'con' || source.stance === 'mixed')
@@ -57,6 +59,10 @@ export const GET: APIRoute = async () => {
         : null,
       price_scope: item.price_scope ?? null,
       scores: pick?.score_breakdown ?? null,
+      product_score: split?.productScore ?? null,
+      product_score_max: split?.productMax ?? null,
+      evidence_score: split?.evidenceScore ?? null,
+      evidence_score_max: split?.evidenceMax ?? null,
       total_score: pick?.score ?? null,
       evidence: { tier: evidence.tier, label: evidence.label, source_count: evidence.sourceCount },
       platforms,

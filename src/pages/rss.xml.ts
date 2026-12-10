@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { siteConfig } from '../config';
-import { categoryLabels, getItems } from '../lib/items';
+import { categoryLabels, getItems, getScoreSplit } from '../lib/items';
 
 export const GET: APIRoute = async () => {
   const items = await getItems();
@@ -28,20 +28,20 @@ export const GET: APIRoute = async () => {
       link: `${baseUrl}/items/${entry.id}/`,
       date: clamp(entry.data.updated_at),
       description: entry.data.editor_pick
-        ? `${categoryLabels[entry.data.category]}${entry.data.editor_pick.tier === 'primary' ? '本月首选' : '编辑备选'}（品类第 ${entry.data.editor_pick.category_rank}），编辑打分 ${entry.data.editor_pick.score}/100；${entry.data.editor_pick.reasons[0]}`
+        ? (() => { const s = getScoreSplit(entry.data.editor_pick)!; return `${categoryLabels[entry.data.category]}${entry.data.editor_pick.tier === 'primary' ? '暂定首选' : '编辑备选'}（编辑顺位第 ${entry.data.editor_pick.category_rank}，同型横评待补），产品分 ${s.productScore}/${s.productMax}，证据可信度 ${s.evidenceScore}/${s.evidenceMax}；${entry.data.editor_pick.reasons[0]}`; })()
         : `${categoryLabels[entry.data.category]}已收录商品：${entry.data.suitable_for}`,
     })),
     {
       title: '编辑推荐榜（全部品类）',
       link: `${baseUrl}/rankings/`,
       date: latestOverall,
-      description: '每个品类的本月首选与备选、打分拆解与慎入点，按更新时间排列。',
+      description: '每个品类的暂定首选与备选、打分拆解与慎入点，按更新时间排列。',
     },
     ...Object.entries(categoryLabels).map(([key, label]) => ({
       title: `${label} · 品类收录`,
       link: `${baseUrl}/items/c/${key}/`,
       date: latestByCategory.get(key) ?? latestOverall,
-      description: `${label}品类的全部收录条目、本月首选与相近对比。`,
+      description: `${label}品类的全部收录条目、暂定首选与相近对比。`,
     })),
   ].sort((a, b) => b.date.getTime() - a.date.getTime());
 

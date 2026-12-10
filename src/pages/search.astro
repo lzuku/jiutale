@@ -58,8 +58,8 @@ const totalItems = (await getItems()).length;
         <div class="item-list" id="results-ranked" role="listbox" aria-label="命中结果"></div>
       </section>
       <section id="tier-pending" hidden>
-        <p class="tier-label">// 未入选本月首选，但确实相关</p>
-        <div class="item-list" id="results-pending" role="listbox" aria-label="未入选本月首选的结果"></div>
+        <p class="tier-label">// 未列为首选，但确实相关</p>
+        <div class="item-list" id="results-pending" role="listbox" aria-label="未列为首选的结果"></div>
       </section>
       <section id="tier-pages" hidden>
         <p class="tier-label">// 相关页面（清单 / 品类）</p>
@@ -131,15 +131,15 @@ const totalItems = (await getItems()).length;
       <article class="item-card" role="option" aria-selected="false">
         <div class="item-card-topline">
           <span class="category-label">${esc(it.categoryLabel)}</span>
-          ${it.pickTier === 'primary' ? '<span class="status-badge">本月首选</span>' : it.pickTier === 'alternative' ? '<span class="status-badge">编辑备选</span>' : ''}
+          ${it.pickTier === 'primary' ? '<span class="status-badge">暂定首选</span>' : it.pickTier === 'alternative' ? '<span class="status-badge">编辑备选</span>' : ''}
         </div>
         <h2><a class="item-link" tabindex="-1" href="/items/${esc(it.slug)}/"><span class="title-group"><b>${esc(it.brand)}</b> <span class="tt-name">${esc(it.name)}</span></span></a></h2>
         <p class="search-hit">匹配度 <strong>${row.pct}%</strong> · 命中：${esc(fieldLabel)}</p>
         <p class="item-spec"><span class="item-model">${esc(it.model || '无型号标注')}</span><span>同规格价 ${esc(it.price)}${it.countries.length ? ` · ${esc(it.countries.join('、'))}在售` : ''}</span></p>
         ${it.suitableFor ? `<p class="item-suitable">适合：${esc(it.suitableFor)}</p>` : ''}
         <div class="item-metrics">
-          ${it.pickScore !== null ? `<span>编辑打分 <strong>${it.pickScore}</strong></span>` : ''}
-          <span>表态 <strong>${it.sample === 0 ? '样本同步中' : it.sample + ' 人'}</strong></span>
+          ${it.productScore != null ? `<span>产品分 <strong>${it.productScore}/75</strong> · 证据可信度 <strong>${it.evidenceScore}/25</strong></span>` : ''}
+          <span>表态 <strong>${it.sample === 0 ? '真实表态积累中' : it.sample + ' 人'}</strong></span>
         </div>
       </article>`;
     }

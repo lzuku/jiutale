@@ -95,11 +95,11 @@ import { siteConfig } from '../config';
         const rate = it.rate ?? null;
         return `
         <article class="item-card">
-          <div class="item-card-topline"><span class="category-label">${esc(it.categoryLabel)}</span>${it.pickTier === 'primary' ? '<span class="status-badge">本月首选</span>' : it.pickTier === 'alternative' ? '<span class="status-badge">编辑备选</span>' : ''}</div>
+          <div class="item-card-topline"><span class="category-label">${esc(it.categoryLabel)}</span>${it.pickTier === 'primary' ? '<span class="status-badge">暂定首选</span>' : it.pickTier === 'alternative' ? '<span class="status-badge">编辑备选</span>' : ''}</div>
           <h3><a class="item-link" href="/items/${esc(it.slug)}/"><span class="title-group"><b>${esc(it.brand)}</b> <span class="tt-name">${esc(it.name)}</span></span></a></h3>
           <p class="item-spec"><span class="item-model">${esc(it.model || '无型号标注')}</span><span>同规格价 ${esc(it.price)}</span></p>
           ${it.suitableFor ? `<p class="item-suitable">适合：${esc(it.suitableFor)}</p>` : ''}
-          <div class="item-metrics"><span>表态 <strong>${sample === 0 ? '样本同步中' : sample + ' 人'}</strong></span>${sample >= 10 && rate !== null ? `<span>认可率 <strong>${rate}%</strong></span>` : ''}${extra || ''}</div>
+          <div class="item-metrics"><span>表态 <strong>${sample === 0 ? '真实表态积累中' : sample + ' 人'}</strong></span>${sample >= 10 && rate !== null ? `<span>认可率 <strong>${rate}%</strong></span>` : ''}${extra || ''}</div>
         </article>`;
       };
 

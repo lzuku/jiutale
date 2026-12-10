@@ -6,6 +6,7 @@ import {
   categoryLabels,
   getItems,
   getPriceHeadline,
+  getScoreSplit,
   type Category,
 } from '../../../lib/items';
 import { getEvidenceTier } from '../../../lib/reputation';
@@ -42,6 +43,7 @@ const weakEvidence = Boolean(
     (primaryEvidence.tier === 'C' || primary.data.editor_pick!.score < 60),
 );
 const primaryPrice = primary ? getPriceHeadline(primary.data) : null;
+const primarySplit = primary ? getScoreSplit(primary.data.editor_pick) : null;
 // 结论卡的理由要回答「为什么是它」；价格已在卡内单独一行，纯价格理由在这里跳过
 const isPriceReason = (reason: string) => /[¥￥]|元|价格|券后|到手价|售价|均价|折扣/.test(reason);
 const whyReasons = primary ? primary.data.editor_pick!.reasons.filter((reason) => !isPriceReason(reason)).slice(0, 3) : [];
@@ -77,14 +79,15 @@ const breadcrumbSchema = {
       </nav>
       <p class="eyebrow">ALL ITEMS / {category.toUpperCase()}</p>
       <h1>{label}</h1>
-      <p>{desc}。当前收录 {entries.length} 件，按编辑推荐顺位排列。表态仅作印证，不改变排序。</p>
+      <p>{desc}。当前收录 {entries.length} 件，按编辑推荐顺位排列；暂定首选为未实测、未同型横评前的编辑暂定结论。表态只计真实用户，仅作印证，不改变排序。</p>
       {primary && (
         <div class="category-verdict">
           <p class="category-verdict-kicker">// 这个品类的结论</p>
           <p class="category-verdict-lead">
-            <strong>本月首选：{primary.data.brand} {primary.data.name}</strong>
+            <strong>暂定首选：{primary.data.brand} {primary.data.name}</strong>
             <span class="category-verdict-price">{primaryPrice ? `同规格 ¥${primaryPrice.text}` : '同规格价未采集'}</span>
             <span class:list={['evidence-badge', `evidence-badge--${primaryEvidence!.tier.toLowerCase()}`]}>{primaryEvidence!.label}</span>
+            {primarySplit && <span>产品分 {primarySplit.productScore}/{primarySplit.productMax} · 证据可信度 {primarySplit.evidenceScore}/{primarySplit.evidenceMax}</span>}
           </p>
           <ul class="category-verdict-reasons">
             {shownReasons.map((reason) => <li>{reason}</li>)}
@@ -105,7 +108,7 @@ const breadcrumbSchema = {
       {weakEvidence && (
         <div class="disclosure-box category-evidence-note">
           <strong>该类目前证据偏弱，结论待补证。</strong>
-          <p>本月首选「{primary!.data.brand} {primary!.data.name}」编辑打分 {primary!.data.editor_pick!.score} 分，但公开证据为 {primaryEvidence!.label}（{primaryEvidence!.sourceCount} 个可核来源），不代表已完成横向实测，后续补到第二、第三来源后会重新评定。</p>
+          <p>暂定首选「{primary!.data.brand} {primary!.data.name}」产品分 {primarySplit!.productScore}/{primarySplit!.productMax}、证据可信度 {primarySplit!.evidenceScore}/{primarySplit!.evidenceMax}，但公开证据为 {primaryEvidence!.label}（{primaryEvidence!.sourceCount} 个可核来源），不代表已完成横向实测，后续补到第二、第三来源后会重新评定。</p>
         </div>
       )}
     </div>

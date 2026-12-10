@@ -105,7 +105,7 @@ const {
                 <option value={peer.id} selected={peer.id === radarDefault!.id} data-full-label={radarOptionLabel(peer)} data-short-label={`${peer.data.brand} ${peer.data.name}`} data-score={peer.data.editor_pick!.score} data-summary={summary}>{radarOptionLabel(peer)}</option>
               ))}
             </select>
-            <span class="fine-print radar-control-note">只列同品类、且已有四维打分的条目；价格位次用已采集的同规格价计算。</span>
+            <span class="fine-print radar-control-note">只列站内宽品类、且已有四维打分的条目（未必同型）；价格位次用已采集的同规格价计算。</span>
           </div>
           <div class="radar-panel">
             <span class="radar-corner" aria-hidden="true"></span>
@@ -113,7 +113,7 @@ const {
             <span class="radar-corner" aria-hidden="true"></span>
             <span class="radar-corner" aria-hidden="true"></span>
             <div class="radar-hud-head">
-              <span class="radar-hud-tag">同品类对比</span>
+              <span class="radar-hud-tag">站内宽品类对照</span>
               <span class="radar-hud-item"><i>[ 本页 ]</i><b>{item.name}</b><em>{pick!.score}</em></span>
               <span class="radar-hud-item"><i>[ 对比 ]</i><b><span data-radar-peer-name>{radarDefault!.data.name}</span></b><em data-radar-peer-score>{radarDefault!.data.editor_pick!.score}</em></span>
             </div>
@@ -221,7 +221,7 @@ const {
               </div>
             </div>
           </div>
-          <p class="fine-print">四个评分轴来自本页「编辑打分」的拆解，每项 0–25，四项之和即编辑打分；价格位次按同类同规格价区间的中位值升序排列，最便宜为第 1 位，再折算到 0–25 仅用于同图展示。比较前提：同品类、规格尽量相近；规格差异较大时只看方向，不作好坏判断。</p>
+          <p class="fine-print">四个评分轴每项 0–25：价格与规格、耐用与做工、复购与耗材三项合计为产品分（满分 75），公开证据单列为证据可信度（满分 25，不计入产品分）；价格位次按站内宽品类同规格价区间的中位值升序排列，最便宜为第 1 位，再折算到 0–25 仅用于同图展示。比较前提：站内宽品类对照、规格尽量相近；条目未必同型，规格差异较大时只看方向，不作好坏判断，同型横评待补。</p>
           <div class="radar-tables">
             {radarPeers.map(({ entry: peer, rows }) => (
               <div class="table-wrap radar-table-wrap" data-peer-table={peer.id} class:list={{ 'is-hidden': peer.id !== radarDefault!.id }}>

@@ -13,7 +13,7 @@ export const siteConfig = {
   voteApiBase: (import.meta.env.PUBLIC_VOTE_API_BASE || '').trim() || '/api/vote',
   demoMode: false,
   /** 编辑部内测样本：false 时前端不再读取 seed 票，也不渲染标注 */
-  seedSample: true,
+  seedSample: false,
   seedLabel: '样本含编辑部内测',
 } as const;
 

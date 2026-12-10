@@ -8,13 +8,15 @@ const fields = [
   ['price', 'object | null', '同规格价：text、min、max、currency、scope、checked_at；未采集为 null'],
   ['price_scope', 'string | null', '价格对应的规格说明（如「6 片装」）'],
   ['scores', 'object | null', '四项打分各 0–25：price_value、durability、repurchase、evidence，附 basis'],
-  ['total_score', 'number | null', '四项合计，0–100'],
+  ['product_score / product_score_max', 'number | null', '产品分：价格与规格 + 耐用与做工 + 复购与耗材，满分 75'],
+  ['evidence_score / evidence_score_max', 'number | null', '证据可信度：公开证据一项，满分 25，不计入产品分'],
+  ['total_score', 'number | null', '旧四项合计，0–100，仅作兼容保留，不再作为结论分'],
   ['evidence', 'object', '证据等级 tier（A/B/C）、中文 label、独立来源数 source_count'],
   ['platforms', 'string[]', '计入证据的平台或运营方'],
   ['test_status', 'string', '实测状态：未开始实测 / 实测中 / 已实测 N 天'],
   ['checked_at', 'string | null', '价格采集日（YYYY-MM-DD）'],
   ['updated_at / last_reviewed_at', 'string', '条目更新日与最近复评日'],
-  ['conclusion', 'string', '一句结论：本月首选 / 编辑备选 / 未入选 + 非价格理由'],
+  ['conclusion', 'string', '一句结论：暂定首选（未实测、未同型横评前的编辑暂定结论）/ 编辑备选 / 未列为首选 + 非价格理由'],
   ['url', 'string', '站内相对地址'],
 ];
 ---
@@ -47,7 +49,7 @@ const fields = [
 
     <h2>怎么用</h2>
     <p>数据集顶层是 <code>_meta</code> 与 <code>items</code>。价格只保留同规格价（<code>scope=headline</code>），跨规格、异包装与批发渠道不并入；没有采集到价格的条目 <code>price</code> 为 <code>null</code>，不填估值。</p>
-    <p>打分与证据等级和页面完全同源：证据 A 需至少 3 个独立来源且同规格价可核，B 为 2 个，C 为 1 个或仅官方参数。分数是编辑量表结果，不代表性能实测。</p>
+    <p>打分与证据等级和页面完全同源：产品分满分 75（价格与规格、耐用与做工、复购与耗材），公开证据单列为证据可信度（满分 25，不计入产品分）；旧 <code>total_score</code> 仅作兼容。证据 A 需至少 3 个独立可核来源、同规格价可核、含 T2/T3 且非全为社区分享，并至少有 2 个独立运营方的有方向口碑来源且无正反方向分歧（正反并存封顶 B）；B 为 2 个或被封顶，C 为 1 个或仅官方参数。分数是编辑量表结果，不代表性能实测；暂定首选是未实测、未同型横评前的编辑暂定结论。站内表态只计真实用户，编辑部内测种子票已关闭、不计入认可率。</p>
 
     <h2>更新方式</h2>
     <p>源文件在仓库的 <code>src/content/items/*.yaml</code>，每次 <code>deploy</code> 构建时生成 <code>/data/items.json</code>，因此文件里的 <code>generated_at</code> 就是当次构建时间。复评、补价、改结论都会反映在下一版数据里。</p>

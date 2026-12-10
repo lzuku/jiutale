@@ -4,6 +4,7 @@ import {
   categoryDescriptions,
   formatMonthDay,
   getPriceHeadline,
+  getScoreSplit,
   getStats,
 } from '../lib/items';
 import { itemScenarios } from '../data/synonyms';
@@ -45,6 +46,8 @@ export async function GET() {
       pickTier: entry.data.editor_pick?.tier ?? 'none',
       pickRank: entry.data.editor_pick?.category_rank ?? null,
       pickScore: entry.data.editor_pick?.score ?? null,
+      productScore: getScoreSplit(entry.data.editor_pick)?.productScore ?? null,
+      evidenceScore: getScoreSplit(entry.data.editor_pick)?.evidenceScore ?? null,
       testStatus: entry.data.test_status,
       testedDays: entry.data.tested_days ?? 0,
       updatedAt: formatMonthDay(entry.data.updated_at),
@@ -112,7 +115,7 @@ export async function GET() {
       .filter((entry) => entry.data.category === key && entry.data.editor_pick?.tier === 'primary')
       .sort((a, b) => a.data.editor_pick!.category_rank - b.data.editor_pick!.category_rank)[0];
     const reasons = primary?.data.editor_pick?.reasons ?? [];
-    const pickText = primary ? `本月首选：${primary.data.brand} ${primary.data.name}` : '';
+    const pickText = primary ? `暂定首选：${primary.data.brand} ${primary.data.name}` : '';
     return {
       kind: 'category',
       typeLabel: '品类',
