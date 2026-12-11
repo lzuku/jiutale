@@ -33,6 +33,7 @@ const rows = scene.slugs.map((slug) => {
     scope: price ? priceScopeLabels.headline : '',
     date: price ? dateOnly(price.date) : '',
     min: price?.min ?? null,
+    max: price?.max ?? null,
     split: getScoreSplit(pick),
     tier: evidence.tier,
     why,
@@ -41,6 +42,24 @@ const rows = scene.slugs.map((slug) => {
 
 const priced = rows.filter((row) => row.min !== null);
 const total = priced.length === rows.length ? priced.reduce((sum, row) => sum + (row.min ?? 0), 0) : null;
+const totalMax = priced.length === rows.length ? priced.reduce((sum, row) => sum + (row.max ?? 0), 0) : null;
+const isRental = scene.slug === 'rental-first-set';
+const dateRange = rows.map((row) => row.date).filter(Boolean).sort();
+const collectedRange = dateRange.length ? `${dateRange[0]} 至 ${dateRange[dateRange.length - 1]}` : '';
+const pageUrl = `https://jiutale.net/scenes/${scene.slug}/`;
+const copyText = [
+  `${scene.title}｜${rows.length} 件清单（就它了 jiutale.net）`,
+  ...rows.map((row, i) => `${i + 1}. ${row.name} ${row.price}（证据 ${row.tier}）`),
+  total !== null && totalMax !== null ? `总价约 ¥${Math.round(total)}–${Math.round(totalMax)}（各件同规格价区间求和，采集 ${collectedRange}，非实时报价）` : '',
+  '每类只留一个结论，不拿佣金，没实测就说没实测。',
+  pageUrl,
+].filter(Boolean).join('\n');
+const shareTitle = isRental && total !== null && totalMax !== null
+  ? `租房第一周只买这 ${rows.length} 件｜约 ¥${Math.round(total)}–${Math.round(totalMax)}｜就它了`
+  : `${scene.title}｜场景清单｜就它了`;
+const shareDescription = isRental && total !== null && totalMax !== null
+  ? `第一次租房先配齐这 ${rows.length} 件：做饭、洗衣、垃圾处理、个人清洁全覆盖，总价约 ¥${Math.round(total)}–${Math.round(totalMax)}（挑低价渠道约 ¥${Math.round(total)}）。每类只留一个结论，不拿佣金，没实测就说没实测。`
+  : scene.question;
 
 const listSchema = {
   '@context': 'https://schema.org',
@@ -59,7 +78,7 @@ const listSchema = {
 const schema = [listSchema];
 ---
 
-<BaseLayout fullTitle={`${scene.title}｜场景清单｜就它了`} description={scene.question} schema={schema}>
+<BaseLayout fullTitle={shareTitle} description={shareDescription} schema={schema}>
   <div class="container narrow">
     <p class="page-kicker">// 场景清单</p>
     <h1>{scene.title}</h1>
@@ -70,7 +89,17 @@ const schema = [listSchema];
     </section>
 
     <p class="intro">{scene.intro}</p>
-    {scene.budget && <p class="budget">预算口径：{scene.budget}{total !== null ? `　按各件同规格价下限合计约 ¥${Math.round(total)}，实际以区间为准` : ''}</p>}
+    {isRental && total !== null && totalMax !== null ? (
+      <section class="sharebox" aria-label="清单总价与分享">
+        <p class="share-total">{rows.length} 件总价约 <strong>¥{Math.round(total)}–{Math.round(totalMax)}</strong></p>
+        <p class="share-note">各件同规格价区间求和，采集 {collectedRange}，不是实时报价。挑低价渠道约 ¥{Math.round(total)}，能压在 500 元内；全挑高价渠道约 ¥{Math.round(totalMax)}。每类只留一个结论，不拿佣金，没实测就说没实测。</p>
+        <div class="share-actions">
+          <button type="button" class="share-btn" data-copy-list>复制清单</button>
+          <button type="button" class="share-btn ghost" data-copy-link>复制分享链接</button>
+          <span class="share-status" data-copy-status aria-live="polite"></span>
+        </div>
+      </section>
+    ) : scene.budget && <p class="budget">预算口径：{scene.budget}{total !== null ? `　按各件同规格价下限合计约 ¥${Math.round(total)}，实际以区间为准` : ''}</p>}
 
     <h2>为什么是这几件</h2>
     <p class="copy">{scene.whyThese}</p>
@@ -90,6 +119,7 @@ const schema = [listSchema];
             <span>证据 {row.tier}</span>
             <span><a href={`/items/c/${row.category}/`}>{row.categoryLabel}</a></span>
             <span class="row-model">{row.model}</span>
+            {isRental && <button type="button" class="fav-mini" data-fav={row.slug} data-fav-label={row.name} aria-pressed="false" aria-label={`收藏 ${row.name}`}><span>收藏</span></button>}
           </p>
           {row.why && <p class="row-why">{row.why}</p>}
         </li>
@@ -106,6 +136,7 @@ const schema = [listSchema];
       </div>
     )}
 
+    {isRental && <p class="guide">用过清单里哪件，点进单品页给它点头或摇头——真实表态会印证或推翻这里的结论；还没买的，先点每件旁边的「收藏」，搬家前照着买。</p>}
     <p class="footnote">价格为同规格价快照，采集日期见每条明细，不是实时报价；本站不拿佣金、不提供购买链接。完整判断规则见 <a href="/standards/">我们怎么判断</a>。</p>
     {scene.related && scene.related.length > 0 && (
       <div class="nextbox">
@@ -119,6 +150,24 @@ const schema = [listSchema];
     )}
     <p class="back-row"><a href="/scenes/">全部场景清单</a> · <a href="/changes/">本月变动</a></p>
   </div>
+{isRental && (
+  <script is:inline define:vars={{ copyText, pageUrl }}>
+    (() => {
+      const status = document.querySelector('[data-copy-status]');
+      const copy = async (text, ok) => {
+        try { await navigator.clipboard.writeText(text); }
+        catch {
+          const ta = document.createElement('textarea');
+          ta.value = text; document.body.appendChild(ta); ta.select();
+          document.execCommand('copy'); ta.remove();
+        }
+        if (status) status.textContent = ok;
+      };
+      document.querySelector('[data-copy-list]')?.addEventListener('click', () => copy(copyText, '清单已复制'));
+      document.querySelector('[data-copy-link]')?.addEventListener('click', () => copy(pageUrl, '链接已复制'));
+    })();
+  </script>
+)}
 </BaseLayout>
 
 <style>
@@ -147,6 +196,16 @@ const schema = [listSchema];
   .nextbox-label { margin: 0 0 4px; font-size: 11px; letter-spacing: .14em; font-weight: 700; opacity: .65; }
   .nextbox ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13.5px; }
   .back-row { margin: 16px 0 40px; font-size: 13.5px; }
+  .sharebox { margin: 16px 0 6px; padding: 16px; border: 1px solid var(--c-line); background: var(--c-surface-sunken); }
+  .share-total { margin: 0; font-size: 20px; }
+  .share-total strong { font-size: 30px; font-variant-numeric: tabular-nums; }
+  .share-note { margin: 6px 0 0; font-size: 13px; line-height: 1.75; opacity: .75; }
+  .share-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; }
+  .share-btn { padding: 9px 18px; border: 1px solid var(--c-btn-bg); background: var(--c-btn-bg); color: var(--c-btn-text); font-size: 14px; font-weight: 700; cursor: pointer; }
+  .share-btn.ghost { background: transparent; color: var(--c-text); }
+  .share-status { font-size: 13px; opacity: .7; }
+  .fav-mini { padding: 2px 10px; border: 1px solid var(--c-line); background: transparent; color: inherit; font-size: 12px; cursor: pointer; }
+  .guide { margin: 20px 0 0; padding: 12px 14px; border-left: 3px solid var(--c-accent); background: rgba(127,127,127,.07); font-size: 13.5px; line-height: 1.8; }
   @media (max-width: 560px) {
     .row-head { flex-direction: column; gap: 2px; }
   }
