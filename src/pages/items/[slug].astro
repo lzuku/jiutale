@@ -571,6 +571,12 @@ const tocItems = [
             set('[data-hud-skip]', hasVotes ? String(d.skip) : syncText);
             const zero = hud.querySelector('[data-hud-zero]');
             if (zero) zero.hidden = hasVotes;
+            const grid = hud.querySelector('[data-hud-grid]');
+            if (grid) grid.hidden = !hasVotes;
+            const barWrap = hud.querySelector('[data-hud-bar-wrap]');
+            if (barWrap) barWrap.hidden = !hasVotes;
+            const endorse = hud.querySelector('[data-hud-endorse]');
+            if (endorse) endorse.hidden = !hasVotes;
             const bar = hud.querySelector('[data-hud-bar]');
             if (bar) bar.style.width = hasVotes ? `${Math.min(Math.round((d.sample / reviewMin) * 100), 100)}%` : '0px';
             const dce = hud.querySelector('[data-dc-endorse]');

@@ -2597,3 +2597,84 @@ summary:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 2px;
 .pick-thumb { float: right; width: 160px; height: 160px; object-fit: contain; background: #fff; border: 1px solid var(--c-line); padding: 8px; box-sizing: border-box; margin: 0 0 12px 16px; }
 .pick-thumb-sm { width: 48px; height: 48px; object-fit: contain; background: #fff; border: 1px solid var(--c-line); padding: 3px; box-sizing: border-box; vertical-align: middle; margin-right: 8px; }
 @media (max-width: 640px) { .pick-thumb { width: 112px; height: 112px; } }
+
+/* ==================== v43：UI/UX 实看修复 ==================== */
+/* 1 单品信息表：标签列加宽可换行，数值不再被遮；链接与数值拉开 */
+.dc-row { grid-template-columns: 132px minmax(0, 1fr); gap: 16px; }
+.dc-row dt { white-space: normal; overflow-wrap: anywhere; line-height: 1.6; }
+.dc-row dd { min-width: 0; overflow-wrap: anywhere; }
+.decision-card .how-link { margin-left: 10px; color: var(--c-accent); border-bottom-color: rgba(232, 200, 0, .5); }
+.decision-card .how-link:hover { color: #ffd94d; border-bottom-color: #ffd94d; }
+.decision-card .how-link--lead { margin-left: 0; }
+.dc-evidence-note { margin: 4px 0 0; color: #9aa4b0; font-size: 12.5px; line-height: 1.6; }
+@media (max-width: 560px) { .dc-row { grid-template-columns: 96px minmax(0, 1fr); gap: 12px; } }
+
+/* 3 头图：正文加宽，右半不再整片空黑；黑底链接改亮黄 */
+.page-band p { max-width: 880px; }
+.page-band-inner { border-left: 3px solid var(--c-accent); padding-left: 20px; }
+.page-band a.text-link, .verdict-link, .kv-pick-note a { color: var(--c-accent); border-bottom-color: rgba(232, 200, 0, .55); }
+.page-band a.text-link:hover, .verdict-link:hover, .kv-pick-note a:hover { color: #ffd94d; border-bottom-color: #ffd94d; }
+.rules-version { margin-top: 10px; font-size: 13px; color: var(--ink-inv-2); }
+.standards-toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 4px; align-items: center; }
+.standards-toc-label { font-size: 11px; letter-spacing: .14em; font-weight: 700; color: var(--c-text-caption); margin-right: 4px; }
+.standards-toc a { padding: 5px 12px; border: 1px solid var(--c-line); border-radius: var(--radius-pill); font-size: 13px; color: var(--c-text-secondary); }
+.standards-toc a:hover { border-color: var(--c-accent); color: var(--c-text); }
+.method-block { scroll-margin-top: 100px; }
+
+/* 2 榜单锚点导航 + 目录折叠 */
+.rank-anchors { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.rank-anchors a { padding: 5px 12px; border: 1px solid var(--c-line); border-radius: var(--radius-pill); font-size: 13px; color: var(--c-text-secondary); }
+.rank-anchors a:hover { border-color: var(--c-accent); color: var(--c-text); }
+.ranking-block { scroll-margin-top: 90px; }
+.archive-fold > summary { cursor: pointer; padding: 12px 0; font-weight: 700; font-size: 15px; }
+.archive-fold > summary::marker { color: var(--c-accent-ink); }
+
+/* 4 占位不放大：无表态只一行小字 */
+.hud-zero { margin: 0; font-size: 13px; color: var(--ink-inv-2); }
+.hud-zero .verdict-link { margin-left: 8px; }
+.vote-zero { margin: 0 0 16px; font-size: 13.5px; color: var(--c-text-secondary); }
+.hud-grid[hidden], .hud-bar[hidden], .vote-summary[hidden] { display: none; }
+
+/* 5 图片主体放大：减小内边距、图框贴近 1:1、浅色骨架底 */
+.ic-mark { aspect-ratio: 1 / 1; max-height: 320px; padding: 4px; background: #f7f7f7; }
+.item-card--index .ic-mark { max-height: 240px; }
+.ic-mark-photo { width: 100%; height: 100%; }
+.kv-pick-thumb { padding: 2px; background: #f7f7f7; }
+.category-thumb { width: 120px; height: 90px; background: #f7f7f7; padding: 2px; box-sizing: border-box; }
+.pick-thumb { padding: 4px; background: #f7f7f7; }
+.pick-thumb-sm { padding: 2px; background: #f7f7f7; }
+.item-ph img { background: #f7f7f7; }
+@media (max-width: 767px) {
+  .item-card--index .ic-mark { width: 76px; height: 76px; padding: 2px; }
+}
+
+/* 6 规格标签可换行不截断；水印/横滚不被视口切 */
+.item-model { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; line-height: 1.5; }
+.item-card--index .ic-spec { height: auto; min-height: 18px; }
+.item-card--index .ic-spec .item-model { overflow: visible; text-overflow: clip; }
+.kv-ghost { right: 12px; }
+.kv-ghost-wide { font-size: clamp(52px, 9.5vw, 144px); }
+.ticker { overflow: hidden; }
+.ticker-track { padding-left: 24px; }
+
+/* 7 元信息提对比放大；搜索按钮与热门词 */
+.item-spec, .pick-spec { font-size: 12.5px; }
+.item-suitable, .pick-suitable { font-size: 13px; color: var(--c-text-secondary); }
+.archive-row-meta, .archive-row-live { font-size: 13px; color: var(--c-text-secondary); }
+.search-bar { display: flex; gap: 10px; align-items: stretch; max-width: 680px; }
+.search-bar input { flex: 1 1 auto; min-width: 0; }
+.search-submit { flex: none; min-height: 44px; padding: 0 22px; }
+.search-hot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 18px; }
+.search-hot-label { font-size: 12.5px; color: var(--c-text-caption); }
+.search-hot a { padding: 5px 12px; border: 1px solid var(--c-line); border-radius: var(--radius-pill); font-size: 13px; color: var(--c-text-secondary); }
+.search-hot a:hover { border-color: var(--c-accent); color: var(--c-text); }
+.search-browse { margin-top: 8px; }
+.search-browse-more { margin-top: 14px; font-size: 13.5px; }
+
+/* 8 卡片层级：价格加大加粗，分数行分层，结论徽章醒目 */
+.price-tag { font-size: 15px; font-weight: 700; color: var(--c-text); }
+.ic-price strong { font-size: 17px; }
+.item-metrics { font-size: 13px; }
+.item-metrics strong { font-size: 14.5px; }
+.status-badge { font-weight: 700; }
+.item-card .fav-btn { min-height: 32px; padding: 4px 12px; font-size: 13px; }

@@ -46,7 +46,7 @@ const rankingSchema = {
     <div class="container page-band-inner">
       <p class="eyebrow">EDITOR PICKS</p>
       <h1>编辑推荐榜</h1>
-      <p>排序依据是编辑四维打分，不是票数；不接受品牌付费排位。每件商品公开打分拆解、推荐理由与慎入点。</p>
+      <p>排序依据是编辑四维打分，不是票数；不接受品牌付费排位。</p>
     </div>
   </header>
   <div class="container">
@@ -71,7 +71,7 @@ const rankingSchema = {
               const split = getScoreSplit(primary.data.editor_pick)!;
               return (
                 <tr>
-                  <td>{categoryLabels[category]}</td>
+                  <td><a href={`#pick-${category}`}>{categoryLabels[category]}</a></td>
                   <td><a href={`/items/${primary.id}/`}>{primary.data.brand} {primary.data.name}</a></td>
                   <td class="num">{p ? `¥${p.text}` : '未采集'}</td>
                   <td class="num">{split.productScore}/{split.productMax} · {split.evidenceScore}/{split.evidenceMax}</td>
@@ -82,6 +82,10 @@ const rankingSchema = {
           </tbody>
         </table>
       </div>
+      <nav class="rank-anchors" aria-label="按品类跳转">
+        {categories.map((category) => <a href={`#pick-${category}`}>{categoryLabels[category]}</a>)}
+        <a href="#archive">全部收录目录</a>
+      </nav>
     </section>
     <aside class="method-note" aria-label="推荐口径">
       <strong>推荐口径</strong>
@@ -126,7 +130,7 @@ const rankingSchema = {
                   产品分 <strong>{primarySplit!.productScore}/{primarySplit!.productMax}</strong> · 证据可信度 <strong>{primarySplit!.evidenceScore}/{primarySplit!.evidenceMax}</strong>
                   {primary.data.test_status !== 'tested' && <small>依据：公开证据与口碑</small>}
                 </p>
-                <p class="pick-live" data-live-counts><span data-live-counts-text>{formatVoteCounts(primary.data.votes)}</span></p>
+                <p class="pick-live" data-live-counts hidden={primary.data.votes.sample === 0}><span data-live-counts-text>{formatVoteCounts(primary.data.votes)}</span></p>
                 <EvidenceBar entry={primary} />
                 <details class="pick-breakdown">
                   <summary>打分拆解（含依据）</summary>
@@ -159,7 +163,7 @@ const rankingSchema = {
                     <p class="pick-spec"><span class="item-model">{entry.data.model}</span></p>
                     {entry.data.suitable_for && <p class="pick-suitable">适合：{entry.data.suitable_for}</p>}
                     <p class="pick-alt-reason">{pick.reasons[0]}</p>
-                    <p class="pick-live" data-live-counts><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></p>
+                    <p class="pick-live" data-live-counts hidden={entry.data.votes.sample === 0}><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></p>
                     <EvidenceBar entry={entry} />
                     <details class="pick-breakdown">
                       <summary>打分拆解与慎入点</summary>
@@ -194,7 +198,7 @@ const rankingSchema = {
                       <p class="pick-spec"><span class="item-model">{entry.data.model}</span></p>
                       {entry.data.suitable_for && <p class="pick-suitable">适合：{entry.data.suitable_for}</p>}
                       <p class="pick-alt-reason">{pick.reasons[0]}</p>
-                      <p class="pick-live" data-live-counts><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></p>
+                      <p class="pick-live" data-live-counts hidden={entry.data.votes.sample === 0}><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></p>
                       <EvidenceBar entry={entry} />
                       <details class="pick-breakdown">
                         <summary>打分拆解与慎入点</summary>
@@ -223,7 +227,9 @@ const rankingSchema = {
           <h2 class="stitle-cn" id="archive-title">收录目录<svg class="stitle-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" fill="none" stroke-width="1.5" /></svg></h2>
         </div>
       </div>
-      <p class="section-desc">100 件规模下不再铺整卡，改为紧凑目录：品牌、商品、价格与表态人数一行读完。选择分类可筛选。</p>
+      <p class="section-desc">目录与上方榜单是同一批条目，默认折叠，需要查某件时再展开筛选。</p>
+      <details class="archive-fold">
+        <summary>展开全部 {archive.length} 件收录目录</summary>
       <div class="filter-chips" role="group" aria-label="按分类筛选">
         <a href="/rankings/#archive" data-filter="all" data-label="全部" class="is-active">全部</a>
         {categories.map((category) => <a href={`/rankings?category=${category}/#archive`} data-filter={category} data-label={categoryLabels[category]}>{categoryLabels[category]}</a>)}
@@ -240,12 +246,13 @@ const rankingSchema = {
                 <span class="archive-row-name">{entry.data.name}</span>
               </a>
               <span class="archive-row-meta">{categoryLabels[entry.data.category]} · {price ? `¥${price.text} · 采集 ${formatMonthDay(price.date)}` : '未采集'}</span>
-              <span class="archive-row-live" data-live-counts><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></span>
+              <span class="archive-row-live" data-live-counts hidden={entry.data.votes.sample === 0}><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></span>
             </li>
           );
         })}
       </ul>
       <div class="empty-state" id="category-empty" hidden><h3>该分类暂无收录商品</h3><p>可切换到其他分类，或稍后再查看。</p></div>
+      </details>
     </section>
   </div>
 

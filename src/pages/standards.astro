@@ -21,13 +21,20 @@ const singleExample = coverage.find((c) => c.badge.kind === 'single');
   title="方法论"
   description="收录标准、编辑推荐如何产生、表态的作用与边界、样本口径、刷票剔除、价格采集方式、商品图来源与署名、利益冲突声明与纠错流程。"
 >
-  <section class="page-hero">
-    <div class="container">
+  <header class="page-band">
+    <div class="container page-band-inner">
+      <p class="eyebrow">STANDARDS</p>
       <h1>方法论</h1>
       <p>推荐与结论怎么来的，全部写在这里。看懂这十二节，再决定信不信我们。</p>
-      <p class="rules-version">规则版本 v1.5 · 生效 2026-12-10 · 变更记录见 <a class="text-link" href="/changelog/">/changelog</a></p>
+      <p class="rules-version">规则版本 v1.5 · 生效 2026-12-10 · 变更记录见 <a class="text-link" href="/changelog/">更新日志</a></p>
     </div>
-  </section>
+  </header>
+  <div class="container">
+    <nav class="standards-toc" aria-label="本页目录">
+      <span class="standards-toc-label">// 本页目录</span>
+      {[['curation','收录标准'],['editor-pick','推荐如何产生'],['score-scale','打分怎么给的'],['vote-role','表态的作用'],['sample','样本口径'],['vote-rule','一人一票'],['anti-fraud','刷票剔除'],['price','价格采集'],['multi-source','多源口碑'],['conflict','利益冲突'],['correction','纠错流程'],['images','商品图来源'],['changelog','更新日志']].map(([id, label]) => <a href={`#${id}`}>{label}</a>)}
+    </nav>
+  </div>
 
   <section class="section">
     <div class="container stack">

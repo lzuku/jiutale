@@ -80,9 +80,9 @@ const brandmark = brandmarks[entry.id];
       </div>
       <h3 class="ic-title"><a class="item-link" href={`/items/${entry.id}/`}><span class="title-group"><b>{item.brand}</b> <span class="tt-name">{item.name}</span></span></a></h3>
       <p class="ic-spec">
-        <span class="item-model">{item.model}</span>
+        <span class="item-model" title={item.model}>{item.model}</span>
         {price && <span class="ic-basis">{formatMonthDay(price.date)}</span>}
-        {priceStale && <span class="price-stale">价格待更新</span>}
+        {priceStale && <span class="price-stale">价格采集较早</span>}
       </p>
       {item.suitable_for && <p class="ic-suitable">适合：{item.suitable_for}</p>}
       {evidence.tier === 'C' && <p class="ic-evidence-note">单一来源，结论待更多反馈印证</p>}
@@ -108,12 +108,12 @@ const brandmark = brandmarks[entry.id];
       </div>
       <h3><a class="item-link" href={`/items/${entry.id}/`}><span class="title-group"><b>{item.brand}</b> <span class="tt-name">{item.name}</span></span></a></h3>
       <p class="item-spec">
-        <span class="item-model">{item.model}</span>
+        <span class="item-model" title={item.model}>{item.model}</span>
         <span class="price-tag">
           <span class="price-label-full">同规格价</span>
           {price ? `¥${price.text}` : '未采集'}
           {price && <span class="price-scope-inline">· {!price.scope.startsWith(item.model) ? `${price.scope} · ` : ''}{formatMonthDay(price.date)}</span>}
-          {priceStale && <span class="price-stale">价格待更新</span>}
+          {priceStale && <span class="price-stale">价格采集较早</span>}
         </span>
       </p>
       {item.suitable_for && <p class="item-suitable">适合：{item.suitable_for}</p>}
@@ -123,7 +123,7 @@ const brandmark = brandmarks[entry.id];
         {tier && (
           <span>产品分 <strong>{scoreSplit!.productScore}/{scoreSplit!.productMax}</strong> · 证据可信度 <strong>{scoreSplit!.evidenceScore}/{scoreSplit!.evidenceMax}</strong></span>
         )}
-        <span data-live-counts><span data-live-counts-text>{formatVoteCounts(item.votes)}</span></span>
+        <span data-live-counts hidden={!hasVotes}><span data-live-counts-text>{formatVoteCounts(item.votes)}</span></span>
         <span data-live-sample-cell hidden={!hasVotes}>样本 <strong data-live-sample>{hasVotes ? `N=${item.votes.sample}` : ''}</strong></span>
       </div>
     </>

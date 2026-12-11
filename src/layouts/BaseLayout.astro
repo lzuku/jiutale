@@ -467,6 +467,8 @@ const latestUpdate = (await getItems()).reduce(
           if (cell) cell.hidden = d.sample === 0;
           const s = card.querySelector('[data-live-sample]');
           if (s && d.sample > 0) s.textContent = `N=${d.sample}`;
+          const countsWrap = card.querySelector('[data-live-counts]');
+          if (countsWrap) countsWrap.hidden = d.sample === 0;
           const countsText = card.querySelector('[data-live-counts-text]');
           if (countsText) {
             countsText.textContent = d.sample === 0

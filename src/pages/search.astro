@@ -32,12 +32,24 @@ const totalItems = (await getItems()).length;
         aria-expanded="false"
         aria-controls="search-panels"
       />
+      <button type="submit" class="button button-primary search-submit">搜索</button>
     </form>
+    <div class="search-hot" aria-label="热门搜索词">
+      <span class="search-hot-label">热门：</span>
+      {['衣物去油', '厨房小工具', '指甲刀', '洗衣液', '收纳盒', '抽屉乱'].map((w) => <a href={`/search/?q=${encodeURIComponent(w)}`}>{w}</a>)}
+    </div>
     <div class="search-suggest" id="search-suggest" hidden>
       <p class="search-suggest-label">// 猜你要找</p>
       <div class="search-suggest-list" id="search-suggest-list"></div>
     </div>
     <p class="archive-status" id="search-status" aria-live="polite">输入关键词开始筛选</p>
+    <section class="search-browse" id="search-browse" aria-label="按品类浏览">
+      <p class="tier-label">// 不知道搜什么，先按品类看结论</p>
+      <div class="filter-chips">
+        {categories.map((c) => <a href={`/items/c/${c.key}/`}>{c.label}</a>)}
+      </div>
+      <p class="search-browse-more"><a class="text-link" href="/rankings/">看编辑推荐榜 →</a> · <a class="text-link" href="/items/">全部 {totalItems} 件商品 →</a></p>
+    </section>
 
     <noscript>
       <div class="empty-state">
@@ -196,7 +208,9 @@ const totalItems = (await getItems()).length;
       suggestBox.hidden = false;
     }
 
+    const browse = document.getElementById('search-browse');
     function resetAll() {
+      if (browse) browse.hidden = false;
       setTier(tierRanked, listRanked, []);
       setTier(tierPending, listPending, []);
       setPages([]);
@@ -217,6 +231,7 @@ const totalItems = (await getItems()).length;
       // 索引失败时保留状态栏里的「重试」按钮，不要覆盖成「载入中」
       if (!indexReady) { setSuggestions([]); if (!indexFailed) status.textContent = '搜索索引载入中…'; return; }
       if (!raw) { resetAll(); return; }
+      if (browse) browse.hidden = true;
 
       const { rows } = runSearch(raw, index);
       const isPage = (row) => row.item.kind === 'scene' || row.item.kind === 'category';

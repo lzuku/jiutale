@@ -33,18 +33,19 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
     <p class="vote-seed-note" data-vote-seed-note>当前样本含编辑部内测投放，随真实表态累积按同一口径合并。</p>
   )}
   <p class="review-flag" data-vote-review hidden={!inReview}>用户反馈与编辑推荐不一致，已进入复核。</p>
-  <div class="vote-summary">
+  {!hasVotes && <p class="vote-zero" data-vote-zero>暂无真实表态，认可率与样本不做占位展示；用过的话在下面表个态。</p>}
+  <div class="vote-summary" data-vote-summary hidden={!hasVotes}>
     <div>
       <span class="metric-label">用户印证</span>
-      <strong data-vote-rate aria-live="polite">{formatVoteCounts(item.votes)}</strong>
+      <strong data-vote-rate aria-live="polite">{hasVotes ? formatVoteCounts(item.votes) : '—'}</strong>
     </div>
     <div>
       <span class="metric-label">表态人数</span>
-      <strong data-vote-sample aria-live="polite">{hasVotes ? `N=${item.votes.sample}` : '真实表态积累中'}</strong>
+      <strong data-vote-sample aria-live="polite">{hasVotes ? `N=${item.votes.sample}` : '—'}</strong>
     </div>
     <div>
       <span class="metric-label">没用过</span>
-      <strong data-vote-skip aria-live="polite">{hasVotes ? seedSkip : '真实表态积累中'}</strong>
+      <strong data-vote-skip aria-live="polite">{hasVotes ? seedSkip : '—'}</strong>
     </div>
   </div>
   {!siteConfig.seedSample && hasVotes && (
@@ -100,7 +101,7 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
           <label class="nominate-field"><span class="nominate-label">品牌 / 型号 <small>选填 · ≤40 字</small></span><input type="text" name="brand" data-nominate-brand maxlength="40" autocomplete="off" /></label>
           <label class="nominate-field"><span class="nominate-label">理由 <small>选填 · ≤140 字</small></span><textarea name="reason" data-nominate-reason maxlength="140" rows="2"></textarea></label>
           <div class="nominate-actions"><button type="submit" class="button button-primary nominate-submit" data-nominate-submit>提交给编辑</button></div>
-          <p class="fine-print nominate-privacy">提交内容不会直接公开；编辑核对后会决定是否收录，结果公布在 <a href="/corrections/">/corrections</a>。</p>
+          <p class="fine-print nominate-privacy">提交内容不会直接公开；编辑核对后会决定是否收录，结果公布在 <a href="/corrections/">纠错页</a>。</p>
           <p class="nominate-status" data-nominate-status role="status" aria-live="polite"></p>
         </form>
       </section>`);
@@ -141,8 +142,12 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
         : data.sample < reviewMin || rateNum === null
           ? `已有 ${data.sample} 人表态`
           : `${data.sample} 人表态 · ${rateNum}% 认可（${data.up} 认可 / ${data.down} 不认可）`;
-      els.sample.textContent = data.sample === 0 ? '真实表态积累中' : `N=${data.sample}`;
-      els.skip.textContent = data.sample === 0 ? '真实表态积累中' : String(data.skip);
+      els.sample.textContent = data.sample === 0 ? '—' : `N=${data.sample}`;
+      els.skip.textContent = data.sample === 0 ? '—' : String(data.skip);
+      const summary = panel.querySelector('[data-vote-summary]');
+      if (summary) summary.hidden = data.sample === 0;
+      const zero = panel.querySelector('[data-vote-zero]');
+      if (zero) zero.hidden = data.sample !== 0;
       const seedTotal = panel.querySelector('[data-vote-seed-total]');
       if (seedTotal) seedTotal.textContent = data.sample === 0 ? '0' : String(data.sample);
       if (els.review) els.review.hidden = !inReview;
@@ -258,7 +263,7 @@ const nominateApi = siteConfig.voteApiBase.replace(/\/vote$/, '/nominate');
           return;
         }
         if (!res.ok) throw new Error(String(res.status));
-        nominateStatus.textContent = '已收到，编辑核对后决定是否收录；见 /corrections';
+        nominateStatus.textContent = '已收到，编辑核对后决定是否收录；结果见纠错页';
         nominateForm.reset();
       } catch {
         nominateStatus.textContent = '提交失败或网络超时，请检查网络后重试。';

@@ -29,10 +29,10 @@ const categories = Object.keys(categoryLabels) as Category[];
 const allPicks = categories.flatMap((category) => getPicksByCategory(items, category));
 // 首页渲染 24 件：品类首选优先（带图），再补决策组成员；完整清单走 /items
 const homePickIds = new Set(primaryPicks.map((entry) => entry.id));
-const homePicks = [
-  ...primaryPicks,
-  ...allPicks.filter((entry) => !homePickIds.has(entry.id) && entry.data.decision_group),
-].slice(0, 24);
+// 去重：18 件首选已在首屏横条与品类卡出现，推荐榜只留 6 件同型横评备选，不再第三遍铺首选
+const homePicks = allPicks
+  .filter((entry) => !homePickIds.has(entry.id) && entry.data.decision_group)
+  .slice(0, 6);
 
 // 统计带只取真实数据：品类覆盖、国内比价平台数、单件最多在售国家数；没有的项不显示
 const coveredCategories = new Set(items.map((entry) => entry.data.category)).size;
@@ -95,7 +95,7 @@ const builtAt = `${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.get
                 <span class="kv-pick-nums">
                   <span class="kv-decision-num"><strong data-count>{price ? `¥${price.text}` : '未采集'}</strong><span class="kv-num-meta"><span class="price-label-full">同规格价</span>{price && <span class="kv-pick-date">· 采集日期 {formatMonthDay(price.date)}</span>}</span></span>
                 </span>
-                <span class="kv-pick-live" data-live-counts><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></span>
+                <span class="kv-pick-live" data-live-counts hidden={entry.data.votes.sample === 0}><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></span>
                 </span>
               </a>
             );
@@ -145,7 +145,7 @@ const builtAt = `${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.get
         </div>
         <a class="text-link" href="/rankings/">完整推荐榜与打分拆解</a>
       </div>
-      <p class="section-desc">按品类分组，组内按编辑顺位排列；卡片表态人数实时更新。表态仅作印证，不改变排序。</p>
+      <p class="section-desc">18 件暂定首选见首屏与下方品类卡；这里只放同型横评组的备选，方便对照顺位。表态仅作印证，不改变排序。</p>
       <div class="item-list home-picks">
         {homePicks.map((entry) => <div class="rise"><ItemCard entry={entry} /></div>)}
       </div>

@@ -82,13 +82,7 @@ const breadcrumbSchema = {
       <p>{desc}。当前收录 {entries.length} 件，按编辑推荐顺位排列；暂定首选为未实测、未同型横评前的编辑暂定结论。表态只计真实用户，仅作印证，不改变排序。</p>
       {primary && (
         <div class="category-verdict">
-          <p class="category-verdict-kicker">// 这个品类的结论</p>
-          <p class="category-verdict-lead">
-            <strong>暂定首选：{primary.data.brand} {primary.data.name}</strong>
-            <span class="category-verdict-price">{primaryPrice ? `同规格 ¥${primaryPrice.text}` : '同规格价未采集'}</span>
-            <span class:list={['evidence-badge', `evidence-badge--${primaryEvidence!.tier.toLowerCase()}`]}>{primaryEvidence!.label}</span>
-            {primarySplit && <span>产品分 {primarySplit.productScore}/{primarySplit.productMax} · 证据可信度 {primarySplit.evidenceScore}/{primarySplit.evidenceMax}</span>}
-          </p>
+          <p class="category-verdict-kicker">// 本类结论 · 为什么是它（首选卡见下方第一张）</p>
           <ul class="category-verdict-reasons">
             {shownReasons.map((reason) => <li>{reason}</li>)}
           </ul>
