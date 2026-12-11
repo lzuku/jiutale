@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "低价依赖百亿补贴或券"
     - "耐温范围未采集"
+image:
+  src: /images/items/fresh-002.jpg
+  alt: 乐扣乐扣HPL815D保鲜盒1.1L透明盒身，蓝色四面锁扣盖
+  credit: Winners
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://winners.mu/lnl-rect-container-1-1l"
+  checked_at: 2026-12-11
+  width: 510
+  height: 510
 updated_at: 2026-12-11
 
 reputation:

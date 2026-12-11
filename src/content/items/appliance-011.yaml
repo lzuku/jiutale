@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "底盘加热非 IH，涂层内胆非 0 涂层"
     - "整机型号编号未采集，158 元为非实时参考价"
+image:
+  src: /images/items/appliance-011.jpg
+  alt: 米家电饭煲N1 3L白色机身，旁有橙色功能宣传字牌
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://gouwushouce.com/taobao-detail-ZMnon3iAxbOP72yfOy.htm"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-12-11
 
 reputation:

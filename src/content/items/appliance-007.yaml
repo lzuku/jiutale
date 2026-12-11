@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "无触控预设菜单，温控范围未采集"
     - "189 元为非实时参考价，下单前核对商品页"
+image:
+  src: /images/items/appliance-007.jpg
+  alt: 小熊QZG-H15U8空气炸锅奶油色机身，双旋钮与可视窗口内可见食物
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/bigimages/12449474645.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

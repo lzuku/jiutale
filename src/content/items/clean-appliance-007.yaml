@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "无自动洗拖布基站"
     - "好评率无评价数，证据偏薄"
+image:
+  src: /images/items/clean-appliance-007.jpg
+  alt: 科沃斯扫拖机器人N20白色圆形机身俯视，顶部激光雷达与按键
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/bigimages/12414510320.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 682
 updated_at: 2026-12-11
 
 reputation:

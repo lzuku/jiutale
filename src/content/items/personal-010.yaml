@@ -61,6 +61,15 @@ editor_pick:
   caveats:
     - "京东价来自比价页，刷头为持续耗材"
     - "续航约 10 天，弱于同组新机"
+image:
+  src: /images/items/personal-010.jpg
+  alt: 飞利浦HX3216电动牙刷，白色机身浅蓝按键白底图
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.suning.com/item/0000000000/12119004091.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

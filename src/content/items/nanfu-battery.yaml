@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "京东价比京造贵约 2 倍；天猫旧价未复核"
     - "有效期说法不一致"
+image:
+  src: /images/items/nanfu-battery.jpg
+  alt: 南孚5号碱性电池聚能环5代8粒装，吸塑包装与单粒电池白底图
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.haoshsh.com/item/id/xWZ9x2Nfktqx7P6P6gHRr9TAt9-PNjQaxAcnwGOzDMIGb.html"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-12-11
 
 reputation:

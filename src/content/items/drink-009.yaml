@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "原价 88.20 元为横评四台最高，低价依赖国家补贴"
     - "额定功率与保温恒温功能未在已打开页面核实，未采集"
+image:
+  src: /images/items/drink-009.jpg
+  alt: 苏泊尔SW-15T81A电水壶玫瑰金壶身，黑色壶盖与把手
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://gouwushouce.com/taobao-detail-3zbMbeI06AWOZJ3fRk.htm"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-12-11
 
 reputation:

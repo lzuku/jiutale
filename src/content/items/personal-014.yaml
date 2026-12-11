@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "续航最长约 5 天，需常充电"
     - "105 元为百科起价，下单前核对"
+image:
+  src: /images/items/personal-014.jpg
+  alt: 欧乐B D12 电动牙刷蓝、绿、橙三色手柄白底图
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/product/0000000000/000000012428465930.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "无可视窗口、4.1L 偏紧凑，烤整鸡吃力"
     - "299 元为大促转述价，温控范围未采集"
+image:
+  src: /images/items/appliance-009.jpg
+  alt: 飞利浦HD9252/51空气炸锅森林绿机身，黑色触控屏显示180度
+  credit: 乐天市场
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.rakuten.com.tw/shop/senao/product/50080340/"
+  checked_at: 2026-12-11
+  width: 486
+  height: 404
 updated_at: 2026-12-11
 
 reputation:

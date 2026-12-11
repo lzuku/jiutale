@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "第二平台明码未采集"
     - "预留高度 1719mm"
+image:
+  src: /images/items/major-appliance-002.jpg
+  alt: 小天鹅TG10V628T+TH10VH628T洗烘套装，深灰机身叠放于洗衣房场景图
+  credit: 美的
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.tmcang.cn/goods/detail?productId=200004760185"
+  checked_at: 2026-12-11
+  width: 790
+  height: 1636
 updated_at: 2026-12-11
 
 reputation:

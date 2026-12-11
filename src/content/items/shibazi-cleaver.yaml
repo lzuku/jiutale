@@ -60,6 +60,15 @@ editor_pick:
   caveats:
     - "渠道价差 170–248 元"
     - "整体好评度未采集"
+image:
+  src: /images/items/shibazi-cleaver.jpg
+  alt: 十八子作 G2001-A 斩切刀白底图，木纹柄宽刃
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://m.suning.com/bigimages/12452631212.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

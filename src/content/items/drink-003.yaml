@@ -60,6 +60,15 @@ editor_pick:
   caveats:
     - "没有恒温功能"
     - "低价依赖券与补贴，日常价会更高"
+image:
+  src: /images/items/drink-003.jpg
+  alt: 美的MK-SH15Colour102电水壶白色壶身，灰色壶盖与把手
+  credit: 美的官网
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.midea.com/africa/small-appliances/electric-kettles/mk-sh15colour102a2.mk-sh15colour102a2"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

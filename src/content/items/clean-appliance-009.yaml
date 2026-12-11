@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "价格跨档，非千元对手"
     - "公开口碑样本偏薄"
+image:
+  src: /images/items/clean-appliance-009.jpg
+  alt: 石头扫拖机器人P20水箱版白色圆弧基站，主机停靠基站内
+  credit: 人人租
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.rrzu.com/shop-scheme-list/17385?page=4&per-page=12"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

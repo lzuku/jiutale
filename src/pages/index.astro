@@ -27,8 +27,12 @@ const latestUpdate = sortByUpdated(items)[0]?.data.updated_at;
 const categories = Object.keys(categoryLabels) as Category[];
 // 榜单预览：全部推荐条目按品类 + 顺位排列
 const allPicks = categories.flatMap((category) => getPicksByCategory(items, category));
-// 首页只渲染前 24 件（顺序不变，不按断点变化）；完整清单走 /items，页面不再无限拉长
-const homePicks = allPicks.slice(0, 24);
+// 首页渲染 24 件：品类首选优先（带图），再补决策组成员；完整清单走 /items
+const homePickIds = new Set(primaryPicks.map((entry) => entry.id));
+const homePicks = [
+  ...primaryPicks,
+  ...allPicks.filter((entry) => !homePickIds.has(entry.id) && entry.data.decision_group),
+].slice(0, 24);
 
 // 统计带只取真实数据：品类覆盖、国内比价平台数、单件最多在售国家数；没有的项不显示
 const coveredCategories = new Set(items.map((entry) => entry.data.category)).size;

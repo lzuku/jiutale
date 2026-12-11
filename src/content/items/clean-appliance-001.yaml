@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "同价已有带基站机型"
     - "不支持自动洗拖布"
+image:
+  src: /images/items/clean-appliance-001.jpg
+  alt: 米家扫拖机器人3C增强版白色圆形主机与充电座，旁有功能字牌
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/cxzt/163vxy.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

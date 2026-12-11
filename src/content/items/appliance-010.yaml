@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "底盘加热非 IH，微压功能项但压力值标无压力"
     - "涂层内胆非 0 涂层，139 元为非实时参考价"
+image:
+  src: /images/items/appliance-010.jpg
+  alt: 苏泊尔SF30FC0187电饭煲黑盖银灰机身，斜俯视白底图
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.suning.com/item/0000000000/157002925.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

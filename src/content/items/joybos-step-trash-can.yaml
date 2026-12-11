@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "两件装折价"
     - "不是双桶分类"
+image:
+  src: /images/items/joybos-step-trash-can.jpg
+  alt: 佳帮手脚踏式垃圾桶21.4L，白色桶身手按加脚踏双开盖，盖半开白底图
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.iquan.net/quan/%E5%8D%AB%E7%94%9F%E9%97%B4%E7%94%A8%E5%9E%83%E5%9C%BE%E6%A1%B6"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

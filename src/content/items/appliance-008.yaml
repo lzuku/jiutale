@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "同价位容量与可视窗都不占优，功率与温控范围未采集"
     - "299 元为转述到手价，下单前核对商品页"
+image:
+  src: /images/items/appliance-008.jpg
+  alt: 九阳KL45-VF531空气炸锅黑色机身，金色双旋钮与把手
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://gouwushouce.com/taobao-detail-aPnYn3Hdxbrrdd3iz.htm"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-12-11
 
 reputation:

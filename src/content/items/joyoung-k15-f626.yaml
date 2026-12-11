@@ -61,6 +61,15 @@ editor_pick:
   caveats:
     - "两平台价差 34 元，89 元不是最低渠道价"
     - "无保温与控温"
+image:
+  src: /images/items/joyoung-k15-f626.jpg
+  alt: 九阳K15-F626电水壶，粉色壶身白底侧面图
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/pic/072n0.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

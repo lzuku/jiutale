@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "伞面直径标注不一致"
     - "伞身偏重"
+image:
+  src: /images/items/tiantang-umbrella.jpg
+  alt: 天堂伞 3311E 三折晴雨伞紫色款撑开白底图
+  credit: Nazya
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://nazya.com/product/dtl-tmall-zont-heaven-3311e_43129393437.html"
+  checked_at: 2026-12-11
+  width: 602
+  height: 602
 updated_at: 2026-12-11
 
 reputation:

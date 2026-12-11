@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "淘宝 1152.94 元未标坑距"
     - "不含冲洗烘干"
+image:
+  src: /images/items/bath-002.jpg
+  alt: 惠达ES20-Q轻智能马桶白色一体机身，侧面旋钮与脚触感应
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/pic/7yjcb.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

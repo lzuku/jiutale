@@ -60,6 +60,15 @@ editor_pick:
   caveats:
     - "单一价格源且未标时间"
     - "无公开评分"
+image:
+  src: /images/items/textiles-007.jpg
+  alt: 金号纯棉毛巾 2 条装，米黄毛巾搭放与叠放展示
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/product/0000000000/11054280986.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

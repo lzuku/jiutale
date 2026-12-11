@@ -61,6 +61,15 @@ editor_pick:
   caveats:
     - "挂钩承重与桶身尺寸未采集"
     - "需柜门或墙面有挂点；壁挂与落地脚踏桶场景不同，卧室、卫生间落地放选横评第 2 的 7.3L 脚踏款"
+image:
+  src: /images/items/waste-002.jpg
+  alt: 佳帮手厨房壁挂垃圾桶白色款双桶展示，一只开盖
+  credit: 购物手册
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://gouwushouce.com/taobao-detail-M9A3ArHV5anQWdMhR.htm"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-12-11
 
 reputation:

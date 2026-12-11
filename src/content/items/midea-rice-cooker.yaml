@@ -60,6 +60,15 @@ editor_pick:
   caveats:
     - "底盘加热非 IH"
     - "内胆涂层未标"
+image:
+  src: /images/items/midea-rice-cooker.jpg
+  alt: 美的MB-FB30M161电饭煲，白色机身圆形黑色控制面板白底图
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://gouwushouce.com/taobao-detail-xoVAVwhOWMYNp98S4e.htm"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-12-11
 
 reputation:

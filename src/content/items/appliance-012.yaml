@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "底盘加热非 IH，三级能效组内最低"
     - "0 涂层内胆材质未采集，193.59 元为非实时参考价"
+image:
+  src: /images/items/appliance-012.jpg
+  alt: 九阳F-30F335L电饭煲白色机身银色饰带，盖面印0涂层
+  credit: 京东
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://cu.manmanbuy.com/discuxiao_14380490.aspx"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

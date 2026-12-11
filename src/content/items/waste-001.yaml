@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "7.3L 容量小，厨房用一天就满"
     - "桶身尺寸与内桶配置未采集"
+image:
+  src: /images/items/waste-001.jpg
+  alt: 佳帮手脚踏带盖垃圾桶白色款，盖子微开白底图
+  credit: 爱券网
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.iquan.net/quan/%E5%8D%AB%E7%94%9F%E9%97%B4%E7%94%A8%E5%9E%83%E5%9C%BE%E6%A1%B6"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "低价依赖券，非活动期 30 元以上"
     - "仅京东单一渠道，证据 C 级"
+image:
+  src: /images/items/waste-004.jpg
+  alt: 佳帮手脚踏双开盖垃圾桶白色款浴室场景图
+  credit: Shopee
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://shopee.sg/product/1176288425/27831654585"
+  checked_at: 2026-12-11
+  width: 750
+  height: 1000
 updated_at: 2026-12-11
 
 reputation:

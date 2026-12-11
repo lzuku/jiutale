@@ -60,6 +60,15 @@ editor_pick:
   caveats:
     - "容量小，湿垃圾不适用"
     - "内桶能否取出未采集"
+image:
+  src: /images/items/waste-003.jpg
+  alt: 佳帮手桌面带盖垃圾桶白色圆桶桌面场景图
+  credit: MBUYY
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.mbuyy.com/p/12516001228280"
+  checked_at: 2026-12-11
+  width: 420
+  height: 560
 updated_at: 2026-12-11
 
 reputation:
