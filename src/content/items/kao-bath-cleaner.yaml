@@ -3,16 +3,16 @@ name: 浴室水垢清洁剂 500ml
 brand: 花王
 model: 魔术灵浴室清洁剂 500ml 喷雾
 model_note: 本页只锁 500ml 喷雾单瓶；同系列 350ml、390ml 与双瓶装不入头条。
-seo_title: 花王浴室清洁剂 500ml：25.9 元起
-seo_description: 花王魔术灵浴室清洁剂 500ml 喷雾，用于瓷砖、玻璃、水龙头水垢。京东 34.9 元、天猫 33.74 元、京东中采云 25.9 元，京东累计 50 万+ 评价。适合浴室日常水垢，编辑列为清洁首选（72 分）。
+seo_title: 花王浴室清洁剂 500ml：19.9 元起
+seo_description: 花王魔术灵浴室清洁剂 500ml 喷雾，用于瓷砖、玻璃、水龙头水垢。京东 19.9 元、天猫超市 39.9 元（什么值得买百科比价转述）、京东中采云 25.9 元（旧采集），京东累计 50 万+ 评价。适合浴室日常水垢，编辑列为清洁首选（72 分）。
 category: cleaning
 price_scope: 500ml 喷雾单瓶
 test_duration: 30天
 suitable_for: 浴室玻璃、瓷砖、水龙头有水垢，愿意喷后停留再擦的人。
 unsuitable_for: 天然大理石台面，或想一喷免擦的人。
 pros:
-  - 京东 34.9 元、天猫 33.74 元、京东中采云 25.9 元
-  - 500ml 喷雾，按 25.9 元计约 0.05 元/ml
+  - 京东 19.9 元、天猫超市 39.9 元（百科比价转述，未标券后）、京东中采云 25.9 元（旧采集）
+  - 500ml 喷雾，按京东 19.9 元计约 0.04 元/ml
   - 京东累计 50 万+ 人评价
 cons:
   - 台湾官网明示不适用天然云石
@@ -22,14 +22,14 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "老管家 强效除垢浴室清洁剂", price_range: "21.25", note: "天猫超市 21.25 元，比花王低 4.65 元，同为主打水垢" }
+  - { name: "老管家 强效除垢浴室清洁剂", price_range: "21.25", note: "天猫超市 21.25 元（旧采集），高于花王京东 19.9 元转述价，同为主打水垢" }
   - { name: "KOJA 白桃香浴室多功能清洁剂 500ml", price_range: "14.88", note: "同为 500ml，价格只有花王一半，香型与配方不同" }
 aliases: [浴室清洁剂, 水垢清洁剂, 花王清洁剂, 浴室玻璃水垢, 除垢喷雾, 魔术灵]
 countries:
   - { country: "中国", channel: "京东 / 天猫在售", as_of: "2026-11" }
 price_refs:
-  - { platform: "京东", spec: "花王 500ml 喷雾", scope: headline, price_min: 34.9, price_max: 34.9, checked_at: 2026-11-09, note: "京东单瓶 34.9 元，3 件实付 79.7 元折 26.57 元" }
-  - { platform: "天猫", spec: "花王 500ml 喷雾", scope: headline, price_min: 33.74, price_max: 33.74, checked_at: 2026-11-09, note: "天猫 33.74 元" }
+  - { platform: "京东", spec: "花王 500ml 喷雾", scope: headline, price_min: 19.9, price_max: 19.9, checked_at: 2026-12-11, note: "什么值得买百科全网比价转述京东 19.9 元，未标券后口径；同页京东 PLUS 价 28 元/29.8 元不入头条" }
+  - { platform: "天猫超市", spec: "花王 500ml 喷雾", scope: headline, price_min: 39.9, price_max: 39.9, checked_at: 2026-12-11, note: "什么值得买百科全网比价转述天猫超市 39.9 元（页面标价口径，券后价不入头条）" }
   - { platform: "京东中采云", spec: "花王 500ml 喷雾", scope: headline, price_min: 25.9, price_max: 25.9, checked_at: 2026-11-09, note: "京东中采云 25.9 元" }
 price_gaps:
   - { spec: "完整成分表", note: "中国版页面未列，未采集" }
@@ -53,13 +53,13 @@ editor_pick:
       score: 16
       basis: "京东、天猫、京东中采云三处同规格有价，京东 50 万+ 评价；好评率未采集"
   reasons:
-    - "京东 34.9 元、中采云 25.9 元"
+    - "京东 19.9 元（百科转述）、中采云 25.9 元（旧采集）"
     - "500ml 喷雾，多表面可用"
     - "京东 50 万+ 人评价"
   caveats:
     - "不适用天然大理石"
     - "需停留后擦拭"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -114,12 +114,14 @@ reputation:
         - "单条 5 分评价认可去污"
       note: "单条晒单，未覆盖玫瑰香以外香型"
   summary:
-    - "京东 34.9 元、天猫 33.74 元、中采云 25.9 元"
+    - "京东 19.9 元、天猫超市 39.9 元（2026-12-11 百科比价转述）、中采云 25.9 元（旧采集）"
     - "京东 50 万+ 人评价"
     - "不适用天然大理石"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-09
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测除垢速度
+  - date: 2026-12-11
+    note: 价格复核：什么值得买百科全网比价（转述）京东 19.9 元（未标券后）、天猫超市 39.9 元，PLUS 价不入头条；京东中采云 25.9 元未复核到，沿用旧采集；头条区间 25.9–34.9 元更新为 19.9–39.9 元

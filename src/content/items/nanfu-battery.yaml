@@ -3,19 +3,19 @@ name: 5 号碱性电池 8 粒
 brand: 南孚
 model: 5 号碱性电池 聚能环 5 代 8 粒装
 model_note: 本页只锁 8 粒 AA 装；12 粒装与 7 号电池不入头条。
-seo_title: 南孚 5 号电池 8 粒：12.1 元
-seo_description: 南孚聚能环 5 代 5 号碱性电池 8 粒装，AA/LR6、1.5V。天猫超市 12.1 元、京东 16.7 元，京东 99% 好评、500 万+ 评价。适合遥控器与燃气表常备，编辑列为工具与用电首选（77 分）。
+seo_title: 南孚 5 号电池 8 粒：京东 20.9 元
+seo_description: 南孚聚能环 5 代 5 号碱性电池 8 粒装，AA/LR6、1.5V。京东 20.9 元（PLUS 18.81 元）、天猫超市 12.1 元为旧采集未复核，京东 99% 好评、500 万+ 评价。适合遥控器与燃气表常备，编辑列为工具与用电首选（77 分）。
 category: utility
 price_scope: 8 粒 AA 装
 test_duration: 30天
 suitable_for: 遥控器、鼠标、燃气表等低耗电设备的家庭常备。
 unsuitable_for: 高耗电设备长期使用，更适合充电电池。
 pros:
-  - 天猫超市 12.1 元，折 1.51 元/粒
+  - 京东 20.9 元，折 2.61 元/粒（PLUS 18.81 元）
   - 京东 99% 好评、500 万+ 人评价
   - 碱性配方，页面标 12 年有效期
 cons:
-  - 京东 16.7 元与天猫 12.1 元同规格差 4.6 元
+  - 京东 20.9 元较旧采集 16.7 元涨 4.2 元；天猫 12.1 元为 2026-11-09 旧采集未复核
   - 京东优评另有质保 10 年的说法，与 12 年不一致
   - 碱性电池不可充电
 source: pending
@@ -28,8 +28,8 @@ aliases: [电池, 5号电池, 碱性电池, 南孚电池, 聚能环, AA电池]
 countries:
   - { country: "中国", channel: "天猫超市 / 京东在售", as_of: "2026-11" }
 price_refs:
-  - { platform: "天猫", spec: "南孚 8 粒 AA 装", scope: headline, price_min: 12.1, price_max: 12.1, checked_at: 2026-11-09, note: "天猫超市 12.1 元" }
-  - { platform: "京东", spec: "南孚 8 粒 AA 装", scope: headline, price_min: 16.7, price_max: 16.7, checked_at: 2026-11-09, note: "京东 16.7 元" }
+  - { platform: "天猫", spec: "南孚 8 粒 AA 装", scope: headline, price_min: 12.1, price_max: 12.1, checked_at: 2026-11-09, note: "天猫超市 12.1 元；2026-12-11 复核未取到当前价，沿用旧采集" }
+  - { platform: "京东", spec: "南孚 8 粒 AA 装", scope: headline, price_min: 20.9, price_max: 20.9, checked_at: 2026-12-11, note: "什么值得买百科全网比价转述京东 20.9 元；PLUS 价 18.81 元为会员价，不作头条" }
 price_gaps:
   - { spec: "实际容量 mAh", note: "页面未标，未采集" }
   - { spec: "有效期口径", note: "12 年与质保 10 年两说，未锁定" }
@@ -41,7 +41,7 @@ editor_pick:
   score_breakdown:
     price_value:
       score: 22
-      basis: "12.1–16.7 元 8 粒，折 1.51–2.09 元/粒，高于京造 0.85 元/粒"
+      basis: "12.1–20.9 元 8 粒（天猫 12.1 元为旧采集未复核），折 1.51–2.61 元/粒，高于京造 0.85 元/粒"
     durability:
       score: 17
       basis: "碱性电池存放期标 12 年，实际寿命取决于设备耗电与温度"
@@ -52,13 +52,13 @@ editor_pick:
       score: 15
       basis: "天猫与京东两处同规格有价，京东 99% 好评、500 万+ 评价"
   reasons:
-    - "天猫 12.1 元 8 粒"
-    - "折 1.51 元/粒"
+    - "京东 20.9 元 8 粒"
+    - "折 2.61 元/粒"
     - "京东 99% 好评、500 万+ 评价"
   caveats:
-    - "比京造贵约 78%"
+    - "京东价比京造贵约 2 倍；天猫旧价未复核"
     - "有效期说法不一致"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -87,12 +87,14 @@ reputation:
         - "双渠道价格"
       note: "价格旁证"
   summary:
-    - "天猫 12.1 元、京东 16.7 元"
-    - "8 粒 AA，折 1.51 元/粒"
+    - "京东 20.9 元（PLUS 18.81 元）；天猫 12.1 元为旧采集未复核"
+    - "8 粒 AA，京东价折 2.61 元/粒"
     - "容量与有效期口径未锁定"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-09
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测放电曲线与漏液
+  - date: 2026-12-11
+    note: 价格复核：京东 20.9 元（什么值得买百科全网比价转述，PLUS 18.81 元不作头条）；天猫 2026-12-11 复核未取到当前价，沿用旧采集 12.1 元

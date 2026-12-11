@@ -4,14 +4,14 @@ brand: 美的
 model: MF-KZC5089 5L 触控空气炸锅 1550W
 model_note: 本页只锁 KZC5089 5L 触控款；同品牌 KZE5089 双旋钮款与 5.5L 传闻规格不入头条。
 seo_title: 美的 KZC5089 空气炸锅 5L：209 元
-seo_description: 美的 MF-KZC5089 空气炸锅，5L、1550W、可视炸窗、三档风力。美的商城 209 元、苏宁自营 256.2 元。适合 3–5 人家庭，编辑列为小家电首选（77 分）。
+seo_description: 美的 MF-KZC5089 空气炸锅，5L、1550W、可视炸窗、三档风力。美的商城 209 元（旧采集）、苏宁自营 248 元。适合 3–5 人家庭，编辑列为小家电首选（77 分）。
 category: appliance
 price_scope: KZC5089 5L 触控款
 test_duration: 30天
 suitable_for: 3–5 人家庭，想少油做薯条、鸡翅、复热的人。
 unsuitable_for: 1–2 人小家庭、或需要蒸汽嫩烤功能的人。
 pros:
-  - 美的商城 209 元、苏宁自营 256.2 元
+  - 美的商城 209 元（旧采集）、苏宁自营 248 元
   - 5L、1550W，带可视炸窗与三档风力
   - 苏宁页面可见 CCC 认证编号栏
 cons:
@@ -29,7 +29,7 @@ countries:
   - { country: "中国", channel: "美的商城 / 苏宁 / 京东在售", as_of: "2026-11" }
 price_refs:
   - { platform: "美的商城", spec: "美的 KZC5089 5L 触控款", scope: headline, price_min: 209.0, price_max: 209.0, checked_at: 2026-11-09, note: "美的商城限时 209 元，页面标原价 249 元" }
-  - { platform: "苏宁", spec: "美的 KZC5089 5L 触控款", scope: headline, price_min: 256.2, price_max: 256.2, checked_at: 2026-11-09, note: "苏宁自营 256.2 元" }
+  - { platform: "苏宁", spec: "美的 KZC5089 5L 触控款", scope: headline, price_min: 248.0, price_max: 248.0, checked_at: 2026-12-11, note: "苏宁商品页商家列表直采：苏宁自营 248.00 元（同页九旺美的苏宁专营店 229.00 元）" }
 price_gaps:
   - { spec: "额定容量实测与炸篮涂层", note: "页面未标涂层类型，未采集" }
   - { spec: "噪音值", note: "未采集" }
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "4.4kg 偏重"
     - "容量对 1–2 人偏大"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -88,12 +88,14 @@ reputation:
         - "5L / 1550W"
       note: "官方参数与价格，不作口碑方向判定"
   summary:
-    - "美的商城 209 元、苏宁自营 256.2 元"
+    - "美的商城 209 元（旧采集）、苏宁自营 248 元（2026-12-11 直采）"
     - "5L、1550W、可视炸窗"
     - "炸篮涂层与噪音值未采集"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-09
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测温控与噪音
+  - date: 2026-12-11
+    note: 价格复核：苏宁商品页商家列表直采苏宁自营 248 元（旧 256.2 元，同页专营店 229 元）；美的商城页未渲染价格，209 元沿用旧采集；头条区间 209–256.2 元更新为 209–248 元

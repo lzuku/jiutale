@@ -29,6 +29,7 @@ price_refs:
   - { platform: "苏宁", spec: "德业 DYD-T22A3 除湿机", scope: headline, price_min: 1388, price_max: 1388, checked_at: 2026-11-06, note: "苏宁商品页直显 ¥1388.00，德业电器旗舰店销售，页面显示好评率 100%" }
   - { platform: "淘宝", spec: "德业 DYD-T22A3 25 升", scope: headline, price_min: 1178, price_max: 1178, checked_at: 2026-11-06, note: "淘宝列表页直显 1178 元，96 人付款" }
   - { platform: "京东", spec: "德业 DYD-T22A3 22L/D", scope: headline, price_min: 1098.23, price_max: 1098.23, checked_at: 2026-10-20, note: "什么值得买记录京东自营 1098.23 元（需用券、含国补），页面标好评率 99%" }
+  - { platform: "IT168（转述）", spec: "德业 DYD-T22A3 除湿机", scope: headline, price_min: 1188, price_max: 1268, checked_at: 2026-12-11, note: "2026-12-11打开IT168 2026-12-04选购文，称价格为2026年11–12月公开电商与官网参考价，DYD-T22A3参考价1188–1268元，未标具体渠道与券/国补口径；苏宁商品页本次打开失败、京东/淘宝当前价未直读，旧三平台价保留。来源 http://elec.it168.com/a2026/1204/6960/000006960831.shtml" }
 price_gaps:
   - { spec: "DYD-T22A3 官方建议零售价", note: "德业官网检索结果未给出该型号价格，未采集" }
   - { spec: "水箱容量与额定功率", note: "本次检索结果未给出，未采集" }
@@ -57,7 +58,7 @@ editor_pick:
   caveats:
     - "22L/天与 25L/天两种容量口径并存"
     - "低价依赖国补与券，常规价接近 1,400 元"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -123,12 +124,14 @@ reputation:
           claim: "除湿量 25 升/天、适用 45㎡"
           basis: "商品标题"
   summary:
-    - "同型号三平台 1,098.23–1,388 元，价差明显"
+    - "同型号三平台旧采集 1,098.23–1,388 元；IT168 2026-12-04文11–12月参考价 1,188–1,268 元，落在旧区间内"
     - "京东 99%、苏宁 100%，消保委测评同向"
     - "22L/天与 25L/天口径并存，购买前需按房间面积核对"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格与口碑来自公开页面，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 复核：IT168 2026-12-04文（http://elec.it168.com/a2026/1204/6960/000006960831.shtml）DYD-T22A3 11–12月公开电商参考价1188–1268元，未标渠道/券/国补口径，已作转述price_ref加入；苏宁页打开失败、京东/淘宝当前价未直读，旧三平台价沿用，headline仍为1098.23–1388元

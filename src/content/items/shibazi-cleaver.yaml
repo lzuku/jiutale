@@ -3,19 +3,19 @@ name: 三层复合钢菜刀
 brand: 十八子作
 model: 钢刃不锈钢菜刀 G2001-A（斩切刀，刃长 19cm）
 model_note: 本页只锁 G2001-A；同品牌 SL2101-BL 切片刀与酒店用桑刀不入头条。
-seo_title: 十八子作 G2001-A 菜刀：150 元起
-seo_description: 十八子作 G2001-A 三层复合钢菜刀，刃长 19cm，斩切两用。淘宝 150 元、拼多多 190 元、天猫与京东 200 元、苏宁 248 元。适合想一把刀兼顾切片与斩切的人，编辑列为餐厨具首选（78 分）。
+seo_title: 十八子作 G2001-A 菜刀：170 元起
+seo_description: 十八子作 G2001-A 三层复合钢菜刀，刃长 19cm，斩切两用。淘宝 170 元、拼多多 200 元、天猫与京东 210 元、苏宁 248 元为旧采集。适合想一把刀兼顾切片与斩切的人，编辑列为餐厨具首选（78 分）。
 category: cookware
 price_scope: G2001-A 斩切刀
 test_duration: 30天
 suitable_for: 想用一把刀兼顾切片与轻斩、愿意每次用完擦干的人。
 unsuitable_for: 只切薄片、手劲偏小，或习惯把湿刀直接放架上的人。
 pros:
-  - 淘宝 150 元、天猫与京东 200 元、苏宁 248 元
+  - 淘宝 170 元、天猫与京东 210 元、苏宁 248 元（旧采集）
   - 三层复合钢，刃长 19cm，页面标斩切两用
   - 京东优评「锋利无比」标签 37 条
 cons:
-  - 渠道价差 150–248 元，接近一倍
+  - 渠道价差 170–248 元（苏宁为旧采集）
   - 页面在「切片刀」与「斩切刀」之间命名不一致
   - 整体好评度未采集，只有单条 5 分评价
 source: pending
@@ -28,10 +28,10 @@ aliases: [菜刀, 切片刀, 斩切刀, 十八子作, 中式菜刀, 不锈钢菜
 countries:
   - { country: "中国", channel: "淘宝 / 天猫 / 京东 / 苏宁 / 拼多多在售", as_of: "2026-11" }
 price_refs:
-  - { platform: "淘宝", spec: "十八子作 G2001-A 斩切刀", scope: headline, price_min: 150.0, price_max: 150.0, checked_at: 2026-11-09, note: "识货聚合页记录淘宝渠道 150 元" }
-  - { platform: "天猫", spec: "十八子作 G2001-A 斩切刀", scope: headline, price_min: 200.0, price_max: 200.0, checked_at: 2026-11-09, note: "识货聚合页记录天猫渠道 200 元" }
-  - { platform: "京东", spec: "十八子作 G2001-A 斩切刀", scope: headline, price_min: 200.0, price_max: 200.0, checked_at: 2026-11-09, note: "识货聚合页记录京东渠道 200 元" }
-  - { platform: "苏宁", spec: "十八子作 G2001-A 斩切刀", scope: same-spec, price_min: 248.0, price_max: 248.0, checked_at: 2026-11-09, note: "苏宁自营 248 元，高于其他渠道，不并入头条区间" }
+  - { platform: "淘宝", spec: "十八子作 G2001-A 斩切刀", scope: headline, price_min: 170.0, price_max: 170.0, checked_at: 2026-12-11, note: "识货聚合页转述淘宝渠道 170 元" }
+  - { platform: "天猫", spec: "十八子作 G2001-A 斩切刀", scope: headline, price_min: 210.0, price_max: 210.0, checked_at: 2026-12-11, note: "识货聚合页转述天猫官方旗舰店渠道 210 元" }
+  - { platform: "京东", spec: "十八子作 G2001-A 斩切刀", scope: headline, price_min: 210.0, price_max: 210.0, checked_at: 2026-12-11, note: "识货聚合页转述京东渠道 210 元；同页拼多多百亿补贴 200 元为补贴口径，不入头条" }
+  - { platform: "苏宁", spec: "十八子作 G2001-A 斩切刀", scope: same-spec, price_min: 248.0, price_max: 248.0, checked_at: 2026-11-09, note: "苏宁自营 248 元，高于其他渠道，不并入头条区间；2026-12-11 复核未取到当前价，沿用旧采集" }
 price_gaps:
   - { spec: "刃口硬度 HRC", note: "页面未标注，未采集" }
   - { spec: "刀柄材质", note: "未采集" }
@@ -43,7 +43,7 @@ editor_pick:
   score_breakdown:
     price_value:
       score: 19
-      basis: "150–248 元区间，淘宝 150 元可入手，低于同品牌酒店用刀，高于张小泉薄刃款"
+      basis: "170–248 元区间（苏宁 248 元为旧采集），淘宝 170 元可入手，低于同品牌酒店用刀，高于张小泉薄刃款"
     durability:
       score: 23
       basis: "三层复合钢、刃长 19cm，结构上兼顾锋利与抗弯，适合家庭长期使用"
@@ -54,13 +54,13 @@ editor_pick:
       score: 22
       basis: "淘宝、天猫、京东、苏宁四个渠道同型号有价，京东优评有 37 条锋利标签"
   reasons:
-    - "四个渠道同型号 150–248 元"
+    - "识货四渠道同型号 170–210 元"
     - "三层复合钢，斩切两用"
     - "京东优评锋利标签 37 条"
   caveats:
-    - "渠道价差近一倍"
+    - "渠道价差 170–248 元"
     - "整体好评度未采集"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -100,12 +100,14 @@ reputation:
         - "价格区间记录"
       note: "价格旁证"
   summary:
-    - "淘宝 150 元、天猫与京东 200 元、苏宁 248 元"
+    - "淘宝 170 元、拼多多 200 元（百亿补贴）、天猫与京东 210 元、苏宁 248 元（旧采集）"
     - "京东优评锋利标签 37 条"
     - "硬度与刀柄材质未采集"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-09
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测锋利保持性与防锈
+  - date: 2026-12-11
+    note: 价格复核：识货聚合页转述淘宝 170 元、天猫 210 元、京东 210 元（拼多多百亿补贴 200 元不入头条）；苏宁 2026-12-11 复核未取到当前价，沿用旧采集 248 元

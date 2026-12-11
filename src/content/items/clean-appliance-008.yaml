@@ -30,7 +30,7 @@ aliases: [扫地机器人, 扫拖机器人, MOVA扫地机, 追觅子品牌, 上�
 countries:
   - { country: "中国", channel: "京东在售（IT之家转述）", as_of: "2026-12" }
 price_refs:
-  - { platform: "京东", spec: "MOVA P60 甄选上下水版", scope: headline, price_min: 1133, price_max: 1133, checked_at: 2026-12-11, note: "IT之家转述京东不换新 1133 元、以旧换新实付 1066 元；京东商品页未直采，价格时效需下单前复核" }
+  - { platform: "京东", spec: "MOVA P60 甄选上下水版", scope: headline, price_min: 1133, price_max: 1133, checked_at: 2026-12-11, note: "2026-12-11复开IT之家原文仍为京东不换新 1133 元、以旧换新实付 1066 元（以旧换新不入头条）；京东直达链接打开超时未直采，价格时效需下单前复核" }
 price_gaps:
   - { spec: "P60 甄选水箱版当前价", note: "只查到二手转述区间，未直采，未采集" }
   - { spec: "京东自营评价数与好评率", note: "未直采到，未采集" }
@@ -106,3 +106,5 @@ last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-12-11
     note: 扫拖机器人横评组新增收录；价格为 IT之家转述京东价，未直采、未实测洗拖与避障效果
+  - date: 2026-12-11
+    note: 2026-12-11 复核：复开IT之家原文（https://www.ithome.com/0/940/696.htm）京东不换新价仍1133元，与今日采集一致；京东直达链接打开超时、官方价未取到，仍为转述口径，headline不变

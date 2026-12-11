@@ -10,12 +10,12 @@ suitable_for: 自来水水垢明显、想先试滤水壶又不确定是否长期
 unsuitable_for: 希望直饮、需要去除重金属/细菌级别过滤，或不想定期换芯的人。
 pros:
   - 3.5L 容量够两口之家一天饮水，壶身可放冰箱门
-  - 一壶一芯 68.20 元，先试口味再决定是否买多芯装
+  - 一壶一芯京东参考价 92.94 元（蓝色，2026-11-25京东消费决策中心），淘宝旧采集 69.50 元未复核，先试口味再决定是否买多芯装
   - 滤芯更换不用工具，壶盖上有更换提示
 cons:
   - 滤芯是持续开销，长期成本取决于后续买几芯装
   - 过滤速度慢，接满一壶要等几分钟
-  - 淘宝同规格 69.50 元，比京东 68.20 元略高，低价渠道不稳定
+  - 京东参考价已升至 92.94 元且为非实时参考价，券后价未取到；淘宝 69.50 元为2026-11-09旧采集，低价渠道不稳定
 source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
@@ -26,7 +26,7 @@ aliases: [滤水壶, 净水壶, 碧然德, Brita, Marella, 净水器]
 countries:
   - { country: "中国", channel: "京东 / 天猫国际 / 淘宝在售", as_of: "2026-11" }
 price_refs:
-  - { platform: "京东（经什么值得买）", spec: "碧然德 海洋系列 Marella 滤水壶 3.5L 一壶一芯", scope: headline, price_min: 68.2, price_max: 68.2, checked_at: 2026-11-06, note: "什么值得买榜单页显示 68.2 元，渠道标京东" }
+  - { platform: "京东消费决策中心", spec: "碧然德 Marella 海洋系列 3.5L 标准版 1壶1芯（蓝色）", scope: headline, price_min: 92.94, price_max: 92.94, checked_at: 2026-12-11, note: "2026-12-11打开京东消费决策中心2026-11-25选购文，参考价92.94元（蓝色；白色210元不入头条），页面注明非实时报价、以下单页为准；京东商品页未直读到价格，券后价未取到。来源 https://dir.jd.com/guide/jd-geo-guide-bi-ran-de-jing-shui-hu-jing-dong-zi-ying-v1" }
   - { platform: "淘宝", spec: "碧然德 Marella 海洋系列 3.5L 一壶一芯", scope: headline, price_min: 69.5, price_max: 69.5, checked_at: 2026-11-09, note: "淘宝聚合页 69.50 元、1000+ 人付款，与京东同为 3.5L 一壶一芯" }
   - { platform: "京东（经慢慢买）", spec: "碧然德 海洋系列 3.5L 一壶 3 芯", scope: other-pack, price_min: 159, price_max: 159, checked_at: 2026-11-05, note: "一壶 3 芯 159 元；芯数不同，不入头条" }
   - { platform: "淘宝", spec: "碧然德 Marella XL 滤水壶", scope: other-model, price_min: 59, price_max: 59, checked_at: 2026-11-06, note: "Marella XL 为加大款，非同型号，仅作旁证" }
@@ -40,7 +40,7 @@ editor_pick:
   score_breakdown:
     price_value:
       score: 22
-      basis: "一壶一芯 68.20 元，先试成本低；一壶 3 芯 159 元折算单芯更低，长期买多芯更划算"
+      basis: "一壶一芯京东参考价 92.94 元、淘宝旧采集 69.50 元，先试成本较旧采集上升；一壶 3 芯 159 元为旧采集，长期买多芯更划算"
     durability:
       score: 21
       basis: "壶体可长期使用，耗材是滤芯；品牌官网有独立产品页与滤芯体系，按结构可维护性给分"
@@ -49,15 +49,15 @@ editor_pick:
       basis: "滤芯属定期复购，复购频率取决于用水量；多芯装存在，说明复购是主要开销"
     evidence:
       score: 13
-      basis: "京东 68.20 元与淘宝 69.50 元两条同规格价格可核；一壶 3 芯与 XL 款仍为旁证，证据到 B 级"
+      basis: "京东参考价 92.94 元与淘宝旧采集 69.50 元两条同规格价格可核；一壶 3 芯与 XL 款仍为旁证，证据到 B 级"
   reasons:
     - "3.5L 容量够两口之家一天饮水"
-    - "一壶一芯 68.20 元，先试口味再决定多芯装"
+    - "一壶一芯京东参考价 92.94 元，先试口味再决定多芯装"
     - "滤芯更换不用工具，壶盖有更换提示"
   caveats:
-    - "滤芯是持续开销，单芯成本未采集"
+    - "京东92.94元为非实时参考价，券后价未取到；滤芯是持续开销，单芯成本未采集"
     - "过滤速度慢，接满一壶要等几分钟"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -79,8 +79,11 @@ reputation:
     - "滤芯成本与更换周期需按后续多芯装价格重算"
   method: 编辑摘要
 
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为聚合页快照，未实测
   - date: 2026-11-09
     note: 补淘宝同规格 3.5L 一壶一芯价格 69.50 元，第二来源可核；未改原京东价与评分
+  - date: 2026-12-11
+    note: 2026-12-11 复核：京东消费决策中心2026-11-25文（https://dir.jd.com/guide/jd-geo-guide-bi-ran-de-jing-shui-hu-jing-dong-zi-ying-v1）Marella海洋系列3.5L 1壶1芯蓝色参考价92.94元，京东商品页未直读、券后价未取到；headline由68.2–69.5元更新为69.5–92.94元（淘宝69.5元为旧采集未复核），京东单渠道较旧68.2元涨36.3%

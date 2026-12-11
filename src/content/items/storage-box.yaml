@@ -31,7 +31,7 @@ comparisons:
   - { name: 布艺收纳箱, price_range: "20-40", note: "待实测：承重、清洁与潮湿环境适配" }
   - { name: 抽屉式收纳盒, price_range: "30-60", note: "待实测：取物方式、滑轨与空间利用" }
 price_refs:
-  - { platform: "宜家官网（中国）", spec: "SAMLA 5L 附盖（28×20×14cm）", scope: headline, price_min: 9.99, price_max: 9.99, checked_at: 2026-11-04, note: "官网在售价，直采" }
+  - { platform: "宜家官网（中国）", spec: "SAMLA 5L 附盖（28×20×14cm）", scope: headline, price_min: 9.99, price_max: 9.99, checked_at: 2026-12-11, note: "宜家中国官网 SAMLA 系列页直显 9.99 元（28×20×14cm/5 公升附盖），官网直采" }
   - { platform: "淘宝/天猫", spec: "SAMLA 5L/11L/22L 代购", scope: cross-spec, price_min: 6, price_max: 29.9, checked_at: 2026-11-04, note: "代购列表直显，5L/11L/22L 混列，非官方渠道" }
 price_gaps:
   - { spec: "SAMLA 11L 附盖", note: "混列未单列，未采集" }
@@ -62,7 +62,7 @@ editor_pick:
     - "宜家德国站 4.7/5"
   caveats:
     - "塑料偏薄不适合重物"
-updated_at: 2026-11-05
+updated_at: 2026-12-11
 
 aliases: [收纳盒, 整理盒, 储物盒, storage box]
 
@@ -123,9 +123,11 @@ countries:
   - { country: "沙特阿拉伯", channel: "宜家沙特官网在售", as_of: "2026-11" }
   - { country: "中国台湾", channel: "宜家台湾官网在售", as_of: "2026-11" }
   - { country: "日本", channel: "宜家日本官网在售", as_of: "2026-11" }
-last_reviewed_at: 2026-11-12
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-04
     note: 收录完成，未实测
   - date: 2026-11-12
     note: 已检索未找到同规格第二运营方：淘宝代购容量混列，海外宜家站同属宜家自营；维持 C 级
+  - date: 2026-12-11
+    note: 价格复核：宜家中国官网 SAMLA 系列页直显 5L 附盖 9.99 元，与旧采集一致

@@ -57,7 +57,7 @@ editor_pick:
   caveats:
     - "低价依赖百亿补贴或券"
     - "耐温范围未采集"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -91,7 +91,9 @@ reputation:
     - "耐温范围与密封圈寿命未采集"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 复核未取到当前价，沿用旧采集（京东HPL815D搜索/品牌页未直读到价格，识货/什么值得买未见同规格当前明码）；headline仍为10–20.8元
