@@ -98,12 +98,8 @@ const scoreSplit = getScoreSplit(pick);
         <div class="hud-evidence"><EvidenceBar entry={entry} /></div>
         <dl class="decision-card">
           <div class="dc-row dc-brand-row"><dt>品牌 · 型号</dt><dd><strong>{item.brand} · {modelLabel}</strong><p class="dc-brand-hint">{item.model === '无型号标注' ? '买这个牌子时认准：包装上标注的型号（本条暂未采集到具体型号）' : `买这个牌子时认准：${modelLabel}`}</p><span class="dc-updated">更新于 {formatDate(item.updated_at)}</span></dd></div>
-          <div class="dc-row dc-status"><dt>实测状态</dt><dd>{item.test_status === 'pending' ? '未开始实测；分数基于公开证据与用户口碑，与实测结论分开呈现。' : <TestStatusBadge item={item} />}</dd></div>
           <div class="dc-row dc-conclusion"><dt>推荐级别</dt><dd>{tierLabel}{pick ? ` · 评定于 ${formatDate(pick.decided_at)}` : ''} <a class="how-link dc-correct" href="/corrections/">发现问题？纠错</a></dd></div>
           <div class="dc-row dc-evidence-row"><dt>证据等级</dt><dd><span class:list={['evidence-badge', `evidence-badge--${evidence.tier.toLowerCase()}`]}>{evidence.label}</span>{evidence.note && <span class="dc-evidence-note">{evidence.note}</span>}</dd></div>
-          {pick && pick.reasons.length > 0 && (
-            <div class="dc-row"><dt>推荐理由</dt><dd>{pick.reasons[0]}</dd></div>
-          )}
           {pick && (
             <div class="dc-row"><dt>产品分 / 证据可信度</dt><dd>{scoreSplit!.productScore} / {scoreSplit!.productMax} · 证据可信度 {scoreSplit!.evidenceScore} / {scoreSplit!.evidenceMax}<a class="how-link" href="/standards/#score-scale">这是怎么算的</a>
               <details class="pick-breakdown">
@@ -121,9 +117,6 @@ const scoreSplit = getScoreSplit(pick);
           {pick && pick.caveats.length > 0 && (
             <div class="dc-row"><dt>慎入点</dt><dd>{pick.caveats.join('；')}</dd></div>
           )}
-          <div class="dc-row"><dt>适合谁</dt><dd>{item.suitable_for}</dd></div>
-          <div class="dc-row"><dt>不适合谁</dt><dd>{item.unsuitable_for}</dd></div>
-          <div class="dc-row"><dt>同规格价</dt><dd>{price ? `¥${price.text} · ${price.scope} · 采集于 ${formatDate(price.date)}` : `未采集 · ${item.price_scope ?? item.model}`}</dd></div>
         </dl>
         <div class="votes-block">
           <p class="votes-kicker">// 用户表态{siteConfig.seedSample ? ' · 含编辑部内测样本' : ''}</p>

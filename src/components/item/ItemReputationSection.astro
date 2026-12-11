@@ -15,7 +15,7 @@ const { item, rep, sourceGroups, stanceLabels } = Astro.props;
 ---
 
     <section class="item-section" aria-labelledby="reputation-title">
-      <div class="item-section-heading"><span class="section-number">08</span><h2 id="reputation-title">{rep.sourceCount <= 1 ? '来源记录' : rep.independentCount <= 1 ? '来源对照（同方）' : '口碑与多源对照'}</h2></div>
+      <div class="item-section-heading"><span class="section-number">04</span><h2 id="reputation-title">{rep.sourceCount <= 1 ? '来源记录' : rep.independentCount <= 1 ? '来源对照（同方）' : '口碑与多源对照'}</h2></div>
       <div class="item-section-content">
         {item.reputation ? (
           <>
@@ -98,8 +98,9 @@ const { item, rep, sourceGroups, stanceLabels } = Astro.props;
                   )}
                 </div>
 
+                <details class="appendix-details rep-sources-details">
+                  <summary><span id="source-matrix">来源明细（逐条审计）</span></summary>
                 <div class="rep-block rep-sources">
-                  <h3 id="source-matrix">来源明细</h3>
                   <p class="rep-footnote">
                     按层级分组：T1 官方与标准 → T4 社区分享，定义见<a class="text-link" href="/standards/">来源规范</a>。
                     评分与评价数为平台公开页面显示值；未提供的字段标「未提供」，不做估算。
@@ -144,6 +145,7 @@ const { item, rep, sourceGroups, stanceLabels } = Astro.props;
                     </div>
                   ))}
                 </div>
+                </details>
               </>
             ) : (
               <p>暂无来源记录。仅展示已实际采集并核对过的平台页面，不补写来源。</p>

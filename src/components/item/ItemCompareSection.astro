@@ -19,7 +19,7 @@ const { item, price, pick, peers, peerTotal, altPeers, peerScore, peerTier, peer
 ---
 
     <section class="item-section" aria-labelledby="why-this-one-title">
-      <div class="item-section-heading"><span class="section-number">11</span><h2 id="why-this-one-title">{decisionGroupLabel ? `同型横评对照：${decisionGroupLabel} ${peerTotal} 件` : '站内宽品类对照：为什么暂定是它'}</h2></div>
+      <div class="item-section-heading"><span class="section-number">05</span><h2 id="why-this-one-title">{decisionGroupLabel ? `同型横评对照：${decisionGroupLabel} ${peerTotal} 件` : '站内宽品类对照：为什么暂定是它'}</h2></div>
       <div class="item-section-content">
         {decisionGroupLabel ? <p>以下为同型{decisionGroupLabel}横评组内对照，顺位按产品分（价格与规格、耐用与做工、复购与耗材三项）排；价格与规格采集日期见各条目，未实测机型不宣称实测结论。</p> : <p>以下只做站内宽品类已收录条目的对照，条目未必是同型替代品，不引用站外候选池；同型横评待补，顺位不宣称品类第一。</p>}
         {peers.length > 0 ? (
@@ -56,8 +56,9 @@ const { item, price, pick, peers, peerTotal, altPeers, peerScore, peerTier, peer
       </div>
     </section>
 
+    <details class="appendix-details"><summary>同价位对比表（待核对方向）</summary>
     <section class="item-section" aria-labelledby="comparison-title">
-      <div class="item-section-heading"><span class="section-number">12</span><h2 id="comparison-title">同价位对比表</h2></div>
+      <div class="item-section-heading"><span class="section-number">附</span><h2 id="comparison-title">同价位对比表</h2></div>
       <div class="item-section-content">
         <p>以下用于确定后续横向核对方向，不代表已完成横评。</p>
         <div class="table-wrap">
@@ -65,7 +66,7 @@ const { item, price, pick, peers, peerTotal, altPeers, peerScore, peerTier, peer
 
             <thead><tr><th scope="col">对比对象</th><th scope="col">参考价格带</th><th scope="col">待核对事项</th></tr></thead>
             <tbody>
-              <tr><td>{item.name}（本条）</td><td>{price ? `¥${price.text}（${price.scope}）` : '未采集'}</td><td>观察点：建立统一场景下的使用记录</td></tr>
+              <tr><td>{item.name}（本条）</td><td>见首屏同规格价</td><td>观察点：建立统一场景下的使用记录</td></tr>
               {item.comparisons.map((comparison) => (
                 <tr><td>{comparison.name}</td><td>¥{comparison.price_range}</td><td>{comparison.note}</td></tr>
               ))}
@@ -75,8 +76,10 @@ const { item, price, pick, peers, peerTotal, altPeers, peerScore, peerTier, peer
       </div>
     </section>
 
+    </details>
+    <details class="appendix-details"><summary>多国在售与推荐依据</summary>
     <section class="item-section" aria-labelledby="countries-title">
-      <div class="item-section-heading"><span class="section-number">13</span><h2 id="countries-title">多国在售与推荐依据</h2></div>
+      <div class="item-section-heading"><span class="section-number">附</span><h2 id="countries-title">多国在售与推荐依据</h2></div>
       <div class="item-section-content">
         {item.countries.length > 0 ? (
           <>
@@ -95,5 +98,6 @@ const { item, price, pick, peers, peerTotal, altPeers, peerScore, peerTier, peer
         )}
       </div>
     </section>
+    </details>
 
     <p class="fine-print item-signoff">编辑：就它了 · 数据核对：{formatDate(item.updated_at)} · 信息有误？<a href="/corrections/">提交纠错</a>，48 小时内核查并公开结果。</p>

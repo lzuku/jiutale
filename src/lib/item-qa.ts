@@ -54,7 +54,7 @@ export function buildItemQa({
   qa.push({
     q: '同规格多少钱算正常？',
     a: price
-      ? `同规格价 ¥${price.text}（采集于 ${dateOnly(price.date)}），口径见价格一节；价格随活动变动，不估价。`
+      ? `同规格价见本页首屏结论块（采集于 ${dateOnly(price.date)}），口径见审计附录；价格随活动变动，不估价。`
       : '同规格价尚未采集，页面写「未采集」，不做估价。',
   });
 
@@ -70,8 +70,8 @@ export function buildItemQa({
     q: decisionGroupLabel ? `和同型${decisionGroupLabel}其他机型差在哪？` : '和站内宽品类其他条目差在哪？',
     a:
       top && low
-        ? `四项打分里「${top.label}」${top.score}/25 最高，「${low.label}」${low.score}/25 最低（公开证据为可信度，不计入产品分）；${peerScope}，逐项对照见${radarEnabled ? '第 07 节对比表' : '第 11 节对比表'}。`
-        : `${peerScope}，逐项对照见${radarEnabled ? '第 07 节对比表' : '第 11 节对比表'}。`,
+        ? `四项打分里「${top.label}」${top.score}/25 最高，「${low.label}」${low.score}/25 最低（公开证据为可信度，不计入产品分）；${peerScope}，逐项对照见正文对照一节。`
+        : `${peerScope}，逐项对照见正文对照一节。`,
   });
 
   qa.push({

@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ItemHero from '../../components/item/ItemHero.astro';
 import ItemBasicsSections from '../../components/item/ItemBasicsSections.astro';
-import ItemReviewsSection from '../../components/item/ItemReviewsSection.astro';
 import ItemRadarSection from '../../components/item/ItemRadarSection.astro';
 import ItemReputationSection from '../../components/item/ItemReputationSection.astro';
 import ItemPriceRefsSection from '../../components/item/ItemPriceRefsSection.astro';
@@ -438,20 +437,13 @@ const breadcrumbSchema = {
 };
 // 章节导航：编号 + 短标题，锚点复用各区块 h2 的 id；长标题在这里给短标签
 const tocItems = [
-  { id: 'price-title', num: '01', label: '采集价' },
-  { id: 'audience-title', num: '02', label: '适合谁' },
-  { id: 'duration-title', num: '03', label: '实测状态' },
-  { id: 'pros-cons-title', num: '04', label: '优缺点' },
-  { id: 'votes-title', num: '05', label: '用户印证' },
-  { id: 'negative-title', num: '06', label: '不认可' },
-  { id: 'radar-title', num: '07', label: '五项对比' },
-  { id: 'reputation-title', num: '08', label: rep.sourceCount <= 1 ? '来源记录' : '口碑来源' },
-  { id: 'price-refs-title', num: '09', label: '参考价' },
-  { id: 'source-title', num: '10', label: '来源披露' },
-  { id: 'why-this-one-title', num: '11', label: '为什么是它' },
-  { id: 'comparison-title', num: '12', label: '同价位' },
-  { id: 'countries-title', num: '13', label: '多国在售' },
-].filter((t) => t.id !== 'radar-title' || radarEnabled);
+  { id: 'audience-title', num: '01', label: '适合谁' },
+  { id: 'pros-cons-title', num: '02', label: '优缺点' },
+  { id: 'votes-title', num: '03', label: '用户印证' },
+  { id: 'reputation-title', num: '04', label: rep.sourceCount <= 1 ? '来源记录' : '口碑来源' },
+  { id: 'why-this-one-title', num: '05', label: '对照' },
+  { id: 'appendix-title', num: '附', label: '审计附录' },
+];
 ---
 
 <BaseLayout
@@ -615,37 +607,9 @@ const tocItems = [
       }
     </script>
 
-    <ItemQa qa={qa} />
-
-    <ItemBasicsSections item={item} entry={entry} price={price} priceStale={priceStale} />
-
-    <ItemReviewsSection item={item} negSummary={negSummary} />
-
-    {radarEnabled && (
-      <ItemRadarSection
-        item={item}
-        entry={entry}
-        pick={pick!}
-        radarPeers={radarPeers}
-        radarDefault={radarDefault!}
-        radarCurrent={radarCurrent!}
-        radarAria={radarAria}
-        radarOptionLabel={radarOptionLabel}
-        radarRing={radarRing}
-        radarPoint={radarPoint}
-        radarLabelPos={radarLabelPos}
-        radarAxisDisplay={radarAxisDisplay}
-        truncateText={truncateText}
-        RADAR_AXES={RADAR_AXES}
-        RADAR_CX={RADAR_CX}
-        RADAR_CY={RADAR_CY}
-        decisionGroupLabel={decisionGroupLabel}
-      />
-    )}
+    <ItemBasicsSections item={item} entry={entry} negSummary={negSummary} />
 
     <ItemReputationSection item={item} rep={rep} sourceGroups={sourceGroups} stanceLabels={stanceLabels} />
-
-    <ItemPriceRefsSection item={item} priceSources={priceSources} isRumorRef={isRumorRef} refCurrency={refCurrency} hasRumorRef={hasRumorRef} />
 
     {scenesForItem.length > 0 && (
       <p class="fine-print item-scenes">
@@ -657,5 +621,80 @@ const tocItems = [
     )}
 
     <ItemCompareSection item={item} price={price} pick={pick} peers={peers} peerTotal={peerTotal} altPeers={altPeers} peerScore={peerScore} peerTier={peerTier} peerDiff={peerDiff} decisionGroupLabel={decisionGroupLabel} decisionRank={decisionRank} />
+
+    <section class="item-appendix" aria-labelledby="appendix-title">
+      <div class="item-section-heading"><span class="section-number">附</span><h2 id="appendix-title">审计附录</h2></div>
+      <p class="fine-print">评分依据、价格采集、来源全文与复核记录都在这里，默认收起，点开可逐条核对。</p>
+
+      <details class="appendix-details">
+        <summary>买前问答</summary>
+        <ItemQa qa={qa} />
+      </details>
+
+      <details class="appendix-details">
+        <summary>同规格价口径与实测状态</summary>
+        <section class="item-section" aria-labelledby="price-title">
+          <div class="item-section-heading"><span class="section-number">附</span><h2 id="price-title">同规格价与采集日期</h2><a class="how-link" href="/standards/#price">这是怎么算的</a></div>
+          <div class="item-section-content">
+            <p class="price-scope-note">{price ? `口径：只取「${price.scope}」这一规格，不含其它规格${price.rumor ? '，含转述' : ''}；价格随活动与会员权益波动，本页只记录采集日快照，不估价。` : `按「${item.price_scope ?? item.model}」尚未采集到同规格公开价，不作估计。`}{priceStale ? ' 该价格采集已超过 30 天，可能已变动，请以平台实时价为准。' : ''}</p>
+          </div>
+        </section>
+        <section class="item-section" aria-labelledby="duration-title">
+          <div class="item-section-heading"><span class="section-number">附</span><h2 id="duration-title">实测状态与计划</h2></div>
+          <div class="item-section-content">
+            <p><strong>计划实测 {item.test_duration}</strong></p>
+            <p>{item.source === 'pending' ? '本条处于收录阶段，使用记录将在统一场景下补齐，并按使用频率与阶段更新。' : '实测记录按实际使用场景与阶段更新归档。'}</p>
+          </div>
+        </section>
+      </details>
+
+      {radarEnabled && (
+        <details class="appendix-details">
+          <summary>五项对比（雷达图与逐项表）</summary>
+          <ItemRadarSection
+            item={item}
+            entry={entry}
+            pick={pick!}
+            radarPeers={radarPeers}
+            radarDefault={radarDefault!}
+            radarCurrent={radarCurrent!}
+            radarAria={radarAria}
+            radarOptionLabel={radarOptionLabel}
+            radarRing={radarRing}
+            radarPoint={radarPoint}
+            radarLabelPos={radarLabelPos}
+            radarAxisDisplay={radarAxisDisplay}
+            truncateText={truncateText}
+            RADAR_AXES={RADAR_AXES}
+            RADAR_CX={RADAR_CX}
+            RADAR_CY={RADAR_CY}
+            decisionGroupLabel={decisionGroupLabel}
+          />
+        </details>
+      )}
+
+      <details class="appendix-details">
+        <summary>各平台参考价与来源披露</summary>
+        <ItemPriceRefsSection item={item} priceSources={priceSources} isRumorRef={isRumorRef} refCurrency={refCurrency} hasRumorRef={hasRumorRef} />
+      </details>
+    </section>
+    <script>
+      // 锚点指向折叠附录内章节时，自动展开所在 details
+      (() => {
+        const openForHash = () => {
+          const id = decodeURIComponent(location.hash.slice(1));
+          if (!id) return;
+          const el = document.getElementById(id);
+          let node = el;
+          while (node) {
+            if (node.tagName === 'DETAILS') node.open = true;
+            node = node.parentElement;
+          }
+          if (el) el.scrollIntoView();
+        };
+        window.addEventListener('hashchange', openForHash);
+        if (location.hash) openForHash();
+      })();
+    </script>
   </div>
 </BaseLayout>

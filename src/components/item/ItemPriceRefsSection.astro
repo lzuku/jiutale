@@ -20,7 +20,7 @@ const { item, priceSources, isRumorRef, refCurrency, hasRumorRef } = Astro.props
 ---
 
     <section class="item-section" aria-labelledby="price-refs-title">
-      <div class="item-section-heading"><span class="section-number">09</span><h2 id="price-refs-title">各平台参考价（按规格分行）</h2><a class="how-link" href="/standards/#price">这是怎么算的</a></div>
+      <div class="item-section-heading"><span class="section-number">附</span><h2 id="price-refs-title">各平台参考价（按规格分行）</h2><a class="how-link" href="/standards/#price">这是怎么算的</a></div>
       <div class="item-section-content">
         {item.price_refs.length > 0 ? (
           <div class="table-wrap">
@@ -79,7 +79,7 @@ const { item, priceSources, isRumorRef, refCurrency, hasRumorRef } = Astro.props
     </section>
 
     <section class="item-section" aria-labelledby="source-title">
-      <div class="item-section-heading"><span class="section-number">10</span><h2 id="source-title">来源披露</h2></div>
+      <div class="item-section-heading"><span class="section-number">附</span><h2 id="source-title">来源披露</h2></div>
       <div class="item-section-content">
         <p><strong>来源：{sourceLabels[item.source]}</strong></p>
         <p>{sourceDescriptions[item.source]}</p>
