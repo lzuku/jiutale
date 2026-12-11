@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "吸满即弃，属一次性耗材"
     - "适配体积未采集"
+image:
+  src: /images/items/humidity-001.jpg
+  alt: 老管家除湿盒三盒叠放，紫色薰衣草香包装
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.xing73.com/taobao-xl-LKK6le45ymb5.html"
+  checked_at: 2026-12-11
+  width: 280
+  height: 380
 updated_at: 2026-12-11
 
 reputation:

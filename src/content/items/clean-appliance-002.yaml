@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "单滚刷，贴边弱"
     - "续航数值未采集"
+image:
+  src: /images/items/clean-appliance-002.jpg
+  alt: 米家无线洗地机4C白灰色机身白底图
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://gouwushouce.com/taobao-detail-XMnonOi0Nr72RnYhg.htm"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-12-11
 
 reputation:

@@ -60,6 +60,15 @@ editor_pick:
   caveats:
     - "软布不防压，堆叠会起褶"
     - "无独立测评，证据 B 级"
+image:
+  src: /images/items/storage-004.jpg
+  alt: 宜家SKUBB思库布白色储物袋43×53×19厘米白底图
+  credit: 宜家
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.ikea.com.tr/en/product/skubb-white-43x53x19-cm-closed-storage-box-60591047"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

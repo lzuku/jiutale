@@ -53,6 +53,15 @@ editor_pick:
     - "塔吉特 4.7/5、653 条评价，多源口碑一致"
   caveats:
     - "市面办公版与工业版并存、价差大，低价件需防假货"
+image:
+  src: /images/items/tape.jpg
+  alt: 3M Scotch 600高级透明胶带与红色包装盒白底图
+  credit: "66123123"
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.66123123.com/Goods/GoodsDetail?id=1690573"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 aliases: [胶带, 透明胶, 封箱胶, tape]

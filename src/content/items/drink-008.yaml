@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "渠道价差大"
     - "无保温时长实测"
+image:
+  src: /images/items/drink-008.jpg
+  alt: 富光气压式保温壶，不锈钢壶身配黑色按压壶盖，正在出水
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.taouq.com/id-aW8xzW8cotM928VznZSQQeUjty-7QGWW2swYXMMJqYhV/"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

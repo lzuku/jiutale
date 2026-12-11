@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "袋体偏薄，装带骨肉类容易扎破"
     - "各尺寸只数未采集"
+image:
+  src: /images/items/fresh-001.jpg
+  alt: 妙洁密实袋大中小三盒叠放的组合装
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.quandazhe.com/taobao-item-V4M3MOHp2yAQw3xsgy.htm"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-12-11
 
 reputation:

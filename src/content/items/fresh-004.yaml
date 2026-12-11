@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "同规格价格只有 1 条"
     - "抗菌/防螨为品牌官方宣称，本站未实测"
+image:
+  src: /images/items/fresh-004.jpg
+  alt: 太力免抽气真空压缩袋6件套，白色袋体配压缩后衣物
+  credit: 京东
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://runningls.com/product/10136220858318"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

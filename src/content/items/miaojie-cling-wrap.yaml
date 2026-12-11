@@ -114,3 +114,13 @@ review_log:
     note: 补第二运营方复核：苏宁同款 300 只标价 21.90 元但页面显示无货，只作标价旁证；京东 300 只价仍未显示，等级仍 B
   - date: 2026-12-11
     note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
+
+image:
+  src: /images/items/miaojie-cling-wrap.jpg
+  alt: 妙洁一次性食品罩300只紫色包装正面
+  credit: 京东
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://zhekou.manmanbuy.com/tag/zifeng"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800

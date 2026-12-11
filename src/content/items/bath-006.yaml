@@ -60,6 +60,15 @@ editor_pick:
   caveats:
     - "0 条评价，无评分"
     - "京东当前价未复核"
+image:
+  src: /images/items/bath-006.jpg
+  alt: 奥普S10M白色风暖浴霸正面图
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://gouwushouce.com/taobao-detail-GxoyorHrk939QJotnO.htm"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-11-11
 
 reputation:

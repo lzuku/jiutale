@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "涂层类型未标"
     - "比爱仕达同尺寸贵一倍"
+image:
+  src: /images/items/supor-wok.jpg
+  alt: 苏泊尔火红点EC30AHP01不粘炒锅30cm带玻璃盖白底图
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://baomamei.cn/search/SUPOR.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

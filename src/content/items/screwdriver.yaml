@@ -51,6 +51,15 @@ editor_pick:
     - "京东工品汇 ¥18.9 页面直显，专业级定位的中端价位"
   caveats:
     - "公开页未见电商评分，口碑证据有限"
+image:
+  src: /images/items/screwdriver.jpg
+  alt: 世达62312十字螺丝刀PH2×100mm绿色手柄白底图
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/0000000000/10243616765.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 aliases: [螺丝刀, 起子, 螺丝批, screwdriver]

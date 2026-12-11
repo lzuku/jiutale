@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "京东价为 10-22 记录"
     - "灯头只覆盖单人桌面"
+image:
+  src: /images/items/lighting-003.jpg
+  alt: 米家台灯2 Lite白色台灯置于木质桌面点亮状态
+  credit: 66123123.com
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.66123123.com/Goods/GoodsDetail?id=102045179"
+  checked_at: 2026-12-11
+  width: 750
+  height: 1319
 updated_at: 2026-11-11
 
 reputation:

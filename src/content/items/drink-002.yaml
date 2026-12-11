@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "天猫超市 106.03 元需用券，非人人可得"
     - "代次多，购买前需核对滤水壶型号"
+image:
+  src: /images/items/drink-002.jpg
+  alt: 碧然德MAXTRA+标准版滤芯6枚装零售盒
+  credit: 咚咚好
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://daq.dongdonghao.com/brand.php?id=2374"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

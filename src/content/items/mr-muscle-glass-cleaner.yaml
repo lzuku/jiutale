@@ -113,3 +113,13 @@ review_log:
     note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
   - date: 2026-12-11
     note: 品类首选口径修正（决策组优先）：本条降为备选，category_rank 1→2
+
+image:
+  src: /images/items/mr-muscle-glass-cleaner.jpg
+  alt: 威猛先生玻璃清洁剂500g蓝色喷雾瓶正面
+  credit: Kaochin
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.kaochin.com.tw/product/detail7896"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800

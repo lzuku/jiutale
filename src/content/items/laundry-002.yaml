@@ -56,6 +56,15 @@ editor_pick:
   caveats:
     - "补充装张数未采集，长期单张成本算不出来"
     - "对嵌入织物的短毛抓取有限"
+image:
+  src: /images/items/laundry-002.jpg
+  alt: 宜家BÄSTIS贝思迪灰色滚筒式除尘器
+  credit: Gmarket
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://gdimg.gmarket.co.kr/4256656790/still/600?ver=1781589264"
+  checked_at: 2026-12-11
+  width: 600
+  height: 600
 updated_at: 2026-12-11
 
 reputation:

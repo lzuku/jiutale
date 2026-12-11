@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "容量升数未标注"
     - "京东自营价缺"
+image:
+  src: /images/items/supor-stockpot.jpg
+  alt: 苏泊尔小红圈ST20H1不锈钢汤锅20cm带玻璃盖白底图
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.suning.com/spzt/7rucw.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

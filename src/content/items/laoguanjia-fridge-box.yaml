@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "京东 2.9 元为秒杀价"
     - "使用天数未标"
+image:
+  src: /images/items/laoguanjia-fridge-box.jpg
+  alt: 老管家冰箱除味盒薄荷绿两片装及包装盒
+  credit: quandazhe.com
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.quandazhe.com/taobao-item-ykVWVei6D7k8N2vcQg.htm"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-12-11
 
 reputation:

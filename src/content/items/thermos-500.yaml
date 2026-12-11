@@ -61,6 +61,15 @@ editor_pick:
   caveats:
     - "保温 6 小时 68℃ 是厂商标称，本站未实测"
     - "苏宁差评提到胶皮味；天猫国际 69 元为跨境渠道价"
+image:
+  src: /images/items/thermos-500.jpg
+  alt: 膳魔师JNL-502保温杯500ml白色弹盖款白底图
+  credit: 京东
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.860029.com/s/359492.html"
+  checked_at: 2026-12-11
+  width: 350
+  height: 350
 updated_at: 2026-12-11
 
 reputation:

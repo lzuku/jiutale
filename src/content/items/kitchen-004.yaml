@@ -60,6 +60,15 @@ editor_pick:
   caveats:
     - "国内无国行定价，代购波动"
     - "刀片不可更换"
+image:
+  src: /images/items/kitchen-004.jpg
+  alt: 贝印SELECT100不锈钢Y形削皮刀
+  credit: plywood.jp
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.plywood.jp/shopdetail/000000007225/"
+  checked_at: 2026-12-11
+  width: 600
+  height: 600
 updated_at: 2026-12-11
 
 reputation:

@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "入门吸力，地毯吃力"
     - "续航数值未采集"
+image:
+  src: /images/items/clean-appliance-003.jpg
+  alt: 米家无线吸尘器2 Lite白红色机身白底图
+  credit: momo购物网
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://www.momoshop.com.tw/product/10979812?ctype=B&mdiv=8100200000-bt_8_012_01"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

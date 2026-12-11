@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "功率栏口径不一致"
     - "淘宝无单品链接"
+image:
+  src: /images/items/lighting-005.jpg
+  alt: 欧普9W E27三色调光LED灯泡及三色光效示意
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.suning.com/item/0070067450/12409027058.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-11-11
 
 reputation:

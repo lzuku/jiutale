@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "京东需凑单用券、天猫需 88VIP"
     - "PP 箱体抗压一般"
+image:
+  src: /images/items/travel-008.jpg
+  alt: 米家多彩旅行箱20英寸白色款正面白底图
+  credit: 京东
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://a.orblp.cn/54052.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

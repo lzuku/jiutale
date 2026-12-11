@@ -116,3 +116,13 @@ review_log:
     note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
   - date: 2026-12-11
     note: 品类首选口径修正（决策组优先）：本条降为备选，category_rank 1→2
+
+image:
+  src: /images/items/raid-mosquito-liquid.jpg
+  alt: 雷达电热蚊香液无香加热器加168晚三瓶套装盒
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://search.suning.com/7u7qq.html"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400

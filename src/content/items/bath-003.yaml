@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "只有 4 分口径"
     - "无公开评分"
+image:
+  src: /images/items/bath-003.jpg
+  alt: 九牧74093-706/1B-1镀铬一进二出角阀白底图
+  credit: hita.com.vn
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://hita.com.vn/van-khoa-chu-t-luxta-l6102-2343.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-11-10
 
 reputation:

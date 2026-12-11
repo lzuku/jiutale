@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "无高速无刷电机"
     - "重量与噪音未标"
+image:
+  src: /images/items/feike-hair-dryer.jpg
+  alt: 飞科FH6277电吹风浅紫色机身与包装盒
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.taouq.com/id-op3mG99trtKQ5o7mdvFDDxTntN-jdZqqnCXvZRwRzZUw/"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

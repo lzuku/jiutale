@@ -54,6 +54,15 @@ editor_pick:
   caveats:
     - "塑料日晒老化是少数负面反馈点"
     - "全平台价格均来自比价/爆料转述，无直采价支撑"
+image:
+  src: /images/items/clothespins.jpg
+  alt: 茶花彩色塑料晾衣夹网袋装，蓝底前散放数只衣夹
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://drq.cc/key/花小只.html"
+  checked_at: 2026-12-11
+  width: 280
+  height: 380
 updated_at: 2026-11-05
 
 aliases: [晾衣夹, 衣夹, 夹子, clothespin]

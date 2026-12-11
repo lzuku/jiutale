@@ -116,3 +116,13 @@ review_log:
     note: 补第二运营方：识货同品番页标天猫 50 元、京东 50 元，记入头条价；未打开天猫单品页复核
   - date: 2026-12-11
     note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
+
+image:
+  src: /images/items/muji-laundry-net.jpg
+  alt: 无印良品双面两用洗衣网三件套立体型包装
+  credit: Lazada
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://thaipick.com/product/lazada/3483987"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800

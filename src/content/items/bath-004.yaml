@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "苏宁同型号暂无报价"
     - "不含抽拉与升降"
+image:
+  src: /images/items/bath-004.jpg
+  alt: 九牧32680亮银单把单孔面盆龙头置于台面
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/prdCom/0071098803-12420556118_0070062185-104766350_0-0_0-0.html"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-11-11
 
 reputation:

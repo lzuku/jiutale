@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "仅单平台明码"
     - "品牌栏非公牛自营"
+image:
+  src: /images/items/utility-007.jpg
+  alt: 公牛GN-609插排6位总控白色款正面白底图
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.suning.com/item/0000000000/000000012119353467.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-11-11
 
 reputation:

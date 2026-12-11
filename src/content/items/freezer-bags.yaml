@@ -128,6 +128,15 @@ editor_pick:
     - "海外大样本评价与小样本差评同时收录，不粉饰变薄问题"
   caveats:
     - "中文页未标尺寸，152 只对应 Gallon 是靠海外同规格页交叉得出"
+image:
+  src: /images/items/freezer-bags.jpg
+  alt: Ziploc密保诺大号冷冻袋152只装蓝色零售盒
+  credit: Walmart
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.envo.com.tr/Seal-Top-Freezer-Bags-30-ct-Sam-s-Club-6803-85507.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 aliases: [保鲜袋, 密封袋, 冷冻袋, 密实袋, 自封袋, 拉链保鲜袋, 保鲜袋大号]

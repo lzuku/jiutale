@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "高度标注 15cm 与 17cm 不一"
     - "低价为 30 天低点"
+image:
+  src: /images/items/fuanna-pillow.jpg
+  alt: 富安娜恬心全棉纤维枕白色枕体特写
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.suning.com/item/0010352860/12432757165.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

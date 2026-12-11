@@ -50,6 +50,15 @@ editor_pick:
     - "京东主力款页面显示 200 万条评价"
   caveats:
     - "有评测指出部分纸面偏滑、偶发出墨过猛"
+image:
+  src: /images/items/gel-pen.jpg
+  alt: 晨光K-35中性笔蓝色笔身与12支装包装盒
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.taouq.com/id-K8ROA2BU3toBd6bdy4ImzNIJtW-gQXnn3sADg58BMFX/"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 aliases: [中性笔, 签字笔, 水笔, gel pen]

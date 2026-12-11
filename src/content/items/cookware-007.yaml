@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "需 PLUS 才有 118 元"
     - "同口径版本多，易买错"
+image:
+  src: /images/items/cookware-007.jpg
+  alt: 苏泊尔火红点聚油不粘煎锅，红外黑内配玻璃锅盖
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.suning.com/dgzt/7ure6.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

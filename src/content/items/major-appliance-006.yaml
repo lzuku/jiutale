@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "淘宝同型号 2299 元"
     - "非防冻、非零冷水"
+image:
+  src: /images/items/major-appliance-006.jpg
+  alt: 万和JSQ30-16V6 PRO白色燃气热水器正面
+  credit: 太平洋电脑网
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.1headwear.com/pdlib/1124364_bigpicture13246366.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 600
 updated_at: 2026-11-11
 
 reputation:

@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "渠道价差 200 元"
     - "无第三方实测"
+image:
+  src: /images/items/major-appliance-003.jpg
+  alt: 小米巨省电1.5匹白色壁挂式空调室内机正面
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.suning.com/item/0000000000/122986879.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

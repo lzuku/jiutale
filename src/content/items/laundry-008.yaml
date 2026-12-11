@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "仅单平台同规格明码"
     - "非浓缩用量大"
+image:
+  src: /images/items/laundry-008.jpg
+  alt: 金纺纯净温和衣物护理剂白色瓶紫色盖，苏宁易购商品图
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.suning.com/review/2pxfk.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-11-11
 
 reputation:

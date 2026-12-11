@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "苏宁 58 元，价差 9 元"
     - "无公开评分，口碑未交叉核对"
+image:
+  src: /images/items/kao-steam-eye-mask.jpg
+  alt: 花王美舒律蒸汽眼罩紫色盒，12枚入无香料
+  credit: findprice.com.tw
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.findprice.com.tw/g/sherno%20%E5%B9%BC%E5%85%92%E8%85%B3%E8%B8%8F%E8%BB%8A"
+  checked_at: 2026-12-11
+  width: 320
+  height: 320
 updated_at: 2026-12-11
 
 reputation:

@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "塑料刀架，重摔风险未实测"
     - "非自锁款，精细裁切需注意"
+image:
+  src: /images/items/utility-004.jpg
+  alt: 得力2041美工刀18mm黄色刀身白底图
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/pic/15w2qu.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

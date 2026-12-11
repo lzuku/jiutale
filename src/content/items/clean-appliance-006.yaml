@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "适用面积上限 45㎡"
     - "滤芯年成本未采集"
+image:
+  src: /images/items/clean-appliance-006.jpg
+  alt: 米家空气净化器4 Lite白色塔式机身白底图
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://gouwushouce.com/taobao-detail-py6b6qiRMeJ9ZZkt6.htm"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-11-11
 
 reputation:

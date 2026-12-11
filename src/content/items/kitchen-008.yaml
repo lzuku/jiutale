@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "淘宝价未锁单品页"
     - "整箱占地方"
+image:
+  src: /images/items/kitchen-008.jpg
+  alt: 维达超韧抽纸蓝色花卉包装整箱，24包M码3层
+  credit: quandazhe.com
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.quandazhe.com/taobao-detail-N9WyW0HzP2MJ6vmFyz.htm"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-12-11
 
 reputation:

@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "价格跨度近三倍"
     - "1.7cm 薄板不适合剁骨"
+image:
+  src: /images/items/tangzongkuai-board.jpg
+  alt: 唐宗筷天然双面竹砧板竖立白底图
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://www.suning.com/itemcanshu/0000000000/000000010726994446.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

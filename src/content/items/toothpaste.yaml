@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "三条价格全部来自转述页，非商品页直采"
     - "部分款膏体偏稀"
+image:
+  src: /images/items/toothpaste.jpg
+  alt: 舒适达多效护理抗敏感牙膏120g包装盒白底图
+  credit: xhkydyf.com
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.xhkydyf.com/home/goods/goodsList/id/20/p/17.html"
+  checked_at: 2026-12-11
+  width: 676
+  height: 500
 updated_at: 2026-12-11
 
 aliases: [牙膏, 洁齿, toothpaste]

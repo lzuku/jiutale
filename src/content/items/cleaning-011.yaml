@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "需 PLUS 才有 101 元"
     - "桶体占空间"
+image:
+  src: /images/items/cleaning-011.jpg
+  alt: 美丽雅双驱动旋转拖把套装，浅蓝桶身配平板与圆形两个拖头
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.xshbk.com/search.html?wd=江太央企业店"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

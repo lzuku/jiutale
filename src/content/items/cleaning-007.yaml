@@ -56,6 +56,15 @@ editor_pick:
   caveats:
     - "600g 容量偏小，大户型消耗快"
     - "只有一条同规格价格记录"
+image:
+  src: /images/items/cleaning-007.jpg
+  alt: 蓝月亮地板清洁剂黄色瓶身白底图
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/0000000000/12076575235.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

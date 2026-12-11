@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "价格依赖用券"
     - "0.01 不是刷毛直径"
+image:
+  src: /images/items/lion-toothbrush.jpg
+  alt: 狮王细齿洁0.01弹力护龈牙刷单支黄蓝包装正面
+  credit: 慢慢买
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://cu.manmanbuy.com/discuxiao_19302869.aspx"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

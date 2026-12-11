@@ -60,6 +60,15 @@ editor_pick:
   caveats:
     - "苏宁同款 0 评价，第三条口碑来源缺样本"
     - "耗材单价只采到 2024 年记录，长期成本需按当时价重算"
+image:
+  src: /images/items/electrostatic-mop.jpg
+  alt: 3M思高静电除尘平板拖把配干纸与湿巾替换装
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://maisui1.com/art-sLtm-Jln32M.htm"
+  checked_at: 2026-12-11
+  width: 310
+  height: 310
 updated_at: 2026-12-11
 
 reputation:

@@ -60,6 +60,15 @@ editor_pick:
   caveats:
     - "99.9% 杀菌除螨为品牌官方宣称，本站未实测"
     - "香型偏浓"
+image:
+  src: /images/items/laundry-005.jpg
+  alt: 滴露衣物除菌液柠檬香白色大瓶，净含量3L，旁有柠檬与毛巾
+  credit: wotbest.com
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.wotbest.com/kw/%E4%BB%80%E4%B9%88%E8%83%BD%E6%9D%80%E8%9E%A8/"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

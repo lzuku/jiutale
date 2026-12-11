@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "第二平台价未锁子型号"
     - "镁棒要定期换"
+image:
+  src: /images/items/major-appliance-001.jpg
+  alt: 海尔EC6001-HT3香槟金横式电热水器正面及尺寸标注
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://gouwushouce.com/taobao-detail-bPnOndHGQrZ968qsZb.htm"
+  checked_at: 2026-12-11
+  width: 400
+  height: 400
 updated_at: 2026-12-11
 
 reputation:

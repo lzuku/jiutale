@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "单一规格单价未采集"
     - "功率口径前后不一致"
+image:
+  src: /images/items/lighting-001.jpg
+  alt: 欧普铂钻5代白色嵌入式筒灯斜侧面点亮状态
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/bigimages/12431309960.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-11-10
 
 reputation:

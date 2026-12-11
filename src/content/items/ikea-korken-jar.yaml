@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "仅一个价格渠道"
     - "耐温差未标注"
+image:
+  src: /images/items/ikea-korken-jar.jpg
+  alt: 宜家KORKEN考肯透明玻璃附盖罐，金属扣盖
+  credit: IKEA宜家
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.ikea.com/ph/en/p/korken-jar-with-lid-clear-glass-30213547/"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

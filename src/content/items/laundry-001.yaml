@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "京东 34.9 元与苏宁 49.90 元价差约 15 元，低价渠道需等活动"
     - "香精味偏重，无香需求的人不适合"
+image:
+  src: /images/items/laundry-001.jpg
+  alt: 奥妙三合一洗衣凝珠红色盒三盒
+  credit: 京东
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://www.tbkong.com/pricehistory/j100014962870"
+  checked_at: 2026-12-11
+  width: 350
+  height: 350
 updated_at: 2026-12-11
 
 last_reviewed_at: 2026-12-11

@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "电池供电"
     - "不防水"
+image:
+  src: /images/items/lighting-004.jpg
+  alt: 手持米家感应夜灯2白色圆形灯体与磁吸底座
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/bigimages/12420664204.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-11-11
 
 reputation:

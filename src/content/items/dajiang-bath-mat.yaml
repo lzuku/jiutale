@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "材质与厚度未标"
     - "同品牌大尺寸有滑倒投诉"
+image:
+  src: /images/items/dajiang-bath-mat.jpg
+  alt: 大江灰色波纹绒面浴室吸水地垫铺在淋浴房门口
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://d1.duoao.cn/search.php?kw=UA&catid=50000582&page=265"
+  checked_at: 2026-12-11
+  width: 310
+  height: 310
 updated_at: 2026-12-11
 
 reputation:

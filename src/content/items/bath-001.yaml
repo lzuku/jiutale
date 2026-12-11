@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "苏宁同型号暂无报价，只有一条价格"
     - "无公开评分，口碑未交叉核对"
+image:
+  src: /images/items/bath-001.jpg
+  alt: 箭牌镀铬三功能淋浴花洒套装及顶喷手持细节
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/616886922.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-11-10
 
 reputation:

@@ -91,3 +91,13 @@ review_log:
     note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）
   - date: 2026-12-11
     note: 品类首选口径修正（决策组优先）：本条升为品类暂定首选，category_rank 7→1
+
+image:
+  src: /images/items/personal-012.jpg
+  alt: 米家扫振电动牙刷2白色无屏机身手持图
+  credit: IT之家
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.ithome.com/1/029/277.htm"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800

@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "北京不支持配送到家"
     - "仅 3 条晒单"
+image:
+  src: /images/items/ikea-drawer-divider.jpg
+  alt: 宜家UPPDATERA乌普道拉白色抽屉分隔件
+  credit: IKEA宜家
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.ikea.com/kr/ko/p/uppdatera-divider-for-drawer-90486417/"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

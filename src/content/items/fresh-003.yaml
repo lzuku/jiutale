@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "京东好评对应的不是单卷规格"
     - "当当 47 元规格未写清，未并入价格"
+image:
+  src: /images/items/fresh-003.jpg
+  alt: 妙洁PE保鲜膜30厘米乘30米单卷包装
+  credit: "11665"
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://shop.11665.com/news.asp?page=1208627"
+  checked_at: 2026-12-11
+  width: 800
+  height: 600
 updated_at: 2026-12-11
 
 reputation:

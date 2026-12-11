@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "仅苏宁有单瓶明码"
     - "非食品级标注"
+image:
+  src: /images/items/kitchen-009.jpg
+  alt: 立白青柠洗洁精绿色泵压瓶，净含量1千克
+  credit: 京东
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://m.guangdong800.com/hairstyle/libaixijiejingpifachangshang-4533410.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

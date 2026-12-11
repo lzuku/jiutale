@@ -59,6 +59,15 @@ editor_pick:
   caveats:
     - "玻璃壶身重且怕磕碰"
     - "评价样本只有 1 条"
+image:
+  src: /images/items/drink-005.jpg
+  alt: 乐扣乐扣LLG969高硼硅玻璃冷水壶1.0L，不锈钢壶盖配玻璃把手
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://gouwushouce.com/taobao-detail-9RyZyphOBegjBGYTX0.htm"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

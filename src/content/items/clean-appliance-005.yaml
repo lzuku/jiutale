@@ -60,6 +60,15 @@ editor_pick:
   caveats:
     - "价格未在京东复核"
     - "功率与水箱口径不一致"
+image:
+  src: /images/items/clean-appliance-005.jpg
+  alt: 德尔玛ZQ610白红色蒸汽拖把及配件组合图
+  credit: 一分网
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "http://m.yifen.com/deals/detail-564777.html"
+  checked_at: 2026-12-11
+  width: 450
+  height: 450
 updated_at: 2026-12-11
 
 reputation:

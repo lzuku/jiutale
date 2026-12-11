@@ -60,6 +60,15 @@ editor_pick:
   caveats:
     - "需凑单用券"
     - "苏宁同款未标价"
+image:
+  src: /images/items/bath-005.jpg
+  alt: 潜水艇GK50-10不锈钢方形地漏俯视图
+  credit: Joom
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.joom.com/fr/products/6a1c63fbf71dad014f7c354f"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-11-11
 
 reputation:

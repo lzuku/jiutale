@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "可水洗次数未标明"
     - "京东无同规格"
+image:
+  src: /images/items/kitchen-010.jpg
+  alt: 维达可水洗厨房纸紫色包装2卷，3层75节
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/pic/1beh5d.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

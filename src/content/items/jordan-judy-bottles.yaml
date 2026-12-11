@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "仅一个价格渠道"
     - "不适合酒精与精油"
+image:
+  src: /images/items/jordan-judy-bottles.jpg
+  alt: 佐敦朱迪硅胶旅行分装瓶两只，标注80ml
+  credit: poku.ru
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://poku.ru/product/32983316353"
+  checked_at: 2026-12-11
+  width: 600
+  height: 600
 updated_at: 2026-12-11
 
 reputation:

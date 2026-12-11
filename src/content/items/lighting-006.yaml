@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "缺照度与显色数值"
     - "淘宝价未锁商家"
+image:
+  src: /images/items/lighting-006.jpg
+  alt: 米家立式学习灯2白色落地灯置于室内点亮状态
+  credit: 71396.com
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://imgn002.71396.com:9443/bc/ek/55d363cd58eee466.jpg"
+  checked_at: 2026-12-11
+  width: 600
+  height: 390
 updated_at: 2026-11-11
 
 reputation:

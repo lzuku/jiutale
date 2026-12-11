@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "膜体偏薄，盖深盘容易粘成一团"
     - "只有一条同规格价格记录"
+image:
+  src: /images/items/kitchen-003.jpg
+  alt: 妙洁PE保鲜膜绿色盒装两盒，标注30m
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/bigimages/12430544136.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

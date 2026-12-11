@@ -58,6 +58,15 @@ editor_pick:
   caveats:
     - "有品配色无货"
     - "外套可拆洗未标"
+image:
+  src: /images/items/8h-neck-pillow.jpg
+  alt: 8H混灰色记忆绵U型护颈枕白底图
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.suning.com/item/0070283853/10644160990.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:

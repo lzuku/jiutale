@@ -57,6 +57,15 @@ editor_pick:
   caveats:
     - "京东92.94元为非实时参考价，券后价未取到；滤芯是持续开销，单芯成本未采集"
     - "过滤速度慢，接满一壶要等几分钟"
+image:
+  src: /images/items/drink-001.jpg
+  alt: 碧然德Marella滤水壶，透明壶身配白色壶盖与MAXTRA+滤芯
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://maisui1.com/art-MVjLzASYsxWZyFWT.htm"
+  checked_at: 2026-12-11
+  width: 310
+  height: 310
 updated_at: 2026-12-11
 
 reputation:

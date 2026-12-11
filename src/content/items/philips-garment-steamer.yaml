@@ -113,3 +113,13 @@ review_log:
     note: 已检索未找到同规格：京东只有 STH3050/10（177.9 元含国补），子型号不同不认；淘宝 799/906 元同属淘宝生态，第二运营方未补上，维持 B 级
   - date: 2026-12-11
     note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
+
+image:
+  src: /images/items/philips-garment-steamer.jpg
+  alt: 飞利浦STH3050/50手持蒸汽挂烫机奶油色机身与底座
+  credit: 威武网
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://www.v5w.com/list/34/0-5.html"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800

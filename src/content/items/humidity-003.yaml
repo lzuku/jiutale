@@ -56,6 +56,15 @@ editor_pick:
   caveats:
     - "一次性耗材，用完要复购"
     - "京东评价总数不可见"
+image:
+  src: /images/items/humidity-003.jpg
+  alt: 老管家薰衣草香可挂式除湿袋10袋装粉色挂袋
+  credit: 淘宝
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://zhesong.com/bang/hot2.php"
+  checked_at: 2026-12-11
+  width: 800
+  height: 800
 updated_at: 2026-12-11
 
 reputation:
