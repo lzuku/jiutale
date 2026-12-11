@@ -53,7 +53,7 @@ const globalSchema: Record<string, unknown>[] = [
     '@type': 'Organization',
     name: siteConfig.brand,
     url: base,
-    logo: `${base}/apple-touch-icon.png`,
+    logo: `${base}/logo.png`,
     email: siteConfig.contactEmail,
   },
 ];
@@ -113,6 +113,7 @@ const latestUpdate = (await getItems()).reduce(
     <header class="site-header">
       <div class="container header-inner">
         <a class="wordmark" href="/" aria-label={`${siteConfig.name}首页`}>
+          <img class="brand-logo" src="/logo.png" alt="" width="36" height="36" />
           <span>{siteConfig.brand}</span>
           <small>编辑推荐榜</small>
         </a>
@@ -136,7 +137,7 @@ const latestUpdate = (await getItems()).reduce(
     <footer class="site-footer">
       <div class="container footer-grid">
         <div>
-          <a class="footer-brand" href="/">{siteConfig.brand}</a>
+          <a class="footer-brand" href="/"><img class="brand-logo" src="/logo.png" alt="" width="28" height="28" />{siteConfig.brand}</a>
           <p>{siteConfig.description}</p>
           <p class="footer-claim">「就它了」不是一句口号：每个品类只留一个结论，结论由编辑按公开量表给出，用过的人可以点头或摇头。</p>
         </div>
