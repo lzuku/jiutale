@@ -8,6 +8,7 @@ import ItemPriceRefsSection from '../../components/item/ItemPriceRefsSection.ast
 import ItemCompareSection from '../../components/item/ItemCompareSection.astro';
 import ItemQa from '../../components/item/ItemQa.astro';
 import { buildItemQa } from '../../lib/item-qa';
+import { buildCategoryAnswer, buildItemAnswer } from '../../lib/geo';
 import {
   REVIEW_MIN_SAMPLE,
   categoryLabels,
@@ -381,7 +382,12 @@ let pageDescription = item.seo_description ?? composeDescription(20);
 // 旧条目适用人群描述本身很短时，放宽截断上限补足 60 字下限
 if (!item.seo_description && [...pageDescription].length < 60) pageDescription = composeDescription(26);
 const base = siteConfig.url.replace(/\/$/, '');
-const qa = buildItemQa({ entry, price, evidence, peerTotal, radarEnabled, decisionGroupLabel, decisionRank });
+const answerSummary = buildItemAnswer(entry, allItems);
+const categoryEntries = allItems.filter((e) => e.data.category === item.category);
+const qa = [
+  { q: `${categoryLabels[item.category]}买哪个？`, a: buildCategoryAnswer(item.category, categoryEntries) },
+  ...buildItemQa({ entry, price, evidence, peerTotal, radarEnabled, decisionGroupLabel, decisionRank }),
+];
 const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -403,8 +409,10 @@ const itemSchema = {
   brand: { '@type': 'Brand', name: item.brand },
   model: item.model === '无型号标注' ? undefined : item.model,
   category: categoryLabels[item.category],
-  description: pageDescription,
+  description: answerSummary,
   url: itemUrl,
+  ...(item.image ? { image: `${base}${item.image.src}` } : {}),
+  sku: entry.id,
   additionalProperty: [
     { '@type': 'PropertyValue', name: '同规格价', value: price ? `¥${price.text}` : '未采集' },
     { '@type': 'PropertyValue', name: '价格口径', value: priceScopes.join(' / ') || '未采集' },
@@ -412,7 +420,33 @@ const itemSchema = {
     { '@type': 'PropertyValue', name: '独立来源数', value: String(evidence.sourceCount) },
     ...(price ? [{ '@type': 'PropertyValue', name: '价格采集日', value: dateOnly(price.date) }] : []),
     { '@type': 'PropertyValue', name: '实测状态', value: testStatus.label },
+    { '@type': 'PropertyValue', name: '编辑结论', value: tierShort },
+    ...(scoreSplit
+      ? [
+          { '@type': 'PropertyValue', name: '产品分（编辑打分，满分 75）', value: String(scoreSplit.productScore) },
+          { '@type': 'PropertyValue', name: '证据可信度（满分 25，不计入产品分）', value: String(scoreSplit.evidenceScore) },
+        ]
+      : []),
+    { '@type': 'PropertyValue', name: '更新日期', value: dateOnly(item.last_reviewed_at ?? item.updated_at) },
   ],
+  // 编辑 Review：rating 是本站产品分（满分 75），明确标注非用户评分；无真实用户评分，不写 AggregateRating
+  ...(pick && scoreSplit
+    ? {
+        review: {
+          '@type': 'Review',
+          author: { '@type': 'Organization', name: siteConfig.brand, url: base },
+          datePublished: dateOnly(pick.decided_at),
+          reviewBody: answerSummary,
+          reviewRating: {
+            '@type': 'Rating',
+            ratingValue: scoreSplit.productScore,
+            bestRating: scoreSplit.productMax,
+            worstRating: 0,
+            name: '产品分（编辑打分，非用户评分）',
+          },
+        },
+      }
+    : {}),
   ...(price
     ? {
         offers: {
@@ -421,6 +455,7 @@ const itemSchema = {
           lowPrice: price.min,
           highPrice: price.max,
           offerCount: item.price_refs.filter((r) => r.scope === 'headline').length,
+          url: itemUrl,
         },
       }
     : {}),
@@ -450,6 +485,8 @@ const tocItems = [
   fullTitle={pageTitle}
   description={pageDescription}
   schema={[itemSchema, breadcrumbSchema, faqSchema]}
+  ogType="article"
+  modifiedTime={dateOnly(item.last_reviewed_at ?? item.updated_at)}
 >
   <div class="container item-page">
     <ItemHero
@@ -471,6 +508,7 @@ const tocItems = [
       peerTotal={peerTotal}
       decisionGroupLabel={decisionGroupLabel}
       decisionRank={decisionRank}
+      answerSummary={answerSummary}
     />
     <script>
       (() => {

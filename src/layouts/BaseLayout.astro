@@ -11,6 +11,10 @@ interface Props {
   fullTitle?: string;
   /** 页面级结构化数据：WebSite / Organization 为全站默认，这里只追加本页 schema */
   schema?: Record<string, unknown> | Record<string, unknown>[];
+  /** 单品页传 article，其余默认 website */
+  ogType?: string;
+  /** 文章类页面的更新日期（ISO 日期），输出 article:modified_time */
+  modifiedTime?: string;
 }
 
 const {
@@ -19,6 +23,8 @@ const {
   noindex = false,
   fullTitle,
   schema,
+  ogType = 'website',
+  modifiedTime,
 } = Astro.props;
 const pageTitle = fullTitle || (title === siteConfig.name ? title : siteConfig.titleTemplate.replace('{page}', title));
 const pathname = Astro.url.pathname;
@@ -83,7 +89,8 @@ const latestUpdate = (await getItems()).reduce(
     <title>{pageTitle}</title>
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
+    {modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={siteConfig.name} />
     <meta property="og:locale" content="zh_CN" />
@@ -97,6 +104,7 @@ const latestUpdate = (await getItems()).reduce(
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
     <link rel="alternate" type="application/rss+xml" title={siteConfig.name} href="/rss.xml" />
+    <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
     <noscript>
       <style is:inline>
         /* 无脚本时，滚动进入动画的标题与卡片不能停在 opacity:0 */

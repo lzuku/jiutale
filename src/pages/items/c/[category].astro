@@ -4,12 +4,14 @@ import ItemCard from '../../../components/ItemCard.astro';
 import {
   categoryDescriptions,
   categoryLabels,
+  formatDate,
   getItems,
   getPriceHeadline,
   getScoreSplit,
   type Category,
 } from '../../../lib/items';
 import { getEvidenceTier } from '../../../lib/reputation';
+import { buildCategoryAnswer, buildCategoryFaq } from '../../../lib/geo';
 import { scenes } from '../../../data/scenes';
 import { siteConfig } from '../../../config';
 
@@ -56,6 +58,41 @@ const scenesForCategory = scenes
   .slice(0, 3);
 const total = all.length;
 const base = siteConfig.url.replace(/\/$/, '');
+const categoryAnswer = buildCategoryAnswer(category, entries);
+// description 控制在 155 字内：完整结论句在正文/FAQ/llms.txt 保留，meta 只截到分句边界
+const categoryDescription = (() => {
+  const full = `${label}买哪个？${categoryAnswer}`;
+  if ([...full].length <= 155) return full;
+  const cut = [...full].slice(0, 154).join('');
+  const boundary = Math.max(cut.lastIndexOf('。'), cut.lastIndexOf('；'));
+  return boundary > 80 ? cut.slice(0, boundary + 1) : `${cut}…`;
+})();
+const categoryFaq = buildCategoryFaq(category, entries);
+const latestUpdated = entries.reduce(
+  (latest, entry) => (entry.data.updated_at > latest ? entry.data.updated_at : latest),
+  new Date(0),
+);
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: categoryFaq.map((row) => ({
+    '@type': 'Question',
+    name: row.q,
+    acceptedAnswer: { '@type': 'Answer', text: row.a },
+  })),
+};
+const itemListSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: `${label} · 全部收录`,
+  numberOfItems: entries.length,
+  itemListElement: entries.map((entry, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: `${entry.data.brand} ${entry.data.name}`,
+    url: `${base}/items/${entry.id}/`,
+  })),
+};
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -69,8 +106,8 @@ const breadcrumbSchema = {
 
 <BaseLayout
   title={`${label} · 全部商品`}
-  description={`${label}类目前收录 ${entries.length} 件，按编辑推荐顺位排列。${desc}。每个品类只给一个结论。`}
-  schema={[breadcrumbSchema]}
+  description={categoryDescription}
+  schema={[breadcrumbSchema, faqSchema, itemListSchema]}
 >
   <header class="page-band">
     <div class="container page-band-inner">
@@ -79,10 +116,11 @@ const breadcrumbSchema = {
       </nav>
       <p class="eyebrow">ALL ITEMS / {category.toUpperCase()}</p>
       <h1>{label}</h1>
-      <p>{desc}。当前收录 {entries.length} 件，按编辑推荐顺位排列；暂定首选为未实测、未同型横评前的编辑暂定结论。表态只计真实用户，仅作印证，不改变排序。</p>
+      <p>{desc}。当前收录 {entries.length} 件，按编辑推荐顺位排列；暂定首选为未实测、未同型横评前的编辑暂定结论。表态只计真实用户，仅作印证，不改变排序。更新于 <time datetime={latestUpdated.toISOString().slice(0, 10)}>{formatDate(latestUpdated)}</time>。</p>
       {primary && (
         <div class="category-verdict">
           <p class="category-verdict-kicker">// 本类结论 · 为什么是它（首选卡见下方第一张）</p>
+          <p class="category-verdict-answer">{categoryAnswer}</p>
           <ul class="category-verdict-reasons">
             {shownReasons.map((reason) => <li>{reason}</li>)}
           </ul>
@@ -153,6 +191,15 @@ const breadcrumbSchema = {
             <p>骨架里已列出位置，采集完成后会补上。可以先看看 <a class="text-link" href="/items/">其他品类</a>。</p>
           </div>
         )}
+        <section class="category-faq" aria-labelledby="category-faq-title">
+          <h2 id="category-faq-title">{label}常见问题</h2>
+          {categoryFaq.map((row) => (
+            <div class="category-faq-row">
+              <h3>{row.q}</h3>
+              <p>{row.a}</p>
+            </div>
+          ))}
+        </section>
         <p class="items-more"><a class="text-link" href="/items/">← 返回全部商品</a></p>
       </div>
     </div>
@@ -210,4 +257,10 @@ const breadcrumbSchema = {
   .category-verdict-links .text-link { color: var(--c-link-on-dark); }
   .category-verdict-scenes { margin: 8px 0 0; font-size: 12.5px; color: #9aa4b0; }
   .category-verdict-scenes .text-link { color: var(--c-link-on-dark); }
+  .category-verdict-answer { margin: 0; font-size: 15px; line-height: 1.75; color: #f5f7f9; }
+  .category-faq { margin-top: 28px; max-width: 76ch; }
+  .category-faq h2 { font-size: 19px; margin: 0 0 6px; }
+  .category-faq-row { padding: 10px 0; border-top: 1px solid rgba(127, 127, 127, .25); }
+  .category-faq-row h3 { margin: 0 0 4px; font-size: 14.5px; }
+  .category-faq-row p { margin: 0; font-size: 14px; line-height: 1.75; }
 </style>

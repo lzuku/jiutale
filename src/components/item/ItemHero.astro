@@ -35,6 +35,8 @@ interface Props {
   peerTotal: number;
   decisionGroupLabel?: string | null;
   decisionRank?: number | null;
+  /** GEO 一句结论摘要：可被 AI 直接引用，数据来自 YAML */
+  answerSummary: string;
 }
 
 const {
@@ -56,6 +58,7 @@ const {
   peerTotal,
   decisionGroupLabel = null,
   decisionRank = null,
+  answerSummary,
 } = Astro.props;
 const verdictTier = pick ? (pick.tier === 'primary' ? '暂定首选' : pick.tier === 'alternative' ? '编辑备选' : '未列为首选') : '未列为首选';
 // 结论块的一句话优先取非价格理由，避免把「券后价」当成推荐原因
@@ -86,6 +89,7 @@ const scoreSplit = getScoreSplit(pick);
         <section class="verdict" aria-labelledby="verdict-kicker">
           <p class="verdict-kicker" id="verdict-kicker">// 结论</p>
           <p class="verdict-lead"><strong>{verdictTier}</strong>{verdictWhy ? `：${verdictWhy}` : ''}</p>
+          <p class="verdict-answer">{answerSummary}</p>
           <p class="verdict-price">{price ? <>同规格价 <strong class="verdict-price-num">¥{price.text}</strong> · {price.scope} · 采集日期 {formatDate(price.date)}</> : `同规格价未采集（${item.price_scope ?? item.model}），不猜价`}</p>
           <p class="verdict-peer">{decisionGroupLabel && pick && peerTotal > 1 ? `同型收录 ${peerTotal} 件，横评顺位第 ${decisionRank}（${decisionGroupLabel}横评组）。` : pick && peerTotal > 1 ? `站内宽品类收录 ${peerTotal} 件，编辑顺位第 ${pick.category_rank}；同型横评待补。` : '站内宽品类暂无其他收录条目；同型横评待补。'}<a class="verdict-link" href="#why-this-one-title">{decisionGroupLabel ? '同型横评与顺位依据 →' : '站内对照与顺位依据 →'}</a></p>
           {scoreSplit && <p class="verdict-decision">产品分 {scoreSplit.productScore}/{scoreSplit.productMax} · 证据可信度 {scoreSplit.evidenceScore}/{scoreSplit.evidenceMax}</p>}
@@ -98,7 +102,7 @@ const scoreSplit = getScoreSplit(pick);
         </section>
         <div class="hud-evidence"><EvidenceBar entry={entry} /></div>
         <dl class="decision-card">
-          <div class="dc-row dc-brand-row"><dt>品牌 · 型号</dt><dd><strong>{item.brand} · {modelLabel}</strong><p class="dc-brand-hint">{item.model === '无型号标注' ? '买这个牌子时认准：包装上标注的型号（本条暂未采集到具体型号）' : `买这个牌子时认准：${modelLabel}`}</p><span class="dc-updated">更新于 {formatDate(item.updated_at)}</span> <a class="how-link dc-correct" href="/corrections/">发现问题？纠错</a>{evidence.note && <p class="dc-evidence-note">{evidence.note}</p>}</dd></div>
+          <div class="dc-row dc-brand-row"><dt>品牌 · 型号</dt><dd><strong>{item.brand} · {modelLabel}</strong><p class="dc-brand-hint">{item.model === '无型号标注' ? '买这个牌子时认准：包装上标注的型号（本条暂未采集到具体型号）' : `买这个牌子时认准：${modelLabel}`}</p><span class="dc-updated">更新于 <time datetime={item.updated_at.toISOString().slice(0, 10)}>{formatDate(item.updated_at)}</time></span> <a class="how-link dc-correct" href="/corrections/">发现问题？纠错</a>{evidence.note && <p class="dc-evidence-note">{evidence.note}</p>}</dd></div>
           {pick && (
             <div class="dc-row"><dt>打分拆解</dt><dd><a class="how-link how-link--lead" href="/standards/#score-scale">这是怎么算的</a>
               <details class="pick-breakdown">

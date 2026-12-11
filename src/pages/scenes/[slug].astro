@@ -60,7 +60,7 @@ const shareTitle = isRental && total !== null && totalMax !== null
   : `${scene.title}｜场景清单｜就它了`;
 const shareDescription = isRental && total !== null && totalMax !== null
   ? `第一次租房先配齐这 ${rows.length} 件：做饭、洗衣、垃圾处理、个人清洁全覆盖，总价约 ¥${Math.round(total)}–${Math.round(totalMax)}（挑低价渠道约 ¥${Math.round(total)}）。每类只留一个结论，不拿佣金，没实测就说没实测。`
-  : scene.question;
+  : `${scene.question}${scene.intro}每类只留一个结论，不拿佣金，没实测就说没实测。`;
 
 const listSchema = {
   '@context': 'https://schema.org',
@@ -76,7 +76,16 @@ const listSchema = {
   })),
 };
 
-const schema = [listSchema];
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: '首页', item: 'https://jiutale.net/' },
+    { '@type': 'ListItem', position: 2, name: '场景清单', item: 'https://jiutale.net/scenes/' },
+    { '@type': 'ListItem', position: 3, name: scene.title, item: pageUrl },
+  ],
+};
+const schema = [listSchema, breadcrumbSchema];
 ---
 
 <BaseLayout fullTitle={shareTitle} description={shareDescription} schema={schema}>

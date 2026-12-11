@@ -45,11 +45,29 @@ for (const entry of items) {
   }
 }
 const maxCountries = Math.max(0, ...items.map((entry) => entry.data.countries.length));
+const homeSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: '就它了 · 18 个品类暂定首选',
+  numberOfItems: primaryPicks.length,
+  itemListElement: categories.map((category, index) => {
+    const primary = primaryPicks.find((entry) => entry.data.category === category);
+    return {
+      '@type': 'ListItem',
+      position: index + 1,
+      name: primary ? `${categoryLabels[category]}暂定首选：${primary.data.brand} ${primary.data.name}` : `${categoryLabels[category]}暂定首选评审中`,
+      ...(primary ? { url: `${siteConfig.url.replace(/\/$/, '')}/items/${primary.id}/` } : {}),
+    };
+  }),
+};
 const now = new Date();
 const builtAt = `${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
 ---
 
-<BaseLayout>
+<BaseLayout
+  description={`每个品类只给一个结论：${categories.length} 个品类、${items.length} 件平价日用品，每类一个暂定首选，产品分与证据可信度分开计。不拿佣金、没有购买链接、只比同规格、没实测就说没实测。`}
+  schema={homeSchema}
+>
   <section class="kv">
     <div class="kv-grid" aria-hidden="true"></div>
     <div class="kv-ghost kv-ghost-wide" aria-hidden="true">ONE PICK<br />PER CATEGORY</div>

@@ -14,7 +14,7 @@ export const GET: APIRoute = async () => {
   // 静态页各自记录最后一次实质内容改动日，不共用同一个 buildDate。
   // 改页面正文、口径或说明时同步更新对应日期。
   const staticLastmod: Record<string, string> = {
-    '/': '2026-11-11',
+    '/': '2026-12-11',
     '/standards': '2026-11-11',
     '/about': '2026-11-11',
     '/privacy': '2026-11-11',
@@ -24,7 +24,7 @@ export const GET: APIRoute = async () => {
     '/changelog': '2026-11-11',
     '/changes': '2026-11-12',
     '/data': '2026-11-12',
-    '/scenes': '2026-11-12',
+    '/scenes': '2026-12-11',
   };
   const localToday = (() => {
     const now = new Date();
