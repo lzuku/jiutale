@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "实测 CADR 与噪音", note: "页面只给厂商标称，未找到带测试条件的数据" }
 editor_pick:
   tier: alternative
-  category_rank: 4
+  category_rank: 7
   decided_at: 2026-11-11
   score: 55
   score_breakdown:

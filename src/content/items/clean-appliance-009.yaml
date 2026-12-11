@@ -1,0 +1,105 @@
+id: clean-appliance-009
+name: 扫拖机器人 P20 水箱版
+brand: 石头
+model: P20 A1690RR 18500Pa
+model_note: 石头当前无千元档全新机型，本条为加预算参照，不与千元单机同档。只锁 P20 水箱版；P20 Max/Ultra 与自动上下水版不入头条。
+decision_group: robot-vacuum
+seo_title: 石头 P20 水箱版：加一倍预算换基站与避障
+seo_description: 石头扫拖机器人 P20 水箱版，激光导航、18500Pa、结构光避障、75℃ 洗布与自动集尘基站。什么值得买百科报价 2799 元起，约为千元机 2.5 倍。编辑横评顺位第 4（产品分 34/75）。
+category: clean-appliance
+price_scope: P20 水箱版
+test_duration: 30天
+suitable_for: 预算能加到 2800 元上下、想要成熟基站与结构光避障、不能改上下水的人。
+unsuitable_for: 预算卡死千元档，或家里已能装上下水想一步到位的人。
+pros:
+  - 18500Pa + 结构光避障，避障硬件强于千元单机
+  - 基站 75℃ 洗布 + 自动集尘，拖布不用手洗
+  - 0 缠双锥形主刷，长发与宠物毛更省心
+cons:
+  - 2799 元起，约为千元档机型的 2.5 倍
+  - 水箱版仍要手动加清水、倒污水
+  - 百科商品口碑仅 23 条，公开证据偏薄
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "MOVA 扫拖机器人 P60 甄选版（上下水版）", price_range: "1133 元", note: "同为基站机价格不到一半，100℃ 洗布，但机身厚、越障弱、品牌网点待核" }
+  - { name: "科沃斯扫拖机器人 N20", price_range: "1089.65 元起", note: "千元 LDS 单机，8000Pa 无基站，适合预算卡死的人" }
+  - { name: "米家扫拖机器人 3C 增强版", price_range: "1089–1099 元", note: "千元 LDS 单机，5000Pa 平板拖地，无基站" }
+aliases: [扫地机器人, 扫拖机器人, 石头扫地机, Roborock]
+countries:
+  - { country: "中国", channel: "京东 / 什么值得买百科在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "什么值得买百科", spec: "石头 P20 水箱版", scope: headline, price_min: 2799, price_max: 2799, checked_at: 2026-12-11, note: "什么值得买百科水箱版报价 2799 元起，比价口径非平台直采，国补后到手价未采集" }
+price_gaps:
+  - { spec: "京东自营国补后到手价与评价数", note: "京东商品页未直采到，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 4
+  decided_at: 2026-12-11
+  score: 44
+  score_breakdown:
+    price_value:
+      score: 12
+      basis: "2799 元起约为千元档 2.5 倍，基站与避障规格强但价格跨档，按同档性价比给 12 分"
+    durability:
+      score: 10
+      basis: "无本站实测，仅有公开评价可对照，按规则给 10 分"
+    repurchase:
+      score: 12
+      basis: "尘袋、拖布、滤网需定期更换，耗材项多于单机，成本偏高"
+    evidence:
+      score: 10
+      basis: "仅百科报价与口碑条数一个运营方，方向性口碑不足，按量表给 10 分"
+  reasons:
+    - "结构光避障与 0 缠主刷成熟"
+    - "75℃ 洗布加自动集尘基站"
+    - "石头当前入门门槛即此价位"
+  caveats:
+    - "价格跨档，非千元对手"
+    - "公开口碑样本偏薄"
+updated_at: 2026-12-11
+
+reputation:
+  sources:
+    - platform: "什么值得买百科"
+      url: "https://wiki.smzdm.com/p/pggg691/"
+      checked_at: 2026-12-11
+      spec: "石头 P20 水箱版 A1690RR"
+      sample_basis: "百科页：水箱版报价 2799 元起，商品口碑 23 条，全网内容 1227 条；规格 18500Pa、激光导航、结构光避障、自动洗拖布、自动集尘"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "2799 元起"
+        - "18500Pa，结构光避障"
+        - "75℃ 洗布，自动集尘"
+      note: "百科聚合页，口碑条数不作评分证据"
+    - platform: "什么值得买"
+      url: "https://post.smzdm.com/p/aomv5w57/"
+      checked_at: 2026-12-11
+      spec: "石头 P20 Max 水箱版（非本型号，仅旁证）"
+      sample_basis: "值友长文谈 P20 Max 水箱版使用成本：污水箱需及时倒、大户型中途补水、水量档位需调；非 P20 本型号，不作本条口碑"
+      sample_note: "个人长文，机型为 P20 Max"
+      tier: "T4"
+      incentivized: unknown
+      stance: mixed
+      independence: same-group
+      group: "什么值得买"
+      confidence: low
+      key_points:
+        - "水箱版污水箱需及时倒，久置发臭"
+        - "大户型全屋清扫中途可能补水"
+      note: "非同型号，仅旁证水箱基站维护成本"
+  summary:
+    - "什么值得买百科报价 2799 元起（2026-12-11 采集）"
+    - "激光导航、18500Pa、结构光避障、75℃ 洗布基站"
+    - "石头当前无千元档全新机型，本条为加预算参照"
+    - "方向性口碑不足，独立运营方 1 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-12-11
+review_log:
+  - date: 2026-12-11
+    note: 扫拖机器人横评组新增收录（加预算参照）；价格取自什么值得买百科报价，未实测避障与洗拖效果

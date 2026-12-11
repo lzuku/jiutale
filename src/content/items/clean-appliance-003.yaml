@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "滤芯与电池更换价格", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 2
+  category_rank: 5
   decided_at: 2026-11-11
   score: 60
   score_breakdown:

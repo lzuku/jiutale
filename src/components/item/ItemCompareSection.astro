@@ -11,19 +11,21 @@ interface Props {
   peerScore: (e: ItemEntry) => string | number;
   peerTier: (e: ItemEntry) => string;
   peerDiff: (e: ItemEntry) => string;
+  decisionGroupLabel?: string | null;
+  decisionRank?: number | null;
 }
 
-const { item, price, pick, peers, peerTotal, altPeers, peerScore, peerTier, peerDiff } = Astro.props;
+const { item, price, pick, peers, peerTotal, altPeers, peerScore, peerTier, peerDiff, decisionGroupLabel = null, decisionRank = null } = Astro.props;
 ---
 
     <section class="item-section" aria-labelledby="why-this-one-title">
-      <div class="item-section-heading"><span class="section-number">11</span><h2 id="why-this-one-title">站内宽品类对照：为什么暂定是它</h2></div>
+      <div class="item-section-heading"><span class="section-number">11</span><h2 id="why-this-one-title">{decisionGroupLabel ? `同型横评对照：${decisionGroupLabel} ${peerTotal} 件` : '站内宽品类对照：为什么暂定是它'}</h2></div>
       <div class="item-section-content">
-        <p>以下只做站内宽品类已收录条目的对照，条目未必是同型替代品，不引用站外候选池；同型横评待补，顺位不宣称品类第一。</p>
+        {decisionGroupLabel ? <p>以下为同型{decisionGroupLabel}横评组内对照，顺位按产品分（价格与规格、耐用与做工、复购与耗材三项）排；价格与规格采集日期见各条目，未实测机型不宣称实测结论。</p> : <p>以下只做站内宽品类已收录条目的对照，条目未必是同型替代品，不引用站外候选池；同型横评待补，顺位不宣称品类第一。</p>}
         {peers.length > 0 ? (
           <div class="table-wrap">
             <table>
-              <thead><tr><th scope="col">站内宽品类其它条目</th><th scope="col">产品分 / 证据可信度</th><th scope="col">一句话差异</th></tr></thead>
+              <thead><tr><th scope="col">{decisionGroupLabel ? `同型横评组其它机型` : '站内宽品类其它条目'}</th><th scope="col">产品分 / 证据可信度</th><th scope="col">一句话差异</th></tr></thead>
               <tbody>
                 {peers.map((peer) => (
                   <tr>
@@ -36,11 +38,11 @@ const { item, price, pick, peers, peerTotal, altPeers, peerScore, peerTier, peer
             </table>
           </div>
         ) : (
-          <p>本宽品类站内暂无其它已收录条目。</p>
+          <p>{decisionGroupLabel ? '横评组内暂无其它机型。' : '本宽品类站内暂无其它已收录条目。'}</p>
         )}
-        <p><strong>本件排位：</strong>{pick ? `站内宽品类收录 ${peerTotal} 件，本件编辑顺位第 ${pick.category_rank}，同型横评待补；理由：${pick.reasons[0]}` : '本件暂未列为首选，排序依据见方法论。'}</p>
-        <p><strong>站内备选更适合谁：</strong>{altPeers.length > 0 ? altPeers.map((peer) => `${peer.data.brand} ${peer.data.name}（${peer.data.suitable_for}）`).join('；') : '本宽品类站内暂无备选记录。'}</p>
-        <p class="fine-print">本页对照基于站内宽品类已收录的 {peerTotal} 件；未收录的同型候选池暂无记录，同型横评待补。</p>
+        <p><strong>本件排位：</strong>{pick ? (decisionGroupLabel ? `同型收录 ${peerTotal} 件，横评顺位第 ${decisionRank}；理由：${pick.reasons[0]}` : `站内宽品类收录 ${peerTotal} 件，本件编辑顺位第 ${pick.category_rank}，同型横评待补；理由：${pick.reasons[0]}`) : '本件暂未列为首选，排序依据见方法论。'}</p>
+        <p><strong>{decisionGroupLabel ? '横评组备选更适合谁：' : '站内备选更适合谁：'}</strong>{altPeers.length > 0 ? altPeers.map((peer) => `${peer.data.brand} ${peer.data.name}（${peer.data.suitable_for}）`).join('；') : '本宽品类站内暂无备选记录。'}</p>
+        {decisionGroupLabel ? <p class="fine-print">本页对照基于同型横评组已收录的 {peerTotal} 件；组外同型机型未收录者不在顺位内，顺位只对组内成立。</p> : <p class="fine-print">本页对照基于站内宽品类已收录的 {peerTotal} 件；未收录的同型候选池暂无记录，同型横评待补。</p>}
         <nav class="related-cats" aria-label="相关品类">
           <span>相关品类：</span>
           <a class="text-link" href={`/items/c/${item.category}/`}>{categoryLabels[item.category]}全部收录</a>

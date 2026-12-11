@@ -35,7 +35,7 @@ price_gaps:
   - { spec: "滚刷材质与更换价格", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 5
+  category_rank: 8
   decided_at: 2026-11-10
   score: 55
   score_breakdown:

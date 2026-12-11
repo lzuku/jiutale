@@ -20,8 +20,8 @@ const ITEMS_DIR = path.join(ROOT, 'src', 'content', 'items');
 const EDGE_DIR = path.join(ROOT, 'functions', '_data');
 
 const SITE = 'https://jiutale.net';
-/** 当前规模：130 单品 + 18 品类 + 22 固定页（含 /changes、/data、/scenes 与 6 张场景页） */
-const EXPECTED_PAGES = 170;
+/** 固定页 22（含 /changes、/data、/scenes 与 6 张场景页）；单品与品类数按源数据动态计 */
+const FIXED_PAGES = 22;
 const MAX_TITLE = 60;
 const FORBIDDEN = ['jiutale.com', 'pages.dev', 'REPLACE_WITH_'];
 const DEBUG_MARKS = ['console.log(', 'TODO', 'lorem'];
@@ -79,8 +79,9 @@ const categories = [...new Set(itemFiles.map(f => yamlField(fs.readFileSync(path
 /* ---------- 1. 页数 ---------- */
 const pages = walkHtml(DIST);
 const pageCount = pages.length;
-if (pageCount === EXPECTED_PAGES) ok('产物页数', `${pageCount} 页`);
-else bad('产物页数', `实际 ${pageCount} 页，预期 ${EXPECTED_PAGES} 页（130 单品 + 18 品类 + 22 固定页）`);
+const expectedPages = itemFiles.length + categories.length + FIXED_PAGES;
+if (pageCount === expectedPages) ok('产物页数', `${pageCount} 页`);
+else bad('产物页数', `实际 ${pageCount} 页，预期 ${expectedPages} 页（${itemFiles.length} 单品 + ${categories.length} 品类 + ${FIXED_PAGES} 固定页）`);
 
 /* ---------- 2. 边缘数据 ---------- */
 try {

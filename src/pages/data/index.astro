@@ -1,5 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getItems } from '../../lib/items';
+
+const itemCount = (await getItems()).length;
 
 const fields = [
   ['slug', 'string', '单品页地址片段，对应 /items/{slug}/'],
@@ -23,12 +26,12 @@ const fields = [
 
 <BaseLayout
   fullTitle="公开数据集｜就它了"
-  description="就它了的全量机器可读数据集：130 件商品的同规格价、四项打分、证据等级与采集日期。构建时从源文件生成，JSON 格式，CC BY 4.0 许可。"
+  description={`就它了的全量机器可读数据集：${itemCount} 件商品的同规格价、四项打分、证据等级与采集日期。构建时从源文件生成，JSON 格式，CC BY 4.0 许可。`}
 >
   <div class="container narrow">
     <p class="page-kicker">// 公开数据</p>
     <h1>公开数据集</h1>
-    <p class="lead">全站 130 件商品的结论、同规格价、四项打分与证据等级，一份 JSON。每次构建从源文件重新生成，不手工维护。</p>
+    <p class="lead">全站 {itemCount} 件商品的结论、同规格价、四项打分与证据等级，一份 JSON。每次构建从源文件重新生成，不手工维护。</p>
 
     <p class="download-row">
       <a class="button button-primary" href="/data/items.json">下载 items.json</a>

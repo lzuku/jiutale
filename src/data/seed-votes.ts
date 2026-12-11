@@ -144,6 +144,10 @@ export const seedVotes: SeedVotePlan[] = [
   { slug: 'clean-appliance-004', up: 29, down: 11, skip: 3 }, // 72.5%，除螨仪
   { slug: 'clean-appliance-005', up: 21, down: 10, skip: 2 }, // 67.7%，蒸汽拖把
   { slug: 'clean-appliance-006', up: 33, down: 12, skip: 4 }, // 73.3%，空气净化器
+  // 横评组新条目：种子票已关闭（seedSample=false），只登记零基线，不造票
+  { slug: 'clean-appliance-007', up: 0, down: 0, skip: 0 }, // 科沃斯 N20
+  { slug: 'clean-appliance-008', up: 0, down: 0, skip: 0 }, // MOVA P60 甄选版
+  { slug: 'clean-appliance-009', up: 0, down: 0, skip: 0 }, // 石头 P20 水箱版
   { slug: 'lighting-003', up: 31, down: 10, skip: 3 }, // 75.6%，护眼台灯
   { slug: 'lighting-004', up: 26, down: 11, skip: 2 }, // 70.3%，感应夜灯
   { slug: 'lighting-005', up: 23, down: 10, skip: 2 }, // 69.7%，LED 球泡

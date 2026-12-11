@@ -49,6 +49,14 @@ export const categoryDescriptions: Record<Category, string> = {
   'major-appliance': '电热水器与洗烘套装',
 };
 
+/** 决策组中文名：新组在此登记，未登记回退组 id 本身 */
+export const decisionGroupLabels: Record<string, string> = {
+  'robot-vacuum': '扫拖机器人',
+};
+export function getDecisionGroupLabel(group?: string | null) {
+  return group ? (decisionGroupLabels[group] ?? group) : null;
+}
+
 export const sourceLabels: Record<Item['source'], string> = {
   self: '自购',
   gifted: '品牌送测',

@@ -15,6 +15,7 @@ import {
   getEndorsementBadge,
   getItems,
   getModelLabel,
+  getDecisionGroupLabel,
   getPriceHeadline,
   getPriceSourceLinks,
   getScoreSplit,
@@ -91,8 +92,21 @@ const seedSkip = siteConfig.seedSample ? getSeedVotes(entry.id).skip : 0;
 
 // 同品类站内对照：只用已收录条目，不虚构候选池
 const allItems = await getItems();
-const peers = allItems.filter((e) => e.data.category === item.category && e.id !== entry.id);
+// 决策组条目只与同组同型条目横评；无组条目保持宽品类对照
+const decisionGroup = item.decision_group ?? null;
+const decisionGroupLabel = getDecisionGroupLabel(decisionGroup);
+const peers = allItems.filter((e) =>
+  decisionGroup
+    ? e.data.decision_group === decisionGroup && e.id !== entry.id
+    : e.data.category === item.category && e.id !== entry.id,
+);
 const peerTotal = peers.length + 1;
+// 横评顺位：同组内按 category_rank 的相对位置（组内排布保证与编辑顺位一致）
+const decisionRank = decisionGroup
+  ? [...peers, entry]
+      .sort((a, b) => (a.data.editor_pick?.category_rank ?? 99) - (b.data.editor_pick?.category_rank ?? 99))
+      .findIndex((e) => e.id === entry.id) + 1
+  : null;
 const altPeers = peers.filter((e) => e.data.editor_pick?.tier === 'alternative');
 const peerScore = (e: ItemEntry) => { const s = getScoreSplit(e.data.editor_pick); return s ? `${s.productScore}/${s.productMax} · 证据可信度 ${s.evidenceScore}/${s.evidenceMax}` : '—'; };
 const peerTier = (e: ItemEntry) => {
@@ -180,7 +194,7 @@ const scoreOf = (target: ItemEntry, key: ScoreKey) => {
 const scoreBasis = (target: ItemEntry, key: ScoreKey) => target.data.editor_pick?.score_breakdown[key]?.basis ?? '未采集';
 // 价格位次：同类内按同规格价区间中位值升序（第 1 位最便宜），折算到 0–25 只用于同图展示，不是评分
 const categoryPriced = allItems
-  .filter((e) => e.data.category === item.category)
+  .filter((e) => (decisionGroup ? e.data.decision_group === decisionGroup : e.data.category === item.category))
   .map((e) => {
     const p = getPriceHeadline(e.data);
     return p ? { id: e.id, mid: (p.min + p.max) / 2 } : null;
@@ -368,7 +382,7 @@ let pageDescription = item.seo_description ?? composeDescription(20);
 // 旧条目适用人群描述本身很短时，放宽截断上限补足 60 字下限
 if (!item.seo_description && [...pageDescription].length < 60) pageDescription = composeDescription(26);
 const base = siteConfig.url.replace(/\/$/, '');
-const qa = buildItemQa({ entry, price, evidence, peerTotal, radarEnabled });
+const qa = buildItemQa({ entry, price, evidence, peerTotal, radarEnabled, decisionGroupLabel, decisionRank });
 const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -463,6 +477,8 @@ const tocItems = [
       staticReview={staticReview}
       tocItems={tocItems}
       peerTotal={peerTotal}
+      decisionGroupLabel={decisionGroupLabel}
+      decisionRank={decisionRank}
     />
     <script>
       (() => {
@@ -623,6 +639,7 @@ const tocItems = [
         RADAR_AXES={RADAR_AXES}
         RADAR_CX={RADAR_CX}
         RADAR_CY={RADAR_CY}
+        decisionGroupLabel={decisionGroupLabel}
       />
     )}
 
@@ -639,6 +656,6 @@ const tocItems = [
       </p>
     )}
 
-    <ItemCompareSection item={item} price={price} pick={pick} peers={peers} peerTotal={peerTotal} altPeers={altPeers} peerScore={peerScore} peerTier={peerTier} peerDiff={peerDiff} />
+    <ItemCompareSection item={item} price={price} pick={pick} peers={peers} peerTotal={peerTotal} altPeers={altPeers} peerScore={peerScore} peerTier={peerTier} peerDiff={peerDiff} decisionGroupLabel={decisionGroupLabel} decisionRank={decisionRank} />
   </div>
 </BaseLayout>

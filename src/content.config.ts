@@ -15,6 +15,8 @@ const items = defineCollection({
     seo_title: z.string().optional(),
     /** 单品页 SEO 描述：逐条手写，写清是什么、适合谁、价格与编辑结论 */
     seo_description: z.string().optional(),
+    /** 决策组：同组条目互为同型替代品，单品页只与同组横评；缺省走宽品类对照 */
+    decision_group: z.string().optional(),
     category: z.enum([
       'cleaning',
       'laundry',

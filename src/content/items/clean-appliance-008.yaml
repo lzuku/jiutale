@@ -1,0 +1,108 @@
+id: clean-appliance-008
+name: 扫拖机器人 P60 甄选版
+brand: MOVA
+model: P60 甄选上下水版 LDS 26000Pa
+model_note: 本页只锁 P60 甄选上下水版；水箱版与 P60 标准版（双 TOF、82mm 机身）不入头条。MOVA 为追觅科技旗下子品牌。上下水版需预留进水管与排水地漏。
+decision_group: robot-vacuum
+seo_title: MOVA P60 甄选版：千元出头带上下水基站
+seo_description: MOVA 扫拖机器人 P60 甄选上下水版，LDS 导航、26000Pa 吸力、100℃ 高温洗拖布、尘袋集尘。京东不换新价 1133 元（IT之家转述）。编辑横评顺位第 1（产品分 47/75）。
+category: clean-appliance
+price_scope: P60 甄选上下水版
+test_duration: 30天
+suitable_for: 预算千元出头、家里能装上下水、想把洗拖布和倒尘都交给基站的人。
+unsuitable_for: 租房无上下水条件、家具底缝低矮、或对品牌售后网点敏感的人。
+pros:
+  - 1133 元上下水版带 100℃ 洗拖布与尘袋集尘，同价单机没有的完整度
+  - 26000Pa 吸力，LDS 激光导航
+  - 追觅系子品牌，与追觅共享技术与售后体系（IT之家）
+cons:
+  - 机身高 103.8mm，低矮家具底缝钻不进去
+  - 越障 2.2cm，高门槛与推拉门轨道吃力
+  - 尘袋、清洁液、拖布都是持续耗材
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "科沃斯扫拖机器人 N20", price_range: "1089.65 元起", note: "同价 LDS 单机，8000Pa，无基站，拖布尘盒全手动" }
+  - { name: "米家扫拖机器人 3C 增强版", price_range: "1089–1099 元", note: "同价 LDS 单机，5000Pa 平板拖地，无基站" }
+  - { name: "石头扫拖机器人 P20 水箱版", price_range: "2799 元起", note: "同为基站机但价格 2.5 倍，结构光避障与 75℃ 洗布，属加预算档" }
+aliases: [扫地机器人, 扫拖机器人, MOVA扫地机, 追觅子品牌, 上下水扫地机]
+countries:
+  - { country: "中国", channel: "京东在售（IT之家转述）", as_of: "2026-12" }
+price_refs:
+  - { platform: "京东", spec: "MOVA P60 甄选上下水版", scope: headline, price_min: 1133, price_max: 1133, checked_at: 2026-12-11, note: "IT之家转述京东不换新 1133 元、以旧换新实付 1066 元；京东商品页未直采，价格时效需下单前复核" }
+price_gaps:
+  - { spec: "P60 甄选水箱版当前价", note: "只查到二手转述区间，未直采，未采集" }
+  - { spec: "京东自营评价数与好评率", note: "未直采到，未采集" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-12-11
+  score: 62
+  score_breakdown:
+    price_value:
+      score: 25
+      basis: "1133 元上下水版含 100℃ 洗拖布、尘袋集尘与 26000Pa，同价对手均为无基站单机，规格明显领先"
+    durability:
+      score: 10
+      basis: "无本站实测，仅有公开评价可对照，按规则给 10 分"
+    repurchase:
+      score: 12
+      basis: "尘袋、清洁液、拖布、滤网均需定期更换，耗材项多于单机，成本偏高"
+    evidence:
+      score: 15
+      basis: "IT之家价格转述与什么值得买值友对比两个运营方，无平台评价数，按量表给 15 分"
+  reasons:
+    - "千元出头唯一带上下水洗烘集尘基站"
+    - "26000Pa + 100℃ 洗拖布，规格跨档"
+    - "追觅系共享售后体系"
+  caveats:
+    - "上下水需预留水管地漏"
+    - "价格为转述，未直采京东页"
+updated_at: 2026-12-11
+
+reputation:
+  sources:
+    - platform: "IT之家"
+      url: "https://www.ithome.com/0/940/696.htm"
+      checked_at: 2026-12-11
+      spec: "MOVA P60 甄选上下水版"
+      sample_basis: "IT之家好价文转述：京东不换新 1133 元、以旧换新 1066 元；P60 甄选版 2025-10 上市，26000Pa、100℃ 洗、尘袋宣称 100 天免倒"
+      tier: "T4"
+      stance: unclear
+      independence: independent
+      group: "IT之家"
+      confidence: medium
+      key_points:
+        - "京东不换新 1133 元（转述）"
+        - "26000Pa，100℃ 高温洗"
+        - "MOVA 为追觅子品牌，共享售后"
+      note: "好价转述文，只支撑价格与规格事实，不支撑体验结论"
+    - platform: "什么值得买"
+      url: "https://post.m.smzdm.com/p/arlxvq8w/"
+      checked_at: 2026-12-11
+      spec: "P60 甄选版与 P60 标准版对比"
+      sample_basis: "值友单人对比文（2026-02-27 发布）：甄选版机身 103.8mm、越障 2.2cm、LDS+胶刷，作者认为 P60 标准版综合更强；京东甄选版当时实付 1215.03 元"
+      sample_note: "个人对比，样本 1 人，无测试方法"
+      tier: "T4"
+      incentivized: unknown
+      stance: mixed
+      independence: independent
+      group: "什么值得买"
+      confidence: low
+      key_points:
+        - "甄选版机身 103.8mm，越障 2.2cm"
+        - "作者更推 P60 标准版（82mm、双 TOF）"
+        - "水箱基站 470mm 高、清水箱 4L、尘袋 3.2L"
+      note: "个人使用记录，只作方向性线索"
+  summary:
+    - "京东上下水版不换新 1133 元（IT之家转述，2026-12-11 采集）"
+    - "LDS 导航、26000Pa、100℃ 洗拖布、尘袋集尘"
+    - "值友指出甄选版机身厚、越障弱，综合不如 P60 标准版"
+    - "未找到带测试条件的评测与平台评价数；独立运营方 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-12-11
+review_log:
+  - date: 2026-12-11
+    note: 扫拖机器人横评组新增收录；价格为 IT之家转述京东价，未直采、未实测洗拖与避障效果

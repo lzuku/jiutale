@@ -19,12 +19,16 @@ export function buildItemQa({
   evidence,
   peerTotal,
   radarEnabled,
+  decisionGroupLabel = null,
+  decisionRank = null,
 }: {
   entry: ItemEntry;
   price: ReturnType<typeof import('./items').getPriceHeadline>;
   evidence: ReturnType<typeof import('./reputation').getEvidenceTier>;
   peerTotal: number;
   radarEnabled: boolean;
+  decisionGroupLabel?: string | null;
+  decisionRank?: number | null;
 }): QaEntry[] {
   const item = entry.data;
   const pick = item.editor_pick;
@@ -59,12 +63,15 @@ export function buildItemQa({
     : [];
   const top = dims.length ? dims.reduce((a, b) => (b.score > a.score ? b : a)) : null;
   const low = dims.length ? dims.reduce((a, b) => (b.score < a.score ? b : a)) : null;
+  const peerScope = decisionGroupLabel
+    ? `同型收录 ${peerTotal} 件（${decisionGroupLabel}横评组），本件横评顺位第 ${decisionRank}`
+    : `站内宽品类收录 ${peerTotal} 件，同型横评待补`;
   qa.push({
-    q: '和站内宽品类其他条目差在哪？',
+    q: decisionGroupLabel ? `和同型${decisionGroupLabel}其他机型差在哪？` : '和站内宽品类其他条目差在哪？',
     a:
       top && low
-        ? `四项打分里「${top.label}」${top.score}/25 最高，「${low.label}」${low.score}/25 最低（公开证据为可信度，不计入产品分）；站内宽品类收录 ${peerTotal} 件，同型横评待补，逐项对照见${radarEnabled ? '第 07 节对比表' : '第 11 节对比表'}。`
-        : `站内宽品类收录 ${peerTotal} 件，同型横评待补，逐项对照见${radarEnabled ? '第 07 节对比表' : '第 11 节对比表'}。`,
+        ? `四项打分里「${top.label}」${top.score}/25 最高，「${low.label}」${low.score}/25 最低（公开证据为可信度，不计入产品分）；${peerScope}，逐项对照见${radarEnabled ? '第 07 节对比表' : '第 11 节对比表'}。`
+        : `${peerScope}，逐项对照见${radarEnabled ? '第 07 节对比表' : '第 11 节对比表'}。`,
   });
 
   qa.push({

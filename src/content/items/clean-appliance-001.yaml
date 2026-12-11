@@ -3,8 +3,9 @@ name: 扫拖机器人 3C 增强版
 brand: 米家
 model: 3C 增强版 LDS 5000Pa
 model_note: 本页只锁 3C 增强版；3C 标准版（4000Pa）与带基站的 5 系列不入头条。
+decision_group: robot-vacuum
 seo_title: 米家扫拖机器人 3C 增强版：1089 元的 LDS 款
-seo_description: 米家扫拖机器人 3C 增强版，LDS 激光导航、5000Pa 吸力、平板拖地、二合一尘盒水箱，不支持自动洗拖布。苏宁小米旗舰店 1089 元、好评率 100%，小米商城 1099 元。编辑列为清洁电器首选（60 分）。
+seo_description: 米家扫拖机器人 3C 增强版，LDS 激光导航、5000Pa 吸力、平板拖地、二合一尘盒水箱，不支持自动洗拖布。苏宁 1089 元、小米商城 1099 元。扫拖横评顺位第 3（产品分 40/75），同价已有带基站机型。
 category: clean-appliance
 price_scope: 3C 增强版 单机
 test_duration: 30天
@@ -22,8 +23,9 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "米家扫拖机器人 5 Pro 水箱版", price_range: "未采集", note: "带高温洗烘基站与 AI 三摄，苏宁页面未渲染价格，定位高于本条" }
-  - { name: "米家扫拖机器人 3C 标准版", price_range: "未采集", note: "4000Pa、同代导航，价格未采集，本条为增强版" }
+  - { name: "MOVA 扫拖机器人 P60 甄选版（上下水版）", price_range: "1133 元", note: "同价带上下水洗烘集尘基站与 26000Pa，横评顺位第 1；代价是机身厚、需安装条件" }
+  - { name: "科沃斯扫拖机器人 N20", price_range: "1089.65 元起", note: "同为 LDS 单机，8000Pa 高于本条 5000Pa，横评顺位第 2" }
+  - { name: "石头扫拖机器人 P20 水箱版", price_range: "2799 元起", note: "带基站与结构光避障，价格约为本条 2.5 倍，属加预算参照" }
 aliases: [扫地机器人, 扫拖机器人, 扫地机, 米家扫地机, 激光导航扫地机, 拖地机器人]
 countries:
   - { country: "中国", channel: "苏宁 / 小米商城在售", as_of: "2026-11" }
@@ -33,14 +35,14 @@ price_refs:
 price_gaps:
   - { spec: "实测吸力与续航", note: "官方标 5000Pa，续航数值页面未标注，未采集" }
 editor_pick:
-  tier: primary
-  category_rank: 1
-  decided_at: 2026-11-10
-  score: 60
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-12-11
+  score: 55
   score_breakdown:
     price_value:
-      score: 20
-      basis: "1089–1099 元，LDS 导航 + 5000Pa 在千元档属持平水平，按「持平」给 20 分"
+      score: 15
+      basis: "1089–1099 元 LDS + 5000Pa 单机；横评后同价已有带基站机型与 8000Pa 单机，规格落后一档给 15 分"
     durability:
       score: 10
       basis: "无本站实测，仅有公开评价可对照，按规则给 10 分"
@@ -53,11 +55,11 @@ editor_pick:
   reasons:
     - "1089 元，LDS + 5000Pa"
     - "两个官方渠道价格可核"
-    - "机身不高，平板拖地适合日常"
+    - "单机无基站，占地小"
   caveats:
+    - "同价已有带基站机型"
     - "不支持自动洗拖布"
-    - "无实测续航"
-updated_at: 2026-11-10
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -111,9 +113,11 @@ reputation:
     - "未找到 T3 带测试条件的评测；平台评价基数为 0 或无法取数，独立运营方 3 个"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-10
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-10
     note: 新增收录；价格取自苏宁与小米商城页面，未实测吸力、续航与拖地效果
   - date: 2026-11-10
     note: 补什么值得买值友长测（T4 覆盖：个人样本 1 台），记录 5000Pa/4000Pa 口径矛盾；未找到 T3 评测
+  - date: 2026-12-11
+    note: 扫拖机器人横评组复评：与科沃斯 N20、MOVA P60 甄选版、石头 P20 横评后顺位第 3，降为备选；小米商城购买页未渲染价格，1089–1099 元沿用 2026-11-10 采集值

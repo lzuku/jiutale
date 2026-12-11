@@ -35,7 +35,7 @@ price_gaps:
   - { spec: "实际吸力与除螨率", note: "页面只给厂商标称，未找到带测试条件的第三方数据" }
 editor_pick:
   tier: alternative
-  category_rank: 3
+  category_rank: 6
   decided_at: 2026-11-11
   score: 55
   score_breakdown:

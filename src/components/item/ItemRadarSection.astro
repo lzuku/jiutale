@@ -73,6 +73,7 @@ interface Props {
   RADAR_AXES: RadarAxis[];
   RADAR_CX: number;
   RADAR_CY: number;
+  decisionGroupLabel?: string | null;
 }
 
 const {
@@ -92,6 +93,7 @@ const {
   RADAR_AXES,
   RADAR_CX,
   RADAR_CY,
+  decisionGroupLabel = null,
 } = Astro.props;
 ---
 
@@ -105,7 +107,7 @@ const {
                 <option value={peer.id} selected={peer.id === radarDefault!.id} data-full-label={radarOptionLabel(peer)} data-short-label={`${peer.data.brand} ${peer.data.name}`} data-score={peer.data.editor_pick!.score} data-summary={summary}>{radarOptionLabel(peer)}</option>
               ))}
             </select>
-            <span class="fine-print radar-control-note">只列站内宽品类、且已有四维打分的条目（未必同型）；价格位次用已采集的同规格价计算。</span>
+            <span class="fine-print radar-control-note">{decisionGroupLabel ? `只列同型横评组（${decisionGroupLabel}）内已有四维打分的机型；价格位次用组内已采集的同规格价计算。` : '只列站内宽品类、且已有四维打分的条目（未必同型）；价格位次用已采集的同规格价计算。'}</span>
           </div>
           <div class="radar-panel">
             <span class="radar-corner" aria-hidden="true"></span>
@@ -113,7 +115,7 @@ const {
             <span class="radar-corner" aria-hidden="true"></span>
             <span class="radar-corner" aria-hidden="true"></span>
             <div class="radar-hud-head">
-              <span class="radar-hud-tag">站内宽品类对照</span>
+              <span class="radar-hud-tag">{decisionGroupLabel ? '同型横评对照' : '站内宽品类对照'}</span>
               <span class="radar-hud-item"><i>[ 本页 ]</i><b>{item.name}</b><em>{pick!.score}</em></span>
               <span class="radar-hud-item"><i>[ 对比 ]</i><b><span data-radar-peer-name>{radarDefault!.data.name}</span></b><em data-radar-peer-score>{radarDefault!.data.editor_pick!.score}</em></span>
             </div>
@@ -221,7 +223,7 @@ const {
               </div>
             </div>
           </div>
-          <p class="fine-print">四个评分轴每项 0–25：价格与规格、耐用与做工、复购与耗材三项合计为产品分（满分 75），公开证据单列为证据可信度（满分 25，不计入产品分）；价格位次按站内宽品类同规格价区间的中位值升序排列，最便宜为第 1 位，再折算到 0–25 仅用于同图展示。比较前提：站内宽品类对照、规格尽量相近；条目未必同型，规格差异较大时只看方向，不作好坏判断，同型横评待补。</p>
+          <p class="fine-print">四个评分轴每项 0–25：价格与规格、耐用与做工、复购与耗材三项合计为产品分（满分 75），公开证据单列为证据可信度（满分 25，不计入产品分）；价格位次按{decisionGroupLabel ? '同型横评组' : '站内宽品类'}同规格价区间的中位值升序排列，最便宜为第 1 位，再折算到 0–25 仅用于同图展示。{decisionGroupLabel ? '比较前提：同型横评组内对照，规格口径见各条目 model_note；价格位次按组内同规格价计算。' : '比较前提：站内宽品类对照、规格尽量相近；条目未必同型，规格差异较大时只看方向，不作好坏判断，同型横评待补。'}</p>
           <div class="radar-tables">
             {radarPeers.map(({ entry: peer, rows }) => (
               <div class="table-wrap radar-table-wrap" data-peer-table={peer.id} class:list={{ 'is-hidden': peer.id !== radarDefault!.id }}>

@@ -33,6 +33,8 @@ interface Props {
   staticReview: boolean;
   tocItems: { id: string; num: string; label: string }[];
   peerTotal: number;
+  decisionGroupLabel?: string | null;
+  decisionRank?: number | null;
 }
 
 const {
@@ -52,6 +54,8 @@ const {
   staticReview,
   tocItems,
   peerTotal,
+  decisionGroupLabel = null,
+  decisionRank = null,
 } = Astro.props;
 const verdictTier = pick ? (pick.tier === 'primary' ? '暂定首选' : pick.tier === 'alternative' ? '编辑备选' : '未列为首选') : '未列为首选';
 // 结论块的一句话优先取非价格理由，避免把「券后价」当成推荐原因
@@ -83,7 +87,7 @@ const scoreSplit = getScoreSplit(pick);
           <p class="verdict-kicker" id="verdict-kicker">// 结论</p>
           <p class="verdict-lead"><strong>{verdictTier}</strong>{verdictWhy ? `：${verdictWhy}` : ''}</p>
           <p class="verdict-price">{price ? <>同规格价 <strong class="verdict-price-num">¥{price.text}</strong> · {price.scope} · 采集日期 {formatDate(price.date)}</> : `同规格价未采集（${item.price_scope ?? item.model}），不猜价`}</p>
-          <p class="verdict-peer">{pick && peerTotal > 1 ? `站内宽品类收录 ${peerTotal} 件，编辑顺位第 ${pick.category_rank}；同型横评待补。` : '站内宽品类暂无其他收录条目；同型横评待补。'}<a class="verdict-link" href="#why-this-one-title">站内对照与顺位依据 →</a></p>
+          <p class="verdict-peer">{decisionGroupLabel && pick && peerTotal > 1 ? `同型收录 ${peerTotal} 件，横评顺位第 ${decisionRank}（${decisionGroupLabel}横评组）。` : pick && peerTotal > 1 ? `站内宽品类收录 ${peerTotal} 件，编辑顺位第 ${pick.category_rank}；同型横评待补。` : '站内宽品类暂无其他收录条目；同型横评待补。'}<a class="verdict-link" href="#why-this-one-title">{decisionGroupLabel ? '同型横评与顺位依据 →' : '站内对照与顺位依据 →'}</a></p>
           {scoreSplit && <p class="verdict-decision">产品分 {scoreSplit.productScore}/{scoreSplit.productMax} · 证据等级 {evidence.tier}{pick && pick.caveats.length > 0 ? ` · 慎入点：${pick.caveats[0]}` : ''}</p>}
           <p class="verdict-meta">
             <span class="verdict-chip">证据 {evidence.label}</span>

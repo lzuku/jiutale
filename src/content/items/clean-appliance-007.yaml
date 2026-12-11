@@ -1,0 +1,103 @@
+id: clean-appliance-007
+name: 扫拖机器人 N20
+brand: 科沃斯
+model: N20 LDS 8000Pa
+model_note: 本页只锁 N20 单机（水箱版）；N20 Pro（拖布震动强擦）与带基站的 T 系列不入头条。无自动集尘、自动洗拖布基站。
+decision_group: robot-vacuum
+seo_title: 科沃斯 N20：千元单机里吸力给到 8000Pa
+seo_description: 科沃斯扫拖机器人 N20，LDS 激光导航、8000Pa 吸力、220ml 电控水箱、普通平板拖地，无基站。什么值得买百科报价 1089.65 元起。编辑横评顺位第 2（产品分 45/75）。
+category: clean-appliance
+price_scope: N20 单机水箱版
+test_duration: 30天
+suitable_for: 预算千元出头、想要激光导航单机、能接受自己倒尘盒洗拖布的人。
+unsuitable_for: 想要自动集尘、自动洗烘拖布基站，或地面杂物多需要强避障的人。
+pros:
+  - 8000Pa 吸力 + LDS 激光导航，同价单机里规格靠前
+  - 220ml 电控水箱，5200mAh 电池（百科与爆料页参数）
+  - 京东渠道好评率 100%（未给评价数，低置信）
+cons:
+  - 无基站，尘盒与拖布都要手动清理
+  - 普通平板拖地，干涸污渍弱于旋转/震动拖布
+  - 红外避障，识别能力弱于结构光与视觉方案
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "MOVA 扫拖机器人 P60 甄选版（上下水版）", price_range: "1133 元", note: "同价带 100℃ 洗拖布与尘袋基站，规格完整度高于单机，代价是机身更厚、需上下水安装条件" }
+  - { name: "米家扫拖机器人 3C 增强版", price_range: "1089–1099 元", note: "同为 LDS 单机，吸力 5000Pa 低于本条，平板拖地相同" }
+  - { name: "石头扫拖机器人 P20 水箱版", price_range: "2799 元起", note: "带洗烘集尘基站与结构光避障，价格约为本条 2.5 倍，不属千元档" }
+aliases: [扫地机器人, 扫拖机器人, 科沃斯扫地机, 地宝, 激光导航扫地机]
+countries:
+  - { country: "中国", channel: "京东 / 什么值得买百科在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "什么值得买百科", spec: "科沃斯 N20 单机水箱版", scope: headline, price_min: 1089.65, price_max: 1089.65, checked_at: 2026-12-11, note: "什么值得买百科水箱版报价 1089.65 元起，比价口径非平台直采，下单前需复核" }
+  - { platform: "京东", spec: "科沃斯 N20 单机", scope: same-spec, price_min: 892.64, price_max: 892.64, checked_at: 2026-12-11, note: "什么值得买爆料转述：京东活动售价 1497.99 元，叠国补 15%、PLUS 95 折等实付低至 892.64 元，凑单与资格条件多，不入头条" }
+price_gaps:
+  - { spec: "京东自营当前直采价与评价数", note: "京东商品页未直采到价格与评价数，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-12-11
+  score: 60
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "1089.65 元起，LDS + 8000Pa 为千元单机靠前规格，但同价已有带基站机型，按持平偏上给 20 分"
+    durability:
+      score: 10
+      basis: "无本站实测，仅有公开评价可对照，按规则给 10 分"
+    repurchase:
+      score: 15
+      basis: "滤网、边刷、拖布需定期更换，无尘袋耗材，成本一般"
+    evidence:
+      score: 15
+      basis: "百科报价与京东好评率转述两个运营方，好评率无评价数，按量表给 15 分"
+  reasons:
+    - "千元单机里 8000Pa + LDS 规格靠前"
+    - "无基站占地小，租房搬家方便"
+    - "百科报价与京东活动价两处可对照"
+  caveats:
+    - "无自动洗拖布基站"
+    - "好评率无评价数，证据偏薄"
+updated_at: 2026-12-11
+
+reputation:
+  sources:
+    - platform: "京东"
+      url: "https://www.smzdm.com/p/114353129/"
+      checked_at: 2026-12-11
+      spec: "科沃斯 N20 单机"
+      sample_basis: "什么值得买爆料页转述京东商品好评率 100%，未给评价数；爆料价已过期"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "京东好评率 100%（转述）"
+        - "无评价数"
+      note: "只有好评率比例且为转述，按低置信记录"
+    - platform: "什么值得买百科"
+      url: "https://wiki.smzdm.com/p/xp4zgoj/"
+      checked_at: 2026-12-11
+      spec: "科沃斯 N20 水箱版"
+      sample_basis: "百科页：水箱版报价 1089.65 元起，商品口碑 100 条，全网内容 150 条；规格 LDS 导航、8000Pa、普通拖地、红外避障、220ml 水箱"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "1089.65 元起"
+        - "8000Pa，LDS 导航，红外避障"
+        - "220ml 电控水箱"
+      note: "百科聚合页，口碑条数不作评分证据"
+  summary:
+    - "什么值得买百科报价 1089.65 元起（2026-12-11 采集）"
+    - "LDS 激光导航、8000Pa、普通平板拖地、无基站"
+    - "京东好评率 100% 为转述且无评价数"
+    - "未找到带测试条件的评测；独立运营方 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-12-11
+review_log:
+  - date: 2026-12-11
+    note: 扫拖机器人横评组新增收录；价格取自什么值得买百科报价与京东爆料转述，未实测吸力、续航与拖地效果
