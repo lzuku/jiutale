@@ -4,7 +4,7 @@ brand: 贝印
 model: KAI 关孙六 弧形长刃厨房剪刀 DH3313
 model_note: 本页只锁 DH3313 弧形长刃款；可拆卸锻造款、DH8000 家用厨剪与指甲剪均不入头条。
 seo_title: 贝印关孙六厨房剪刀 DH3313：可拆洗厨剪
-seo_description: 贝印关孙六 DH3313 弧形长刃厨房剪刀，剪鸡骨、烤肉、蔬菜都可，商品页标注可拆卸水洗。淘宝 180 元、京东自营 199.2 元；日本 my-best 实测 4.32/5，编辑列为厨房小工具备选（72 分）。
+seo_description: 贝印关孙六 DH3313 弧形长刃厨房剪刀，剪鸡骨、烤肉、蔬菜都可，商品页标注可拆卸水洗。淘宝 180 元、京东自营 199.2 元；日本 my-best 实测 4.32/5，编辑列为厨房小工具备选（62 分）。
 category: kitchen
 price_scope: DH3313 单把
 test_duration: 30天
@@ -37,16 +37,16 @@ price_gaps:
   - { spec: "官方建议零售价（人民币）", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 2
-  decided_at: 2026-11-06
-  score: 72
+  category_rank: 6
+  decided_at: 2026-12-11
+  score: 62
   score_breakdown:
     price_value:
       score: 17
       basis: "淘宝 180 元、京东 199.2 元；比旗舰店 268 元低，但仍是普通厨剪的 4–5 倍"
     durability:
-      score: 20
-      basis: "不锈钢刃 + 可拆卸结构，my-best 实测切味 4.37；卡扣耐用度未实测"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原20分；不锈钢刃 + 可拆卸结构，my-best 实测切味 4.37；卡扣耐用度未实测）"
     repurchase:
       score: 16
       basis: "厨剪属长期用品，复购频率低"
@@ -60,7 +60,7 @@ editor_pick:
   caveats:
     - "国内价差 180–268 元"
     - "不适合剪粗硬骨"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -111,3 +111,5 @@ last_reviewed_at: 2026-11-06
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

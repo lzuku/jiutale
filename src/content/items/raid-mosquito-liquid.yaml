@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "有效成分与浓度", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 5
-  decided_at: 2026-11-09
-  score: 68
+  category_rank: 2
+  decided_at: 2026-12-11
+  score: 63
   score_breakdown:
     price_value:
       score: 23
       basis: "26.9 元含 3 瓶液与 1 只加热器，低于超威 39.9 元套装"
     durability:
-      score: 15
-      basis: "加热器可用数年，液体按季消耗；加热器寿命页面未标"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原15分；加热器可用数年，液体按季消耗；加热器寿命页面未标）"
     repurchase:
       score: 21
       basis: "蚊香液是季节性消耗品，每年入夏都要补液，复购理由明确"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "京东套装价未采集"
     - "有效成分浓度未标"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -112,3 +112,7 @@ review_log:
     note: 新增收录；价格为公开页面记录，未实测驱蚊时长与覆盖面积
   - date: 2026-11-12
     note: 补第二运营方：什么值得买记录京东自营同套装 31.9 元，记入头条价；未打开京东单品页复核
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
+  - date: 2026-12-11
+    note: 品类首选口径修正（决策组优先）：本条降为备选，category_rank 1→2

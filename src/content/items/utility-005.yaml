@@ -4,7 +4,7 @@ brand: 得力
 model: DL5961 家用五金工具箱 8 件套
 model_note: 本页只锁 DL5961 8 件套；32 件套、153 件套、57 合一螺丝刀套装与电动螺丝批均不入头条。
 seo_title: 得力 DL5961 工具箱 8 件套：出租屋常备
-seo_description: 得力 DL5961 家用五金工具箱，8 件组套，塑盒卡扣固定，适合出租屋与日常小修。淘宝 108 元、苏宁 115.2 元、1688 55 元起；淘宝 4.9 分，编辑列为工具与用电备选（68 分）。
+seo_description: 得力 DL5961 家用五金工具箱，8 件组套，塑盒卡扣固定，适合出租屋与日常小修。淘宝 108 元、苏宁 115.2 元、1688 55 元起；淘宝 4.9 分，编辑列为工具与用电备选（62 分）。
 category: utility
 price_scope: DL5961 8 件套
 test_duration: 30天
@@ -38,15 +38,15 @@ price_gaps:
 editor_pick:
   tier: alternative
   category_rank: 5
-  decided_at: 2026-11-06
-  score: 68
+  decided_at: 2026-12-11
+  score: 62
   score_breakdown:
     price_value:
       score: 19
       basis: "淘宝 108 元、苏宁 115.2 元、1688 55 元起；51.7 元低价链接版本待核"
     durability:
-      score: 16
-      basis: "五金工具耐用性取决于钢材，材质号未采集，只能给中位"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原16分；五金工具耐用性取决于钢材，材质号未采集，只能给中位）"
     repurchase:
       score: 14
       basis: "工具箱属一次性购置，复购频率低"
@@ -60,7 +60,7 @@ editor_pick:
   caveats:
     - "8 件套不含电钻"
     - "51.7 元链接版本待核"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -110,3 +110,5 @@ last_reviewed_at: 2026-11-06
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

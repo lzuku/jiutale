@@ -4,7 +4,7 @@ brand: 苏泊尔
 model: 火红点无油烟不粘炒锅 EC30AHP01 30cm 带盖
 model_note: 本页只锁 EC30AHP01 30cm；同系列 32cm、有钛无涂层款与不锈钢炒锅不入头条。
 seo_title: 苏泊尔 EC30AHP01 炒锅 30cm：237 元
-seo_description: 苏泊尔火红点 EC30AHP01 不粘炒锅，30cm 铝合金带盖，燃气灶与电磁炉通用。苏宁 237.15 元、什么值得买报价 287.78 元，京东优评同系列 96% 好评度。编辑列为餐厨具备选（75 分）。
+seo_description: 苏泊尔火红点 EC30AHP01 不粘炒锅，30cm 铝合金带盖，燃气灶与电磁炉通用。苏宁 237.15 元、什么值得买报价 287.78 元，京东优评同系列 96% 好评度。编辑列为餐厨具备选（67 分）。
 category: cookware
 price_scope: EC30AHP01 30cm 带盖
 test_duration: 30天
@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "锅体重量与锅底厚度", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 3
-  decided_at: 2026-11-09
-  score: 75
+  category_rank: 5
+  decided_at: 2026-12-11
+  score: 67
   score_breakdown:
     price_value:
       score: 15
       basis: "237–288 元，比爱仕达同尺寸 69–88.9 元贵一倍以上，价格不占优"
     durability:
-      score: 18
-      basis: "铝合金锅体加不粘涂层，涂层寿命取决于使用温度与铲具，类型未标"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原18分；铝合金锅体加不粘涂层，涂层寿命取决于使用温度与铲具，类型未标）"
     repurchase:
       score: 19
       basis: "不粘锅一般 1–2 年换一次，属于有明确更换周期的耐用品"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "涂层类型未标"
     - "比爱仕达同尺寸贵一倍"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -109,3 +109,5 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测不粘寿命与油烟
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

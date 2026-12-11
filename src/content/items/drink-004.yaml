@@ -37,16 +37,16 @@ price_gaps:
   - { spec: "同货号 302.797.22 的第二运营方价", note: "2026-11-12 复核：淘宝 IKEA 官方旗舰店 99.99 元标题未锁 1.5L 与货号，宜家台湾/约旦/加拿大站均为宜家自营，非第二运营方；已检索未找到同规格" }
 editor_pick:
   tier: alternative
-  category_rank: 7
+  category_rank: 10
   decided_at: 2026-11-06
-  score: 64
+  score: 57
   score_breakdown:
     price_value:
       score: 20
       basis: "官网 69.99 元；乐扣同容量约 92 元，宜家价格更低，但需自行到店或付运费"
     durability:
-      score: 17
-      basis: "官方称钢化玻璃，可盛放冷热饮料；软木盖耐用性无公开数据，本站未实测"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原17分；官方称钢化玻璃，可盛放冷热饮料；软木盖耐用性无公开数据，本站未实测）"
     repurchase:
       score: 10
       basis: "玻璃壶属耐用品，复购周期长；软木盖若发霉可能需更换，配件价未采集"
@@ -60,7 +60,7 @@ editor_pick:
   caveats:
     - "只有宜家一个运营方来源"
     - "软木盖保养说明未采集"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -102,3 +102,5 @@ review_log:
     note: 收录完成；价格为官网快照，未实测
   - date: 2026-11-12
     note: 已检索未找到同规格：淘宝宜家官方旗舰店 99.99 元未锁 1.5L 与货号；海外宜家站同属宜家自营，不算第二运营方，维持 B 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

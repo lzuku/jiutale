@@ -4,7 +4,7 @@ brand: 宜家
 model: KORKEN 考肯 附盖罐 1 公升 货号 30213547
 model_note: 本页只锁 1 公升单只；同系列 0.5L、1.8L、2L 与多件套不入头条。
 seo_title: 宜家考肯玻璃罐 1L：12.99 元密封罐
-seo_description: 宜家 KORKEN 考肯附盖玻璃罐，1 公升单只，带橡胶密封圈与不锈钢扣，宜家中国官网 12.99 元。适合装干货、杂粮、泡菜，编辑列为餐厨具备选（70 分）。
+seo_description: 宜家 KORKEN 考肯附盖玻璃罐，1 公升单只，带橡胶密封圈与不锈钢扣，宜家中国官网 12.99 元。适合装干货、杂粮、泡菜，编辑列为餐厨具备选（62 分）。
 category: cookware
 price_scope: 1 公升单只
 test_duration: 30天
@@ -34,16 +34,16 @@ price_gaps:
   - { spec: "密封圈材质与更换件", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 6
-  decided_at: 2026-11-09
-  score: 70
+  category_rank: 3
+  decided_at: 2026-12-11
+  score: 62
   score_breakdown:
     price_value:
       score: 24
       basis: "12.99 元一只 1L 玻璃密封罐，低于塑料三件套折后单价，属明显低价"
     durability:
-      score: 18
-      basis: "玻璃罐体耐用，密封圈为易耗件，页面未标更换周期"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原18分；玻璃罐体耐用，密封圈为易耗件，页面未标更换周期）"
     repurchase:
       score: 16
       basis: "可单只补货、按需增加，复购阻力小但频率不高"
@@ -57,7 +57,7 @@ editor_pick:
   caveats:
     - "仅一个价格渠道"
     - "耐温差未标注"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -97,3 +97,5 @@ review_log:
     note: 新增收录；价格为官网公开价，未实测密封性与耐热
   - date: 2026-11-12
     note: 补第二运营方复核：天猫未见宜家官方店同货号在售价，第三方链接未锁 30213547；已检索未找到同规格，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

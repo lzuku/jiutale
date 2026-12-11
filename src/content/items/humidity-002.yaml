@@ -36,15 +36,15 @@ price_gaps:
 editor_pick:
   tier: primary
   category_rank: 1
-  decided_at: 2026-11-06
-  score: 80
+  decided_at: 2026-12-11
+  score: 68
   score_breakdown:
     price_value:
       score: 19
       basis: "同型号 1,098.23–1,388 元，价差约 290 元；国补价不是人人可得，按苏宁常规价看偏高"
     durability:
-      score: 22
-      basis: "压缩机除湿机结构成熟，德业为专业除湿品牌；上海市消保委测评列为综合优秀，但无本站长测"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原22分；压缩机除湿机结构成熟，德业为专业除湿品牌；上海市消保委测评列为综合优秀，但无本站长测）"
     repurchase:
       score: 16
       basis: "整机属耐用品，复购周期长；滤网与冷媒维修成本未采集"
@@ -135,3 +135,7 @@ review_log:
     note: 收录完成；价格与口碑来自公开页面，未实测
   - date: 2026-12-11
     note: 2026-12-11 复核：IT168 2026-12-04文（http://elec.it168.com/a2026/1204/6960/000006960831.shtml）DYD-T22A3 11–12月公开电商参考价1188–1268元，未标渠道/券/国补口径，已作转述price_ref加入；苏宁页打开失败、京东/淘宝当前价未直读，旧三平台价沿用，headline仍为1098.23–1388元
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
+  - date: 2026-12-11
+    note: 品类首选口径修正（决策组优先）：本条升为品类暂定首选，category_rank 5→1

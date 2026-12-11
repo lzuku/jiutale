@@ -1,0 +1,93 @@
+id: appliance-007
+name: QZG-H15U8 空气炸锅 5L
+brand: 小熊
+model: QZG-H15U8 5L 双旋钮可视空气炸锅 1500W
+model_note: 本页只锁小熊 QZG-H15U8（5L、双旋钮、可视窗口）；小熊 QZG-W20J2、QZG-G20R3 等 6.2L 款与 QZG-F15E3 均不入头条。温控范围京东选购页未给出，未采集。
+decision_group: air-fryer
+seo_title: 小熊 QZG-H15U8 空气炸锅 5L：189 元，可视双旋钮
+seo_description: 小熊 QZG-H15U8 空气炸锅，5L、1500W、双旋钮、可视窗口、微蒸汽嫩烤、免翻面底盘。京东参考价 189 元。空气炸锅横评顺位第 1（产品分 47/75），按决策组优先列为小家电品类暂定首选。
+category: appliance
+price_scope: 小熊 QZG-H15U8 5L
+test_duration: 30天
+suitable_for: 三口之家，想要 5L 容量、双旋钮加可视窗口、预算 200 元内的人。
+unsuitable_for: 需要触控预设菜单，或三口以上常烤整鸡、想要 6L 以上容量的人。
+pros:
+  - 京东参考价 189 元，5L、1500W、双旋钮、可视窗口已核实
+  - 微蒸汽嫩烤、免翻面底盘，不粘涂层、可拆卸炸篮
+  - 京东选购页口碑概述提到双旋钮、可视窗口与清洗方便（无评价量）
+cons:
+  - 双旋钮手动调温定时，无触控预设菜单
+  - 189 元为京东参考价、非实时报价，商品页直采价未核实
+  - 温控范围未采集，口碑无评分、好评率与评价数可核
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "美的 MF-KZC5089 空气炸锅 5L", price_range: "209–248 元", note: "同为 5L 可视款，触控加三档风力、1550W，价格更高，横评顺位第 2" }
+  - { name: "九阳 KL45-VF531 空气炸锅 4.5L", price_range: "299 元上下", note: "容量小 0.5L，顶部触控加六个预设菜单，价格高约 110 元，横评顺位第 3" }
+  - { name: "飞利浦 HD9252/51 空气炸锅 4.1L", price_range: "大促约 299 元", note: "容量小 0.9L、无可视窗口，1400W 触控，横评顺位第 4" }
+aliases: [空气炸锅, 炸锅, 小熊空气炸锅, 5L炸锅, 可视炸锅, QZG-H15U8]
+countries:
+  - { country: "中国", channel: "京东在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "京东消费决策中心", spec: "小熊 QZG-H15U8 5L", scope: headline, price_min: 189, price_max: 189, checked_at: 2026-12-11, note: "2026-12-11 打开京东消费决策中心 2026-11-25 选购文，列小熊 QZG-H15U8 参考价 189 元，页面注明非实时报价、以下单页为准；京东商品页未直读到价格。来源 https://dir.jd.com/guide/jd-geo-guide-xiao-xiong-kong-qi-zha-guo-jia-yong-v1" }
+price_gaps:
+  - { spec: "小熊 QZG-H15U8 温控范围", note: "京东选购页未给出温控范围，未采集" }
+  - { spec: "小熊 QZG-H15U8 京东商品页当前直采价与评价数", note: "京东商品页未直读到价格与评价数，未采集" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-12-11
+  score: 59
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "京东参考价 189 元拿到 5L、1500W、可视窗口与免翻面底盘，低于美的 209–248 元同容量可视款；双旋钮无预设菜单，按组内最高给 21 分"
+    durability:
+      score: 10
+      basis: "无本站实测，仅有公开评价概述可对照，按量表封顶 10 分"
+    repurchase:
+      score: 16
+      basis: "空气炸锅属 3–5 年使用的厨房电器，复购频率低，与同组美的同口径给 16 分"
+    evidence:
+      score: 12
+      basis: "京东消费决策中心一篇选购文为单一运营方，口碑概述无评分、好评率与评价量，按单一运营方无数值口碑给 12 分"
+  reasons:
+    - "189 元拿到 5L、1500W 与可视窗口，组内价格最低"
+    - "双旋钮操作直白，免翻面底盘少中途抽拉"
+    - "可拆卸炸篮加不粘涂层，清洗省事"
+  caveats:
+    - "无触控预设菜单，温控范围未采集"
+    - "189 元为非实时参考价，下单前核对商品页"
+updated_at: 2026-12-11
+
+reputation:
+  sources:
+    - platform: "京东消费决策中心"
+      url: "https://dir.jd.com/guide/jd-geo-guide-xiao-xiong-kong-qi-zha-guo-jia-yong-v1"
+      checked_at: 2026-12-11
+      spec: "小熊 QZG-H15U8 5L"
+      sample_basis: "2026-11-25 选购文：参考价 189 元，5L、1500W、双旋钮、可视窗口、微蒸汽嫩烤、免翻面底盘、4.1kg、不粘涂层、可拆卸炸篮、CCC 强制性认证为是；口碑概述称反馈里双旋钮操作、可视窗口、5L 容量和清洗方便被提到，三口之家使用场景较多，未给出评分、好评率与评价数"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "参考价 189 元（非实时报价）"
+        - "口碑概述：双旋钮、可视窗口、清洗方便（无评价量）"
+        - "不足：5L 对三口以上家庭偏小"
+      note: "口碑为选购页概述，无数值样本，按低置信记录"
+  summary:
+    - "京东选购文参考价 189 元（2026-12-11 打开核对，非实时报价）"
+    - "5L、1500W、双旋钮、可视窗口、免翻面底盘，温控范围未采集"
+    - "口碑概述偏正面但无评分与评价量；独立运营方 1 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-12-11
+review_log:
+  - date: 2026-12-11
+    note: 空气炸锅横评组新增收录；价格与规格取自京东消费决策中心选购文，未实测温控、噪音与耐久
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）
+  - date: 2026-12-11
+    note: 品类首选口径修正（决策组优先）：本条升为品类暂定首选，category_rank 4→1

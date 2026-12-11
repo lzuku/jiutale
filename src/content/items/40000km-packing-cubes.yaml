@@ -34,16 +34,16 @@ price_gaps:
   - { spec: "拉链品牌与防水等级", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 5
-  decided_at: 2026-11-09
-  score: 71
+  category_rank: 4
+  decided_at: 2026-12-11
+  score: 66
   score_breakdown:
     price_value:
       score: 21
       basis: "29 元六件套，与京造压缩款同价，比 Jidaocook 12.5 元贵但件数一致"
     durability:
-      score: 15
-      basis: "非压缩薄面料，拉链与缝线是主要损耗点，面料克重未标"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原15分；非压缩薄面料，拉链与缝线是主要损耗点，面料克重未标）"
     repurchase:
       score: 18
       basis: "收纳袋会随出行频率磨损，属可补货的低价耗材"
@@ -57,7 +57,7 @@ editor_pick:
   caveats:
     - "单袋尺寸未公示"
     - "非压缩结构"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -96,3 +96,5 @@ review_log:
     note: 新增收录；价格为公开页面记录，未实测防水与拉链耐久
   - date: 2026-11-12
     note: 补第二运营方复核：什么值得买同款「26 元起」为聚合记录，未指向第二零售运营方；已检索未找到可核同规格价，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

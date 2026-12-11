@@ -4,7 +4,7 @@ brand: 飞科
 model: FH6277 电吹风 1800W 可折叠 6 档
 model_note: 本页只锁 FH6277；同品牌 FH6372 高速款与礼盒装不入头条。
 seo_title: 飞科 FH6277 吹风机：69.52 元起
-seo_description: 飞科 FH6277 可折叠电吹风，1800W、6 档、带集风嘴。京东活动价 69.52 元、苏宁 89 元、淘宝 75.9 元，ZOL 评分 9.5。适合学生与差旅，编辑列为小家电备选（76 分）。
+seo_description: 飞科 FH6277 可折叠电吹风，1800W、6 档、带集风嘴。京东活动价 69.52 元、苏宁 89 元、淘宝 75.9 元，ZOL 评分 9.5。适合学生与差旅，编辑列为小家电备选（69 分）。
 category: appliance
 price_scope: FH6277 1800W
 test_duration: 30天
@@ -36,16 +36,16 @@ price_gaps:
   - { spec: "3C 证书编号", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 2
-  decided_at: 2026-11-09
-  score: 76
+  category_rank: 3
+  decided_at: 2026-12-11
+  score: 69
   score_breakdown:
     price_value:
       score: 23
       basis: "69.52–89 元，约为徕芬 SE 的五分之一，百元内完成吹干需求"
     durability:
-      score: 17
-      basis: "有刷电机加折叠转轴，长期高频使用不如高速款，页面标 2 年联保"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原17分；有刷电机加折叠转轴，长期高频使用不如高速款，页面标 2 年联保）"
     repurchase:
       score: 16
       basis: "吹风机通常用 2–4 年，复购频率低"
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "无高速无刷电机"
     - "重量与噪音未标"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -109,3 +109,5 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测风速与出风温度
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

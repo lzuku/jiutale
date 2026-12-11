@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "整机重量与连续蒸汽时长", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 6
+  category_rank: 12
   decided_at: 2026-11-09
-  score: 62
+  score: 54
   score_breakdown:
     price_value:
       score: 11
       basis: "799 元是美的 1L 款的两倍左右，同档价格明显偏高"
     durability:
-      score: 18
-      basis: "1500W 蒸汽结构成熟，水箱与密封圈为易耗件，页面未标更换件"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原18分；1500W 蒸汽结构成熟，水箱与密封圈为易耗件，页面未标更换件）"
     repurchase:
       score: 14
       basis: "挂烫机属多年使用的小家电，复购频率低"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "0.1L 水箱续航短"
     - "仅一个价格渠道"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -111,3 +111,5 @@ review_log:
     note: 新增收录；价格为公开页面记录，未实测蒸汽连续性与熨烫效果
   - date: 2026-11-12
     note: 已检索未找到同规格：京东只有 STH3050/10（177.9 元含国补），子型号不同不认；淘宝 799/906 元同属淘宝生态，第二运营方未补上，维持 B 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

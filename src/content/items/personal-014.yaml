@@ -1,0 +1,105 @@
+id: personal-014
+name: D12 旋转电动牙刷
+brand: 欧乐B
+model: D12 紫色 刷头×1
+model_note: 本页只锁欧乐B D12 紫色单手柄单刷头（什么值得买百科口径）；D100、Pro1 Max、iO 系列为另一型号，EB 系列刷头可通用。模式数国内页面未给出，未采集。
+decision_group: electric-toothbrush
+seo_title: 欧乐B D12 电动牙刷：105 元起的小圆头旋转款
+seo_description: 欧乐B D12 旋转电动牙刷，7600 转/分钟小圆头、一次充电最长约 5 天，什么值得买百科 105 元起。适合想试旋转手感、预算一百元出头的人。电动牙刷横评顺位第 4（产品分 45/75）。
+category: personal
+price_scope: 欧乐B D12 紫色单手柄加 1 刷头
+test_duration: 30天
+suitable_for: 预算一百元出头、想试小圆头旋转手感、在家固定充电的人。
+unsuitable_for: 经常出差、想要长续航或多档模式与压力感应的人。
+pros:
+  - 什么值得买百科 105 元起，组内入手价最低
+  - 7600 转/分钟小圆头逐颗包覆，EB 系列刷头选择多
+  - 台湾卖场 170 多位买家评价平均 5.0 分（平行输入口径）
+cons:
+  - 一次充电最长约 5 天，续航组内最短，需常放充电座
+  - 无压力感应，刷牙力度要自己控制
+  - 105 元为百科起价，国内商品页成交价与评价数未直读
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "飞利浦声波电动牙刷 HX3216", price_range: "149 元", note: "声波单模式、续航约 10 天；产品分 46/75，横评顺位第 3" }
+  - { name: "米家扫振电动牙刷 2", price_range: "199 元建议价", note: "扫振加 3 模式、呵护模式约 180 天续航，贵约 94 元，横评顺位第 1" }
+  - { name: "徕芬扫振电动牙刷 SE", price_range: "214 元（转述）", note: "扫振加 App 调档、约 50 天续航，刷头约 9.9 元/支，横评顺位第 2" }
+aliases: [电动牙刷, 旋转牙刷, 欧乐B电动牙刷, Oral-B D12, 小圆头牙刷, 入门电动牙刷]
+countries:
+  - { country: "中国", channel: "什么值得买百科在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "什么值得买百科", spec: "欧乐B D12 紫色 刷头×1", scope: headline, price_min: 105, price_max: 105, checked_at: 2026-12-11, note: "2026-12-11 打开什么值得买欧乐b牙刷榜单页，D12 紫色刷头×1 标 105 元起，一次充电最长达 5 天；起价口径，商品页成交价未直读。来源 https://post.smzdm.com/ju/ag8xx82/" }
+price_gaps:
+  - { spec: "欧乐B D12 国内商品页成交价与评价数", note: "国内商品页未直读到成交价与评价数，未采集" }
+  - { spec: "欧乐B D12 模式数", note: "国内百科页未给出模式数，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 12
+  decided_at: 2026-12-11
+  score: 59
+  score_breakdown:
+    price_value:
+      score: 19
+      basis: "105 元起组内最便宜，但续航最长约 5 天、无压力感应，配置明显少于扫振两款，按组内最低给 19 分"
+    durability:
+      score: 10
+      basis: "无本站实测，仅有卖场评价概述可对照，按量表封顶 10 分"
+    repurchase:
+      score: 16
+      basis: "整机可用数年、刷头约每 3 个月更换，EB 刷头通用，与同组飞利浦同口径给 16 分"
+    evidence:
+      score: 14
+      basis: "什么值得买百科价与台湾卖场 170 多位买家 5.0 分两个运营方，但国内成交价未直读，按量表给 14 分"
+  reasons:
+    - "105 元起，试旋转手感门槛最低"
+    - "小圆头逐颗包覆，EB 刷头通用"
+    - "卖场样本 170 多位买家平均 5.0 分"
+  caveats:
+    - "续航最长约 5 天，需常充电"
+    - "105 元为百科起价，下单前核对"
+updated_at: 2026-12-11
+
+reputation:
+  sources:
+    - platform: "什么值得买"
+      url: "https://post.smzdm.com/ju/ag8xx82/"
+      checked_at: 2026-12-11
+      spec: "欧乐B D12 紫色 刷头×1"
+      sample_basis: "百科条目 105 元起，值 0、点评 0、原创 4、好价 233；简介为充电式旋转牙刷、机身防水、一次充电最长达 5 天；同页 EB60 刷头 4 只装 89.9 元起且适用 D12"
+      stance: unclear
+      independence: independent
+      group: "什么值得买"
+      confidence: medium
+      key_points:
+        - "105 元起（百科起价）"
+        - "一次充电最长约 5 天"
+        - "EB60 刷头 4 只装 89.9 元起，适用 D12"
+      note: "百科价格与参数旁证，无站内点评样本"
+    - platform: "Vocus 选购文转述虾皮卖场"
+      url: "https://vocus.cc/article/6b15d43afd89780001b6e48c"
+      checked_at: 2026-12-11
+      spec: "欧乐B D12/D100"
+      sample_basis: "2026-12-07 文章转述台湾虾皮卖场：170 多位买家评价、平均 5.0 分；D12 左右旋转每分钟 7600 转、杯型刷头、约 260 克，蓝色款无 2 分钟提醒，无压力控制；为平行输入卖场口径"
+      stance: pro
+      independence: independent
+      group: "Vocus"
+      confidence: low
+      key_points:
+        - "170 多位买家评价平均 5.0 分（台湾卖场）"
+        - "7600 转/分钟，约 260 克"
+        - "无压力控制，底部易卡水垢"
+      note: "海外卖场样本，国内渠道评价未采集"
+  summary:
+    - "什么值得买百科 105 元起（2026-12-11 打开核对，起价口径）"
+    - "7600 转/分钟小圆头旋转，一次充电最长约 5 天"
+    - "台湾卖场 170 多位买家平均 5.0 分；EB60 刷头 4 只装 89.9 元起；独立运营方 2 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-12-11
+review_log:
+  - date: 2026-12-11
+    note: 电动牙刷横评组新增收录；价格取自什么值得买百科，规格与卖场样本取自 Vocus 转述，未实测清洁效果与续航
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

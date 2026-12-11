@@ -36,8 +36,8 @@ price_gaps:
   - { spec: "公开评分", note: "苏宁与天猫页面均未显示可核评分，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 10
-  decided_at: 2026-11-11
+  category_rank: 7
+  decided_at: 2026-12-11
   score: 55
   score_breakdown:
     price_value:
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "仅苏宁有单瓶明码"
     - "非食品级标注"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -101,3 +101,5 @@ last_reviewed_at: 2026-11-11
 review_log:
   - date: 2026-11-11
     note: 新增收录；价格取自苏宁商品页与天猫渠道页，未实测去油力与残留
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

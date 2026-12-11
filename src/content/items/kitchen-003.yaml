@@ -34,16 +34,16 @@ price_gaps:
   - { spec: "30cm×30m 单卷第二运营方", note: "2026-11-12 复核：京东只有「30米*30cm 送小号15米」组合装，天猫超市为 30cm*135m、苏宁为 25cm*50m*3 卷，均非 30cm×30m 单卷；已检索未找到同规格第二运营方" }
 editor_pick:
   tier: alternative
-  category_rank: 7
-  decided_at: 2026-11-06
-  score: 64
+  category_rank: 4
+  decided_at: 2026-12-11
+  score: 60
   score_breakdown:
     price_value:
       score: 21
       basis: "30m 单卷 7.90 元，折合约 0.26 元/米；90m 大卷 5.90 元的每米价更低"
     durability:
-      score: 14
-      basis: "一次性耗材，无耐久；膜体偏薄，深盘覆盖容易粘连，按厚度与操作性给中位"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原14分；一次性耗材，无耐久；膜体偏薄，深盘覆盖容易粘连，按厚度与操作性给中位）"
     repurchase:
       score: 19
       basis: "保鲜膜属高频复购，30m 单卷用量偏少，复购周期短"
@@ -57,7 +57,7 @@ editor_pick:
   caveats:
     - "膜体偏薄，盖深盘容易粘成一团"
     - "只有一条同规格价格记录"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -85,3 +85,5 @@ review_log:
     note: 收录完成；价格为公开页面快照，未实测
   - date: 2026-11-12
     note: 补第二运营方复核：京东仅组合装（30m+15m）、天猫超市 135m、苏宁 50m*3 卷；无 30cm×30m 单卷，已检索未找到，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

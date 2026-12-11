@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "1.8 米同型号价", note: "未采集，不能用 3 米价折算" }
 editor_pick:
   tier: alternative
-  category_rank: 7
+  category_rank: 6
   decided_at: 2026-11-11
   score: 49
   score_breakdown:

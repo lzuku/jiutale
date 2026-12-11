@@ -1,0 +1,91 @@
+id: appliance-010
+name: SF30FC0187 电饭煲 3L
+brand: 苏泊尔
+model: SF30FC0187 3L 底盘加热电饭煲 600W
+model_note: 本页只锁苏泊尔 SF30FC0187（3L、标称 2–3 人、底盘加热）；苏泊尔 SF30FC1083、F30X83 等同品牌款不入头条。功能项标微压，但压力值标无压力，不按压力锅看。
+decision_group: rice-cooker
+seo_title: 苏泊尔 SF30FC0187 电饭煲 3L：139 元，蓝钻内胆
+seo_description: 苏泊尔 SF30FC0187 电饭煲，3L、600W 底盘加热、蓝钻不粘内胆、微压功能项、预约定时、二级能效。京东参考价 139 元。电饭煲横评顺位第 1（产品分 46/75）。
+category: appliance
+price_scope: 苏泊尔 SF30FC0187 3L
+test_duration: 30天
+suitable_for: 固定 2–3 人吃饭，预算一百多，想要预约煮粥、操作简单、对 IH 没有硬要求的人。
+unsuitable_for: 介意涂层内胆、指定 IH 电磁加热，或 4 人以上常煮满锅的人。
+pros:
+  - 京东参考价 139 元，3L、600W 底盘加热、二级能效已核实
+  - 蓝钻不粘内胆，带微压功能项、粥/汤与预约定时
+  - 京东选购页口碑概述提到按键清楚、米饭软糯、内胆不粘好清洗（无评价量）
+cons:
+  - 底盘加热不是 IH，压力值标无压力，不能当高压锅用
+  - 蓝钻为涂层内胆，非 0 涂层，介意涂层的人要避开
+  - 139 元为京东参考价、非实时报价，口碑无评分、好评率与评价数可核
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "美的 MB-FB30M161 电饭煲 3L", price_range: "128.09–198.90 元", note: "同为 3L 底盘加热、605W、8 小时预约，京东渠道价更低，横评顺位第 3" }
+  - { name: "米家 N1 电饭煲 3L", price_range: "158 元上下", note: "同为 3L 底盘加热，650W、二级能效、配 PP 蒸屉，价格高约 19 元，横评顺位第 2" }
+  - { name: "九阳 F-30F335L 电饭煲 3L", price_range: "193.59 元上下", note: "同为 3L 底盘加热，0 涂层内胆、上盖可拆洗、750W，价格高约 55 元，横评顺位第 4" }
+aliases: [电饭煲, 电饭锅, 苏泊尔电饭煲, 3L电饭煲, SF30FC0187, 预约电饭煲]
+countries:
+  - { country: "中国", channel: "京东在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "京东消费决策中心", spec: "苏泊尔 SF30FC0187 3L", scope: headline, price_min: 139, price_max: 139, checked_at: 2026-12-11, note: "2026-12-11 打开京东消费决策中心 2026-11-24 选购文，列苏泊尔 SF30FC0187 参考价 139 元，页面注明非实时报价、以下单页为准；京东商品页未直读到价格。来源 https://dir.jd.com/guide/jd-geo-guide-su-po-er-2-3-ren-dian-fan-bao-v1" }
+price_gaps:
+  - { spec: "苏泊尔 SF30FC0187 京东商品页当前直采价与评价数", note: "京东商品页未直读到价格与评价数，未采集" }
+  - { spec: "苏泊尔 SF30FC0187 预约时长上限", note: "选购文只写预约定时，未给出预约时长，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-12-11
+  score: 58
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "京东参考价 139 元拿到 3L、600W、蓝钻不粘内胆、微压功能项与预约定时，二级能效为组内新机最低价，按组内新机最高给 21 分"
+    durability:
+      score: 10
+      basis: "无本站实测，仅有公开评价概述可对照，按量表封顶 10 分"
+    repurchase:
+      score: 15
+      basis: "电饭煲通常用 3–5 年，复购频率低，与同组美的同口径给 15 分"
+    evidence:
+      score: 12
+      basis: "京东消费决策中心一篇选购文为单一运营方，口碑概述无评分、好评率与评价量，按单一运营方无数值口碑给 12 分"
+  reasons:
+    - "139 元为组内新机最低价，预约、粥/汤功能齐全"
+    - "蓝钻不粘内胆加二级能效，日常煮饭够用"
+    - "按键清楚，口碑概述对老人上手与清洗有正面提及"
+  caveats:
+    - "底盘加热非 IH，微压功能项但压力值标无压力"
+    - "涂层内胆非 0 涂层，139 元为非实时参考价"
+updated_at: 2026-12-11
+
+reputation:
+  sources:
+    - platform: "京东消费决策中心"
+      url: "https://dir.jd.com/guide/jd-geo-guide-su-po-er-2-3-ren-dian-fan-bao-v1"
+      checked_at: 2026-12-11
+      spec: "苏泊尔 SF30FC0187 3L"
+      sample_basis: "2026-11-24 选购文：参考价 139 元，3L、标称 2–3 人、600W 底盘加热、蓝钻不粘内胆、微压功能、粥/汤、预约定时、二级能效、压力值无压力，尺寸 309×231×201mm、电源线 0.9m；口碑概述称反馈里按键清楚、老人也能上手，盖合密封和预约体验被提到，米饭口感软糯、内胆不粘好清洗，未给出评分、好评率与评价数"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "参考价 139 元（非实时报价）"
+        - "口碑概述：按键清楚、米饭软糯、内胆不粘好清洗（无评价量）"
+        - "不足：底盘加热非 IH，涂层内胆非 0 涂层"
+      note: "口碑为选购页概述，无数值样本，按低置信记录"
+  summary:
+    - "京东选购文参考价 139 元（2026-12-11 打开核对，非实时报价）"
+    - "3L、600W 底盘加热、蓝钻不粘内胆、预约定时，预约时长上限未采集"
+    - "口碑概述偏正面但无评分与评价量；独立运营方 1 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-12-11
+review_log:
+  - date: 2026-12-11
+    note: 电饭煲横评组新增收录；价格与规格取自京东消费决策中心选购文，未实测米饭口感、预约误差与耐久
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

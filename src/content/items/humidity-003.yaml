@@ -34,15 +34,15 @@ price_gaps:
 editor_pick:
   tier: alternative
   category_rank: 2
-  decided_at: 2026-11-06
-  score: 78
+  decided_at: 2026-12-11
+  score: 74
   score_breakdown:
     price_value:
       score: 24
       basis: "淘宝 49.9 元 10 袋、单袋约 4.99 元；天猫超市券后 16.55 元更低，但需领券"
     durability:
-      score: 14
-      basis: "一次性吸湿袋，吸满即弃；无耐久结构，按挂袋厚度与集水设计给中位"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原14分；一次性吸湿袋，吸满即弃；无耐久结构，按挂袋厚度与集水设计给中位）"
     repurchase:
       score: 24
       basis: "回南天与梅雨季集中复购，10 袋装覆盖一个季节，复购节奏明确"
@@ -56,7 +56,7 @@ editor_pick:
   caveats:
     - "一次性耗材，用完要复购"
     - "京东评价总数不可见"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -109,3 +109,7 @@ last_reviewed_at: 2026-11-06
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
+  - date: 2026-12-11
+    note: 品类首选口径修正（决策组优先）：本条降为备选，category_rank 1→2

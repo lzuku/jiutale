@@ -36,15 +36,15 @@ price_gaps:
 editor_pick:
   tier: alternative
   category_rank: 6
-  decided_at: 2026-11-09
-  score: 71
+  decided_at: 2026-12-11
+  score: 66
   score_breakdown:
     price_value:
       score: 18
       basis: "40–50 元买 40×60cm 垫子，比京造 37.65 元贵，价格不占优"
     durability:
-      score: 15
-      basis: "材质与厚度未标，评价提到偏薄，耐久无法判断"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原15分；材质与厚度未标，评价提到偏薄，耐久无法判断）"
     repurchase:
       score: 17
       basis: "地垫可按季更换，单价低，复购阻力小"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "材质与厚度未标"
     - "同品牌大尺寸有滑倒投诉"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -125,3 +125,5 @@ review_log:
     note: 新增收录；价格与好评为公开页面记录，未实测防滑与吸水
   - date: 2026-11-12
     note: 补第二运营方：淘宝大江官方旗舰店 40×60cm 45.9 元，记入头条价；买家评价标注尺寸一致
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

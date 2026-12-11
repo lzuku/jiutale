@@ -4,7 +4,7 @@ brand: 苏泊尔
 model: 小红圈 304 不锈钢汤锅 ST20H1 20cm 复底
 model_note: 本页只锁 ST20H1 20cm；同品牌 316L 双耳汤锅与带蒸格款不入头条。
 seo_title: 苏泊尔 ST20H1 汤锅 20cm：52 元起
-seo_description: 苏泊尔小红圈 ST20H1 304 不锈钢汤锅，20cm 三层复底，燃气灶与电磁炉通用。苏宁 79 元、淘宝 52 元、1688 64.6 元。适合 1–2 人煮面炖汤，编辑列为餐厨具备选（76 分）。
+seo_description: 苏泊尔小红圈 ST20H1 304 不锈钢汤锅，20cm 三层复底，燃气灶与电磁炉通用。苏宁 79 元、淘宝 52 元、1688 64.6 元。适合 1–2 人煮面炖汤，编辑列为餐厨具备选（65 分）。
 category: cookware
 price_scope: ST20H1 20cm
 test_duration: 30天
@@ -36,16 +36,16 @@ price_gaps:
   - { spec: "锅体重量", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 2
-  decided_at: 2026-11-09
-  score: 76
+  category_rank: 4
+  decided_at: 2026-12-11
+  score: 65
   score_breakdown:
     price_value:
       score: 22
       basis: "52–79 元买到 20cm 304 复底锅，远低于双立人 307 元与 316L 款 107.89 元"
     durability:
-      score: 21
-      basis: "304 不锈钢加三层复底，无涂层可长期使用，锅底受热均匀性依赖复底工艺"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原21分；304 不锈钢加三层复底，无涂层可长期使用，锅底受热均匀性依赖复底工艺）"
     repurchase:
       score: 15
       basis: "汤锅属多年使用，家庭通常一两只，复购频率低"
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "容量升数未标注"
     - "京东自营价缺"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -98,3 +98,5 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测导热均匀性与手柄温度
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

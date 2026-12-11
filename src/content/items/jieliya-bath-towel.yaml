@@ -2,9 +2,10 @@ id: textiles-002
 name: 纯棉浴巾 140×70cm
 brand: 洁丽雅
 model: 春日花语系列 100% 棉 10A 抑菌浴巾 140×70cm
-model_note: 本页只锁 140×70cm 单条；同品牌天山雪绒 60 支与儿童浴巾均不入头条。
+model_note: 本页只锁 140×70cm 单条；同品牌天山雪绒 60 支与儿童浴巾均不入头条。 与同组 74×34cm 面巾尺寸、用途不同，横评顺位只在组内成立。
+decision_group: towel
 seo_title: 洁丽雅纯棉浴巾 140×70：70 元双平台同价
-seo_description: 洁丽雅春日花语 100% 棉浴巾，140×70cm 可裹身，10A 抑菌标注。天猫与京东同为 70 元，京东优评 97% 好评度。适合要品牌与抗菌标注的日常家用，编辑列为家纺布艺备选（77 分）。
+seo_description: 洁丽雅春日花语 100% 棉浴巾，140×70cm 可裹身，10A 抑菌标注。天猫与京东同为 70 元，京东优评 97% 好评度。适合要品牌与抗菌标注的日常家用，毛巾同型横评顺位第 3（产品分 46/75；140×70cm 浴巾，与组内面巾尺寸用途不同）。
 category: textiles
 price_scope: 140×70cm 单条
 test_duration: 30天
@@ -22,8 +23,8 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "三利 3442 浴巾 70×140cm 270g", price_range: "29.9", note: "同尺寸、明标 270g，价格不到洁丽雅一半，适合先看克重的人" }
-  - { name: "洁丽雅 天山雪绒 60 支浴巾", price_range: "109", note: "同品牌高支款，价格高 39 元，规格与本页不同" }
+  - { name: "洁丽雅 新疆长绒棉毛巾 2 条装", price_range: "30 元", note: "同型横评第 1（产品分 52/75）；74×34cm 面巾 2 条装，洗脸擦手用，与本条 140×70cm 浴巾尺寸和用途不同" }
+  - { name: "金号 纯棉提锻毛巾 2 条装", price_range: "16.6 元", note: "同型横评第 2（产品分 50/75）；74×33cm 面巾 2 条装，不能替代浴巾裹身，价格源单一" }
 aliases: [浴巾, 大毛巾, 洗澡巾, 洁丽雅浴巾, 纯棉浴巾, 抑菌浴巾]
 countries:
   - { country: "中国", channel: "天猫 / 京东 / 得物在售", as_of: "2026-11" }
@@ -36,16 +37,16 @@ price_gaps:
   - { spec: "是否可烘干", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 2
-  decided_at: 2026-11-09
-  score: 77
+  category_rank: 4
+  decided_at: 2026-12-11
+  score: 68
   score_breakdown:
     price_value:
       score: 18
       basis: "天猫与京东同为 70 元，比三利 270g 款贵 40 元，价格优势一般"
     durability:
-      score: 19
-      basis: "100% 棉、140×70cm 常规厚度；评价提到起毛与洗后偏硬，耐久只能给中上"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原19分；100% 棉、140×70cm 常规厚度；评价提到起毛与洗后偏硬，耐久只能给中上）"
     repurchase:
       score: 18
       basis: "浴巾更换频率低于面巾，通常按年换，复购理由中等"
@@ -59,7 +60,7 @@ editor_pick:
   caveats:
     - "克重未标注"
     - "评价提到起毛与偏硬"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -104,7 +105,11 @@ reputation:
     - "克重与烘干说明未采集"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-09
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格与好评度为公开页面记录，未实测吸水量与掉毛
+  - date: 2026-12-11
+    note: 纳入毛巾同型横评组（3 件），按产品分排顺位，comparisons 改指同组对手；浴巾 140×70cm 与面巾尺寸用途差异已注明
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

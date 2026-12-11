@@ -30,8 +30,8 @@ price_gaps:
 
 editor_pick:
   tier: alternative
-  category_rank: 6
-  decided_at: 2026-11-04
+  category_rank: 5
+  decided_at: 2026-12-11
   score: 60
   score_breakdown:
     price_value:
@@ -51,7 +51,7 @@ editor_pick:
     - "京东工品汇 ¥18.9 页面直显，专业级定位的中端价位"
   caveats:
     - "公开页未见电商评分，口碑证据有限"
-updated_at: 2026-11-05
+updated_at: 2026-12-11
 
 aliases: [螺丝刀, 起子, 螺丝批, screwdriver]
 
@@ -112,3 +112,5 @@ review_log:
     note: 收录完成，未实测
   - date: 2026-11-12
     note: 补苏宁同规格价：62312 十字螺丝刀 #2*100MM 21.25 元，苏宁自营在售，第二运营方成立；等级仍 B（仍无商品级评分）
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

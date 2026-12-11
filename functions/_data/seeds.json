@@ -169,11 +169,6 @@
     "down": 3,
     "skip": 2
   },
-  "utility-002": {
-    "up": 76,
-    "down": 13,
-    "skip": 5
-  },
   "waste-002": {
     "up": 39,
     "down": 9,
@@ -545,6 +540,61 @@
     "skip": 0
   },
   "clean-appliance-009": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "drink-009": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "drink-010": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "appliance-007": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "appliance-008": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "appliance-009": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "personal-012": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "personal-013": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "personal-014": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "appliance-010": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "appliance-011": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "appliance-012": {
     "up": 0,
     "down": 0,
     "skip": 0

@@ -3,8 +3,9 @@ name: 脚踏垃圾桶 10.4L
 brand: 佳帮手
 model: 脚踏 + 手按双开盖垃圾桶 10.4L
 model_note: 本页只锁 10.4L 中号双开盖款；7.3L、13.2L、16.4L 与 21.4L 均不入头条。
+decision_group: trash-can
 seo_title: 佳帮手 10.4L 脚踏垃圾桶：券后 20 元档
-seo_description: 佳帮手 10.4L 脚踏加手按双开盖垃圾桶，适合卧室与卫生间。京东面价 39.8 元，券后 16.23–19.4 元；聚超值显示月销 1000+，但只有京东单一渠道，证据停在 C 级。
+seo_description: 佳帮手 10.4L 脚踏加手按双开盖垃圾桶，适合卧室与卫生间。京东面价 39.8 元，券后 16.23–19.4 元；聚超值显示月销 1000+，但只有京东单一渠道，证据停在 C 级。垃圾桶同型横评顺位第 4（产品分 47/75）。
 category: waste
 price_scope: 10.4L 双开盖脚踏款
 test_duration: 30天
@@ -22,8 +23,8 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "佳帮手 7.3L 脚踏带盖", price_range: "19.9", note: "站内已收录的 7.3L 款，容量小 3.1L，价格区间相近" }
-  - { name: "佳帮手 16.4L 手按 + 脚踏", price_range: "未采集", note: "容量大 6L，属厨房大桶，不入头条" }
+  - { name: "佳帮手 脚踏带盖垃圾桶 7.3L", price_range: "19.9 元", note: "同型横评第 3（产品分 48/75）；同为落地脚踏带盖，容量小 3.1L，价格更低" }
+  - { name: "佳帮手 脚踏式垃圾桶 21.4L", price_range: "49.4 元", note: "同型横评第 5（产品分 39/75）；厨房大容量单桶，容量为本条两倍，价格也更高" }
 aliases: [脚踏垃圾桶, 双开盖垃圾桶, 中号垃圾桶, 佳帮手, 卫生间垃圾桶]
 countries:
   - { country: "中国", channel: "京东在售", as_of: "2026-11" }
@@ -35,16 +36,16 @@ price_gaps:
   - { spec: "淘宝 / 天猫同规格价", note: "未采集，本轮只核到京东渠道" }
 editor_pick:
   tier: alternative
-  category_rank: 6
-  decided_at: 2026-11-06
-  score: 64
+  category_rank: 4
+  decided_at: 2026-12-11
+  score: 59
   score_breakdown:
     price_value:
       score: 21
       basis: "面价 39.8 元，券后 16.23–19.4 元；非活动期价格回落不明显，按可复现价给分"
     durability:
-      score: 15
-      basis: "脚踏 + 手按双连杆，塑料件磨损未实测，按结构复杂度给中位"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原15分；脚踏 + 手按双连杆，塑料件磨损未实测，按结构复杂度给中位）"
     repurchase:
       score: 16
       basis: "10.4L 属过渡容量，客厅偏小、桌面偏大，复购场景有限"
@@ -58,7 +59,7 @@ editor_pick:
   caveats:
     - "低价依赖券，非活动期 30 元以上"
     - "仅京东单一渠道，证据 C 级"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -105,9 +106,13 @@ reputation:
     - "只有京东单一渠道价，证据 C 级"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-12
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
   - date: 2026-11-12
     note: 补第二运营方复核：慢慢买 16.92 元仍为京东自营，与头条同平台不计第二运营方；已检索未找到天猫/淘宝同规格明码，维持 C 级
+  - date: 2026-12-11
+    note: 纳入垃圾桶同型横评组（5 件），按产品分排顺位，comparisons 改指同组对手；壁挂与落地形态差异已在对照中注明
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

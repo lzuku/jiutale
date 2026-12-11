@@ -4,7 +4,7 @@ brand: 得力
 model: 77790 人机造型剪刀 175mm（黑刃防锈）
 model_note: 本页只锁 77790 175mm 单把；180mm 双把装 33215、0603 与特氟龙款 77753 均不入头条。
 seo_title: 得力 77790 剪刀 175mm：十元档家用剪
-seo_description: 得力 77790 人机造型剪刀 175mm，黑刃防锈，拆快递剪纸够用。京东中采云 9.51 元、苏宁 11 元、淘宝 11.5 元；编辑列为工具与用电备选（76 分），无锁扣是主要缺点。
+seo_description: 得力 77790 人机造型剪刀 175mm，黑刃防锈，拆快递剪纸够用。京东中采云 9.51 元、苏宁 11 元、淘宝 11.5 元；编辑列为工具与用电备选（69 分），无锁扣是主要缺点。
 category: utility
 price_scope: 77790 175mm 单把
 test_duration: 30天
@@ -40,14 +40,14 @@ editor_pick:
   tier: alternative
   category_rank: 2
   decided_at: 2026-11-06
-  score: 76
+  score: 69
   score_breakdown:
     price_value:
       score: 24
       basis: "9.51–11.5 元，十元档；批发 5.12 元起但需两把起批"
     durability:
-      score: 17
-      basis: "不锈钢发黑刀刃，家用强度足够；硬度与刃口保持性未实测"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原17分；不锈钢发黑刀刃，家用强度足够；硬度与刃口保持性未实测）"
     repurchase:
       score: 20
       basis: "剪刀属低频复购，一把可用数年，替换成本低"
@@ -61,7 +61,7 @@ editor_pick:
   caveats:
     - "无锁扣，收纳需注意刀刃"
     - "连续剪厚纸板会累"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -113,3 +113,5 @@ last_reviewed_at: 2026-11-06
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

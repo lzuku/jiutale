@@ -3,8 +3,9 @@ name: 厨房壁挂垃圾桶 6.8L
 brand: 佳帮手
 model: 厨房壁挂式带盖垃圾桶 6.8L
 model_note: 本页只锁 6.8L 壁挂款（悬挂免打孔）；7.4L 无盖、8L 夹缝与 12.5L 夹缝款均不入头条。
+decision_group: trash-can
 seo_title: 佳帮手 6.8L 厨房壁挂垃圾桶：免弯腰带盖
-seo_description: 佳帮手 6.8L 厨房壁挂垃圾桶，挂柜门或墙面免弯腰，带盖压住厨余气味。京东 27.8 元、券后 17.41 元，淘宝 24.99 元；编辑列为垃圾处理备选（71 分），挂钩承重未实测。
+seo_description: 佳帮手 6.8L 厨房壁挂垃圾桶，挂柜门或墙面免弯腰，带盖压住厨余气味。京东 27.8 元、券后 17.41 元，淘宝 24.99 元；垃圾桶同型横评顺位第 1（产品分 51/75），编辑列为首选，挂钩承重未实测。
 category: waste
 price_scope: 6.8L 壁挂带盖
 test_duration: 30天
@@ -22,8 +23,9 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "佳帮手 7.4L 无盖壁挂款", price_range: "未采集", note: "同为壁挂，但无盖，气味控制与本条不同，不入头条" }
-  - { name: "佳帮手 8L 夹缝垃圾桶", price_range: "15.9", note: "慢慢买记录 8L 夹缝款 15.9 元，容量与形态不同，仅作旁证" }
+  - { name: "佳帮手 脚踏带盖垃圾桶 7.3L", price_range: "19.9 元", note: "同型横评第 3（产品分 48/75）；落地脚踏款，卧室、卫生间落地放更顺手。本条是壁挂款，需柜门或墙面挂点，形态不同按场景选" }
+  - { name: "佳帮手 脚踏垃圾桶 10.4L", price_range: "28.9–39.8 元", note: "同型横评第 4（产品分 47/75）；落地双开盖，容量比本条大 3.6L，但只有京东单一渠道" }
+  - { name: "佳帮手 桌面垃圾桶 2L", price_range: "19.81 元", note: "同型横评第 2（产品分 49/75）；桌面小桶，容量只有本条约三成，场景不同" }
 aliases: [壁挂垃圾桶, 厨房垃圾桶, 厨余垃圾桶, 悬挂垃圾桶, 佳帮手]
 countries:
   - { country: "中国", channel: "京东 / 淘宝在售", as_of: "2026-11" }
@@ -35,17 +37,17 @@ price_gaps:
   - { spec: "6.8L 桶身长宽高与挂钩承重", note: "检索结果未给出尺寸与承重，未采集" }
   - { spec: "官方建议零售价", note: "未采集" }
 editor_pick:
-  tier: alternative
-  category_rank: 3
-  decided_at: 2026-11-06
-  score: 71
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-12-11
+  score: 65
   score_breakdown:
     price_value:
       score: 21
       basis: "京东 27.8 元、淘宝 24.99 元，券后可到 17.41 元；8L 夹缝款 15.9 元折算更低"
     durability:
-      score: 16
-      basis: "塑料桶体与挂钩，承重与老化未实测，只能按结构简单程度给中位"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原16分；塑料桶体与挂钩，承重与老化未实测，只能按结构简单程度给中位）"
     repurchase:
       score: 20
       basis: "厨房小桶属一两年一换的低价耗材，替换成本低"
@@ -58,8 +60,8 @@ editor_pick:
     - "6.8L 对应一天一倒的厨房湿垃圾"
   caveats:
     - "挂钩承重与桶身尺寸未采集"
-    - "需柜门或墙面有挂点"
-updated_at: 2026-11-06
+    - "需柜门或墙面有挂点；壁挂与落地脚踏桶场景不同，卧室、卫生间落地放选横评第 2 的 7.3L 脚踏款"
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -107,7 +109,11 @@ reputation:
     - "尺寸、挂钩承重、桶身材质均未采集"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 纳入垃圾桶同型横评组（5 件），按产品分排顺位，comparisons 改指同组对手；壁挂与落地形态差异已在对照中注明
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

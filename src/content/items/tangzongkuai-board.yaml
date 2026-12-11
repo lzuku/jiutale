@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "含水率与防霉处理", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 7
-  decided_at: 2026-11-09
-  score: 65
+  category_rank: 6
+  decided_at: 2026-12-11
+  score: 59
   score_breakdown:
     price_value:
       score: 14
       basis: "京东 149 元明显高于京造同尺寸 14–19 元；底价 53.01 元也仍贵"
     durability:
-      score: 16
-      basis: "1.7cm 薄竹板，日常切菜够用，剁骨与长期泡水易开裂"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原16分；1.7cm 薄竹板，日常切菜够用，剁骨与长期泡水易开裂）"
     repurchase:
       score: 18
       basis: "竹板 1–2 年更换一次，属可预期复购的耗材型厨具"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "价格跨度近三倍"
     - "1.7cm 薄板不适合剁骨"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -97,3 +97,5 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测开裂与霉变
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

@@ -4,7 +4,7 @@ brand: 水星家纺
 model: 繁华系列 粉槿雅韵 A 类 100% 棉四件套（被套 200×230cm）
 model_note: 本页只锁被套 200×230cm 床单款；1.5m 床款与 60 支款不入头条。
 seo_title: 水星家纺全棉四件套 200×230：290 元起
-seo_description: 水星家纺繁华系列 A 类 100% 棉四件套，被套 200×230cm 适配 1.8m 床。淘宝 290 元、天猫 300 元，官方店标 340 元。适合要 A 类全棉基础款的人，编辑列为家纺布艺备选（75 分）。
+seo_description: 水星家纺繁华系列 A 类 100% 棉四件套，被套 200×230cm 适配 1.8m 床。淘宝 290 元、天猫 300 元，官方店标 340 元。适合要 A 类全棉基础款的人，编辑列为家纺布艺备选（65 分）。
 category: textiles
 price_scope: 被套 200×230cm 床单款
 test_duration: 30天
@@ -36,16 +36,16 @@ price_gaps:
   - { spec: "床单尺寸与缩水率", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 3
-  decided_at: 2026-11-09
-  score: 75
+  category_rank: 7
+  decided_at: 2026-12-11
+  score: 65
   score_breakdown:
     price_value:
       score: 17
       basis: "290–340 元区间，比罗莱同尺寸高 60 元，但低于多数品牌 A 类款"
     durability:
-      score: 20
-      basis: "A 类全棉、常规 40 支级别，耐洗性取决于支数与密度，支数未标"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原20分；A 类全棉、常规 40 支级别，耐洗性取决于支数与密度，支数未标）"
     repurchase:
       score: 15
       basis: "四件套通常按 2–3 年更换，复购频率低"
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "低价来自第三方体验店"
     - "支数未标注"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -111,3 +111,5 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开聚合页记录，未实测缩水与起球
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

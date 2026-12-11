@@ -4,7 +4,7 @@ brand: 妙洁
 model: 站立密封袋 小中号组合 共 60 只
 model_note: 本页只锁小中号组合 60 只；中号 25 只单包、背心式保鲜袋 400 只与点断式保鲜袋均不入头条。
 seo_title: 妙洁站立密封袋 60只：冰箱分装不漏汤
-seo_description: 妙洁站立密封袋，小中号组合共 60 只，双轨夹链可站立，冰箱分装肉类蔬果不串味。京东 18.5 元（券后 5.9 元）、天猫超市 15.9 元；京东优评 99%，编辑列为食品保鲜备选（72 分）。
+seo_description: 妙洁站立密封袋，小中号组合共 60 只，双轨夹链可站立，冰箱分装肉类蔬果不串味。京东 18.5 元（券后 5.9 元）、天猫超市 15.9 元；京东优评 99%，编辑列为食品保鲜备选（65 分）。
 category: fresh
 price_scope: 小中号组合 60 只
 test_duration: 30天
@@ -37,16 +37,16 @@ price_gaps:
   - { spec: "60 只同规格第二运营方", note: "2026-11-12 复核：淘宝 60 只组合装未标小中号分配、天猫超市中小号组合未标只数，均不能确认为同规格；已检索未找到可确认同规格的第二运营方" }
 editor_pick:
   tier: alternative
-  category_rank: 2
-  decided_at: 2026-11-06
-  score: 72
+  category_rank: 4
+  decided_at: 2026-12-11
+  score: 65
   score_breakdown:
     price_value:
       score: 23
       basis: "京东 18.5 元 60 只，折合 0.31 元/只，券后更低；天猫超市 15.9 元"
     durability:
-      score: 17
-      basis: "加厚袋身 + 双轨夹链，买家反馈不易戳破；反复清洗未实测"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原17分；加厚袋身 + 双轨夹链，买家反馈不易戳破；反复清洗未实测）"
     repurchase:
       score: 21
       basis: "保鲜袋属高频消耗品，冰箱分装场景稳定复购"
@@ -60,7 +60,7 @@ editor_pick:
   caveats:
     - "5.9 元依赖返券"
     - "大小号比例固定"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -114,3 +114,5 @@ review_log:
     note: 收录完成；价格为公开页面快照，未实测
   - date: 2026-11-12
     note: 补第二运营方复核：淘宝 60 只组合装未标小中号、天猫超市中小号组合未标只数；无法确认同规格，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

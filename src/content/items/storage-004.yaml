@@ -4,7 +4,7 @@ brand: 宜家
 model: SKUBB 思库布 储物袋 43×53×19 厘米（白色）
 model_note: 本页只锁 43×53×19 厘米白色款；65×53×19、90×53×19 与三件套储物盒均不入头条。
 seo_title: 宜家 SKUBB 储物袋 43×53×19：床下换季收纳
-seo_description: 宜家 SKUBB 思库布储物袋 43×53×19 厘米，可塞床下或衣柜顶层装换季衣物。宜家中国 39.99 元（活动 29.99 元），淘宝代购 35 元；编辑列为收纳备选（69 分），无独立第三方评分。
+seo_description: 宜家 SKUBB 思库布储物袋 43×53×19 厘米，可塞床下或衣柜顶层装换季衣物。宜家中国 39.99 元（活动 29.99 元），淘宝代购 35 元；编辑列为收纳备选（63 分），无独立第三方评分。
 category: storage
 price_scope: SKUBB 储物袋 43×53×19 厘米
 test_duration: 30天
@@ -37,16 +37,16 @@ price_gaps:
   - { spec: "宜家中国门店库存", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 4
-  decided_at: 2026-11-06
-  score: 69
+  category_rank: 3
+  decided_at: 2026-12-11
+  score: 63
   score_breakdown:
     price_value:
       score: 22
       basis: "宜家 39.99 元、活动 29.99 元；淘宝代购 35 元，单只容量价格比高"
     durability:
-      score: 16
-      basis: "布面 + 拉链结构，承重与拉链寿命未实测，按轻量收纳给中位"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原16分；布面 + 拉链结构，承重与拉链寿命未实测，按轻量收纳给中位）"
     repurchase:
       score: 19
       basis: "换季收纳属低频但稳定需求，同系列可叠加购买"
@@ -60,7 +60,7 @@ editor_pick:
   caveats:
     - "软布不防压，堆叠会起褶"
     - "无独立测评，证据 B 级"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -111,3 +111,5 @@ last_reviewed_at: 2026-11-06
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

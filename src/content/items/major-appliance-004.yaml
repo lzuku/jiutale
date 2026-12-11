@@ -35,8 +35,8 @@ price_gaps:
   - { spec: "压缩机保修年限", note: "苏宁参数页只写整机 1 年，压缩机单独保修期未列" }
 editor_pick:
   tier: alternative
-  category_rank: 4
-  decided_at: 2026-11-11
+  category_rank: 5
+  decided_at: 2026-12-11
   score: 52
   score_breakdown:
     price_value:
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "直冷 3 级能效"
     - "整机质保仅 1 年"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -105,3 +105,5 @@ last_reviewed_at: 2026-11-11
 review_log:
   - date: 2026-11-11
     note: 新增收录；价格取自 ZOL 报价页与苏宁商品页，未通电实测制冷与噪音
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

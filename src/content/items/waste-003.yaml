@@ -3,8 +3,9 @@ name: 桌面垃圾桶 2L
 brand: 佳帮手
 model: 桌面迷你带盖垃圾桶 2L
 model_note: 本页只锁 2L 桌面带盖款；2.4L 车载款、1.9L 气压款与 12L 客厅桶均不入头条。
+decision_group: trash-can
 seo_title: 佳帮手 2L 桌面垃圾桶：书桌床头小桶
-seo_description: 佳帮手 2L 桌面带盖垃圾桶，放书桌、梳妆台或床头扔纸巾果壳。京东 19.81 元、淘宝渠道 10 元起、天猫 15 元；京东优评 98% 好评度，编辑列为垃圾处理备选（67 分）。
+seo_description: 佳帮手 2L 桌面带盖垃圾桶，放书桌、梳妆台或床头扔纸巾果壳。京东 19.81 元、淘宝渠道 10 元起、天猫 15 元；京东优评 98% 好评度，垃圾桶同型横评顺位第 2（产品分 49/75）。
 category: waste
 price_scope: 2L 桌面带盖
 test_duration: 30天
@@ -22,8 +23,8 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "佳帮手 2.4L 车载桌面桶", price_range: "未采集", note: "容量大 0.4L 且主打车载，固定方式不同，不入头条" }
-  - { name: "佳帮手 12L 客厅桶", price_range: "未采集", note: "容量差 6 倍，属客厅场景，仅作方向对照" }
+  - { name: "佳帮手 脚踏带盖垃圾桶 7.3L", price_range: "19.9 元", note: "同型横评第 3（产品分 48/75）；落地脚踏款容量为本条 3.6 倍，放地面用；本条是桌面小桶" }
+  - { name: "佳帮手 厨房壁挂垃圾桶 6.8L", price_range: "27.8 元", note: "同型横评第 1（产品分 51/75）；厨房壁挂款，需挂点，与本条桌面场景不同" }
 aliases: [桌面垃圾桶, 迷你垃圾桶, 小垃圾桶, 床头垃圾桶, 佳帮手]
 countries:
   - { country: "中国", channel: "京东 / 淘宝 / 天猫在售", as_of: "2026-11" }
@@ -36,16 +37,16 @@ price_gaps:
   - { spec: "官方建议零售价", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 4
-  decided_at: 2026-11-06
-  score: 67
+  category_rank: 2
+  decided_at: 2026-12-11
+  score: 63
   score_breakdown:
     price_value:
       score: 22
       basis: "京东 19.81 元、淘宝 10 元、天猫 15 元；2L 小桶单价低，试错成本小"
     durability:
-      score: 14
-      basis: "轻质塑料盖与桶身，开合寿命未实测，按低价小件给中低位"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原14分；轻质塑料盖与桶身，开合寿命未实测，按低价小件给中低位）"
     repurchase:
       score: 17
       basis: "桌面桶属可替换小件，但 2L 容量限制复购场景"
@@ -59,7 +60,7 @@ editor_pick:
   caveats:
     - "容量小，湿垃圾不适用"
     - "内桶能否取出未采集"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -95,7 +96,11 @@ reputation:
     - "尺寸、内桶结构未采集"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 纳入垃圾桶同型横评组（5 件），按产品分排顺位，comparisons 改指同组对手；壁挂与落地形态差异已在对照中注明
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

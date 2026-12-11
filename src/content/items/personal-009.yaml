@@ -4,7 +4,7 @@ brand: 海飞丝
 model: 丝质柔滑型 750ml/瓶
 model_note: 本页只锁 750ml 单瓶；750g、850g 与补充装属不同规格，不入头条。
 seo_title: 海飞丝丝质柔滑 750ml：苏宁 55 元的去屑装
-seo_description: 海飞丝丝质柔滑型去屑洗发露 750ml，苏宁自营 55.00 元、京东 58 元（券后约 49.23 元）。适合干枯发质与轻度头屑。编辑列个护备选（68 分）。
+seo_description: 海飞丝丝质柔滑型去屑洗发露 750ml，苏宁自营 55.00 元、京东 58 元（券后约 49.23 元）。适合干枯发质与轻度头屑。编辑列个护备选（67 分）。
 category: personal
 price_scope: 750ml 单瓶
 test_duration: 30天
@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "去屑实测", note: "未见同型号第三方头屑实测，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 6
-  decided_at: 2026-11-11
-  score: 68
+  category_rank: 3
+  decided_at: 2026-12-11
+  score: 67
   score_breakdown:
     price_value:
       score: 18
       basis: "55 元 750ml 落在同档中位，券后可到 49 元，按「持平」给 18 分"
     durability:
-      score: 11
-      basis: "洗发水一次性消耗，无耐用性可评，按规则给 11 分"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原11分；洗发水一次性消耗，无耐用性可评，按规则给 11 分）"
     repurchase:
       score: 24
       basis: "洗发水按月消耗，家庭装约两个月一瓶，复购频率高"
@@ -57,7 +57,7 @@ editor_pick:
   caveats:
     - "京东低价需凑单用券"
     - "750g 与 750ml 易混"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -101,3 +101,5 @@ last_reviewed_at: 2026-11-11
 review_log:
   - date: 2026-11-11
     note: 新增收录；价格取自苏宁自营页与什么值得买京东比价页，未做使用实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

@@ -34,8 +34,8 @@ price_gaps:
   - { spec: "单只尺寸与承重", note: "爆料页与商品标题均未列，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 10
-  decided_at: 2026-11-11
+  category_rank: 7
+  decided_at: 2026-12-11
   score: 52
   score_breakdown:
     price_value:
@@ -57,7 +57,7 @@ editor_pick:
   caveats:
     - "尺寸与承重未列"
     - "未开京东单品页"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -88,3 +88,5 @@ review_log:
     note: 新增收录；价格与好评率取自什么值得买爆料页，未打开京东单品页，未实测承重与防滑
   - date: 2026-11-12
     note: 补第二运营方复核：淘宝按单只或 10 只卖，未锁 20 个装；已检索未找到同规格，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

@@ -36,8 +36,8 @@ price_gaps:
   - { spec: "吸油量实测", note: "未见同型号第三方吸油量与湿强度测试，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 4
-  decided_at: 2026-11-11
+  category_rank: 2
+  decided_at: 2026-12-11
   score: 68
   score_breakdown:
     price_value:
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "可水洗次数未标明"
     - "京东无同规格"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -101,3 +101,5 @@ last_reviewed_at: 2026-11-11
 review_log:
   - date: 2026-11-11
     note: 新增收录；价格取自苏宁旗舰店列表与淘宝聚合页，未实测吸油与湿强度
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

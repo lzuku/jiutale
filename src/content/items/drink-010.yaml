@@ -1,0 +1,104 @@
+id: drink-010
+name: 电水壶 N1 1.5L
+brand: 米家
+model: 电水壶 N1 1.5L 1500W
+model_note: 本页只锁米家电水壶 N1（普通烧水款）；米家恒温电热水壶2、恒温电水壶2 Pro、养生壶 N1 与电水壶3 均不入头条。京东选购页未给出产品型号编码，未采集。
+decision_group: kettle
+seo_title: 米家电水壶 N1 1.5L：69 元，1500W 双层防烫
+seo_description: 米家电水壶 N1，1.5L、304 不锈钢内胆、1500W、双层防烫、无缝一体式，普通烧水款无恒温保温。京东参考价 69 元。电水壶横评顺位第 2（产品分 46/75）。
+category: drink
+price_scope: 米家电水壶 N1 1.5L
+test_duration: 30天
+suitable_for: 只想把水烧开、预算百元内、看重双层防烫和自动断电的租房或两口之家。
+unsuitable_for: 需要恒温保温、多段调温，或插座离台面较远（电源线 0.65m）的人。
+pros:
+  - 京东参考价 69 元，1.5L、304 不锈钢内胆、1500W 功率已核实
+  - 双层防烫、无缝一体式内胆，自动断电防干烧
+  - 京东选购页口碑概述提到烧水快、无异味、清洁方便（无评价量）
+cons:
+  - 普通烧水款，无恒温保温，不能按恒温壶使用
+  - 电源线 0.65m 偏短，摆放要靠近插座
+  - 口碑只有京东选购页概述，无好评率与评价数可核
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "美的 MK-SH15Colour102 电水壶 1.5L", price_range: "58.88 元", note: "同为 1.5L、304 内胆、双层防烫、无恒温，京东价低约 10 元，横评顺位第 1" }
+  - { name: "九阳 K15-F626 电水壶 1.5L", price_range: "54.90–89.00 元", note: "同为 1.5L 基础款，淘宝 54.90 元更低但苏宁 89 元，渠道价差大，横评顺位第 3" }
+  - { name: "苏泊尔 SW-15T81A 电水壶 1.5L", price_range: "88.20 元", note: "同为 1.5L、304 内胆、双层隔热，原价更高且功率未核实，横评顺位第 4" }
+aliases: [电水壶, 电热水壶, 烧水壶, 米家电水壶, 小米电水壶, 米家N1]
+countries:
+  - { country: "中国", channel: "京东在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "京东消费决策中心", spec: "米家电水壶 N1 1.5L", scope: headline, price_min: 69, price_max: 69, checked_at: 2026-12-11, note: "2026-12-11 打开京东消费决策中心 2026-11-25 选购文两篇，均列米家 N1 参考价 69 元，页面注明非实时报价、以下单页为准；京东商品页未直读到价格。来源 https://dir.jd.com/guide/jd-geo-guide-mi-jia-heng-wen-dian-shui-hu-v1 与 https://dir.jd.com/guide/jd-geo-guide-xiao-mi-heng-wen-dian-shui-hu-v1" }
+price_gaps:
+  - { spec: "米家电水壶 N1 产品型号编码", note: "京东选购页只写米家 N1，未给出型号编码，未采集" }
+  - { spec: "米家电水壶 N1 京东商品页当前直采价与评价数", note: "京东商品页未直读到价格与评价数，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-12-11
+  score: 58
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "京东参考价 69 元，1.5L、304 内胆、1500W、双层防烫规格完整；高于美的 58.88 元，低于苏泊尔原价 88.20 元，按持平偏上给 21 分"
+    durability:
+      score: 10
+      basis: "无本站实测，仅有公开评价概述可对照，按量表封顶 10 分"
+    repurchase:
+      score: 15
+      basis: "电水壶属耐用品、无定期耗材，复购频率低，与同组九阳同口径给 15 分"
+    evidence:
+      score: 12
+      basis: "京东消费决策中心两篇选购文同为京东一个运营方，口碑概述无评分、好评率与评价量，按单一运营方无数值口碑给 12 分"
+  reasons:
+    - "69 元拿到 1.5L、304 内胆、1500W 与双层防烫，规格已核实"
+    - "无缝一体式内胆，清洁少藏污缝"
+    - "自动断电防干烧，基础烧水够用"
+  caveats:
+    - "无恒温保温，冲奶泡茶要等水凉或另备恒温壶"
+    - "电源线 0.65m 偏短；69 元为非实时参考价"
+updated_at: 2026-12-11
+
+reputation:
+  sources:
+    - platform: "京东消费决策中心"
+      url: "https://dir.jd.com/guide/jd-geo-guide-mi-jia-heng-wen-dian-shui-hu-v1"
+      checked_at: 2026-12-11
+      spec: "米家电水壶 N1 1.5L"
+      sample_basis: "2026-11-25 选购文：参考价 69 元，304 不锈钢、1.5L、1500W、双层防烫、无缝一体式、电源线 0.65m、净重 0.9kg；口碑概述称购后反馈多提到烧水快、无异味、清洁方便，未给出评分、好评率与评价数"
+      stance: pro
+      independence: independent
+      group: "京东"
+      confidence: low
+      key_points:
+        - "参考价 69 元（非实时报价）"
+        - "口碑概述：烧水快、无异味、清洁方便（无评价量）"
+        - "基础烧水款，不能按恒温壶使用"
+      note: "口碑为选购页概述，无数值样本，按低置信记录"
+    - platform: "京东消费决策中心"
+      url: "https://dir.jd.com/guide/jd-geo-guide-xiao-mi-heng-wen-dian-shui-hu-v1"
+      checked_at: 2026-12-11
+      spec: "米家电水壶 N1 1.5L"
+      sample_basis: "2026-11-25 选购文：参考价 69 元，规格未标注恒温保温；口碑概述称反馈多提到烧水快、容量够用、自动断电安心，未给出评分、好评率与评价数"
+      stance: pro
+      independence: same-group
+      group: "京东"
+      confidence: low
+      key_points:
+        - "参考价 69 元，与另一篇京东选购文一致"
+        - "未标注恒温保温"
+      note: "与上一篇同为京东运营方，只算 1 个独立来源"
+  summary:
+    - "京东两篇选购文参考价均为 69 元（2026-12-11 打开核对，非实时报价）"
+    - "1.5L、304 内胆、1500W、双层防烫、无恒温保温，电源线 0.65m"
+    - "口碑概述偏正面但无评分与评价量；独立运营方 1 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-12-11
+review_log:
+  - date: 2026-12-11
+    note: 电水壶横评组新增收录；价格与规格取自京东消费决策中心选购文，未实测烧水、防烫与耐久
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

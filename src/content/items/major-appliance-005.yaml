@@ -4,7 +4,7 @@ brand: 小天鹅
 model: TG10V628AIR 10kg 水魔方
 model_note: 本页只锁 TG10V628AIR 单洗 10 公斤款；带烘干的 TD10V628AIR 与 12 公斤款不入头条。
 seo_title: 小天鹅 TG10V628AIR：1916 元起的 10 公斤滚筒
-seo_description: 小天鹅 TG10V628AIR 10 公斤滚筒洗衣机，水魔方、1 级能效、洗净比 1.28、1200 转、上排水，3 年整机质保。苏宁三个卖家 1916–2089 元，京东自营 10-29 实付 1998.35 元，双 11 页面标到手不高于 1699 元。编辑列为大家电备选（50 分）。
+seo_description: 小天鹅 TG10V628AIR 10 公斤滚筒洗衣机，水魔方、1 级能效、洗净比 1.28、1200 转、上排水，3 年整机质保。苏宁三个卖家 1916–2089 元，京东自营 10-29 实付 1998.35 元，双 11 页面标到手不高于 1699 元。编辑列为大家电备选（48 分）。
 category: major-appliance
 price_scope: TG10V628AIR 10kg 单洗 原色
 test_duration: 30天
@@ -36,16 +36,16 @@ price_gaps:
   - { spec: "公开用户评分", note: "苏宁三个卖家评价数均为 0，未找到同型号可核评分" }
 editor_pick:
   tier: alternative
-  category_rank: 5
-  decided_at: 2026-11-11
-  score: 50
+  category_rank: 4
+  decided_at: 2026-12-11
+  score: 48
   score_breakdown:
     price_value:
       score: 16
       basis: "1916–2089 元的 10 公斤 1 级滚筒处于同档中位，1699 元需凑活动，不按到手价计分"
     durability:
-      score: 12
-      basis: "不锈钢内桶、3 年整机质保来自参数页，本站未实测，按规则给 12 分"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原12分；不锈钢内桶、3 年整机质保来自参数页，本站未实测，按规则给 12 分）"
     repurchase:
       score: 12
       basis: "洗衣机属长周期大家电，八到十年更换，日常需清理滤网与筒自洁"
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "仅苏宁单平台有价"
     - "无评价样本"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -118,3 +118,5 @@ review_log:
     note: 新增收录；价格取自苏宁商品页与什么值得买爆料页，未实测洗净与脱水噪音
   - date: 2026-11-12
     note: 补第二运营方：什么值得买 10-29 记录京东自营同型号实付 1998.35 元，记入头条价；未打开京东单品页复核今日价
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

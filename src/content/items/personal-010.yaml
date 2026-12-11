@@ -3,8 +3,9 @@ name: 声波电动牙刷 HX3216
 brand: 飞利浦
 model: HX3216/01 白色
 model_note: 本页只锁 HX3216/01 单手柄单刷头；HX3216/13 湖蓝、HX3216/31 薄荷绿为配色差异，HX3226 为另一型号。
-seo_title: 飞利浦 HX3216 电动牙刷：149 元起的基础声波款
-seo_description: 飞利浦 Sonicare Elite+ HX3216/01 声波电动牙刷，单一模式、2 分钟计时，京东比价 149 元、官方建议零售价 219 元。适合从手动牙刷过渡。编辑列个护备选（67 分）。
+decision_group: electric-toothbrush
+seo_title: 飞利浦 HX3216 电动牙刷：149 元的基础声波款
+seo_description: 飞利浦 Sonicare Elite+ HX3216/01 声波电动牙刷，单一模式、2 分钟计时、续航约 10 天，京东比价 149 元、官方建议零售价 219 元。电动牙刷横评顺位第 3（产品分 46/75）。
 category: personal
 price_scope: HX3216/01 单手柄 + 1 刷头
 test_duration: 30天
@@ -22,8 +23,9 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "飞利浦 HX3226", price_range: "160.00", note: "淘宝列表 160 元，型号更高一档，与本条不可直接比价" }
-  - { name: "飞利浦 HX3216/31 薄荷绿", price_range: "130.00", note: "苏宁专卖店价格区间 130 元起，为配色差异版本，未入头条" }
+  - { name: "米家扫振电动牙刷 2", price_range: "199 元建议价", note: "扫振加 3 模式、呵护模式约 180 天续航，配置更全，横评顺位第 1" }
+  - { name: "徕芬扫振电动牙刷 SE", price_range: "214 元（转述）", note: "扫振加 App 调档、约 50 天续航，刷头约 9.9 元/支，横评顺位第 2" }
+  - { name: "欧乐B D12 电动牙刷", price_range: "105 元起", note: "旋转小圆头、续航最长约 5 天，价格更低，横评顺位第 4" }
 aliases: [电动牙刷, 声波牙刷, 飞利浦牙刷, 飞利浦电动牙刷, HX3216, 入门电动牙刷]
 countries:
   - { country: "中国", channel: "京东 / 苏宁 / 飞利浦官网在售", as_of: "2026-11" }
@@ -36,16 +38,16 @@ price_gaps:
   - { spec: "刷头更换成本", note: "原装刷头单价未采集，长期成本无法核算" }
 editor_pick:
   tier: alternative
-  category_rank: 7
-  decided_at: 2026-11-11
-  score: 67
+  category_rank: 11
+  decided_at: 2026-12-11
+  score: 61
   score_breakdown:
     price_value:
       score: 20
       basis: "149 元低于官方 219 元建议价，处入门声波款低位，给 20 分"
     durability:
-      score: 16
-      basis: "机身感应充电、无机械按键，官方标称续航 10 天，未拆机，封顶 16 分"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原16分；机身感应充电、无机械按键，官方标称续航 10 天，未拆机，封顶 16 分）"
     repurchase:
       score: 16
       basis: "机身可用数年，刷头每三个月更换，属低频整机复购"
@@ -57,9 +59,9 @@ editor_pick:
     - "单模式 + 2 分钟计时"
     - "官方建议价 219 元可对照"
   caveats:
-    - "京东价来自比价页"
-    - "刷头为持续耗材"
-updated_at: 2026-11-11
+    - "京东价来自比价页，刷头为持续耗材"
+    - "续航约 10 天，弱于同组新机"
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -100,9 +102,13 @@ reputation:
     - "2026-11-12 已检索天猫/1688/苏宁，未找到同配色第三独立来源"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-12
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-11
     note: 新增收录；价格取自官网建议价与 ZOL 比价页，未实测清洁效果与续航
   - date: 2026-11-12
     note: 补第二运营方复核：飞利浦官网 HX3216/01 只给建议零售价 219 元，淘宝 HX3216/HX3226 混列 155 元未锁版本；已检索未找到可确认同型号成交价，维持 C 级
+  - date: 2026-12-11
+    note: 电动牙刷横评组收录，顺位按产品分列组内第 1；耐久 16 分为旧口径，与新机无实测封顶 10 分不一致，本批不改分，顺位含此影响
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "外套是否可拆洗", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 4
-  decided_at: 2026-11-09
-  score: 73
+  category_rank: 8
+  decided_at: 2026-12-11
+  score: 65
   score_breakdown:
     price_value:
       score: 21
       basis: "官网与有品同为 49 元，低于淘宝旗舰店 64.27 元，属记忆绵颈枕中位价"
     durability:
-      score: 18
-      basis: "记忆绵会随压缩与汗水老化，外套可拆与否未标，寿命按 2 年估"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原18分；记忆绵会随压缩与汗水老化，外套可拆与否未标，寿命按 2 年估）"
     repurchase:
       score: 15
       basis: "颈枕属低频更换的出行物件，复购频率低"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "有品配色无货"
     - "外套可拆洗未标"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -110,3 +110,5 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测支撑高度与闷热感
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

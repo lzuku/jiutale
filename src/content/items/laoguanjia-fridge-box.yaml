@@ -36,15 +36,15 @@ price_gaps:
 editor_pick:
   tier: alternative
   category_rank: 3
-  decided_at: 2026-11-09
-  score: 75
+  decided_at: 2026-12-11
+  score: 71
   score_breakdown:
     price_value:
       score: 22
       basis: "14.06 元两盒，折 7.03 元/盒，低于蔬果园 9.09 元/盒"
     durability:
-      score: 14
-      basis: "吸附式除味盒为持续消耗品，饱和后失效，页面未标使用天数"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原14分；吸附式除味盒为持续消耗品，饱和后失效，页面未标使用天数）"
     repurchase:
       score: 22
       basis: "冰箱除味需按月换，属定期补货耗材"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "京东 2.9 元为秒杀价"
     - "使用天数未标"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -96,3 +96,5 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测除味持续天数
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

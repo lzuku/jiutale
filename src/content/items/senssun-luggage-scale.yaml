@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "电池型号与校准方式", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 6
-  decided_at: 2026-11-09
-  score: 69
+  category_rank: 5
+  decided_at: 2026-12-11
+  score: 63
   score_breakdown:
     price_value:
       score: 22
       basis: "39–40 元买到 50kg 量程带卷尺，低于 1688 批发价之外的多数品牌秤"
     durability:
-      score: 16
-      basis: "挂钩与传感器为受力件，页面未标过载保护阈值"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原16分；挂钩与传感器为受力件，页面未标过载保护阈值）"
     repurchase:
       score: 17
       basis: "行李秤属多年使用的小工具，丢失或电池漏液才更换"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "50g 分度偏粗"
     - "无评分数据"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -109,3 +109,5 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测称重误差
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

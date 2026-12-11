@@ -36,15 +36,15 @@ price_gaps:
 editor_pick:
   tier: alternative
   category_rank: 3
-  decided_at: 2026-11-09
-  score: 71
+  decided_at: 2026-12-11
+  score: 69
   score_breakdown:
     price_value:
       score: 22
       basis: "折 0.057–0.066 元/只，低于美丽雅 100 只装的 0.089 元/只"
     durability:
-      score: 12
-      basis: "一次性薄膜，强度只够覆盖碗口，不能承重或反复使用"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原12分；一次性薄膜，强度只够覆盖碗口，不能承重或反复使用）"
     repurchase:
       score: 23
       basis: "厨房高频消耗，一包 300 只用完即补，复购理由最强"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "材质未标"
     - "京东同规格价缺"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -112,3 +112,5 @@ review_log:
     note: 新增收录；价格为公开页面记录，未实测破损率与耐温
   - date: 2026-11-12
     note: 补第二运营方复核：苏宁同款 300 只标价 21.90 元但页面显示无货，只作标价旁证；京东 300 只价仍未显示，等级仍 B
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

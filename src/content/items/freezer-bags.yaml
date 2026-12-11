@@ -107,16 +107,16 @@ countries:
   - { country: "美国", channel: "Walmart.com、Target、Lowe's 在售同系列", as_of: "2026-11" }
 editor_pick:
   tier: alternative
-  category_rank: 3
-  decided_at: 2026-11-06
-  score: 70
+  category_rank: 8
+  decided_at: 2026-12-11
+  score: 64
   score_breakdown:
     price_value:
       score: 14
       basis: "152 只实付 ¥89.37，折 ¥0.59/只；同页 19 只 ¥21.75 折 ¥1.14/只，小包装更贵，但整体仍高于国产平口袋"
     durability:
-      score: 16
-      basis: "沃尔玛侧称冷冻数周不结霜、很少渗漏；劳氏 1 星 34% 反映袋体变薄与开封撕裂，两向证据并存"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原16分；沃尔玛侧称冷冻数周不结霜、很少渗漏；劳氏 1 星 34% 反映袋体变薄与开封撕裂，两向证据并存）"
     repurchase:
       score: 18
       basis: "整箱 152 只属囤货包装，按每周 3–5 只估算可用约半年；单价偏高会压低复购意愿"
@@ -128,7 +128,7 @@ editor_pick:
     - "海外大样本评价与小样本差评同时收录，不粉饰变薄问题"
   caveats:
     - "中文页未标尺寸，152 只对应 Gallon 是靠海外同规格页交叉得出"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 aliases: [保鲜袋, 密封袋, 冷冻袋, 密实袋, 自封袋, 拉链保鲜袋, 保鲜袋大号]
 
@@ -138,3 +138,5 @@ review_log:
     note: 收录完成，价格取比价页记录，口碑取自三个海外零售站，未实测
   - date: 2026-11-12
     note: 补第二运营方复核：京东只见组合装与其他只数，未找到 152 只（4×38）同规格明码；已检索未找到，维持现状
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

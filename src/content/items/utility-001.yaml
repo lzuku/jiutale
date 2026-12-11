@@ -34,16 +34,16 @@ price_gaps:
   - { spec: "TT304 5m 同型号第二运营方", note: "2026-11-12 复核：淘宝只见「3/5 米自锁」泛型号链接 7.00 元与公英制 5m 9.90 元，均未锁 TT304；已检索未找到同型号明码" }
 editor_pick:
   tier: alternative
-  category_rank: 6
-  decided_at: 2026-11-06
-  score: 67
+  category_rank: 4
+  decided_at: 2026-12-11
+  score: 57
   score_breakdown:
     price_value:
       score: 23
       basis: "TT304 5m 16.65 元；同品牌 TT203 5m 12.51 元，价差主要在自锁结构"
     durability:
-      score: 20
-      basis: "钢尺带 + 自锁结构，五金件可长期使用；无本站实测，按结构与品牌售后给中上"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原20分；钢尺带 + 自锁结构，五金件可长期使用；无本站实测，按结构与品牌售后给中上）"
     repurchase:
       score: 12
       basis: "卷尺属低频耐用品，复购周期长，复购分主要看丢失/换新而非耗材"
@@ -57,7 +57,7 @@ editor_pick:
   caveats:
     - "尺带宽度未采集"
     - "无激光功能，高处测量要两个人配合"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -86,3 +86,5 @@ review_log:
     note: 收录完成；价格为公开页面快照，未实测
   - date: 2026-11-12
     note: 补第二运营方复核：淘宝链接只写 3/5 米自锁、未锁 TT304，不能确认同型号；维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

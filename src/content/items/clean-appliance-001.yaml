@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "实测吸力与续航", note: "官方标 5000Pa，续航数值页面未标注，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 3
+  category_rank: 6
   decided_at: 2026-12-11
   score: 55
   score_breakdown:
@@ -121,3 +121,5 @@ review_log:
     note: 补什么值得买值友长测（T4 覆盖：个人样本 1 台），记录 5000Pa/4000Pa 口径矛盾；未找到 T3 评测
   - date: 2026-12-11
     note: 扫拖机器人横评组复评：与科沃斯 N20、MOVA P60 甄选版、石头 P20 横评后顺位第 3，降为备选；小米商城购买页未渲染价格，1089–1099 元沿用 2026-11-10 采集值
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

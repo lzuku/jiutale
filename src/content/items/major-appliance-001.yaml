@@ -36,8 +36,8 @@ price_gaps:
   - { spec: "热水输出率与保温层厚度", note: "官网参数页未列出，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 3
-  decided_at: 2026-11-10
+  category_rank: 2
+  decided_at: 2026-12-11
   score: 55
   score_breakdown:
     price_value:
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "第二平台价未锁子型号"
     - "镁棒要定期换"
-updated_at: 2026-11-10
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -105,3 +105,5 @@ review_log:
     note: 试点补源未果：ZOL 无此型号、京东登录墙、苏宁仅有相近型号；官网 0 评论，未硬凑来源
   - date: 2026-11-12
     note: 补第二运营方复核：京东/淘宝/ZOL 只有 HC3、B5、JX3 等不同子型号；同型号明码仍缺，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

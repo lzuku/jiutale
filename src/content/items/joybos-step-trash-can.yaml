@@ -3,8 +3,9 @@ name: 脚踏式垃圾桶 21.4L
 brand: 佳帮手
 model: 脚踏式垃圾桶 21.4L 手按加脚踏双开盖
 model_note: 本页只锁 21.4L 双开盖款；16.5L 与 12.3L 款不入头条；站内未收录「双桶分类」型号。
+decision_group: trash-can
 seo_title: 佳帮手脚踏垃圾桶 21.4L：49.4 元
-seo_description: 佳帮手 21.4L 脚踏式垃圾桶，手按与脚踏双开盖，京东自营两件 98.8 元折 49.4 元/件。适合厨房大容量单桶、想免弯腰的人，编辑给 66 分。
+seo_description: 佳帮手 21.4L 脚踏式垃圾桶，手按与脚踏双开盖，京东自营两件 98.8 元折 49.4 元/件。适合厨房大容量单桶、想免弯腰的人，垃圾桶同型横评顺位第 5（产品分 39/75）。
 category: waste
 price_scope: 21.4L 双开盖款
 test_duration: 30天
@@ -22,8 +23,8 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "佳帮手 16.5L 脚踏双开盖桶", price_range: "39.9", note: "容量小 4.9L，京东 39.9 元，适合两口之家" }
-  - { name: "EKO 分类垃圾桶 12L+12L", price_range: "197.6 起", note: "真正的双桶分类，1688 两件起订 197.6 元起，价格高四倍" }
+  - { name: "佳帮手 脚踏垃圾桶 10.4L", price_range: "28.9–39.8 元", note: "同型横评第 4（产品分 47/75）；同为落地双开盖，容量约为本条一半，适合卧室与卫生间" }
+  - { name: "佳帮手 厨房壁挂垃圾桶 6.8L", price_range: "27.8 元", note: "同型横评第 1（产品分 51/75）；壁挂款免弯腰但容量只有 6.8L 且需挂点，与本条落地大桶形态不同" }
 aliases: [垃圾桶, 脚踏垃圾桶, 厨房垃圾桶, 大容量垃圾桶, 佳帮手, 双开盖]
 countries:
   - { country: "中国", channel: "京东 / 淘宝在售", as_of: "2026-11" }
@@ -34,16 +35,16 @@ price_gaps:
   - { spec: "桶体尺寸与内桶容量", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 5
-  decided_at: 2026-11-09
-  score: 66
+  category_rank: 6
+  decided_at: 2026-12-11
+  score: 58
   score_breakdown:
     price_value:
       score: 17
       basis: "49.4 元/件买 21.4L 脚踏桶，低于 EKO 双桶 197.6 元，高于 16.5L 款 39.9 元"
     durability:
-      score: 18
-      basis: "脚踏连杆与桶盖缓冲件是损耗点，页面未标材质与承重"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原18分；脚踏连杆与桶盖缓冲件是损耗点，页面未标材质与承重）"
     repurchase:
       score: 12
       basis: "垃圾桶属多年使用，复购频率低"
@@ -57,7 +58,7 @@ editor_pick:
   caveats:
     - "两件装折价"
     - "不是双桶分类"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -104,9 +105,13 @@ reputation:
     - "单买价与桶体尺寸未采集"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-12
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测脚踏寿命与密封
   - date: 2026-11-12
     note: 补第二运营方复核：淘宝 13.8–25.9 元为通用款，未锁 21.4L 与双开盖结构；已检索未找到同规格，维持 C 级
+  - date: 2026-12-11
+    note: 纳入垃圾桶同型横评组（5 件），按产品分排顺位，comparisons 改指同组对手；壁挂与落地形态差异已在对照中注明
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

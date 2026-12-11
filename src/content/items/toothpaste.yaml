@@ -35,8 +35,8 @@ price_gaps:
 
 editor_pick:
   tier: alternative
-  category_rank: 9
-  decided_at: 2026-11-04
+  category_rank: 13
+  decided_at: 2026-12-11
   score: 65
   score_breakdown:
     price_value:
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "三条价格全部来自转述页，非商品页直采"
     - "部分款膏体偏稀"
-updated_at: 2026-11-05
+updated_at: 2026-12-11
 
 aliases: [牙膏, 洁齿, toothpaste]
 
@@ -122,3 +122,5 @@ review_log:
     note: 收录完成，未实测
   - date: 2026-11-12
     note: 补淘宝同规格价：多效护理 120g 单支 12.80 元、400+人付款，标题锁规格；第三方店非旗舰店，仅作第二运营方价格，未改分数
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

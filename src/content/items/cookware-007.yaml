@@ -4,7 +4,7 @@ brand: 苏泊尔
 model: 火红点聚油 26cm 有钛不粘
 model_note: 本页只锁 26cm 有钛不粘火红点款；28cm、铸铁无涂层版与陶瓷不粘版不入头条。
 seo_title: 苏泊尔火红点 26cm 煎锅：118 元的日常不粘锅
-seo_description: 苏泊尔火红点聚油煎锅 26cm，有钛不粘涂层、电磁炉燃气灶通用，京东约 118.30 元（需 PLUS）。适合 1–3 人煎蛋煎牛排。编辑列餐厨具备选（71 分）。
+seo_description: 苏泊尔火红点聚油煎锅 26cm，有钛不粘涂层、电磁炉燃气灶通用，京东约 118.30 元（需 PLUS）。适合 1–3 人煎蛋煎牛排。编辑列餐厨具备选（64 分）。
 category: cookware
 price_scope: 26cm 有钛不粘 火红点
 test_duration: 30天
@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "涂层耐磨实测", note: "未见同型号第三方涂层耐磨测试，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 5
-  decided_at: 2026-11-11
-  score: 71
+  category_rank: 2
+  decided_at: 2026-12-11
+  score: 64
   score_breakdown:
     price_value:
       score: 20
       basis: "118 元的 26cm 有钛不粘处同档中低位，低于陶瓷版 183 元，给 20 分"
     durability:
-      score: 17
-      basis: "铝合金基材加不粘涂层，涂层为消耗层，按规则给 17 分"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原17分；铝合金基材加不粘涂层，涂层为消耗层，按规则给 17 分）"
     repurchase:
       score: 20
       basis: "不粘锅一到两年换一次，属中等复购频率，给 20 分"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "需 PLUS 才有 118 元"
     - "同口径版本多，易买错"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -103,3 +103,7 @@ review_log:
     note: 新增收录；价格取自慢慢买京东比价页，未实测不粘效果与涂层寿命
   - date: 2026-11-12
     note: 补第二运营方复核：淘宝 154 元与 229 元链接均未锁 26cm 炒锅（一为泛型号、一为煎锅）；已检索未找到同规格，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
+  - date: 2026-12-11
+    note: 品类首选口径修正（决策组优先）：本条降为备选，category_rank 1→2

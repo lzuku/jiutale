@@ -36,15 +36,15 @@ price_gaps:
 editor_pick:
   tier: alternative
   category_rank: 5
-  decided_at: 2026-11-06
-  score: 66
+  decided_at: 2026-12-11
+  score: 62
   score_breakdown:
     price_value:
       score: 21
       basis: "40 只 9.99 元，单只约 0.25 元；比同品牌 60 只 49.90 元的单只价低"
     durability:
-      score: 14
-      basis: "一次性 PE 袋，袋体偏薄；装带骨食材易扎破，按厚度给中位"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原14分；一次性 PE 袋，袋体偏薄；装带骨食材易扎破，按厚度给中位）"
     repurchase:
       score: 20
       basis: "分装袋属高频复购，40 只组合用量适中，复购周期短"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "袋体偏薄，装带骨肉类容易扎破"
     - "各尺寸只数未采集"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -86,3 +86,5 @@ review_log:
     note: 收录完成；价格为公开页面快照，未实测
   - date: 2026-11-12
     note: 补第二运营方复核：只找到「大中号 40 只」与点断式保鲜袋，无「大中小 40 只」同规格；已检索未找到，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

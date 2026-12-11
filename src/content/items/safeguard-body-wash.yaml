@@ -36,8 +36,8 @@ price_gaps:
   - { spec: "成分表与 pH", note: "商品页未列出完整成分，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 11
-  decided_at: 2026-11-10
+  category_rank: 4
+  decided_at: 2026-12-11
   score: 62
   score_breakdown:
     price_value:
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "含香精，敏感肌需先试"
     - "无公开评分"
-updated_at: 2026-11-10
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -96,3 +96,5 @@ last_reviewed_at: 2026-11-10
 review_log:
   - date: 2026-11-10
     note: 新增收录；价格为两平台商品页快照，未实测清洁力与肤感
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

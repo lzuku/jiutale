@@ -37,17 +37,17 @@ price_gaps:
   - { spec: "JNL-502 350ml / 600ml", note: "同系列其它容量未采集价格" }
 
 editor_pick:
-  tier: primary
-  category_rank: 1
-  decided_at: 2026-11-06
-  score: 78
+  tier: alternative
+  category_rank: 10
+  decided_at: 2026-12-11
+  score: 68
   score_breakdown:
     price_value:
       score: 18
       basis: "同规格 500ml 头条 98–139 元；天猫国际 69 元为跨境价不入头条；容量与价格匹配，但高于象印淘宝 90–115 元"
     durability:
-      score: 20
-      basis: "304 不锈钢内胆为官网标注；京东优评「做工精致」14；苏宁 8,428 条评价好评 8,397 条；无本站实测与跌落记录"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原20分；304 不锈钢内胆为官网标注；京东优评「做工精致」14；苏宁 8,428 条评价好评 8,397 条；无本站实测与跌落记录）"
     repurchase:
       score: 18
       basis: "耐用品，复购周期长；杯盖密封圈属可损件但官方配件价未采集；无公开复购率数据"
@@ -141,3 +141,5 @@ review_log:
     note: 补京东优评与 Tokopedia 商品页 url；Tokopedia 4.9/5、132 评分复核一致
   - date: 2026-12-11
     note: 价格复核：2026-12-11 复核未取到当前价，沿用旧采集（苏宁 139 元、京东百亿补贴 98 元）；什么值得买百科全网比价旁证京东多店 83.93–139 元、天猫精选 87.4 元起，店铺与券口径未锁定，不入头条
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

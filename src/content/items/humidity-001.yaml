@@ -36,15 +36,15 @@ price_gaps:
 editor_pick:
   tier: alternative
   category_rank: 4
-  decided_at: 2026-11-06
-  score: 68
+  decided_at: 2026-12-11
+  score: 63
   score_breakdown:
     price_value:
       score: 22
       basis: "230g×3 盒 12.90 元，单盒约 4.3 元；9 盒装 32.85 元折算单盒更低"
     durability:
-      score: 15
-      basis: "一次性吸湿盒，吸满即弃；无耐久结构，按盒体厚度与可视积水设计给中位"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原15分；一次性吸湿盒，吸满即弃；无耐久结构，按盒体厚度与可视积水设计给中位）"
     repurchase:
       score: 20
       basis: "回南天、梅雨季集中复购；单盒覆盖体积有限，大柜需要多盒"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "吸满即弃，属一次性耗材"
     - "适配体积未采集"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -84,3 +84,5 @@ reputation:
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

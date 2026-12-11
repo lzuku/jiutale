@@ -3,6 +3,9 @@ name: 电水壶 1.5L 双层防烫
 brand: 美的
 model: MK-SH15Colour102 1.5L 白色
 model_note: 本页只锁 MK-SH15Colour102 1.5L；SH15X301 恒温款、SH15X301-PR 多段控温款和 1.7L 款均不入头条。
+decision_group: kettle
+seo_title: 美的 MK-SH15Colour102 电水壶 1.5L：58.88 元横评第 1
+seo_description: 美的 MK-SH15Colour102 电水壶，1.5L、304 不锈钢内胆、双层防烫，无恒温。京东 58.88 元、淘宝 58.90 元。电水壶横评顺位第 1（产品分 46/75），按决策组优先列为饮水品类暂定首选。
 category: drink
 price_scope: MK-SH15Colour102 1.5L
 test_duration: 30天
@@ -20,8 +23,9 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "美的 SH15X301 恒温款 1.5L", price_range: "63.90-74.90", note: "淘宝列表页两家店直显；带保温一体，型号不同，不入头条" }
-  - { name: "美的 1.7L 电水壶", price_range: "未采集", note: "容量不同，未采到同系列公开价，只作方向对照" }
+  - { name: "米家电水壶 N1 1.5L", price_range: "69 元", note: "同为 1.5L、304 内胆、双层防烫、无恒温，1500W 已核实，京东参考价高约 10 元，横评顺位第 2" }
+  - { name: "九阳 K15-F626 电水壶 1.5L", price_range: "54.90–89.00 元", note: "同为 1.5L 基础款，淘宝 54.90 元更低但苏宁 89 元，渠道价差大，横评顺位第 3" }
+  - { name: "苏泊尔 SW-15T81A 电水壶 1.5L", price_range: "88.20 元", note: "同为 1.5L、304 内胆、双层隔热，原价更高且功率未核实，横评顺位第 4" }
 aliases: [电水壶, 电热水壶, 烧水壶, 美的电水壶, 304不锈钢电水壶]
 countries:
   - { country: "中国", channel: "京东 / 淘宝 / 美的商城在售", as_of: "2026-11" }
@@ -32,17 +36,17 @@ price_gaps:
   - { spec: "MK-SH15Colour102 美的商城会员价", note: "页面价格显示不完整，未采集" }
   - { spec: "MK-SH15Colour102 额定功率", note: "检索结果未给出该型号功率，未采集" }
 editor_pick:
-  tier: alternative
-  category_rank: 3
-  decided_at: 2026-11-06
-  score: 71
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-12-11
+  score: 64
   score_breakdown:
     price_value:
       score: 24
       basis: "58.88 元、券后 53.88 元；同品牌恒温款 63.90 元起，本款是不带恒温的低价选择"
     durability:
-      score: 17
-      basis: "304 内胆与双层防烫为官方参数；无本站实测与拆机记录，按结构与品牌售后给中位"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原17分；304 内胆与双层防烫为官方参数；无本站实测与拆机记录，按结构与品牌售后给中位）"
     repurchase:
       score: 12
       basis: "电水壶属耐用品，复购周期长；滤网/密封件是否可购未采集"
@@ -56,7 +60,7 @@ editor_pick:
   caveats:
     - "没有恒温功能"
     - "低价依赖券与补贴，日常价会更高"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -103,7 +107,13 @@ reputation:
     - "京东 99% 好评率为第三方页转述，评价总数不可见"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-06
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 纳入电水壶横评组（kettle），与米家 N1、九阳 K15-F626、苏泊尔 SW-15T81A 同组横评，产品分 53/75 为组内第 1；饮水品类暂定首选仍为碧然德滤水壶，本条保持备选，category_rank 由 3 调为 2；未改价格与评分
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
+  - date: 2026-12-11
+    note: 品类首选口径修正（决策组优先）：本条升为品类暂定首选，category_rank 4→1

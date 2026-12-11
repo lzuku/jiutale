@@ -4,7 +4,7 @@ brand: 花仙子
 model: 防蛀防霉片剂 薰衣草香 158g
 model_note: 本页只锁 158g 薰衣草独立包装款；100g×3 袋、200g 与 400g 密封装均不入头条。
 seo_title: 花仙子防蛀防霉片 158g：衣柜薰衣草香
-seo_description: 花仙子防蛀防霉片剂 158g 薰衣草香，独立包装，放衣柜鞋柜替代樟脑丸。淘宝 14 元、4.9 分；防霉防蛀为品牌官方宣称，本站未实测，编辑列为除湿除味备选（64 分）。
+seo_description: 花仙子防蛀防霉片剂 158g 薰衣草香，独立包装，放衣柜鞋柜替代樟脑丸。淘宝 14 元、4.9 分；防霉防蛀为品牌官方宣称，本站未实测，编辑列为除湿除味备选（62 分）。
 category: humidity
 price_scope: 158g 薰衣草香
 test_duration: 30天
@@ -36,16 +36,16 @@ price_gaps:
   - { spec: "有效成分与含量", note: "未采集，需看包装背标" }
 editor_pick:
   tier: alternative
-  category_rank: 6
-  decided_at: 2026-11-06
-  score: 64
+  category_rank: 5
+  decided_at: 2026-12-11
+  score: 62
   score_breakdown:
     price_value:
       score: 22
       basis: "14 元 158g，单价低；100g 批发 11.9 元折算并不更便宜"
     durability:
-      score: 12
-      basis: "挥发型片剂，有效期与衣柜体积匹配度未实测"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原12分；挥发型片剂，有效期与衣柜体积匹配度未实测）"
     repurchase:
       score: 18
       basis: "换季补片属年度复购，频率低于除湿袋"
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "防霉防蛀为品牌官方宣称，本站未实测"
     - "成分未采集，婴幼儿家庭先核对"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -112,3 +112,5 @@ review_log:
     note: 收录完成；价格为公开页面快照，功效未实测
   - date: 2026-11-12
     note: 补第二运营方复核：京东有同款 158g 但价格未渲染，淘宝 158g 59.9 元疑似多件装；已检索未找到可核同规格第二运营方，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

@@ -35,15 +35,15 @@ price_gaps:
 editor_pick:
   tier: primary
   category_rank: 1
-  decided_at: 2026-11-06
-  score: 73
+  decided_at: 2026-12-11
+  score: 68
   score_breakdown:
     price_value:
       score: 23
       basis: "补贴价 16.3 元、淘宝最低 10 元；同型号常规价 20 元，1.1L 容量下价格低"
     durability:
-      score: 15
-      basis: "塑料盒体属耐用品，但密封圈与扣件寿命未采集；本站未实测"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原15分；塑料盒体属耐用品，但密封圈与扣件寿命未采集；本站未实测）"
     repurchase:
       score: 17
       basis: "带饭与分装属高频场景，可补购同系列不同容量；单只复购周期中等"
@@ -97,3 +97,7 @@ review_log:
     note: 收录完成；价格为公开页面快照，未实测
   - date: 2026-12-11
     note: 2026-12-11 复核未取到当前价，沿用旧采集（京东HPL815D搜索/品牌页未直读到价格，识货/什么值得买未见同规格当前明码）；headline仍为10–20.8元
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
+  - date: 2026-12-11
+    note: 品类首选口径修正（决策组优先）：本条升为品类暂定首选，category_rank 5→1

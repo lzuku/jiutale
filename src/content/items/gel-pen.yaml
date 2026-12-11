@@ -28,8 +28,8 @@ price_gaps:
 
 editor_pick:
   tier: alternative
-  category_rank: 4
-  decided_at: 2026-11-04
+  category_rank: 6
+  decided_at: 2026-12-11
   score: 70
   score_breakdown:
     price_value:
@@ -50,7 +50,7 @@ editor_pick:
     - "京东主力款页面显示 200 万条评价"
   caveats:
     - "有评测指出部分纸面偏滑、偶发出墨过猛"
-updated_at: 2026-11-05
+updated_at: 2026-12-11
 
 aliases: [中性笔, 签字笔, 水笔, gel pen]
 
@@ -123,3 +123,5 @@ review_log:
     note: 收录完成，未实测
   - date: 2026-11-12
     note: 补第二运营方复核：京东 K35 为 K3507 十二支整盒装，与本页单支价不同规格；已检索未找到单支同规格第二运营方，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

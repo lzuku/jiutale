@@ -3,9 +3,10 @@ name: 5L 可视空气炸锅
 brand: 美的
 model: MF-KZC5089 5L 触控空气炸锅 1550W
 model_note: 本页只锁 KZC5089 5L 触控款；同品牌 KZE5089 双旋钮款与 5.5L 传闻规格不入头条。
-seo_title: 美的 KZC5089 空气炸锅 5L：209 元
-seo_description: 美的 MF-KZC5089 空气炸锅，5L、1550W、可视炸窗、三档风力。美的商城 209 元（旧采集）、苏宁自营 248 元。适合 3–5 人家庭，编辑列为小家电首选（77 分）。
+seo_title: 美的 KZC5089 空气炸锅 5L：209–248 元，横评第 2
+seo_description: 美的 MF-KZC5089 空气炸锅，5L、1550W、可视炸窗、三档风力。美的商城 209 元（旧采集）、苏宁自营 248 元。空气炸锅横评顺位第 2（产品分 45/75），编辑列为小家电备选。
 category: appliance
+decision_group: air-fryer
 price_scope: KZC5089 5L 触控款
 test_duration: 30天
 suitable_for: 3–5 人家庭，想少油做薯条、鸡翅、复热的人。
@@ -22,8 +23,9 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "美的 MF-KZE5089 5L 双旋钮", price_range: "179", note: "同为 5L，旋钮款便宜 30 元，没有可视窗" }
-  - { name: "九阳 KL45-VF501 4.5L 1400W", price_range: "130", note: "容量小 0.5L，京东 130 元，适合 2–3 人" }
+  - { name: "小熊 QZG-H15U8 空气炸锅 5L", price_range: "189 元", note: "同为 5L 可视款，双旋钮无预设菜单，京东参考价更低，横评顺位第 1" }
+  - { name: "九阳 KL45-VF531 空气炸锅 4.5L", price_range: "299 元上下", note: "容量小 0.5L，顶部触控加六个预设菜单，价格更高，横评顺位第 3" }
+  - { name: "飞利浦 HD9252/51 空气炸锅 4.1L", price_range: "大促约 299 元", note: "容量小 0.9L、无可视窗口，1400W 触控，横评顺位第 4" }
 aliases: [空气炸锅, 炸锅, 美的空气炸锅, 5L炸锅, 可视炸锅, 无油锅]
 countries:
   - { country: "中国", channel: "美的商城 / 苏宁 / 京东在售", as_of: "2026-11" }
@@ -34,17 +36,17 @@ price_gaps:
   - { spec: "额定容量实测与炸篮涂层", note: "页面未标涂层类型，未采集" }
   - { spec: "噪音值", note: "未采集" }
 editor_pick:
-  tier: primary
-  category_rank: 1
-  decided_at: 2026-11-09
-  score: 77
+  tier: alternative
+  category_rank: 6
+  decided_at: 2026-12-11
+  score: 69
   score_breakdown:
     price_value:
       score: 19
       basis: "209–256 元买 5L 可视款，比同容量旋钮款贵 30 元，低于多数进口品牌"
     durability:
-      score: 18
-      basis: "1550W 加热管加风扇结构成熟，炸篮涂层与清洗方式决定寿命，涂层未标"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原18分；1550W 加热管加风扇结构成熟，炸篮涂层与清洗方式决定寿命，涂层未标）"
     repurchase:
       score: 16
       basis: "空气炸锅属 3–5 年使用的厨房电器，复购频率低"
@@ -99,3 +101,7 @@ review_log:
     note: 新增收录；价格为公开页面记录，未实测温控与噪音
   - date: 2026-12-11
     note: 价格复核：苏宁商品页商家列表直采苏宁自营 248 元（旧 256.2 元，同页专营店 229 元）；美的商城页未渲染价格，209 元沿用旧采集；头条区间 209–256.2 元更新为 209–248 元
+  - date: 2026-12-11
+    note: 纳入空气炸锅横评组（air-fryer），与小熊 QZG-H15U8、九阳 KL45-VF531、飞利浦 HD9252/51 同组横评，产品分 53/75 为组内第 1，保持小家电暂定首选与 category_rank 1；未改价格与评分（durability 18 分为旧口径，与新机无实测封顶 10 分不一致，待统一量表时处理）
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

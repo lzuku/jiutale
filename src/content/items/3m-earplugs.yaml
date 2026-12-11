@@ -4,7 +4,7 @@ brand: 3M
 model: 1100 子弹型泡棉耳塞 10 副/袋
 model_note: 本页只锁 1100 无绳子弹型 10 副装；1110 带线款与 1270 树型款不作同款比价。
 seo_title: 3M 1100 耳塞：10 副 8.4 元
-seo_description: 3M 1100 子弹型泡棉耳塞 10 副装，官网标 NRR 29dB、GB SNR 34dB。京东 8.4 元、苏宁 12 元，京东优评 98% 好评。适合旅行睡眠与宿舍降噪，编辑列为出行用品备选（76 分）。
+seo_description: 3M 1100 子弹型泡棉耳塞 10 副装，官网标 NRR 29dB、GB SNR 34dB。京东 8.4 元、苏宁 12 元，京东优评 98% 好评。适合旅行睡眠与宿舍降噪，编辑列为出行用品备选（71 分）。
 category: travel
 price_scope: 1100 款 10 副装
 test_duration: 30天
@@ -36,15 +36,15 @@ price_gaps:
 editor_pick:
   tier: alternative
   category_rank: 2
-  decided_at: 2026-11-09
-  score: 76
+  decided_at: 2026-12-11
+  score: 71
   score_breakdown:
     price_value:
       score: 25
       basis: "10 副 8.4 元，单副不足 1 元；同类泡棉耳塞多在 1–2 元一副"
     durability:
-      score: 15
-      basis: "泡棉属消耗品，官方定位随弃型，连用 2–3 次隔音衰减"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原15分；泡棉属消耗品，官方定位随弃型，连用 2–3 次隔音衰减）"
     repurchase:
       score: 20
       basis: "旅行与宿舍高频消耗，单价低，用完即补，复购路径短"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "泡棉会衰减"
     - "不防水"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -110,3 +110,7 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面与比价记录，未实测降噪与佩戴胀感
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
+  - date: 2026-12-11
+    note: 品类首选口径修正（决策组优先）：本条降为备选，category_rank 1→2

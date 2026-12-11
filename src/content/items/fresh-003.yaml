@@ -34,16 +34,16 @@ price_gaps:
   - { spec: "30cm 单卷净重", note: "检索结果未给出，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 4
-  decided_at: 2026-11-06
-  score: 70
+  category_rank: 2
+  decided_at: 2026-12-11
+  score: 68
   score_breakdown:
     price_value:
       score: 24
       basis: "单卷 7.9 元；整箱 30 卷 151.88 元，折算单卷约 5.06 元，囤货更省"
     durability:
-      score: 12
-      basis: "一次性耗材，按卷消耗；厚度与韧性只有买家印象，本站未实测"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原12分；一次性耗材，按卷消耗；厚度与韧性只有买家印象，本站未实测）"
     repurchase:
       score: 24
       basis: "保鲜膜属高频复购，单卷先用、整箱复购的路径清晰"
@@ -57,7 +57,7 @@ editor_pick:
   caveats:
     - "京东好评对应的不是单卷规格"
     - "当当 47 元规格未写清，未并入价格"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -99,3 +99,7 @@ review_log:
     note: 收录完成；价格为公开页面快照，未实测
   - date: 2026-11-12
     note: 补第二运营方复核：苏宁在售为 M100E-N（30 米经济装）17.66 元，型号后缀不同；已检索未找到 M100E 同型号第二平台，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
+  - date: 2026-12-11
+    note: 品类首选口径修正（决策组优先）：本条降为备选，category_rank 1→2

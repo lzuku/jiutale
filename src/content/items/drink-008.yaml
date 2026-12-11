@@ -4,7 +4,7 @@ brand: 富光
 model: WFZ6042-2500 黑色
 model_note: 本页只锁 2.5L 气压式；3L、1.5L 桌面款与玻璃内胆暖壶不入头条。
 seo_title: 富光 WFZ6042 保温壶 2.5L：137 元的按压款
-seo_description: 富光 WFZ6042-2500 气压式保温壶 2.5L，按压出水、免提倾倒。京东约 137 元、天猫 111 元，1688 一件起订 85 元，官网 1.5L 款零售 140 元可对照。编辑列饮水备选（69 分）。
+seo_description: 富光 WFZ6042-2500 气压式保温壶 2.5L，按压出水、免提倾倒。京东约 137 元、天猫 111 元，1688 一件起订 85 元，官网 1.5L 款零售 140 元可对照。编辑列饮水备选（61 分）。
 category: drink
 price_scope: 2.5L 气压式
 test_duration: 30天
@@ -37,16 +37,16 @@ price_gaps:
   - { spec: "保温时长实测", note: "未见同型号第三方 6/12/24 小时水温实测，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 6
-  decided_at: 2026-11-11
-  score: 69
+  category_rank: 4
+  decided_at: 2026-12-11
+  score: 61
   score_breakdown:
     price_value:
       score: 19
       basis: "137 元处 2.5L 气压壶中位，1688 85 元说明有下探空间，给 19 分"
     durability:
-      score: 18
-      basis: "不锈钢内胆加气压泵，泵体为易损件，无拆解数据，给 18 分"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原18分；不锈钢内胆加气压泵，泵体为易损件，无拆解数据，给 18 分）"
     repurchase:
       score: 18
       basis: "壶体可用三到五年，密封圈与泵体可能中途更换，属中低频复购"
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "渠道价差大"
     - "无保温时长实测"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -117,3 +117,5 @@ review_log:
     note: 新增收录；价格取自什么值得买与 1688 列表页，未实测保温时长
   - date: 2026-11-12
     note: 补第二运营方：识货同型号页标天猫 111 元、京东 140 元，记入头条价；未打开天猫单品页复核
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

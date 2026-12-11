@@ -37,16 +37,16 @@ price_gaps:
 
 editor_pick:
   tier: alternative
-  category_rank: 2
-  decided_at: 2026-11-06
-  score: 70
+  category_rank: 8
+  decided_at: 2026-12-11
+  score: 62
   score_breakdown:
     price_value:
       score: 18
       basis: "同规格 42 片装 94.05 元（2026-10-06）；按耗材 0.56 元/片折算，42 片约 23.5 元，拖把本体约 70 元，高于可水洗平板拖 49.9 元"
     durability:
-      score: 18
-      basis: "无本站实测；京东优评品类聚合里「结实耐用」78、「做工精湛」69；一次性纸属消耗件，主机耐久缺批次对照"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原18分；无本站实测；京东优评品类聚合里「结实耐用」78、「做工精湛」69；一次性纸属消耗件，主机耐久缺批次对照）"
     repurchase:
       score: 14
       basis: "复购主要发生在除尘纸上（16.9 元/30 片）；主机换新周期与复购率无公开数据，只按耗材属性给中位"
@@ -60,7 +60,7 @@ editor_pick:
   caveats:
     - "苏宁同款 0 评价，第三条口碑来源缺样本"
     - "耗材单价只采到 2024 年记录，长期成本需按当时价重算"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -135,3 +135,5 @@ review_log:
     note: 收录完成；价格、口碑、耗材价均来自公开页面，未实测
   - date: 2026-11-12
     note: 已检索未找到同规格：苏宁暂无报价，天猫 3M 旗舰店 96.50/115 元未锁 X4 与 42 片；1688 84 元属批发只作旁证，维持 B 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

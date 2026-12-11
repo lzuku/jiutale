@@ -32,8 +32,8 @@ price_gaps:
 
 editor_pick:
   tier: alternative
-  category_rank: 8
-  decided_at: 2026-11-04
+  category_rank: 5
+  decided_at: 2026-12-11
   score: 65
   score_breakdown:
     price_value:
@@ -55,7 +55,7 @@ editor_pick:
   caveats:
     - "版本复杂（日版380ml、台版/泰国产500ml），价差与气味差异需注意区分"
     - "重垢需配合擦拭"
-updated_at: 2026-11-05
+updated_at: 2026-12-11
 
 aliases: [浴室清洁剂, 泡沫清洁剂, 浴室去垢, bathroom cleaner]
 
@@ -136,3 +136,5 @@ last_reviewed_at: 2026-11-04
 review_log:
   - date: 2026-11-04
     note: 收录完成，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

@@ -31,8 +31,8 @@ price_gaps:
 
 editor_pick:
   tier: alternative
-  category_rank: 3
-  decided_at: 2026-11-04
+  category_rank: 4
+  decided_at: 2026-12-11
   score: 70
   score_breakdown:
     price_value:
@@ -53,7 +53,7 @@ editor_pick:
     - "塔吉特 4.7/5、653 条评价，多源口碑一致"
   caveats:
     - "市面办公版与工业版并存、价差大，低价件需防假货"
-updated_at: 2026-11-05
+updated_at: 2026-12-11
 
 aliases: [胶带, 透明胶, 封箱胶, tape]
 
@@ -120,3 +120,5 @@ last_reviewed_at: 2026-11-04
 review_log:
   - date: 2026-11-04
     note: 收录完成，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

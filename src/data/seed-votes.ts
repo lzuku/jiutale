@@ -59,7 +59,6 @@ export const seedVotes: SeedVotePlan[] = [
   { slug: 'drink-004', up: 27, down: 11, skip: 2 }, // 71.1%
   // 工具与用电
   { slug: 'utility-001', up: 30, down: 3, skip: 2 }, // 90.9%
-  { slug: 'utility-002', up: 76, down: 13, skip: 5 }, // 85.4%
   // v36 第 1 批
   { slug: 'waste-002', up: 39, down: 9, skip: 3 }, // 81.3%，壁挂免弯腰
   { slug: 'waste-003', up: 25, down: 8, skip: 2 }, // 75.8%，桌面小桶
@@ -148,6 +147,17 @@ export const seedVotes: SeedVotePlan[] = [
   { slug: 'clean-appliance-007', up: 0, down: 0, skip: 0 }, // 科沃斯 N20
   { slug: 'clean-appliance-008', up: 0, down: 0, skip: 0 }, // MOVA P60 甄选版
   { slug: 'clean-appliance-009', up: 0, down: 0, skip: 0 }, // 石头 P20 水箱版
+  { slug: 'drink-009', up: 0, down: 0, skip: 0 }, // 苏泊尔 SW-15T81A
+  { slug: 'drink-010', up: 0, down: 0, skip: 0 }, // 米家电水壶 N1
+  { slug: 'appliance-007', up: 0, down: 0, skip: 0 }, // 小熊 QZG-H15U8
+  { slug: 'appliance-008', up: 0, down: 0, skip: 0 }, // 九阳 KL45-VF531
+  { slug: 'appliance-009', up: 0, down: 0, skip: 0 }, // 飞利浦 HD9252/51
+  { slug: 'personal-012', up: 0, down: 0, skip: 0 }, // 米家扫振电动牙刷 2
+  { slug: 'personal-013', up: 0, down: 0, skip: 0 }, // 徕芬扫振电动牙刷 SE
+  { slug: 'personal-014', up: 0, down: 0, skip: 0 }, // 欧乐B D12
+  { slug: 'appliance-010', up: 0, down: 0, skip: 0 }, // 苏泊尔 SF30FC0187
+  { slug: 'appliance-011', up: 0, down: 0, skip: 0 }, // 米家电饭煲 N1
+  { slug: 'appliance-012', up: 0, down: 0, skip: 0 }, // 九阳 F-30F335L
   { slug: 'lighting-003', up: 31, down: 10, skip: 3 }, // 75.6%，护眼台灯
   { slug: 'lighting-004', up: 26, down: 11, skip: 2 }, // 70.3%，感应夜灯
   { slug: 'lighting-005', up: 23, down: 10, skip: 2 }, // 69.7%，LED 球泡

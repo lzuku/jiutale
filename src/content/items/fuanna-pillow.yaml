@@ -4,7 +4,7 @@ brand: 富安娜
 model: 恬心系列 全棉纤维枕 74×48×15cm 单个装
 model_note: 本页只锁 74×48cm 单个装；对枕、乳胶枕与护颈定型枕均不入头条。
 seo_title: 富安娜纤维枕 74×48：30 元档标准枕
-seo_description: 富安娜恬心系列全棉纤维枕，74×48cm、约 650g 中空纤维填充。京东低点 29.92 元、常卖 40.8 元，京东优评同规格 97% 好评度。适合要低价标准纤维枕的成人，编辑列为家纺布艺备选（74 分）。
+seo_description: 富安娜恬心系列全棉纤维枕，74×48cm、约 650g 中空纤维填充。京东低点 29.92 元、常卖 40.8 元，京东优评同规格 97% 好评度。适合要低价标准纤维枕的成人，编辑列为家纺布艺备选（70 分）。
 category: textiles
 price_scope: 74×48cm 单个装
 test_duration: 30天
@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "74×48cm 单个装同规格第二运营方", note: "2026-11-12 复核：苏宁自营同规格（恬心枕 74×48 单个）页面显示暂时缺货且无报价；淘宝为决明子等其他型号；已检索未找到同规格第二运营方" }
 editor_pick:
   tier: alternative
-  category_rank: 4
-  decided_at: 2026-11-09
-  score: 74
+  category_rank: 3
+  decided_at: 2026-12-11
+  score: 70
   score_breakdown:
     price_value:
       score: 23
       basis: "30 元档买到 74×48cm 全棉面料纤维枕，低于水星三防款 79 元"
     durability:
-      score: 14
-      basis: "中空纤维填充，长期受压易塌，页面未标回弹等级"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原14分；中空纤维填充，长期受压易塌，页面未标回弹等级）"
     repurchase:
       score: 17
       basis: "枕芯一般 1–2 年更换，单个装降低试错成本"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "高度标注 15cm 与 17cm 不一"
     - "低价为 30 天低点"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -97,3 +97,5 @@ review_log:
     note: 新增收录；价格与好评度为公开页面记录，未实测回弹与塌陷
   - date: 2026-11-12
     note: 补第二运营方复核：苏宁同规格页暂缺货无报价，淘宝为其他型号；已检索未找到同规格，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

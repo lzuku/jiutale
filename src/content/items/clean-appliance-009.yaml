@@ -35,7 +35,7 @@ price_gaps:
   - { spec: "京东自营国补后到手价与评价数", note: "京东商品页未直采到，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 4
+  category_rank: 9
   decided_at: 2026-12-11
   score: 44
   score_breakdown:
@@ -103,3 +103,5 @@ last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-12-11
     note: 扫拖机器人横评组新增收录（加预算参照）；价格取自什么值得买百科报价，未实测避障与洗拖效果
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

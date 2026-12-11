@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "京东单瓶价", note: "只见到 3 瓶装，单瓶未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 5
-  decided_at: 2026-11-09
-  score: 69
+  category_rank: 2
+  decided_at: 2026-12-11
+  score: 64
   score_breakdown:
     price_value:
       score: 21
       basis: "1688 15.2 元与淘宝 29.9 元差距大，按 1688 价属同容量低价"
     durability:
-      score: 15
-      basis: "液体清洁剂按次消耗，单瓶 500g 约擦 8–10 面窗"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原15分；液体清洁剂按次消耗，单瓶 500g 约擦 8–10 面窗）"
     repurchase:
       score: 21
       basis: "擦窗与镜面属周期性家务，用完即补，复购路径清楚"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "成分未标"
     - "京东单瓶价缺"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -109,3 +109,7 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测水痕与去污力
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
+  - date: 2026-12-11
+    note: 品类首选口径修正（决策组优先）：本条降为备选，category_rank 1→2

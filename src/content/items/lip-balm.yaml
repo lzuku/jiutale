@@ -31,8 +31,8 @@ price_gaps:
 
 editor_pick:
   tier: alternative
-  category_rank: 5
-  decided_at: 2026-11-04
+  category_rank: 7
+  decided_at: 2026-12-11
   score: 70
   score_breakdown:
     price_value:
@@ -53,7 +53,7 @@ editor_pick:
     - "塔吉特 4.69/5、美国健康电商 4.8/5"
   caveats:
     - "部分用户觉得质地偏厚重油腻，更适合夜间厚敷"
-updated_at: 2026-11-05
+updated_at: 2026-12-11
 
 aliases: [润唇膏, 护唇膏, lip balm]
 
@@ -137,3 +137,5 @@ review_log:
     note: 收录完成，未实测
   - date: 2026-11-11
     note: 补采 7g 单只头条价未果：仅见淘宝聚合页天猫超市价，无法进入商详页核对，保持未采集
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

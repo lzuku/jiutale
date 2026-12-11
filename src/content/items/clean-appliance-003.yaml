@@ -36,8 +36,8 @@ price_gaps:
   - { spec: "滤芯与电池更换价格", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 5
-  decided_at: 2026-11-11
+  category_rank: 3
+  decided_at: 2026-12-11
   score: 60
   score_breakdown:
     price_value:
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "入门吸力，地毯吃力"
     - "续航数值未采集"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -114,3 +114,5 @@ last_reviewed_at: 2026-11-11
 review_log:
   - date: 2026-11-11
     note: 新增收录；价格取自苏宁、小米商城与有品页面，未实测吸力、续航与过滤效果
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

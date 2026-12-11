@@ -4,7 +4,7 @@ brand: 小米
 model: 米家加湿器 2 MJJSQ02LX 4L
 model_note: 本页只锁 4L 版本；米家加湿器 2 增强版与 4.5L 款不入头条。
 seo_title: 米家加湿器 2：99 元 4L 上加水
-seo_description: 米家加湿器 2（MJJSQ02LX），4L 水箱、300mL/h、20W，上加水并标 99.9% 银离子抗菌。小米商城 99 元，京东第三方 97 元。适合 20㎡ 内卧室，编辑列为小家电备选（73 分）。
+seo_description: 米家加湿器 2（MJJSQ02LX），4L 水箱、300mL/h、20W，上加水并标 99.9% 银离子抗菌。小米商城 99 元，京东第三方 97 元。适合 20㎡ 内卧室，编辑列为小家电备选（66 分）。
 category: appliance
 price_scope: MJJSQ02LX 4L
 test_duration: 30天
@@ -36,15 +36,15 @@ price_gaps:
 editor_pick:
   tier: alternative
   category_rank: 4
-  decided_at: 2026-11-09
-  score: 73
+  decided_at: 2026-12-11
+  score: 66
   score_breakdown:
     price_value:
       score: 22
       basis: "97–99 元买 4L 上加水，单升约 25 元，低于德尔玛 5L 款单价"
     durability:
-      score: 17
-      basis: "超声波雾化片为易耗件，水质硬会缩短寿命，页面未标更换周期"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原17分；超声波雾化片为易耗件，水质硬会缩短寿命，页面未标更换周期）"
     repurchase:
       score: 16
       basis: "加湿器按季使用，2–3 年更换一次，复购频率低"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "机械式，无 App"
     - "出雾式对水质敏感"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -109,3 +109,5 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测加湿量与噪音
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

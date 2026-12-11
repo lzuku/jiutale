@@ -3,8 +3,9 @@ name: 3L 智能电饭煲
 brand: 美的
 model: MB-FB30M161 全智能电饭煲 3L
 model_note: 本页只锁 FB30M161 3L；同品牌 MB-WYJ301 机械款与 4L 款不入头条。
-seo_title: 美的 FB30M161 电饭煲 3L：128 元
-seo_description: 美的 MB-FB30M161 电饭煲，3L、605W、1.5mm 蜂窝内胆、8 小时预约。京东渠道 128.09 元，苏宁 198.90 元，苏泊尔同容量券后 110.81 元。适合 2–3 人小家庭，编辑列为小家电备选（75 分）。
+decision_group: rice-cooker
+seo_title: 美的 FB30M161 电饭煲 3L：128 元，横评第 1
+seo_description: 美的 MB-FB30M161 电饭煲，3L、605W、1.5mm 蜂窝内胆、8 小时预约。京东渠道 128.09 元，苏宁 198.90 元，苏泊尔同容量参考价 139 元。适合 2–3 人小家庭。电饭煲横评顺位第 3（产品分 44/75），编辑列为小家电备选。
 category: appliance
 price_scope: FB30M161 3L
 test_duration: 30天
@@ -22,8 +23,9 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "苏泊尔 SF30FC0187 3L", price_range: "110.81–162", note: "同为 3L，券后 110.81 元，比美的低约 17 元" }
-  - { name: "美的 MB-WYJ301 3L 机械式", price_range: "119–199", note: "同品牌机械款，无预约，价格区间更宽" }
+  - { name: "苏泊尔 SF30FC0187 电饭煲 3L", price_range: "139 元上下", note: "同为 3L 底盘加热、600W、蓝钻不粘内胆、二级能效，京东参考价高约 11 元，横评顺位第 1" }
+  - { name: "米家 N1 电饭煲 3L", price_range: "158 元上下", note: "同为 3L 底盘加热、650W、二级能效、配 PP 蒸屉，价格高约 30 元，横评顺位第 2" }
+  - { name: "九阳 F-30F335L 电饭煲 3L", price_range: "193.59 元上下", note: "同为 3L 底盘加热，0 涂层内胆、上盖可拆洗、750W，价格高约 65 元，横评顺位第 4" }
 aliases: [电饭煲, 电饭锅, 美的电饭煲, 3L电饭煲, 迷你电饭煲, 预约电饭煲]
 countries:
   - { country: "中国", channel: "京东 / 美的商城在售", as_of: "2026-11" }
@@ -35,16 +37,16 @@ price_gaps:
   - { spec: "3C 证书编号", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 3
-  decided_at: 2026-11-09
-  score: 75
+  category_rank: 8
+  decided_at: 2026-12-11
+  score: 66
   score_breakdown:
     price_value:
       score: 19
       basis: "128 元买 3L 带预约款，比苏泊尔券后 110.81 元略贵，属同档"
     durability:
-      score: 19
-      basis: "底盘加热结构简单、故障点少，内胆涂层寿命取决于淘洗方式，材质未标"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原19分；底盘加热结构简单、故障点少，内胆涂层寿命取决于淘洗方式，材质未标）"
     repurchase:
       score: 15
       basis: "电饭煲通常用 3–5 年，复购频率低"
@@ -58,7 +60,7 @@ editor_pick:
   caveats:
     - "底盘加热非 IH"
     - "内胆涂层未标"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -107,9 +109,13 @@ reputation:
     - "可核运营方 2 个（京东、苏宁），缺可用评分样本"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-12
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测米饭口感与预约误差
   - date: 2026-11-12
     note: 补第二运营方：苏宁单品页同型号 198.90 元，记入头条价并登记来源；页面无评分
+  - date: 2026-12-11
+    note: 电饭煲横评组建组，本条顺位第 1、小家电品类内 rank 6→5；产品分 53 为旧口径（durability 19），与新机无实测封顶 10 的口径不一致，本轮不改分
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

@@ -4,7 +4,7 @@ brand: 妙洁
 model: 一次性马桶刷 1 刷杆 + 14 替换头（可壁挂）
 model_note: 本页只锁 1 杆 + 14 头套装；12 片替换装、1 杆 + 7 头套装与普通长柄马桶刷均不入头条。
 seo_title: 妙洁一次性马桶刷 1杆14头：即用即抛
-seo_description: 妙洁一次性马桶刷套装，1 根刷杆加 14 个替换头，可壁挂、即用即抛不用洗刷头。京东 36.9 元；京东优评 99% 好评度、操作简便 677 条，编辑列为清洁备选（70 分），刷头是持续耗材。
+seo_description: 妙洁一次性马桶刷套装，1 根刷杆加 14 个替换头，可壁挂、即用即抛不用洗刷头。京东 36.9 元；京东优评 99% 好评度、操作简便 677 条，编辑列为清洁备选（65 分），刷头是持续耗材。
 category: cleaning
 price_scope: 1 刷杆 + 14 替换头
 test_duration: 30天
@@ -38,14 +38,14 @@ editor_pick:
   tier: alternative
   category_rank: 3
   decided_at: 2026-11-06
-  score: 70
+  score: 65
   score_breakdown:
     price_value:
       score: 18
       basis: "36.9 元 1 杆 + 14 头，折合 2.6 元/次；比普通刷贵，但省去洗刷头"
     durability:
-      score: 15
-      basis: "刷杆可长期用，刷头一次性；卡扣寿命未实测"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原15分；刷杆可长期用，刷头一次性；卡扣寿命未实测）"
     repurchase:
       score: 22
       basis: "刷头持续复购，京东评价称“复购率最高”，复购确定性强"
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "刷头是持续耗材"
     - "顽固水垢仍需洁厕剂"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -115,3 +115,5 @@ review_log:
     note: 收录完成；价格为公开页面快照，未实测
   - date: 2026-11-12
     note: 补第二运营方复核：慢慢买佳帮手 14 头 17.16 元未标平台且品牌不同；已检索未找到同款 1 杆 14 头第二运营方，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

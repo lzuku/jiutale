@@ -34,8 +34,8 @@ price_gaps:
   - { spec: "单包 5 片 2026-11 京东商城零售价", note: "未采集，京东零售页价格未渲染；中采云为企业采购渠道" }
 editor_pick:
   tier: alternative
-  category_rank: 9
-  decided_at: 2026-11-10
+  category_rank: 3
+  decided_at: 2026-12-11
   score: 62
   score_breakdown:
     price_value:
@@ -57,7 +57,7 @@ editor_pick:
   caveats:
     - "苏宁旗舰店 24 元，价差 13 元"
     - "去油能力弱于百洁布"
-updated_at: 2026-11-10
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -93,3 +93,5 @@ last_reviewed_at: 2026-11-10
 review_log:
   - date: 2026-11-10
     note: 新增收录；价格为两平台商品页快照，未实测掉毛、吸水与去油
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

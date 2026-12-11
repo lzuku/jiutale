@@ -35,8 +35,8 @@ price_gaps:
   - { spec: "实际吸力与除螨率", note: "页面只给厂商标称，未找到带测试条件的第三方数据" }
 editor_pick:
   tier: alternative
-  category_rank: 6
-  decided_at: 2026-11-11
+  category_rank: 4
+  decided_at: 2026-12-11
   score: 55
   score_breakdown:
     price_value:
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "有线使用，3 米线"
     - "工作时长口径矛盾"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -100,3 +100,5 @@ last_reviewed_at: 2026-11-11
 review_log:
   - date: 2026-11-11
     note: 新增收录；价格取自苏宁与有品页面，未实测吸力、除螨率与噪音
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

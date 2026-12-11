@@ -35,14 +35,14 @@ editor_pick:
   tier: alternative
   category_rank: 4
   decided_at: 2026-11-06
-  score: 70
+  score: 63
   score_breakdown:
     price_value:
       score: 22
       basis: "500g×2 在 9.95–13.30 元，折合 5–6.7 元/瓶；同规格两个平台可核"
     durability:
-      score: 17
-      basis: "液体清洁剂无耐久概念；按单瓶可用次数与挂壁效果给分，缺实测用量记录"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原17分；液体清洁剂无耐久概念；按单瓶可用次数与挂壁效果给分，缺实测用量记录）"
     repurchase:
       score: 18
       basis: "洁厕液属定期复购，但双瓶装本身已覆盖较长周期，复购频率低于单瓶"
@@ -56,7 +56,7 @@ editor_pick:
   caveats:
     - "强酸配方不能与含氯洁厕块混用"
     - "暂无用户评分样本"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -81,3 +81,5 @@ reputation:
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

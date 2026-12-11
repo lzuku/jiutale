@@ -4,7 +4,7 @@ brand: 松发瓷器
 model: 松发 凤尾草绿 釉下彩陶瓷碗碟筷套装 28 头
 model_note: 本页只锁 28 头彩盒套装；同品牌雅风系列 28 件与散件碗盘不入头条。
 seo_title: 松发 28 头陶瓷餐具：206.72 元起
-seo_description: 松发凤尾草绿 28 头陶瓷餐具套装，釉下彩工艺，含碗盘筷。京东自营补贴后 206.72 元、什么值得买 236.30 元、淘宝 337.8 元。适合一次配齐的家庭，编辑列为餐厨具备选（74 分）。
+seo_description: 松发凤尾草绿 28 头陶瓷餐具套装，釉下彩工艺，含碗盘筷。京东自营补贴后 206.72 元、什么值得买 236.30 元、淘宝 337.8 元。适合一次配齐的家庭，编辑列为餐厨具备选（64 分）。
 category: cookware
 price_scope: 28 头彩盒套装
 test_duration: 30天
@@ -36,16 +36,16 @@ price_gaps:
   - { spec: "是否可微波与洗碗机", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 4
-  decided_at: 2026-11-09
-  score: 74
+  category_rank: 7
+  decided_at: 2026-12-11
+  score: 64
   score_breakdown:
     price_value:
       score: 17
       basis: "京东 206.72 元配齐 28 头，低于淘宝同款 337.8 元，但高于传旗 193 元"
     durability:
-      score: 20
-      basis: "陶瓷釉下彩，花色在釉层下，日常洗碗不易磨掉，破损主要看磕碰"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原20分；陶瓷釉下彩，花色在釉层下，日常洗碗不易磨掉，破损主要看磕碰）"
     repurchase:
       score: 14
       basis: "餐具属多年使用，除非搬家或破损，复购频率低"
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "碗盘明细未列"
     - "无评分数据"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -111,3 +111,5 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面记录，未实测釉面耐磨与微波适用
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

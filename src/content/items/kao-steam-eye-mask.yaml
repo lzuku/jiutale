@@ -35,8 +35,8 @@ price_gaps:
   - { spec: "发热时长与最高温度", note: "两平台页面均未标注具体数值，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 8
-  decided_at: 2026-11-10
+  category_rank: 3
+  decided_at: 2026-12-11
   score: 60
   score_breakdown:
     price_value:
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "苏宁 58 元，价差 9 元"
     - "无公开评分，口碑未交叉核对"
-updated_at: 2026-11-10
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -95,3 +95,5 @@ last_reviewed_at: 2026-11-10
 review_log:
   - date: 2026-11-10
     note: 新增收录；价格取自天猫国际与苏宁商品页快照，未实测发热时长与温度
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

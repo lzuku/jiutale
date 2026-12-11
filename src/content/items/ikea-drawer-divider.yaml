@@ -34,16 +34,16 @@ price_gaps:
   - { spec: "其他渠道价格", note: "2026-11-12 复核：淘宝代购只查到乌普道拉盘子架、餐具盘等其他件，无 60cm 分隔件同货号；宜家香港站 HK$80、摩洛哥站 149DH 同属宜家自营；已检索未找到第二运营方" }
 editor_pick:
   tier: alternative
-  category_rank: 5
-  decided_at: 2026-11-09
-  score: 61
+  category_rank: 6
+  decided_at: 2026-12-11
+  score: 52
   score_breakdown:
     price_value:
       score: 13
       basis: "79.99 元一只分隔件，比同系列 49.99 元款贵 30 元，单价偏高"
     durability:
-      score: 19
-      basis: "PP/ABS 加合成橡胶，抽屉内无日晒，正常使用可用多年"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原19分；PP/ABS 加合成橡胶，抽屉内无日晒，正常使用可用多年）"
     repurchase:
       score: 13
       basis: "分隔件按抽屉一次配齐，复购频率低"
@@ -57,7 +57,7 @@ editor_pick:
   caveats:
     - "北京不支持配送到家"
     - "仅 3 条晒单"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -99,3 +99,5 @@ review_log:
     note: 新增收录；价格为官网公开价，未实测抽屉适配与滑动
   - date: 2026-11-12
     note: 已检索未找到同规格第二运营方：淘宝代购无该货号 60cm 分隔件，海外宜家站同属宜家自营；维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

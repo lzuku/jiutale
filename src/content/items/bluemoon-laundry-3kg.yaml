@@ -3,8 +3,9 @@ name: 深层洁净护理洗衣液 自然清香 3kg
 brand: 蓝月亮
 model: 深层洁净护理洗衣液 自然清香 3kg/瓶
 model_note: 本页只锁 3kg 单瓶装；1kg、1kg×2、补充装与 16 斤整箱不入头条。
+decision_group: laundry-liquid
 seo_title: 蓝月亮深层洁净洗衣液 3kg：49.9 元起
-seo_description: 蓝月亮深层洁净护理洗衣液自然清香 3kg/瓶，苏宁 59.88 元、淘宝 49.90 元。适合机洗家庭常备大桶，编辑列为衣物护理备选（62 分）。
+seo_description: 蓝月亮深层洁净护理洗衣液自然清香 3kg/瓶，苏宁 59.88 元、淘宝 49.90 元。适合机洗家庭常备大桶，洗衣液同型横评顺位第 2（产品分 52/75）。
 category: laundry
 price_scope: 3kg 单瓶
 test_duration: 30天
@@ -22,8 +23,8 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "碧浪 除菌洗衣液 3kg", price_range: "已收录", note: "同为 3kg 大桶，碧浪主打除菌，蓝月亮主打深层洁净" }
-  - { name: "奥妙 三合一洗衣凝珠 54 颗", price_range: "34.9", note: "凝珠胜在定量，按单次成本算比 3kg 洗衣液高" }
+  - { name: "ARIEL 碧浪 除菌洗衣液 3kg", price_range: "34.9 元", note: "同型横评第 1（产品分 54/75）；同为 3kg 大桶，碧浪主打除菌且同规格价更低，本条主打深层洁净" }
+  - { name: "奥妙 三合一洗衣凝珠 54 颗", price_range: "34.9 元", note: "凝珠与洗衣液形态不同，不入本横评组；凝珠胜在定量，按单次成本算比 3kg 洗衣液高" }
 aliases: [蓝月亮洗衣液, 洗衣液3kg, 深层洁净, 大桶洗衣液, 自然清香洗衣液]
 countries:
   - { country: "中国", channel: "苏宁 / 淘宝在售", as_of: "2026-11" }
@@ -35,8 +36,8 @@ price_gaps:
   - { spec: "3kg 单瓶 2026-11 京东自营价", note: "未采集，京东商品页价格未渲染" }
 editor_pick:
   tier: alternative
-  category_rank: 5
-  decided_at: 2026-11-10
+  category_rank: 4
+  decided_at: 2026-12-11
   score: 62
   score_breakdown:
     price_value:
@@ -58,7 +59,7 @@ editor_pick:
   caveats:
     - "低价在第三方店，需核对香型"
     - "无公开评分"
-updated_at: 2026-11-10
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -91,7 +92,11 @@ reputation:
     - "香型在不同 listing 间有差异，已单独标注"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-10
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-10
     note: 新增收录；价格为两平台商品页快照，未实测去污与留香
+  - date: 2026-12-11
+    note: 纳入洗衣液同型横评组（2 件），组内顺位第 2，comparisons 改指同组对手并用头条价
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

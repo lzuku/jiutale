@@ -4,7 +4,7 @@ brand: 美丽雅
 model: 40cm 带桶 2 拖头
 model_note: 本页只锁 40cm 桶 + 2 个拖头的基础套装；绿行星五拖布版与免手洗平板款不入头条。
 seo_title: 美丽雅旋转拖把 40cm：101 元的免手洗套装
-seo_description: 美丽雅双驱动旋转拖把套装，40cm 桶、2 个拖头，免手洗甩干。京东自营约 101.05 元（需 PLUS），1688 一套起订 76.44 元。编辑列清洁工具备选（67 分）。
+seo_description: 美丽雅双驱动旋转拖把套装，40cm 桶、2 个拖头，免手洗甩干。京东自营约 101.05 元（需 PLUS），1688 一套起订 76.44 元。编辑列清洁工具备选（61 分）。
 category: cleaning
 price_scope: 40cm 桶 + 2 拖头
 test_duration: 30天
@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "耐用性实测", note: "未见同型号第三方甩干与杆体耐用实测，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 6
-  decided_at: 2026-11-11
-  score: 67
+  category_rank: 7
+  decided_at: 2026-12-11
+  score: 61
   score_breakdown:
     price_value:
       score: 19
       basis: "101 元带桶套装处同档中位，1688 76 元可印证下限，给 19 分"
     durability:
-      score: 16
-      basis: "桶体与杆体为塑料加不锈钢，拖头可换，无拆解数据，给 16 分"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原16分；桶体与杆体为塑料加不锈钢，拖头可换，无拆解数据，给 16 分）"
     repurchase:
       score: 17
       basis: "桶体可用数年，拖头半年到一年更换，属中低频复购"
@@ -57,7 +57,7 @@ editor_pick:
   caveats:
     - "需 PLUS 才有 101 元"
     - "桶体占空间"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -102,3 +102,5 @@ review_log:
     note: 新增收录；价格取自慢慢买与 1688 列表页，未实测甩干效果与杆体强度
   - date: 2026-11-12
     note: 补第二运营方复核：淘宝 208 元未标 2 个拖头，京东 21.31 元不带桶；已检索未找到 40cm 带桶 2 头同套装，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

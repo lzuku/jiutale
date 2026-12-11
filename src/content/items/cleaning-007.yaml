@@ -33,16 +33,16 @@ price_gaps:
   - { spec: "600g 单瓶 2026-11 京东自营实时价", note: "只采到京东中采云 10.90 元，未复核自营当前价" }
 editor_pick:
   tier: alternative
-  category_rank: 7
-  decided_at: 2026-11-06
-  score: 66
+  category_rank: 6
+  decided_at: 2026-12-11
+  score: 60
   score_breakdown:
     price_value:
       score: 22
       basis: "600g 单瓶 10.90 元，按每次一小盖算单次成本低；大桶 2kg 27.90 元折算更便宜"
     durability:
-      score: 16
-      basis: "液体清洁剂无耐久概念；600g 容量偏小，大户型消耗快，按容量给中位"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原16分；液体清洁剂无耐久概念；600g 容量偏小，大户型消耗快，按容量给中位）"
     repurchase:
       score: 16
       basis: "日常拖地属高频复购，但大桶装会拉长复购周期，单瓶复购频率中等"
@@ -56,7 +56,7 @@ editor_pick:
   caveats:
     - "600g 容量偏小，大户型消耗快"
     - "只有一条同规格价格记录"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -85,3 +85,5 @@ review_log:
     note: 收录完成；价格为公开页面快照，未实测
   - date: 2026-11-12
     note: 补第二运营方复核：天猫只有 600g×2 瓶 19.9 元，包装数量不同；已检索未找到单瓶 600g 同规格，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

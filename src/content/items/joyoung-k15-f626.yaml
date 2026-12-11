@@ -3,8 +3,9 @@ name: K15-F626 电水壶 1.5L
 brand: 九阳
 model: K15-F626 电热水壶 1.5L 双层防烫 304 不锈钢
 model_note: 本页只锁 K15-F626 1.5L；九阳同容量还有 K15FD-W112 等型号，价格不并入头条。
+decision_group: kettle
 seo_title: 九阳 K15-F626 电水壶 1.5L：54.9 元起
-seo_description: 九阳 K15-F626 电水壶，1.5L、304 不锈钢内胆、双层防烫，淘宝 54.90 元、苏宁 89.00 元。适合两口之家日常烧水，编辑列为饮水备选（60 分）。
+seo_description: 九阳 K15-F626 电水壶，1.5L、304 不锈钢内胆、双层防烫，无保温控温，淘宝 54.90 元、苏宁 89.00 元。电水壶横评顺位第 3（产品分 45/75）。
 category: drink
 price_scope: K15-F626 1.5L
 test_duration: 30天
@@ -22,8 +23,9 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "美的 MK-SH15 电水壶 1.5L", price_range: "已收录", note: "同为 1.5L 基础电水壶，区别在品牌与渠道价" }
-  - { name: "碧然德 滤水壶", price_range: "已收录", note: "滤水壶负责过滤，电水壶负责烧开，常配合使用" }
+  - { name: "美的 MK-SH15Colour102 电水壶 1.5L", price_range: "58.88 元", note: "同为 1.5L、304 内胆、双层防烫、无恒温，京东与淘宝同价可核，横评顺位第 1" }
+  - { name: "米家电水壶 N1 1.5L", price_range: "69 元", note: "同为 1.5L、304 内胆、双层防烫，1500W 已核实，京东参考价 69 元，横评顺位第 2" }
+  - { name: "苏泊尔 SW-15T81A 电水壶 1.5L", price_range: "88.20 元", note: "同为 1.5L、304 内胆、双层隔热，原价更高且功率未核实，横评顺位第 4" }
 aliases: [电水壶, 烧水壶, 开水壶, 九阳电水壶, 304电水壶, 双层防烫]
 countries:
   - { country: "中国", channel: "淘宝 / 苏宁在售", as_of: "2026-11" }
@@ -36,8 +38,8 @@ price_gaps:
   - { spec: "实测烧水时间与壶身温度", note: "本站未实测，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 8
-  decided_at: 2026-11-10
+  category_rank: 6
+  decided_at: 2026-12-11
   score: 60
   score_breakdown:
     price_value:
@@ -59,7 +61,7 @@ editor_pick:
   caveats:
     - "两平台价差 34 元，89 元不是最低渠道价"
     - "无保温与控温"
-updated_at: 2026-11-10
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -92,7 +94,11 @@ reputation:
     - "未实测烧水时间与壶身温度"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-10
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-10
     note: 新增收录；价格为两平台商品页快照，未实测烧水与防烫表现
+  - date: 2026-12-11
+    note: 纳入电水壶横评组（kettle），与美的 MK-SH15Colour102、米家 N1、苏泊尔 SW-15T81A 同组横评，产品分 45/75 为组内第 3，category_rank 由 8 调为 4；未改价格与评分
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

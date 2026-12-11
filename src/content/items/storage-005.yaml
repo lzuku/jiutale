@@ -4,7 +4,7 @@ brand: 3M
 model: 高曼 透明无痕挂钩 6 只装
 model_note: 本页只锁 6 只装；4 只装厨房挂钩、经济装与替换胶条均不入头条。
 seo_title: 3M 高曼无痕挂钩 6 只装：免打孔挂轻物
-seo_description: 3M 高曼透明无痕挂钩 6 只装，免打孔贴瓷砖、玻璃挂毛巾钥匙。京东 29.9 元、淘宝 20 元；京东优评 98% 好评度，编辑列为收纳备选（71 分），承重只适合轻物。
+seo_description: 3M 高曼透明无痕挂钩 6 只装，免打孔贴瓷砖、玻璃挂毛巾钥匙。京东 29.9 元、淘宝 20 元；京东优评 98% 好评度，编辑列为收纳备选（64 分），承重只适合轻物。
 category: storage
 price_scope: 高曼无痕挂钩 6 只装
 test_duration: 30天
@@ -38,14 +38,14 @@ editor_pick:
   tier: alternative
   category_rank: 2
   decided_at: 2026-11-06
-  score: 71
+  score: 64
   score_breakdown:
     price_value:
       score: 21
       basis: "京东补贴 29.9 元 6 只，折合 4.98 元/只；淘宝 20 元单件，低于日常价"
     durability:
-      score: 17
-      basis: "3M 胶条口碑集中在粘力，但承重仅 225g 级，墙面适配未实测"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原17分；3M 胶条口碑集中在粘力，但承重仅 225g 级，墙面适配未实测）"
     repurchase:
       score: 20
       basis: "挂钩属多场景消耗品，租住与搬家后都会补货"
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "只适合轻物，承重 225g 级"
     - "乳胶漆墙面撕下可能带漆"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -111,3 +111,5 @@ last_reviewed_at: 2026-11-06
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

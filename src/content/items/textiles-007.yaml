@@ -3,8 +3,9 @@ name: 纯棉提锻毛巾 2 条装
 brand: 金号
 model: 提锻红绿 74×33cm 95g×2 条
 model_note: 本页只锁 74×33cm、95g/条、2 条装；58×29cm 67g、70×34cm 90g、68×34cm 82g 等规格不入头条。
+decision_group: towel
 seo_title: 金号提锻毛巾 2 条装：16.6 元买到 95g 面巾
-seo_description: 金号 KINGSHORE 纯棉提锻毛巾，74×33cm、95g/条、2 条装，标 A 类安全类别，什么值得买商品页记录 16.60 元。折合 8.3 元/条，比同价位更厚，但只有单一价格源。编辑列为家纺备选（60 分）。
+seo_description: 金号 KINGSHORE 纯棉提锻毛巾，74×33cm、95g/条、2 条装，标 A 类安全类别，什么值得买商品页记录 16.60 元。折合 8.3 元/条，比同价位更厚，但只有单一价格源。毛巾同型横评顺位第 2（产品分 50/75）。
 category: textiles
 price_scope: 74×33cm 95g 两条装
 test_duration: 30天
@@ -22,8 +23,8 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "洁丽雅 新疆长绒棉毛巾 2 条装", price_range: "28–34", note: "已收录；同为 74×34cm 两条装面巾，洁丽雅折合 14–17 元/条，本条折合 8.3 元/条" }
-  - { name: "金号 格拉斯哥系列 双条毛巾套装", price_range: "未采集", note: "苏宁在售 76×34cm 礼盒双条，页面标暂无报价，规格也不同，只能作同品牌旁证" }
+  - { name: "洁丽雅 新疆长绒棉毛巾 2 条装", price_range: "30 元", note: "同型横评第 3（产品分 59/75）；同为两条装面巾（74×34cm），洁丽雅折合 15 元/条，本条折合 8.3 元/条" }
+  - { name: "洁丽雅 纯棉浴巾 140×70cm", price_range: "70 元", note: "同型横评第 3（产品分 46/75）；140×70cm 单条浴巾，与本条 74×33cm 面巾尺寸和用途不同" }
 aliases: [毛巾, 面巾, 纯棉毛巾, 金号毛巾, 提锻毛巾, 两条装毛巾]
 countries:
   - { country: "中国", channel: "什么值得买收录 / 苏宁、淘宝在售", as_of: "2026-11" }
@@ -36,8 +37,8 @@ price_gaps:
   - { spec: "74×33cm 95g×2 同规格第二运营方", note: "2026-11-12 复核：识货金号 GA1106 为 70×34cm、京东提缎款为 72×36cm 125g/条，均非 74×33cm 95g；已检索未找到同规格第二运营方" }
 editor_pick:
   tier: alternative
-  category_rank: 7
-  decided_at: 2026-11-10
+  category_rank: 2
+  decided_at: 2026-12-11
   score: 60
   score_breakdown:
     price_value:
@@ -59,7 +60,7 @@ editor_pick:
   caveats:
     - "单一价格源且未标时间"
     - "无公开评分"
-updated_at: 2026-11-10
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -105,9 +106,13 @@ reputation:
     - "无公开评分，未实测掉毛与缩水"
   method: 编辑摘要
 
-last_reviewed_at: 2026-11-12
+last_reviewed_at: 2026-12-11
 review_log:
   - date: 2026-11-10
     note: 新增收录；价格取自什么值得买商品页记录，同品牌苏宁页为「暂无报价」，未实测克重与缩水
   - date: 2026-11-12
     note: 补第二运营方复核：识货 70×34cm、京东 72×36cm 125g，均非 74×33cm 95g；已检索未找到同规格，维持 C 级
+  - date: 2026-12-11
+    note: 纳入毛巾同型横评组（3 件），按产品分排顺位，comparisons 改指同组对手；浴巾 140×70cm 与面巾尺寸用途差异已注明
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

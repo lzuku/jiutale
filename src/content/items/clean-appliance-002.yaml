@@ -35,8 +35,8 @@ price_gaps:
   - { spec: "滚刷材质与更换价格", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 8
-  decided_at: 2026-11-10
+  category_rank: 5
+  decided_at: 2026-12-11
   score: 55
   score_breakdown:
     price_value:
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "单滚刷，贴边弱"
     - "续航数值未采集"
-updated_at: 2026-11-10
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -99,3 +99,5 @@ review_log:
     note: 新增收录；价格取自苏宁与小米有品页面，未实测清洁力与续航
   - date: 2026-11-10
     note: 试点补源未果：京东选购指南与值得买长文均无实测、无评分；苏宁该型号评价 0，未硬凑来源
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

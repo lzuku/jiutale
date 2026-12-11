@@ -39,8 +39,8 @@ price_gaps:
 
 editor_pick:
   tier: alternative
-  category_rank: 6
-  decided_at: 2026-11-04
+  category_rank: 10
+  decided_at: 2026-12-11
   score: 65
   score_breakdown:
     price_value:
@@ -61,7 +61,7 @@ editor_pick:
     - "品牌官网与天猫国际均可直采，价格透明（美国官网 $3.99/只）"
   caveats:
     - "少数差评集中在仿品混杂与单价偏高"
-updated_at: 2026-11-05
+updated_at: 2026-12-11
 
 aliases: [清洁海绵, 洗碗海绵, 厨房清洁, sponge]
 
@@ -158,3 +158,5 @@ review_log:
     note: 收录完成，未实测
   - date: 2026-11-12
     note: 补第二运营方复核：京东未见 Scrub Daddy Original 在售，只有淘宝/1688 与官网；已检索未找到同规格第二运营方，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

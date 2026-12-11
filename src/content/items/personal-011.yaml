@@ -4,7 +4,7 @@ brand: 飞科
 model: FS903 星空黑
 model_note: 本页只锁 FS903 星空黑标准装；FS901、FS909 及带鬓角刀礼盒不入头条。
 seo_title: 飞科 FS903 剃须刀：109 元的三刀头水洗款
-seo_description: 飞科 FS903 旋转式三刀头电动剃须刀，全身水洗、USB 充电，京东约 108.90 元、1688 一件起订 109 元。适合预算百元、每天短须的人。编辑列个护备选（64 分）。
+seo_description: 飞科 FS903 旋转式三刀头电动剃须刀，全身水洗、USB 充电，京东约 108.90 元、1688 一件起订 109 元。适合预算百元、每天短须的人。编辑列个护备选（60 分）。
 category: personal
 price_scope: FS903 星空黑 标准装
 test_duration: 30天
@@ -36,16 +36,16 @@ price_gaps:
   - { spec: "剃须效率实测", note: "未见同型号第三方对比实测，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 10
-  decided_at: 2026-11-11
-  score: 64
+  category_rank: 14
+  decided_at: 2026-12-11
+  score: 60
   score_breakdown:
     price_value:
       score: 21
       basis: "108.90 元落在三刀头水洗款低位，1688 同价可印证，给 21 分"
     durability:
-      score: 14
-      basis: "刀网与电池为损耗件，官方未给寿命数据，按规则给 14 分"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原14分；刀网与电池为损耗件，官方未给寿命数据，按规则给 14 分）"
     repurchase:
       score: 14
       basis: "整机两到三年更换，刀网可单换，属低频复购"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "日常价接近 135 元"
     - "无第三方实测"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -100,3 +100,5 @@ last_reviewed_at: 2026-11-11
 review_log:
   - date: 2026-11-11
     note: 新增收录；价格取自什么值得买与 1688 列表页，未做剃须实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

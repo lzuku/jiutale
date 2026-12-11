@@ -36,14 +36,14 @@ editor_pick:
   tier: alternative
   category_rank: 6
   decided_at: 2026-11-06
-  score: 62
+  score: 59
   score_breakdown:
     price_value:
       score: 21
       basis: "6 件套 24.38 元（需券），另一 6 件组合 69.9 元；组合差异大，价格可比性弱"
     durability:
-      score: 13
-      basis: "免抽气袋靠压合阀与折痕密封；耐用性只有买家印象，本站未实测"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原13分；免抽气袋靠压合阀与折痕密封；耐用性只有买家印象，本站未实测）"
     repurchase:
       score: 15
       basis: "换季与搬家属阶段性需求，复购周期长；袋体可重复使用"
@@ -57,7 +57,7 @@ editor_pick:
   caveats:
     - "同规格价格只有 1 条"
     - "抗菌/防螨为品牌官方宣称，本站未实测"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -112,3 +112,5 @@ review_log:
     note: 收录完成；价格为公开页面快照，未实测
   - date: 2026-11-12
     note: 补第二运营方复核：淘宝 6 件套为其他品牌且未标含手泵；已检索未找到同款 6 件套含泵第二运营方，维持 C 级
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

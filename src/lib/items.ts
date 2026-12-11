@@ -52,6 +52,13 @@ export const categoryDescriptions: Record<Category, string> = {
 /** 决策组中文名：新组在此登记，未登记回退组 id 本身 */
 export const decisionGroupLabels: Record<string, string> = {
   'robot-vacuum': '扫拖机器人',
+  'trash-can': '垃圾桶',
+  'towel': '毛巾',
+  'laundry-liquid': '洗衣液',
+  'kettle': '电水壶',
+  'air-fryer': '空气炸锅',
+  'electric-toothbrush': '电动牙刷',
+  'rice-cooker': '电饭煲',
 };
 export function getDecisionGroupLabel(group?: string | null) {
   return group ? (decisionGroupLabels[group] ?? group) : null;

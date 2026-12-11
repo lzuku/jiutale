@@ -36,16 +36,16 @@ price_gaps:
   - { spec: "杯身耐温上限", note: "商品标题与参数页未统一标注，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 4
+  category_rank: 7
   decided_at: 2026-11-09
-  score: 71
+  score: 64
   score_breakdown:
     price_value:
       score: 17
       basis: "京东 69 元，比同厂 HPP722 700ml 的 29.9 元贵一倍多，但低于特百惠 750ml 的 87.91 元"
     durability:
-      score: 17
-      basis: "Tritan 抗摔不易发脆，但透明杯身久用易显水垢与划痕，通常 1–2 年更换"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原17分；Tritan 抗摔不易发脆，但透明杯身久用易显水垢与划痕，通常 1–2 年更换）"
     repurchase:
       score: 16
       basis: "水杯属耐用品，复购多因换色或丢失，不是高频消耗品"
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "塑料单层不保温"
     - "价格波动大，历史最低 39.12 元"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -101,3 +101,5 @@ last_reviewed_at: 2026-11-09
 review_log:
   - date: 2026-11-09
     note: 新增收录；价格为公开页面与比价快照记录，未实测耐温、漏水与杯身耐刮
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

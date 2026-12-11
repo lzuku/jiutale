@@ -4,7 +4,7 @@ brand: 维达
 model: 超韧 3层100抽 M码 24包
 model_note: 本页只锁超韧 3 层 100 抽 M 码 24 包整箱；150 抽、S 码与 48 包装不入头条。
 seo_title: 维达超韧抽纸 24 包：39.9 元起的 3 层 100 抽
-seo_description: 维达超韧抽纸 3 层 100 抽 M 码 24 包，原生木浆、无香、保质期 3 年。苏宁自营 52.90 元（到手 47.9 元），淘宝渠道页 39.90 元；苏宁 900+ 条评价、99% 好评率。编辑列为厨房小工具备选（62 分）。
+seo_description: 维达超韧抽纸 3 层 100 抽 M 码 24 包，原生木浆、无香、保质期 3 年。苏宁自营 52.90 元（到手 47.9 元），淘宝渠道页 39.90 元；苏宁 900+ 条评价、99% 好评率。编辑列为厨房小工具备选（57 分）。
 category: kitchen
 price_scope: 超韧 3层100抽 M码 24包
 test_duration: 30天
@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "淘宝单品页链接", note: "渠道页未给出单品链接，未登记为来源页" }
 editor_pick:
   tier: alternative
-  category_rank: 8
-  decided_at: 2026-11-11
-  score: 62
+  category_rank: 5
+  decided_at: 2026-12-11
+  score: 57
   score_breakdown:
     price_value:
       score: 18
       basis: "折合单包约 1.66–2.20 元，3 层 100 抽里价格正常，淘宝 39.90 元更低但没有单品页"
     durability:
-      score: 15
-      basis: "原生木浆、3 层结构，湿水不易破来自页面描述；属耗材，不做长期耐用判断"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原15分；原生木浆、3 层结构，湿水不易破来自页面描述；属耗材，不做长期耐用判断）"
     repurchase:
       score: 17
       basis: "抽纸是高频消耗品，整箱装复购周期短，单价稳定"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "淘宝价未锁单品页"
     - "整箱占地方"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -102,3 +102,5 @@ last_reviewed_at: 2026-11-11
 review_log:
   - date: 2026-11-11
     note: 新增收录；价格取自苏宁商品页与淘宝渠道页，未实测纸张拉力与掉屑
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

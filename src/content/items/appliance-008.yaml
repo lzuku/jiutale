@@ -1,0 +1,91 @@
+id: appliance-008
+name: KL45-VF531 空气炸锅 4.5L
+brand: 九阳
+model: KL45-VF531 4.5L 触控空气炸锅
+model_note: 本页只锁九阳 KL45-VF531（4.5L、顶部触控）；九阳 V155 5.5L、KL50 系列 5L 款均不入头条。功率、可视窗与温控范围什么值得买选购文未给出，未采集。
+decision_group: air-fryer
+seo_title: 九阳 KL45-VF531 空气炸锅 4.5L：299 元上下
+seo_description: 九阳 KL45-VF531 空气炸锅，4.5L、顶部触控屏、六个预设菜单。什么值得买选购文称到手价常年 299 元上下。空气炸锅横评顺位第 3（产品分 42/75）。
+category: appliance
+price_scope: 九阳 KL45-VF531 4.5L
+test_duration: 30天
+suitable_for: 三四口之家第一次买空气炸锅，想要触控预设菜单、老人也能上手的人。
+unsuitable_for: 预算 200 元内、想要可视窗口，或天天做减脂餐的重度用户。
+pros:
+  - 4.5L、顶部触控屏、六个预设菜单，什么值得买选购文已核实
+  - 选购文称到手价常年 299 元上下、是 300 档常青款
+  - 选购文称一家三四口够用、烤整鸡不用剁
+cons:
+  - 299 元上下为选购文转述的常年到手价，非商品页直采价
+  - 炸篮涂层用钢丝球刷会掉，只能软布洗；工作噪音约 40 分贝
+  - 功率、可视窗与温控范围未采集，口碑无评分与评价量可核
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "美的 MF-KZC5089 空气炸锅 5L", price_range: "209–248 元", note: "容量大 0.5L 且带可视炸窗，价格反而更低，横评顺位第 2" }
+  - { name: "小熊 QZG-H15U8 空气炸锅 5L", price_range: "189 元", note: "容量大 0.5L、带可视窗口，双旋钮无预设菜单，价格低约 110 元，横评顺位第 1" }
+  - { name: "飞利浦 HD9252/51 空气炸锅 4.1L", price_range: "大促约 299 元", note: "同价位容量小 0.4L、无可视窗口，1400W 触控，横评顺位第 4" }
+aliases: [空气炸锅, 炸锅, 九阳空气炸锅, 4.5L炸锅, KL45-VF531, VF531]
+countries:
+  - { country: "中国", channel: "国内电商在售（选购文转述）", as_of: "2026-12" }
+price_refs:
+  - { platform: "什么值得买", spec: "九阳 KL45-VF531 4.5L", scope: headline, price_min: 299, price_max: 299, checked_at: 2026-12-11, note: "2026-12-11 打开什么值得买 2026-11-14 选购文，称九阳 KL45-VF531 到手价常年 299 上下；为转述口径、非商品页直采价，页面提示含 AI 生成内容且作者声明存在利益相关性。来源 https://post.smzdm.com/p/a03zz929/" }
+price_gaps:
+  - { spec: "九阳 KL45-VF531 功率、可视窗与温控范围", note: "什么值得买选购文未给出，未采集" }
+  - { spec: "九阳 KL45-VF531 商品页当前直采价与评价数", note: "未打开到可直读价格的商品页，未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 10
+  decided_at: 2026-12-11
+  score: 52
+  score_breakdown:
+    price_value:
+      score: 16
+      basis: "到手价常年 299 元上下买 4.5L 触控预设款，高于美的 209–248 元 5L 可视款与小熊 189 元 5L 可视款，按组内偏低给 16 分"
+    durability:
+      score: 10
+      basis: "无本站实测，仅有选购文转述可对照，按量表封顶 10 分"
+    repurchase:
+      score: 16
+      basis: "空气炸锅属 3–5 年使用的厨房电器，复购频率低，与同组美的同口径给 16 分"
+    evidence:
+      score: 10
+      basis: "仅什么值得买一篇选购文转述价格与规格，页面提示含 AI 生成内容、作者声明利益相关性，无评分与评价量，按单一转述给 10 分"
+  reasons:
+    - "顶部触控加六个预设菜单，上手门槛低"
+    - "4.5L 对三四口之家够用"
+    - "选购文称其为 300 档常青款"
+  caveats:
+    - "同价位容量与可视窗都不占优，功率与温控范围未采集"
+    - "299 元为转述到手价，下单前核对商品页"
+updated_at: 2026-12-11
+
+reputation:
+  sources:
+    - platform: "什么值得买"
+      url: "https://post.smzdm.com/p/a03zz929/"
+      checked_at: 2026-12-11
+      spec: "九阳 KL45-VF531 4.5L"
+      sample_basis: "2026-11-14 选购文：称九阳 KL45-VF531 到手价常年 299 上下、4.5L、顶部触控屏、六个预设菜单，一家三四口够用；缺点为炸篮涂层用钢丝球刷会掉、工作噪音 40 分贝左右；未给出评分、好评率与评价数，页面提示含 AI 生成内容且作者声明存在利益相关性"
+      stance: pro
+      independence: independent
+      group: "什么值得买"
+      confidence: low
+      key_points:
+        - "到手价常年 299 元上下（转述口径）"
+        - "触控预设菜单，老人也能上手"
+        - "涂层忌钢丝球，噪音约 40 分贝"
+      note: "选购文转述且含 AI 生成提示与利益相关声明，按低置信记录"
+  summary:
+    - "什么值得买选购文称到手价常年 299 元上下（2026-12-11 打开核对，转述口径）"
+    - "4.5L、顶部触控、六个预设菜单；功率、可视窗与温控范围未采集"
+    - "口碑为单篇选购文转述，无评分与评价量；独立运营方 1 个"
+  method: 编辑摘要
+
+last_reviewed_at: 2026-12-11
+review_log:
+  - date: 2026-12-11
+    note: 空气炸锅横评组新增收录；价格与规格取自什么值得买选购文转述，未实测温控、噪音与耐久
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

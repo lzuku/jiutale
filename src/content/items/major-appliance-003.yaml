@@ -35,8 +35,8 @@ price_gaps:
   - { spec: "安装附加费", note: "页面只写基础安装政策，高空费与加长管费用未列明" }
 editor_pick:
   tier: alternative
-  category_rank: 2
-  decided_at: 2026-11-11
+  category_rank: 3
+  decided_at: 2026-12-11
   score: 58
   score_breakdown:
     price_value:
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "渠道价差 200 元"
     - "无第三方实测"
-updated_at: 2026-11-11
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -102,3 +102,5 @@ last_reviewed_at: 2026-11-11
 review_log:
   - date: 2026-11-11
     note: 新增收录；价格取自苏宁商品页与有品商品页，未实测制冷、噪音与耗电
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评后顺位重排（本条耐用分未超封顶）

@@ -35,16 +35,16 @@ price_gaps:
   - { spec: "碘值或比表面积", note: "品牌页面未给出，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 5
-  decided_at: 2026-11-06
-  score: 66
+  category_rank: 6
+  decided_at: 2026-12-11
+  score: 64
   score_breakdown:
     price_value:
       score: 20
       basis: "天猫凑单 98.02 元、京东 153.9 元；历史低价 71.9 元，当前价差大"
     durability:
-      score: 12
-      basis: "炭包为消耗品，吸附饱和后需更换；官方未给更换周期，本站未实测"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原12分；炭包为消耗品，吸附饱和后需更换；官方未给更换周期，本站未实测）"
     repurchase:
       score: 15
       basis: "新房除味属阶段性需求，复购周期长；12kg 一次覆盖多房间"
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "除甲醛为品牌官方宣称，本站未实测"
     - "价格波动大，下单前需复核"
-updated_at: 2026-11-06
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -108,3 +108,5 @@ last_reviewed_at: 2026-11-06
 review_log:
   - date: 2026-11-06
     note: 收录完成；价格为公开页面快照，未实测
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

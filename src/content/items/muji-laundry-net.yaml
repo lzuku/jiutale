@@ -36,16 +36,16 @@ price_gaps:
   - { spec: "耐洗次数", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 7
-  decided_at: 2026-11-09
-  score: 58
+  category_rank: 10
+  decided_at: 2026-12-11
+  score: 51
   score_breakdown:
     price_value:
       score: 12
       basis: "48 元三只、另加运费，比懒角落单只 8.9 元贵，按只算不划算"
     durability:
-      score: 17
-      basis: "聚酯纤维细网，拉链为损耗点；官网提示装量不超三分之二可延长寿命"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原17分；聚酯纤维细网，拉链为损耗点；官网提示装量不超三分之二可延长寿命）"
     repurchase:
       score: 16
       basis: "洗衣网属耐用品，破洞才换，复购频率低"
@@ -59,7 +59,7 @@ editor_pick:
   caveats:
     - "官网价另加运费"
     - "淘宝低价规格未锁"
-updated_at: 2026-11-09
+updated_at: 2026-12-11
 
 reputation:
   sources:
@@ -114,3 +114,5 @@ review_log:
     note: 新增收录；价格为公开页面记录，未实测护形与拉链耐久
   - date: 2026-11-12
     note: 补第二运营方：识货同品番页标天猫 50 元、京东 50 元，记入头条价；未打开天猫单品页复核
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排

@@ -33,17 +33,17 @@ price_refs:
 price_gaps:
   - { spec: "54 颗三盒装 2026-11 京东自营实时价", note: "京东中采云 34.9 元与苏宁 49.90 元已核，京东自营当前价未复核" }
 editor_pick:
-  tier: primary
-  category_rank: 1
-  decided_at: 2026-11-06
-  score: 82
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-12-11
+  score: 72
   score_breakdown:
     price_value:
       score: 20
       basis: "54 颗 34.9 元，折合 0.65 元/次；比大桶洗衣液贵，但省去量取，按便利溢价给 20 分"
     durability:
-      score: 20
-      basis: "凝珠为一次性耗材，无主机耐久可测；三盒独立包装能减少受潮结块，按包装与保存方式给中上位"
+      score: 10
+      basis: "无本站实测，按量表封顶10分（原20分；凝珠为一次性耗材，无主机耐久可测；三盒独立包装能减少受潮结块，按包装与保存方式给中上位）"
     repurchase:
       score: 23
       basis: "洗衣凝珠属高频复购；150 粒装活动价折合 0.252 元/粒，说明大包装存在明显降价空间"
@@ -70,6 +70,8 @@ review_log:
   - date: 2026-12-11
     note: 价格复核未取到当前价，沿用旧采集（京东中采云 34.9 元、苏宁 49.9 元）；苏宁商品页抓取价为占位模板值未采信，京东参考价 46.5 元为非实时口径仅作旁证
 
+  - date: 2026-12-11
+    note: 2026-12-11 耐用分统一封顶复评：durability 无实测封顶10，总分与顺位按新产品分重排
 reputation:
   sources:
     - platform: "苏宁易购"
