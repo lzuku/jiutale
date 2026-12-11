@@ -129,6 +129,7 @@ const totalItems = (await getItems()).length;
       const fieldLabel = FIELD_LABEL[row.field] || '相关字段';
       return `
       <article class="item-card" role="option" aria-selected="false">
+        ${it.image ? `<div class="ic-mark"><img class="ic-mark-photo" src="${esc(it.image.src)}" alt="${esc(it.image.alt)}" loading="lazy" decoding="async" /></div>` : ''}
         <div class="item-card-topline">
           <span class="category-label">${esc(it.categoryLabel)}</span>
           ${it.pickTier === 'primary' ? '<span class="status-badge">暂定首选</span>' : it.pickTier === 'alternative' ? '<span class="status-badge">编辑备选</span>' : ''}

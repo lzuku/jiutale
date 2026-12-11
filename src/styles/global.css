@@ -2518,3 +2518,82 @@ summary:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 2px;
 .appendix-details[open] > summary::after { content: '－'; }
 .appendix-details .item-section { margin-top: 8px; }
 .rep-sources-details { margin-top: 16px; }
+
+/* ==================== v42：商品图完整展示 + 卡片层级 ====================
+   旧 .ic-mark 是 64px 高的品牌标识条，商品图 object-fit:cover 被裁成窄横条；
+   改为 4:3 图区 + contain + 白底，商品完整可见。移动端不再隐藏图片。 */
+.ic-mark {
+  height: auto;
+  aspect-ratio: 4 / 3;
+  max-height: 300px;
+  padding: 12px;
+  background: #fff;
+}
+.ic-mark-photo { object-fit: contain; }
+.ic-mark-logo { max-height: 72px; }
+.ic-mark-panel b { font-size: 16px; color: var(--c-text-secondary); }
+.ic-mark-panel span { font-size: 12px; }
+.item-card--index .ic-mark { max-height: 220px; margin-bottom: 14px; }
+
+/* 卡片标题回到主文字色（旧样式全灰，层级弱）；首选卡黄顶边 + 实心徽章与备选区分 */
+.item-card h3 a, .item-card h2 a { color: var(--c-text); }
+.item-card--primary { border-top: 3px solid var(--c-accent); }
+.item-card--primary .status-badge { background: var(--c-accent); border-color: var(--c-accent); color: var(--c-text); font-weight: 700; }
+.item-card .fav-btn { margin-left: auto; }
+
+/* 过小字号上调：价格口径/适合人群/证据条是决策信息，不压到 10.5px */
+.price-label-full, .price-label-short, .price-scope-inline { font-size: 11.5px; }
+.item-suitable { font-size: 12.5px; }
+@media (max-width: 640px) { .evidence-bar { font-size: 12px; } }
+
+/* 单品页商品图：白底（白底商品图不再压在深色底上留黑边），移动端放大 */
+.item-ph img { background: #fff; }
+@media (max-width: 760px) {
+  .hud-side .item-ph { max-width: 300px; }
+}
+
+/* 首页首选小卡：左缩略图 + 右文字，深底上白底图块 */
+.kv-pick { flex-direction: row; align-items: center; gap: 12px; }
+.kv-pick-thumb {
+  flex: none; width: 64px; height: 64px; object-fit: contain;
+  background: #fff; border-radius: 2px; padding: 4px; box-sizing: border-box;
+}
+.kv-pick-thumb--empty {
+  display: grid; place-items: center; background: rgba(255,255,255,.08);
+  color: #9aa4b0; font-size: 13px; font-weight: 700;
+}
+.kv-pick-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+
+/* 首页品类卡：首选商品图做视觉锚点 */
+.category-thumb {
+  width: 96px; height: 72px; object-fit: contain; object-position: left center;
+  background: #fff; margin-bottom: 12px;
+}
+
+/* 移动端：恢复卡片图片（旧样式 ≤767px 直接 display:none，手机上全站无图） */
+@media (max-width: 767px) {
+  .ic-mark { display: flex; max-height: 240px; }
+  /* /items 索引卡移动端改为左缩略图行式，图不占整屏 */
+  .item-card--index {
+    grid-template-columns: 76px minmax(0, 1fr) auto;
+    grid-template-areas:
+      "img title price"
+      "img spec  stage"
+      "img evid  evid"
+      "img note  note";
+    column-gap: 12px;
+  }
+  .item-card--index .ic-mark {
+    grid-area: img; align-self: start;
+    width: 76px; height: 76px; aspect-ratio: auto; max-height: none;
+    margin: 0; padding: 6px;
+  }
+  .item-card--index .ic-mark-panel b { font-size: 11px; }
+  .item-card--index .ic-mark-panel span { font-size: 10px; }
+  .kv-pick-thumb { width: 56px; height: 56px; }
+}
+
+/* 榜单卡商品图 */
+.pick-thumb { float: right; width: 160px; height: 160px; object-fit: contain; background: #fff; border: 1px solid var(--c-line); padding: 8px; box-sizing: border-box; margin: 0 0 12px 16px; }
+.pick-thumb-sm { width: 48px; height: 48px; object-fit: contain; background: #fff; border: 1px solid var(--c-line); padding: 3px; box-sizing: border-box; vertical-align: middle; margin-right: 8px; }
+@media (max-width: 640px) { .pick-thumb { width: 112px; height: 112px; } }

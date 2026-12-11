@@ -110,6 +110,7 @@ const rankingSchema = {
           {primary ? (
             <article class="pick-primary corner-frame" data-live-slug={primary.id}>
               <div class="pick-primary-main">
+                {primary.data.image && <img class="pick-thumb" src={primary.data.image.src} alt={primary.data.image.alt} width="160" height="160" loading="lazy" decoding="async" />}
                 <span class="pick-tier">暂定首选 · 编辑顺位第 1 · 同型横评待补</span>
                 <span class:list={['evidence-badge', `evidence-badge--${primaryEvidence!.tier.toLowerCase()}`]}>{primaryEvidence!.label}</span>
                 <h3><a href={`/items/${primary.id}/`}><span class="title-group"><b>{primary.data.brand}</b> <span class="tt-name">{primary.data.name}</span></span></a></h3>
@@ -149,6 +150,7 @@ const rankingSchema = {
                 return (
                   <article class="pick-alt" data-live-slug={entry.id}>
                     <div class="pick-alt-head">
+                      {entry.data.image && <img class="pick-thumb-sm" src={entry.data.image.src} alt={entry.data.image.alt} width="48" height="48" loading="lazy" decoding="async" />}
                       <span class="pick-tier pick-tier-alt">备选 · 编辑顺位第 {pick.category_rank}</span>
                       <span class:list={['evidence-badge', `evidence-badge--${ev.tier.toLowerCase()}`]}>{ev.label}</span>
                       <h3><a href={`/items/${entry.id}/`}><span class="title-group"><b>{entry.data.brand}</b> <span class="tt-name">{entry.data.name}</span></span></a></h3>

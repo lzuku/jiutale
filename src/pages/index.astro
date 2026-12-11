@@ -86,12 +86,17 @@ const builtAt = `${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.get
             const price = getPriceHeadline(entry.data);
             return (
               <a class="kv-pick" href={`/items/${entry.id}/`} data-live-slug={entry.id}>
+                {entry.data.image
+                  ? <img class="kv-pick-thumb" src={entry.data.image.src} alt={entry.data.image.alt} width="64" height="64" loading="lazy" decoding="async" />
+                  : <span class="kv-pick-thumb kv-pick-thumb--empty" aria-hidden="true">{entry.data.brand.slice(0, 2)}</span>}
+                <span class="kv-pick-text">
                 <span class="kv-pick-cat">{categoryLabels[entry.data.category]} · 暂定首选</span>
                 <span class="kv-pick-title"><b class="kv-pick-brand">{entry.data.brand}</b> <span class="kv-pick-name">{entry.data.name}</span></span>
                 <span class="kv-pick-nums">
                   <span class="kv-decision-num"><strong data-count>{price ? `¥${price.text}` : '未采集'}</strong><span class="kv-num-meta"><span class="price-label-full">同规格价</span>{price && <span class="kv-pick-date">· 采集日期 {formatMonthDay(price.date)}</span>}</span></span>
                 </span>
                 <span class="kv-pick-live" data-live-counts><span data-live-counts-text>{formatVoteCounts(entry.data.votes)}</span></span>
+                </span>
               </a>
             );
           })}
@@ -153,7 +158,7 @@ const builtAt = `${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.get
       <div class="section-head">
         <div class="stitle">
           <span class="stitle-en">// 按场景查找</span>
-          <h2 class="stitle-cn" id="category-title">四个分类，先说结论<svg class="stitle-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" fill="none" stroke-width="1.5" /></svg></h2>
+          <h2 class="stitle-cn" id="category-title">18 个品类，先说结论<svg class="stitle-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" fill="none" stroke-width="1.5" /></svg></h2>
         </div>
       </div>
       <div class="category-grid">
@@ -163,6 +168,7 @@ const builtAt = `${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.get
           const primary = picks.find((entry) => entry.data.editor_pick!.tier === 'primary');
           return (
             <a class="category-card" href={`/items/c/${category}/`}>
+              {primary?.data.image && <img class="category-thumb" src={primary.data.image.src} alt={primary.data.image.alt} width="96" height="72" loading="lazy" decoding="async" />}
               <div>
                 <h3>{categoryLabels[category]}</h3>
                 <p class="category-lead">{getCategoryLead(inCategory)}</p>

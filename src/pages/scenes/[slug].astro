@@ -36,6 +36,7 @@ const rows = scene.slugs.map((slug) => {
     max: price?.max ?? null,
     split: getScoreSplit(pick),
     tier: evidence.tier,
+    image: item.image ?? null,
     why,
   };
 });
@@ -108,6 +109,8 @@ const schema = [listSchema];
     <ol class="scene-list">
       {rows.map((row) => (
         <li>
+          {row.image && <img class="row-thumb" src={row.image.src} alt={row.image.alt} width="72" height="72" loading="lazy" decoding="async" />}
+          <div class="row-main">
           <div class="row-head">
             <a class="row-name" href={`/items/${row.slug}/`}>{row.name}</a>
             <span class="row-price">{row.price}</span>
@@ -122,6 +125,7 @@ const schema = [listSchema];
             {isRental && <button type="button" class="fav-mini" data-fav={row.slug} data-fav-label={row.name} aria-pressed="false" aria-label={`收藏 ${row.name}`}><span>收藏</span></button>}
           </p>
           {row.why && <p class="row-why">{row.why}</p>}
+          </div>
         </li>
       ))}
     </ol>
@@ -181,7 +185,9 @@ const schema = [listSchema];
   .budget { margin: 0 0 6px; font-size: 13px; opacity: .7; }
   h2 { margin: 28px 0 8px; font-size: 20px; }
   .scene-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(127, 127, 127, .28); }
-  .scene-list li { padding: 12px 0 10px; border-bottom: 1px solid rgba(127, 127, 127, .2); }
+  .scene-list li { display: flex; gap: 14px; align-items: flex-start; padding: 12px 0 10px; border-bottom: 1px solid rgba(127, 127, 127, .2); }
+  .row-thumb { flex: none; width: 72px; height: 72px; object-fit: contain; background: #fff; border: 1px solid var(--c-line); padding: 4px; box-sizing: border-box; }
+  .row-main { flex: 1 1 auto; min-width: 0; }
   .row-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
   .row-name { font-size: 15.5px; font-weight: 700; }
   .row-price { font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }

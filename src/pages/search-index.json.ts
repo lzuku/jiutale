@@ -48,6 +48,7 @@ export async function GET() {
       pickScore: entry.data.editor_pick?.score ?? null,
       productScore: getScoreSplit(entry.data.editor_pick)?.productScore ?? null,
       evidenceScore: getScoreSplit(entry.data.editor_pick)?.evidenceScore ?? null,
+      image: entry.data.image ? { src: entry.data.image.src, alt: entry.data.image.alt } : null,
       testStatus: entry.data.test_status,
       testedDays: entry.data.tested_days ?? 0,
       updatedAt: formatMonthDay(entry.data.updated_at),
