@@ -179,6 +179,8 @@ export function scoreItem(item, ctx) {
   const pct = Math.round(
     Math.min(0.98, 0.55 * coverage + 0.25 * bestWeight * charCoverage + nameHit + intentBonus + catBonus) * 100,
   );
+  // 同分时标题命中优先于正文命中：搜「收纳」应先出「换季收纳」而不是正文里提到收纳盒的搬家页
+  const nameRank = texts.n.includes(ctx.q) ? 2 : texts.a.includes(ctx.q) ? 1 : 0;
   // 低于 20% 的只能算噪音（常见于只沾一个高频字），直接不出现在结果里
   if (pct < 20) return null;
 
@@ -192,6 +194,7 @@ export function scoreItem(item, ctx) {
   const weak = !hasCore || coverage < 0.35 || (ctx.segments.length > 1 && !headMatched);
   return {
     pct,
+    nameRank,
     field: bestField || (intentHit === 'primary' ? 'i' : altOnly ? 'l' : ''),
     relatedOnly: (weak || altOnly) && intentHit !== 'primary',
     intentHit,
@@ -238,6 +241,6 @@ export function runSearch(rawQuery, index) {
     if (!hit) continue;
     rows.push({ item, ...hit });
   }
-  rows.sort((a, b) => b.pct - a.pct || (a.item.pickRank ?? 99) - (b.item.pickRank ?? 99));
+  rows.sort((a, b) => b.pct - a.pct || (b.nameRank ?? 0) - (a.nameRank ?? 0) || (a.item.pickRank ?? 99) - (b.item.pickRank ?? 99));
   return { ctx, rows };
 }

@@ -21,7 +21,7 @@ const EDGE_DIR = path.join(ROOT, 'functions', '_data');
 
 const SITE = 'https://jiutale.net';
 /** 固定页 22（含 /changes、/data、/scenes 与 6 张场景页）；单品与品类数按源数据动态计 */
-const FIXED_PAGES = 22;
+const FIXED_PAGES = 26;
 const MAX_TITLE = 60;
 const FORBIDDEN = ['jiutale.com', 'pages.dev', 'REPLACE_WITH_'];
 const DEBUG_MARKS = ['console.log(', 'TODO', 'lorem'];
@@ -250,7 +250,7 @@ if (searchIndex) {
     indexProblems.push(`词表 ${searchIndex.vocab?.length ?? 0} 词，疑似未做 jieba 分词`);
   }
   const pageCountIndex = searchIndex.pages?.length ?? 0;
-  if (pageCountIndex !== 25) indexProblems.push(`页面结果 ${pageCountIndex} 个，预期 25 个（7 张场景页 + 18 个品类页）`);
+  if (pageCountIndex !== 29) indexProblems.push(`页面结果 ${pageCountIndex} 个，预期 29 个（11 张场景页 + 18 个品类页）`);
   const intentCount = searchIndex.intents?.length ?? 0;
   if (intentCount < 30 || intentCount > 50) indexProblems.push(`意图词表 ${intentCount} 组，应在 30–50 组`);
   const missingPy = (searchIndex.items || []).filter((it) => !it.py || !it.pyi).length;

@@ -85,7 +85,21 @@ const breadcrumbSchema = {
     { '@type': 'ListItem', position: 3, name: scene.title, item: pageUrl },
   ],
 };
-const schema = [listSchema, breadcrumbSchema];
+const faqItems = [
+  { q: scene.question, a: `${scene.intro}${total !== null && totalMax !== null ? `清单共 ${rows.length} 件，按各件同规格价区间求和约 ¥${Math.round(total)}–${Math.round(totalMax)}（采集 ${collectedRange}，非实时报价）。` : `清单共 ${rows.length} 件。`}每类只留一个结论，不拿佣金，没实测就说没实测。` },
+  { q: `${scene.title}一共要花多少钱？`, a: total !== null && totalMax !== null ? `约 ¥${Math.round(total)}–${Math.round(totalMax)}，是各件同规格价区间求和，采集日期 ${collectedRange}，不是实时报价；挑低价渠道能接近下限。` : '清单里有条目的同规格价未采集，总价暂不汇总，避免用旧价凑数；每件价格见清单明细。' },
+  { q: `为什么不买别的？`, a: scene.whyNot },
+];
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqItems.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+};
+const schema = [listSchema, breadcrumbSchema, faqSchema];
 ---
 
 <BaseLayout fullTitle={shareTitle} description={shareDescription} schema={schema}>
@@ -143,6 +157,14 @@ const schema = [listSchema, breadcrumbSchema];
 
     <h2>为什么不是别的</h2>
     <p class="copy">{scene.whyNot}</p>
+
+    <h2>常见问题</h2>
+    {faqItems.map((item) => (
+      <div class="faq-item">
+        <p class="faq-q">{item.q}</p>
+        <p class="faq-a">{item.a}</p>
+      </div>
+    ))}
 
     {scene.gaps && scene.gaps.length > 0 && (
       <div class="gapbox">
@@ -241,6 +263,9 @@ const schema = [listSchema, breadcrumbSchema];
   .gapbox { margin: 18px 0 0; padding: 12px 14px; border: 1px dashed rgba(127, 127, 127, .45); }
   .gapbox-label { margin: 0 0 4px; font-size: 11px; letter-spacing: .14em; font-weight: 700; opacity: .65; }
   .gapbox-text { margin: 0; font-size: 13.5px; line-height: 1.7; opacity: .85; }
+  .faq-item { margin: 0 0 14px; }
+  .faq-q { margin: 0 0 4px; font-size: 15px; font-weight: 700; }
+  .faq-a { margin: 0; font-size: 14px; line-height: 1.85; opacity: .88; }
   .footnote { margin: 22px 0 0; font-size: 12.5px; line-height: 1.7; opacity: .62; }
   .nextbox { margin: 18px 0 0; padding: 12px 14px; border-left: 2px solid rgba(127, 127, 127, .45); }
   .nextbox-label { margin: 0 0 4px; font-size: 11px; letter-spacing: .14em; font-weight: 700; opacity: .65; }

@@ -24,7 +24,7 @@ export const GET: APIRoute = async () => {
     '/changelog': '2026-11-11',
     '/changes': '2026-11-12',
     '/data': '2026-11-12',
-    '/scenes': '2026-12-11',
+    '/scenes': '2026-12-12',
   };
   const localToday = (() => {
     const now = new Date();
