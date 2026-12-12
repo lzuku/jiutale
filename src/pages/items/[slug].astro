@@ -362,8 +362,8 @@ const radarAria = radarDefault
   ? `五轴雷达图：本页 ${item.brand} ${item.name} 与 ${radarDefault.data.brand} ${radarDefault.data.name} 对比。四个评分轴各 0 到 25 分；价格位次是按同类同规格价计算的结果，不是评分项，越靠外越便宜。公开证据表示本页证据充分度，不代表产品性能。具体数值与差值见图中下方表格。`
   : '';
 
-// 全站单品标题统一为「品牌 商品名｜品类 · 就它了」。
-// 旧条目手写的 seo_title 常带「：价格 / 卖点」，保留原前半段，只替换统一后缀，不挤掉价格信息。
+// 全站单品标题统一为「品牌 商品名值得买吗？结论 ¥价格｜就它了」，把购买意图词与结论放进标题。
+// 旧条目手写的 seo_title 常带「：价格 / 卖点」，保留原前半段，在其后补意图与结论，不挤掉价格信息。
 const titleSuffix = `｜${categoryLabels[item.category]} · 就它了`;
 const shortSuffix = '｜就它了';
 const stripSuffix = (s) =>
@@ -372,12 +372,21 @@ const stripSuffix = (s) =>
     .replace(/\s*[·｜|]\s*就它了\s*$/, '')
     .trim();
 const baseTitle = stripSuffix((item.seo_title ?? `${item.brand} ${item.name}`).replace(/\s+/g, ' '));
+const intentClause = /值得买|买哪个|推荐/.test(baseTitle) ? '' : '值得买吗？';
+const verdictClause = `${tierShort}${price ? ` ¥${price.text}` : ''}`;
+const intentTitle = `${baseTitle}${intentClause}${verdictClause}${shortSuffix}`;
 const fullTitle = `${baseTitle}${titleSuffix}`;
-// 上限保持 60 字符（闸门要求）；只有确实超长才退到极短后缀并截断
+// 上限保持 60 字符（闸门要求）：优先意图版，超长先去掉价格段，再退回旧格式截断
 const pageTitle =
-  fullTitle.length <= 60 ? fullTitle : `${brief(baseTitle, 60 - shortSuffix.length - 1)}${shortSuffix}`;
+  intentTitle.length <= 60
+    ? intentTitle
+    : `${baseTitle}${intentClause}${tierShort}${shortSuffix}`.length <= 60
+      ? `${baseTitle}${intentClause}${tierShort}${shortSuffix}`
+      : fullTitle.length <= 60
+        ? fullTitle
+        : `${brief(baseTitle, 60 - shortSuffix.length - 1)}${shortSuffix}`;
 const composeDescription = (suitableMax: number) =>
-  `${item.name}（${item.brand}）适合${brief(item.suitable_for, suitableMax)}${price ? `；同规格参考价 ¥${price.text}` : '；同规格价格未采集'}。编辑结论：${tierShort}${scoreSplit ? `（产品分 ${scoreSplit.productScore}/${scoreSplit.productMax}，证据可信度 ${scoreSplit.evidenceScore}/${scoreSplit.evidenceMax}）` : ''}。`;
+  `编辑结论：${tierShort}${price ? `，同规格参考价 ¥${price.text}` : '，同规格价格未采集'}${scoreSplit ? `（产品分 ${scoreSplit.productScore}/${scoreSplit.productMax}，证据可信度 ${scoreSplit.evidenceScore}/${scoreSplit.evidenceMax}）` : ''}。${item.brand} ${item.name}适合${brief(item.suitable_for, suitableMax)}；未实测，结论与价格来源可逐条复核。`;
 let pageDescription = item.seo_description ?? composeDescription(20);
 // 旧条目适用人群描述本身很短时，放宽截断上限补足 60 字下限
 if (!item.seo_description && [...pageDescription].length < 60) pageDescription = composeDescription(26);

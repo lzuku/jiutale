@@ -105,7 +105,9 @@ const breadcrumbSchema = {
 ---
 
 <BaseLayout
-  title={`${label} · 全部商品`}
+  fullTitle={primary
+    ? `${label}买哪个？暂定首选${primary.data.brand} ${primary.data.name}｜就它了`
+    : `${label}买哪个？收录${entries.length}件｜就它了`}
   description={categoryDescription}
   schema={[breadcrumbSchema, faqSchema, itemListSchema]}
 >
