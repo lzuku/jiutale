@@ -30,6 +30,7 @@ import { getSeedVotes } from '../../data/seed-votes';
 import { brandmarks } from '../../data/brandmarks';
 import { getEvidenceTier, getReputationAggregate, TIER_LABELS } from '../../lib/reputation';
 import { scenes } from '../../data/scenes';
+import { getCompareGroup } from '../../data/compare-groups';
 
 interface Props {
   entry: ItemEntry;
@@ -59,6 +60,7 @@ const priceSources = getPriceSourceLinks(item);
 const brandmark = brandmarks[entry.id];
 const modelLabel = getModelLabel(item);
 const scenesForItem = scenes.filter((scene) => scene.slugs.includes(entry.id));
+const compareGroup = item.decision_group ? getCompareGroup(item.decision_group) : undefined;
 
 // 转述/快照/比价/爆料来源的价格行需要视觉区分，不能与直采价混同
 const isRumorRef = (r: { note?: string }) => /转述|快照|比价|爆料/.test(r.note ?? '');
@@ -663,6 +665,12 @@ const tocItems = [
     <ItemBasicsSections item={item} entry={entry} negSummary={negSummary} />
 
     <ItemReputationSection item={item} rep={rep} sourceGroups={sourceGroups} stanceLabels={stanceLabels} />
+
+    {compareGroup && (
+      <p class="fine-print item-scenes">
+        同型横评：<a class="text-link" href={`/compare/${compareGroup.slug}/`}>{getDecisionGroupLabel(compareGroup.slug)}买哪个？同组对照</a>
+      </p>
+    )}
 
     {scenesForItem.length > 0 && (
       <p class="fine-print item-scenes">

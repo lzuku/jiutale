@@ -9,6 +9,8 @@ import {
 } from '../lib/items';
 import { itemScenarios } from '../data/synonyms';
 import { scenes } from '../data/scenes';
+import { compareGroups } from '../data/compare-groups';
+import { getDecisionGroupLabel } from '../lib/items';
 
 /** 与单品页结论卡同一取法：第一条非纯价格理由 */
 function verdictWhy(reasons: string[]) {
@@ -138,7 +140,50 @@ export async function GET() {
     };
   });
 
-  return new Response(JSON.stringify({ items: data, pages: [scenesIndexPage, ...scenePages, ...categoryPages] }), {
+  const comparePages = compareGroups.map((group) => {
+    const members = items.filter((e) => e.data.decision_group === group.slug);
+    const label = getDecisionGroupLabel(group.slug) ?? group.slug;
+    return {
+      kind: 'compare',
+      typeLabel: '横评',
+      slug: group.slug,
+      url: `/compare/${group.slug}/`,
+      pickRank: 1,
+      name: `${label}横评`,
+      brand: '',
+      model: '',
+      categoryLabel: '同型横评',
+      summary: `${label}买哪个？${members.length} 款同型横评，每组一个暂定首选。`,
+      meta: `${members.length} 款横评`,
+      aliasText: [label, `${label}买哪个`, `${label}推荐`, `${label}哪款好`, ...members.map((m) => `${m.data.brand} ${m.data.name}`)].join(' '),
+      relatedText: '',
+      suitableFor: '',
+      verdict: `${label}买哪个？`,
+      reasons: '',
+      consText: '',
+    };
+  });
+  const compareIndexPage = {
+    kind: 'compare',
+    typeLabel: '横评',
+    slug: 'compare',
+    url: '/compare/',
+    pickRank: 99,
+    name: '同型横评',
+    brand: '',
+    model: '',
+    categoryLabel: '同型横评',
+    summary: '同类产品只比同型：扫拖机器人、电饭煲、空气炸锅等每组一个暂定首选。',
+    meta: `${compareGroups.length} 组横评`,
+    aliasText: ['同型横评', '对比', '横评', '哪款好', '买哪个'].join(' '),
+    relatedText: '',
+    suitableFor: '',
+    verdict: '同型横评',
+    reasons: '',
+    consText: '',
+  };
+
+  return new Response(JSON.stringify({ items: data, pages: [scenesIndexPage, ...scenePages, compareIndexPage, ...comparePages, ...categoryPages] }), {
     headers: { 'Content-Type': 'application/json; charset=utf-8' },
   });
 }

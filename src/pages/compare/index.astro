@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getItems, getPriceHeadline, getScoreSplit, getDecisionGroupLabel } from '../../lib/items';
+import { compareGroups } from '../../data/compare-groups';
+
+const entries = await getItems();
+const groups = compareGroups.map((meta) => {
+  const members = entries
+    .filter((entry) => entry.data.decision_group === meta.slug)
+    .sort((a, b) => (a.data.editor_pick?.category_rank ?? 99) - (b.data.editor_pick?.category_rank ?? 99));
+  const winner = members[0];
+  const price = winner ? getPriceHeadline(winner.data) : null;
+  const split = winner ? getScoreSplit(winner.data.editor_pick) : null;
+  return {
+    slug: meta.slug,
+    label: getDecisionGroupLabel(meta.slug)!,
+    count: members.length,
+    winnerName: winner ? `${winner.data.brand} ${winner.data.name}` : '',
+    price: price ? `¥${price.text}` : '未采集',
+    product: split?.product ?? 0,
+    dimensions: meta.dimensions,
+  };
+});
+
+const shareTitle = '同型横评：同类产品只比同型，每组一个结论｜就它了';
+const shareDescription = `就它了的同型横评：${groups.map((g) => `${g.label}（${g.count}款，暂定首选 ${g.winnerName}）`).join('；')}。只比同型产品，产品分与证据分开算，没实测就说没实测。`;
+
+const listSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: '同型横评',
+  numberOfItems: groups.length,
+  itemListElement: groups.map((group, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: `${group.label}横评`,
+    url: `https://jiutale.net/compare/${group.slug}/`,
+  })),
+};
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: '首页', item: 'https://jiutale.net/' },
+    { '@type': 'ListItem', position: 2, name: '同型横评', item: 'https://jiutale.net/compare/' },
+  ],
+};
+const schema = [listSchema, breadcrumbSchema];
+---
+
+<BaseLayout fullTitle={shareTitle} description={shareDescription} schema={schema}>
+  <div class="container narrow">
+    <p class="page-kicker">// 同型横评</p>
+    <h1>同型横评：每组一个结论</h1>
+    <p class="intro">横评只把同型产品放在一起比，不拿不同用途的东西凑数。每组按产品分排序，证据可信度单独列；没实测的组会明说。</p>
+
+    {groups.map((group) => (
+      <section class="compare-card">
+        <h2><a href={`/compare/${group.slug}/`}>{group.label}买哪个？{group.count} 款横评</a></h2>
+        <p class="card-meta">暂定首选：{group.winnerName} · {group.price} · 产品分 {group.product}/75</p>
+        <p class="copy">选购维度：{group.dimensions.join('、')}。</p>
+      </section>
+    ))}
+
+    <p class="copy">还没建横评的品类，首选都标着「同型横评待补」，不冒充品类第一。评分口径见<a href="/standards/">评选标准</a>。</p>
+  </div>
+</BaseLayout>
+
+<style>
+  .compare-card { border: 1px solid var(--border, #ddd); border-radius: 12px; padding: 1rem; margin: 1rem 0; }
+  .card-meta { font-size: 0.9rem; opacity: 0.85; }
+</style>

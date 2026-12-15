@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { siteConfig } from '../config';
 import { categoryLabels, getItems } from '../lib/items';
 import { scenes } from '../data/scenes';
+import { compareGroups } from '../data/compare-groups';
 
 /** sitemap 单一入口：只收录可索引页；/search、/saved 为 noindex，旧 /c/* 已 301 到 /items/c/* */
 export const GET: APIRoute = async () => {
@@ -25,6 +26,7 @@ export const GET: APIRoute = async () => {
     '/changes': '2026-11-12',
     '/data': '2026-11-12',
     '/scenes': '2026-12-12',
+    '/compare': '2026-12-15',
   };
   const localToday = (() => {
     const now = new Date();
@@ -52,10 +54,19 @@ export const GET: APIRoute = async () => {
     { path: '/changes', lastmod: safeDay(staticLastmod['/changes']) },
     { path: '/data', lastmod: safeDay(staticLastmod['/data']) },
     { path: '/scenes', lastmod: safeDay(staticLastmod['/scenes']) },
+    { path: '/compare', lastmod: safeDay(staticLastmod['/compare']) },
   ];
 
   for (const scene of scenes) {
     pages.push({ path: `/scenes/${scene.slug}`, lastmod: safeDay(staticLastmod['/scenes']) });
+  }
+
+  for (const group of compareGroups) {
+    const members = items.filter((entry) => entry.data.decision_group === group.slug);
+    pages.push({
+      path: `/compare/${group.slug}`,
+      lastmod: members.length ? safeDay(latestOf(members.map((entry) => entry.data.last_reviewed_at ?? entry.data.updated_at))) : safeDay(staticLastmod['/compare']),
+    });
   }
 
   for (const key of Object.keys(categoryLabels)) {

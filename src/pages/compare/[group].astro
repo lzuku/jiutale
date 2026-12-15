@@ -1,0 +1,184 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getItems, getPriceHeadline, getScoreSplit, getDecisionGroupLabel, categoryLabels } from '../../lib/items';
+import { getEvidenceTier } from '../../lib/reputation';
+import { compareGroups, getCompareGroup } from '../../data/compare-groups';
+
+export function getStaticPaths() {
+  return compareGroups.map((group) => ({ params: { group: group.slug } }));
+}
+
+const { group: groupSlug } = Astro.params;
+const meta = getCompareGroup(groupSlug!);
+if (!meta) throw new Error(`未登记的横评组：${groupSlug}`);
+const label = getDecisionGroupLabel(groupSlug)!;
+
+const entries = await getItems();
+const members = entries
+  .filter((entry) => entry.data.decision_group === groupSlug)
+  .sort((a, b) => (a.data.editor_pick?.category_rank ?? 99) - (b.data.editor_pick?.category_rank ?? 99));
+if (members.length < 2) throw new Error(`横评组 ${groupSlug} 成员不足 2 件`);
+
+const dateOnly = (value: Date | string) =>
+  value instanceof Date ? value.toISOString().slice(0, 10) : String(value).slice(0, 10);
+
+const rows = members.map((entry, index) => {
+  const item = entry.data;
+  const price = getPriceHeadline(item);
+  const split = getScoreSplit(item.editor_pick);
+  const evidence = getEvidenceTier(item);
+  return {
+    slug: entry.id,
+    rank: index + 1,
+    name: `${item.brand} ${item.name}`,
+    model: item.model && item.model !== '无型号标注' ? item.model : '',
+    category: item.category,
+    price: price ? `¥${price.text}` : '未采集',
+    priceMin: price?.min ?? null,
+    priceDate: price ? dateOnly(price.date) : '',
+    product: split.product,
+    evidenceScore: split.evidence,
+    tier: evidence.tier,
+    sourceCount: evidence.sourceCount,
+    pros: item.pros.slice(0, 3),
+    cons: item.cons.slice(0, 2),
+    suitable: item.suitable_for,
+    unsuitable: item.unsuitable_for,
+    image: item.image ?? null,
+    tested: item.test_status !== 'pending',
+  };
+});
+
+const winner = rows[0];
+const priced = rows.filter((row) => row.priceMin !== null);
+const cheapest = priced.length ? [...priced].sort((a, b) => (a.priceMin ?? 0) - (b.priceMin ?? 0))[0] : null;
+const categoryLabel = categoryLabels[winner.category];
+const pageUrl = `https://jiutale.net/compare/${groupSlug}/`;
+const allUntested = rows.every((row) => !row.tested);
+
+const verdict = `${label}暂定首选是 ${winner.name}${winner.model ? `（${winner.model}）` : ''}，同型横评顺位第 1/${rows.length}，产品分 ${winner.product}/75，${winner.priceMin !== null ? `同规格参考价 ${winner.price}` : '同规格价未采集'}，证据等级 ${winner.tier}（${winner.sourceCount} 个可核来源）${allUntested ? '，全组均未实测' : ''}。`;
+
+const shareTitle = `${label}买哪个？${rows.length}款同型横评：${winner.name}暂定首选${winner.priceMin !== null ? ` ${winner.price}` : ''}｜就它了`;
+const shareDescription = `${verdict}横评只比同型产品：${rows.map((r) => r.name).join('、')}。每类只留一个结论，不拿佣金，没实测就说没实测。`;
+
+const faqItems = [
+  { q: `${label}买哪个？`, a: verdict },
+  {
+    q: `${winner.name}为什么排第一？`,
+    a: `按产品分（性价比、耐用、复购成本三项，满分 75）排序，它是 ${winner.product}/75，同组最高。${winner.pros.length ? `主要理由：${winner.pros.join('；')}。` : ''}${winner.cons.length ? `短板也写明：${winner.cons.join('；')}。` : ''}证据等级 ${winner.tier}，${allUntested ? '本站尚未实测，结论是公开证据下的暂定排序。' : '实测状态见各单品页。'}`,
+  },
+  {
+    q: `预算不一样怎么选？`,
+    a: `${meta.budgetNote}${cheapest && cheapest.slug !== winner.slug ? `组内最低价是 ${cheapest.name}（${cheapest.price}，顺位第 ${cheapest.rank}），预算卡得紧可以看它，但要接受它排后面的原因。` : ''}`,
+  },
+];
+
+const listSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: `${label}同型横评`,
+  description: verdict,
+  numberOfItems: rows.length,
+  itemListElement: rows.map((row) => ({
+    '@type': 'ListItem',
+    position: row.rank,
+    name: row.name,
+    url: `https://jiutale.net/items/${row.slug}/`,
+  })),
+};
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: '首页', item: 'https://jiutale.net/' },
+    { '@type': 'ListItem', position: 2, name: '同型横评', item: 'https://jiutale.net/compare/' },
+    { '@type': 'ListItem', position: 3, name: `${label}横评`, item: pageUrl },
+  ],
+};
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqItems.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+};
+const schema = [listSchema, breadcrumbSchema, faqSchema];
+---
+
+<BaseLayout fullTitle={shareTitle} description={shareDescription} schema={schema}>
+  <div class="container narrow">
+    <p class="page-kicker">// 同型横评 · {categoryLabel}</p>
+    <h1>{label}买哪个？{rows.length} 款同型横评</h1>
+
+    <section class="qbox">
+      <p class="qbox-label">结论先说</p>
+      <p class="qbox-text">{verdict}</p>
+    </section>
+
+    <p class="intro">这页只比同型产品，不拿不同用途的东西凑数。选{label}真正要看的是：{meta.dimensions.join('、')}。下面按产品分排序，产品分是性价比、耐用、复购成本三项之和（满分 75），证据可信度单独列（满分 25），不混在一起。{allUntested ? '全组都还没实测，排序来自公开可核证据，实测后会更新。' : ''}</p>
+
+    <h2>横评表</h2>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>顺位</th><th>产品</th><th>同规格价</th><th>产品分 /75</th><th>证据</th><th>适合谁</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row) => (
+            <tr class={row.rank === 1 ? 'winner-row' : ''}>
+              <td>{row.rank}{row.rank === 1 ? ' · 暂定首选' : ''}</td>
+              <td><a href={`/items/${row.slug}/`}>{row.name}</a>{row.model && <span class="model-note">（{row.model}）</span>}</td>
+              <td>{row.price}{row.priceDate && <span class="date-note">采集 {row.priceDate}</span>}</td>
+              <td><strong>{row.product}</strong></td>
+              <td>{row.tier}（{row.sourceCount} 源）</td>
+              <td>{row.suitable}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="copy">价格是各件同规格参考价，采集日期见表内，不是实时报价；未采集的写未采集，不用旧价凑数。评分口径见<a href="/standards/">评选标准</a>。</p>
+
+    <h2>逐款说清</h2>
+    {rows.map((row) => (
+      <section class="compare-card">
+        <h3>第 {row.rank} 名 · <a href={`/items/${row.slug}/`}>{row.name}</a>{row.rank === 1 ? '（暂定首选）' : ''}</h3>
+        <p class="card-meta">{row.price} · 产品分 {row.product}/75 · 证据 {row.tier}（{row.sourceCount} 个可核来源）{row.tested ? ' · 已实测' : ' · 未实测'}</p>
+        {row.pros.length > 0 && <p class="copy">好在：{row.pros.join('；')}。</p>}
+        {row.cons.length > 0 && <p class="copy">短板：{row.cons.join('；')}。</p>}
+        <p class="copy">适合：{row.suitable}{row.unsuitable ? ` 不适合：${row.unsuitable}` : ''}</p>
+        <p class="copy"><a href={`/items/${row.slug}/`}>看这件的完整评审 →</a></p>
+      </section>
+    ))}
+
+    <h2>预算不一样怎么选</h2>
+    <p class="copy">{meta.budgetNote}</p>
+    {cheapest && cheapest.slug !== winner.slug && (
+      <p class="copy">组内最低价是 <a href={`/items/${cheapest.slug}/`}>{cheapest.name}</a>（{cheapest.price}），顺位第 {cheapest.rank}。预算卡得紧可以选它，但它排后面的原因在上面写清了，别只看价格。</p>
+    )}
+
+    <h2>常见问题</h2>
+    {faqItems.map((item) => (
+      <section class="faq-item">
+        <h3>{item.q}</h3>
+        <p class="copy">{item.a}</p>
+      </section>
+    ))}
+
+    <p class="copy">横评只覆盖本站已收录的同型产品，收录之外的型号不在结论内。回到<a href={`/items/c/${winner.category}/`}>{categoryLabel}品类页</a>看全类清单，或看<a href="/compare/">其他同型横评</a>。</p>
+  </div>
+</BaseLayout>
+
+<style>
+  .table-wrap { overflow-x: auto; }
+  .compare-table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+  .compare-table th, .compare-table td { border: 1px solid var(--border, #ddd); padding: 0.5rem 0.6rem; text-align: left; vertical-align: top; }
+  .compare-table .winner-row { background: rgba(255, 210, 63, 0.12); }
+  .model-note, .date-note { display: block; font-size: 0.8rem; opacity: 0.75; }
+  .compare-card { border: 1px solid var(--border, #ddd); border-radius: 12px; padding: 1rem; margin: 1rem 0; }
+  .card-meta { font-size: 0.9rem; opacity: 0.85; }
+</style>

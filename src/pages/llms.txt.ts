@@ -12,6 +12,8 @@ import {
 } from '../lib/items';
 import { buildCategoryAnswer, buildItemAnswer, getDecisionRank } from '../lib/geo';
 import { scenes } from '../data/scenes';
+import { compareGroups } from '../data/compare-groups';
+import { getDecisionGroupLabel } from '../lib/items';
 
 /**
  * llms.txt：构建时从条目数据自动生成，首选/价格/顺位变化后随构建更新，不手工维护。
@@ -86,6 +88,14 @@ export const GET: APIRoute = async () => {
     }
     lines.push('');
   }
+
+  lines.push('## 同型横评页', '');
+  for (const group of compareGroups) {
+    const members = items.filter((e) => e.data.decision_group === group.slug);
+    const label = getDecisionGroupLabel(group.slug) ?? group.slug;
+    lines.push(`- [${label}买哪个？${members.length}款同型横评](${base}/compare/${group.slug}/)：同组顺位、产品分、证据与同规格价对照。`);
+  }
+  lines.push('');
 
   lines.push('## 场景清单', '');
   for (const scene of scenes) {

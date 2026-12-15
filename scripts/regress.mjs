@@ -21,7 +21,7 @@ const EDGE_DIR = path.join(ROOT, 'functions', '_data');
 
 const SITE = 'https://jiutale.net';
 /** 固定页 22（含 /changes、/data、/scenes 与 6 张场景页）；单品与品类数按源数据动态计 */
-const FIXED_PAGES = 26;
+const FIXED_PAGES = 35; // 含 8 张同型横评页 + 横评索引页
 const MAX_TITLE = 60;
 const FORBIDDEN = ['jiutale.com', 'pages.dev', 'REPLACE_WITH_'];
 const DEBUG_MARKS = ['console.log(', 'TODO', 'lorem'];
@@ -82,6 +82,39 @@ const pageCount = pages.length;
 const expectedPages = itemFiles.length + categories.length + FIXED_PAGES;
 if (pageCount === expectedPages) ok('产物页数', `${pageCount} 页`);
 else bad('产物页数', `实际 ${pageCount} 页，预期 ${expectedPages} 页（${itemFiles.length} 单品 + ${categories.length} 品类 + ${FIXED_PAGES} 固定页）`);
+
+// 同型横评页：每组页存在、首选与决策组顺位一致、价格与单品头条一致
+{
+  const compareProblems = [];
+  const groups = {};
+  for (const file of itemFiles) {
+    const text = fs.readFileSync(path.join(ITEMS_DIR, file), 'utf8');
+    const g = text.match(/^decision_group: (.+)$/m);
+    if (!g) continue;
+    const rank = Number((text.match(/category_rank: (\d+)/) || [])[1] ?? 99);
+    const brand = (text.match(/^brand: (.+)$/m) || [])[1]?.trim() ?? '';
+    const name = (text.match(/^name: (.+)$/m) || [])[1]?.trim() ?? '';
+    const headlineMins = [...text.matchAll(/scope: headline, price_min: ([\d.]+)/g)].map((m) => Number(m[1]));
+    const headline = headlineMins.length ? [null, Math.min(...headlineMins)] : null;
+    (groups[g[1].trim()] ??= []).push({ slug: file.replace(/\.yaml$/, ''), rank, label: `${brand} ${name}`, priceMin: headline ? Number(headline[1]) : null });
+  }
+  for (const [group, members] of Object.entries(groups)) {
+    members.sort((a, b) => a.rank - b.rank);
+    const pagePath = path.join(DIST, 'compare', group, 'index.html');
+    if (!fs.existsSync(pagePath)) { compareProblems.push(`${group} 横评页缺失`); continue; }
+    const html = fs.readFileSync(pagePath, 'utf8');
+    const winner = members[0];
+    if (!html.includes(winner.label)) compareProblems.push(`${group} 横评页未出现首选 ${winner.label}`);
+    if (!html.includes('暂定首选')) compareProblems.push(`${group} 横评页缺暂定首选口径`);
+    for (const m of members) {
+      if (!html.includes(`/items/${m.slug}/`)) compareProblems.push(`${group} 横评页缺成员链接 ${m.slug}`);
+      if (m.priceMin !== null && !html.includes(`¥${m.priceMin}`)) compareProblems.push(`${group} 横评页价格与单品不一致：${m.slug} 应含 ¥${m.priceMin}`);
+    }
+  }
+  if (!fs.existsSync(path.join(DIST, 'compare', 'index.html'))) compareProblems.push('横评索引页缺失');
+  if (compareProblems.length) bad('同型横评页', compareProblems.join('；'));
+  else ok('同型横评页', `${Object.keys(groups).length} 组横评页 · 首选/成员/价格与数据一致`);
+}
 
 /* ---------- 2. 边缘数据 ---------- */
 try {
@@ -250,7 +283,7 @@ if (searchIndex) {
     indexProblems.push(`词表 ${searchIndex.vocab?.length ?? 0} 词，疑似未做 jieba 分词`);
   }
   const pageCountIndex = searchIndex.pages?.length ?? 0;
-  if (pageCountIndex !== 29) indexProblems.push(`页面结果 ${pageCountIndex} 个，预期 29 个（11 张场景页 + 18 个品类页）`);
+  if (pageCountIndex !== 38) indexProblems.push(`页面结果 ${pageCountIndex} 个，预期 38 个（11 张场景页 + 18 个品类页 + 9 张横评页）`);
   const intentCount = searchIndex.intents?.length ?? 0;
   if (intentCount < 30 || intentCount > 50) indexProblems.push(`意图词表 ${intentCount} 组，应在 30–50 组`);
   const missingPy = (searchIndex.items || []).filter((it) => !it.py || !it.pyi).length;
