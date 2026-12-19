@@ -23,7 +23,7 @@ const SITE = 'https://jiutale.net';
 /** 固定页 22（含 /changes、/data、/scenes 与 6 张场景页）；单品与品类数按源数据动态计 */
 const FIXED_PAGES = 38; // 含 8 张同型横评页 + 横评索引页
 const MAX_TITLE = 60;
-const FORBIDDEN = ['jiutale.com', 'pages.dev', 'REPLACE_WITH_'];
+const FORBIDDEN = ['undefined/75', 'NaN', 'jiutale.com', 'pages.dev', 'REPLACE_WITH_'];
 const DEBUG_MARKS = ['console.log(', 'TODO', 'lorem'];
 
 const problems = [];
