@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "苏泊尔 SF30FC0187 预约时长上限", note: "选购文只写预约定时，未给出预约时长，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 5
+  category_rank: 6
   decided_at: 2026-12-11
   score: 58
   score_breakdown:

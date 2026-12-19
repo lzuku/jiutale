@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "剃须效率实测", note: "未见同型号第三方对比实测，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 15
+  category_rank: 17
   decided_at: 2026-12-11
   score: 58
   score_breakdown:

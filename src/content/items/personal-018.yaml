@@ -1,0 +1,80 @@
+id: personal-018
+name: 保温杯 KC50KL20 500ml
+brand: 苏泊尔
+model: KC50KL20 316L 弹盖
+model_note: 本页只锁 KC50KL20 316L 弹盖；同品牌其他型号不入头条。
+decision_group: thermos-cup
+seo_title: 苏泊尔保温杯 500ml：138.6 元
+seo_description: 苏泊尔 KC50KL20 保温杯，500ml、316L 不锈钢隐藏茶隔、180° 开合防碰鼻、红锁扣防误开，苏宁自营 138.60 元。保温杯横评顺位第 2（产品分 48/75）；短板是 0 评价、24h 保温宣称无测试条件。
+category: personal
+price_scope: KC50KL20 儒雅黑
+test_duration: 30天
+suitable_for: 想要茶隔与防误开设计、看重自营渠道的人。
+unsuitable_for: 在意评价样本或保温实测数据的人。
+pros:
+  - 苏宁自营，316L 隐藏茶隔
+  - 180° 大角度开合防碰鼻，红锁扣防误开
+  - 24h 长效保温宣称
+cons:
+  - 0 评价，无口碑样本
+  - 规格表材质仅写「不锈钢」，未标 316L
+  - 24h 宣称无测试条件佐证
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "富光 FGZ2370-500 保温杯", price_range: "69.9 元", note: "同组最低价，横评顺位第 1" }
+  - { name: "膳魔师保温杯 500ml 弹盖款", price_range: "98–139 元", note: "证据最强，横评顺位第 3" }
+aliases: [保温杯, 苏泊尔保温杯, KC50KL20, 弹盖保温杯]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "苏泊尔 KC50KL20 316L 弹盖", scope: headline, price_min: 138.6, price_max: 138.6, checked_at: 2026-12-19, note: "苏宁自营 138.60 元" }
+price_gaps:
+  - { spec: "保温时长实测", note: "未采集，24h 为页面宣称无测试条件" }
+  - { spec: "重量", note: "未采集，页面未标注" }
+editor_pick:
+  tier: alternative
+  category_rank: 11
+  decided_at: 2026-12-19
+  score: 54
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "138.6 元自营 316L 茶隔款，配置完整，按「有额外价值」给 20 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分"
+    repurchase:
+      score: 18
+      basis: "耐用品复购周期长，杯盖密封圈为可损件，给 18 分"
+    evidence:
+      score: 6
+      basis: "苏宁 0 评价，无口碑样本，给 6 分"
+  reasons:
+    - "316L 茶隔+防误开锁扣"
+    - "180° 开合防碰鼻"
+    - "苏宁自营渠道"
+  caveats:
+    - "0 评价，证据偏弱"
+    - "24h 宣称无测试条件"
+image:
+  src: /images/items/personal-018.jpg
+  alt: 苏泊尔 KC50KL20 黑色弹盖保温杯
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/0000000000/12454285884.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0000000000/12454285884.html"
+      checked_at: 2026-12-19
+      spec: "苏泊尔 KC50KL20 316L 弹盖"
+      sample_basis: "苏宁商品页显示 0 评价，无评价样本"
+      stance: mixed

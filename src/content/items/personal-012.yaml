@@ -35,8 +35,8 @@ price_gaps:
   - { spec: "米家扫振电动牙刷 2 京东商品页当前成交价与评价数", note: "京东商品页未直读到价格与评价数，未采集" }
   - { spec: "米家扫振电动牙刷 2 替换刷头", note: "适配刷头型号与单价未采集，长期成本无法核算" }
 editor_pick:
-  tier: primary
-  category_rank: 1
+  tier: alternative
+  category_rank: 9
   decided_at: 2026-12-11
   score: 59
   score_breakdown:

@@ -35,7 +35,7 @@ price_gaps:
   - { spec: "整机重量与连续蒸汽时长", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 12
+  category_rank: 15
   decided_at: 2026-11-09
   score: 54
   score_breakdown:

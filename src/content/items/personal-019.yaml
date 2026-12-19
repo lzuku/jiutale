@@ -1,0 +1,80 @@
+id: personal-019
+name: 保温杯 FGZ2370-500 500ml
+brand: 富光
+model: FGZ2370-500 弹盖 316
+model_note: 本页只锁 FGZ2370-500 弹盖 316；同品牌其他型号不入头条。
+decision_group: thermos-cup
+seo_title: 富光保温杯 500ml：69.9 元弹盖
+seo_description: 富光 FGZ2370-500 保温杯，500ml、316 不锈钢内胆、一键弹盖、安全锁扣、248g，苏宁自营旗舰店 69.90 元。保温杯横评顺位第 1（产品分 50/75），同组最低价；短板是 0 评价、保温时长无具体宣称。
+category: personal
+price_scope: FGZ2370-500 500ml
+test_duration: 30天
+suitable_for: 预算优先、通勤上学日常带水的人。
+unsuitable_for: 在意保温时长实测数据或评价样本的人。
+pros:
+  - 苏宁自营 69.90 元，同组最低价
+  - 316 不锈钢内胆，重量 248g 有标注
+  - 安全锁扣防误开，可拆卸直饮口
+cons:
+  - 0 评价，无口碑样本
+  - 保温仅称「长效保温」，无小时数与测试条件
+  - 316 与 316L 说法页面不一致
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "苏泊尔 KC50KL20 保温杯", price_range: "138.6 元", note: "316L 茶隔+24h 宣称，横评顺位第 2" }
+  - { name: "膳魔师保温杯 500ml 弹盖款", price_range: "98–139 元", note: "证据最强（苏宁 8428 条评价），横评顺位第 3" }
+aliases: [保温杯, 富光保温杯, 弹盖保温杯, 500ml保温杯]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "富光 FGZ2370-500 弹盖 316", scope: headline, price_min: 69.9, price_max: 69.9, checked_at: 2026-12-19, note: "富光苏宁自营旗舰店 69.90 元" }
+price_gaps:
+  - { spec: "保温时长实测", note: "未采集，页面无小时数宣称" }
+  - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
+editor_pick:
+  tier: primary
+  category_rank: 1
+  decided_at: 2026-12-19
+  score: 56
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "69.9 元自营 500ml 316 弹盖，同组最低价，按「有额外价值」给 22 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分"
+    repurchase:
+      score: 18
+      basis: "耐用品复购周期长，杯盖密封圈为可损件，给 18 分"
+    evidence:
+      score: 6
+      basis: "苏宁 0 评价，无口碑样本，给 6 分"
+  reasons:
+    - "69.9 元自营同组最低价"
+    - "316 内胆+安全锁扣"
+    - "248g 轻量，可拆卸清洗"
+  caveats:
+    - "0 评价，证据偏弱"
+    - "保温时长无具体宣称"
+image:
+  src: /images/items/personal-019.jpg
+  alt: 富光 FGZ2370-500 弹盖保温杯多色
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/0000000000/12443022801.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0000000000/12443022801.html"
+      checked_at: 2026-12-19
+      spec: "富光 FGZ2370-500 弹盖 316"
+      sample_basis: "苏宁商品页显示 0 评价，无评价样本"
+      stance: mixed

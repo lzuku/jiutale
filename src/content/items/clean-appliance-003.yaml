@@ -2,6 +2,7 @@ id: clean-appliance-003
 name: 无线吸尘器 2 Lite
 brand: 米家
 model: 2 Lite 50AW 1.1kg
+decision_group: cordless-vacuum
 model_note: 本页只锁 2 Lite 标准套装；2 Pro 与 G20 系列不入头条。
 seo_title: 米家无线吸尘器 2 Lite：399 元的轻量款
 seo_description: 米家无线吸尘器 2 Lite，主机 1.1kg、50AW 吸力、旋风尘气分离与 5 重过滤，配二合一刷头。苏宁小米旗舰店 399 元，小米商城 399 元（原价 499 元），小米有品到手 379 元。编辑列为清洁电器备选（60 分）。
@@ -36,7 +37,7 @@ price_gaps:
   - { spec: "滤芯与电池更换价格", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 3
+  category_rank: 4
   decided_at: 2026-12-11
   score: 60
   score_breakdown:

@@ -37,7 +37,7 @@ price_gaps:
   - { spec: "3C 证书编号", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 8
+  category_rank: 11
   decided_at: 2026-12-11
   score: 66
   score_breakdown:

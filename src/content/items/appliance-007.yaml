@@ -35,8 +35,8 @@ price_gaps:
   - { spec: "小熊 QZG-H15U8 温控范围", note: "京东选购页未给出温控范围，未采集" }
   - { spec: "小熊 QZG-H15U8 京东商品页当前直采价与评价数", note: "京东商品页未直读到价格与评价数，未采集" }
 editor_pick:
-  tier: primary
-  category_rank: 1
+  tier: alternative
+  category_rank: 5
   decided_at: 2026-12-11
   score: 59
   score_breakdown:

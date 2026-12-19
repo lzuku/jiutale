@@ -1,0 +1,80 @@
+id: clean-appliance-010
+name: 无绳吸尘器 V10 Digital Slim
+brand: 戴森
+model: V10 Digital Slim 2023 铁镍色
+model_note: 本页只锁 V10 Digital Slim 2023 铁镍色；同品牌其他型号不入头条。
+decision_group: cordless-vacuum
+seo_title: 戴森 V10 Slim 吸尘器：2320 元 1.3kg
+seo_description: 戴森 V10 Digital Slim 无绳吸尘器，主机约 1.3kg、100AW、整机过滤、LCD 屏显剩余时间，苏宁 2320 元。无线吸尘器横评顺位第 4（产品分 38/75）：最轻，但强效模式续航仅 5 分钟、尘筒 0.3L、0 评价。
+category: clean-appliance
+price_scope: V10 Digital Slim 铁镍色
+test_duration: 30天
+suitable_for: 看重轻量与品牌、户型不大、宠物家庭的人。
+unsuitable_for: 大户型需要长续航强效模式，或在意评价样本的人。
+pros:
+  - 主机约 1.3kg，同组最轻
+  - 整机过滤，LCD 屏显剩余时间
+  - 防缠绕螺旋形吸头，定位除螨与宠物家庭
+cons:
+  - 强效模式续航仅 5 分钟（节能模式 40 分钟）
+  - 尘筒 0.3L 偏小，充电 3.5 小时
+  - 2320 元第三方店且 0 评价
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "追觅 V16Pro 无线吸尘器", price_range: "1000 元", note: "215AW 吸力更高、价格不到本条一半，横评顺位第 1" }
+  - { name: "米家无线吸尘器 2 Lite", price_range: "379–399 元", note: "入门款，横评顺位第 2" }
+aliases: [无线吸尘器, 戴森吸尘器, V10, 无绳吸尘器]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "戴森 V10 Digital Slim 2023 铁镍色", scope: headline, price_min: 2320, price_max: 2320, checked_at: 2026-12-19, note: "启辰畅源电器专营店（第三方）易购价 2320.00 元，活动到手价 2299 元" }
+price_gaps:
+  - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
+  - { spec: "实测续航", note: "未采集，40 分钟为节能模式标称" }
+editor_pick:
+  tier: alternative
+  category_rank: 10
+  decided_at: 2026-12-19
+  score: 44
+  score_breakdown:
+    price_value:
+      score: 14
+      basis: "2320 元同组最高价，轻量与品牌撑不起两倍多差价，按「偏贵」给 14 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分"
+    repurchase:
+      score: 14
+      basis: "备用电池与滤芯更换成本高，给 14 分"
+    evidence:
+      score: 6
+      basis: "苏宁 0 评价，无口碑样本，给 6 分"
+  reasons:
+    - "1.3kg 同组最轻"
+    - "整机过滤+LCD 屏显"
+    - "防缠绕吸头适合宠物家庭"
+  caveats:
+    - "强效模式续航仅 5 分钟"
+    - "0 评价、第三方店"
+image:
+  src: /images/items/clean-appliance-010.jpg
+  alt: 戴森 V10 Digital Slim 无绳吸尘器
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/0071269198/12417537918.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0071269198/12417537918.html"
+      checked_at: 2026-12-19
+      spec: "戴森 V10 Digital Slim 2023 铁镍色"
+      sample_basis: "苏宁商品页显示累计评价 0，无评价样本"
+      stance: mixed

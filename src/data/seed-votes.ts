@@ -190,6 +190,15 @@ export const seedVotes: SeedVotePlan[] = [
   { slug: 'humidity-007', up: 0, down: 0, skip: 0 },
   { slug: 'humidity-008', up: 0, down: 0, skip: 0 },
   { slug: 'humidity-009', up: 0, down: 0, skip: 0 },
+  { slug: 'clean-appliance-010', up: 0, down: 0, skip: 0 },
+  { slug: 'clean-appliance-011', up: 0, down: 0, skip: 0 },
+  { slug: 'clean-appliance-012', up: 0, down: 0, skip: 0 },
+  { slug: 'appliance-013', up: 0, down: 0, skip: 0 },
+  { slug: 'appliance-014', up: 0, down: 0, skip: 0 },
+  { slug: 'appliance-015', up: 0, down: 0, skip: 0 },
+  { slug: 'personal-017', up: 0, down: 0, skip: 0 },
+  { slug: 'personal-018', up: 0, down: 0, skip: 0 },
+  { slug: 'personal-019', up: 0, down: 0, skip: 0 },
 ];
 
 export const seedVotesBySlug: Record<string, SeedVotePlan> = Object.fromEntries(

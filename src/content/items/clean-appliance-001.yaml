@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "实测吸力与续航", note: "官方标 5000Pa，续航数值页面未标注，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 6
+  category_rank: 8
   decided_at: 2026-12-11
   score: 55
   score_breakdown:

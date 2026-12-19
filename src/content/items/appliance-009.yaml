@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "飞利浦 HD9252/51 商品页当前直采价与评价数", note: "未打开到可直读价格的商品页，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 11
+  category_rank: 13
   decided_at: 2026-12-11
   score: 55
   score_breakdown:

@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "九阳 KL45-VF531 商品页当前直采价与评价数", note: "未打开到可直读价格的商品页，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 10
+  category_rank: 12
   decided_at: 2026-12-11
   score: 52
   score_breakdown:

@@ -2,6 +2,7 @@ id: personal-005
 name: 保温杯 500ml 弹盖款
 brand: 膳魔师
 model: JNL-502 500ml 弹盖
+decision_group: thermos-cup
 model_note: 同系列另有 350ml、600ml 等容量与多种配色；本页价格只锁 500ml 单只，不含杯套等配件。
 category: personal
 price_scope: JNL-502 500ml 单只
@@ -38,7 +39,7 @@ price_gaps:
 
 editor_pick:
   tier: alternative
-  category_rank: 12
+  category_rank: 14
   decided_at: 2026-12-11
   score: 68
   score_breakdown:

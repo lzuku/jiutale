@@ -1,0 +1,80 @@
+id: appliance-013
+name: 电吹风 BHC020/05 1800W
+brand: 飞利浦
+model: BHC020/05 恒温护发
+model_note: 本页只锁 BHC020/05 恒温护发；同品牌其他型号不入头条。
+decision_group: hair-dryer
+seo_title: 飞利浦 BHC020 吹风机：109 元恒温
+seo_description: 飞利浦 BHC020/05 电吹风，1800W、6 档风速温度、恒温 57 度护发、2 年质保，苏宁旗舰店 109 元。电吹风横评顺位第 2（产品分 48/75）：百元档恒温款；短板是不可折叠、评价样本小且混型号。
+category: appliance
+price_scope: BHC020/05 雅黑色
+test_duration: 30天
+suitable_for: 预算百元、想要恒温护发与品牌售后的人。
+unsuitable_for: 需要折叠便携或高速速干的人。
+pros:
+  - 109 元旗舰店，1800W+6 档调温
+  - 恒温 57 度护发，漏电保护
+  - 2 年质保，好评率 100%
+cons:
+  - 不可折叠，重量与噪音页面未标注
+  - 评价仅 12 条且混入同链接其他型号
+  - 有评价称风量小
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "飞科可折叠电吹风 1800W", price_range: "69–89 元", note: "更便宜且可折叠，横评顺位第 1" }
+  - { name: "徕芬 LF03 高速吹风机", price_range: "579 元", note: "11 万转高速速干，横评顺位第 3" }
+aliases: [电吹风, 飞利浦吹风机, BHC020, 恒温吹风机]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "飞利浦 BHC020/05 恒温护发", scope: headline, price_min: 109, price_max: 109, checked_at: 2026-12-19, note: "飞利浦电器旗舰店易购价 109.00 元（政府补贴价 92.65 元，补贴资格因人而异）" }
+price_gaps:
+  - { spec: "重量与噪音", note: "未采集，页面未标注" }
+  - { spec: "实测风速与温度", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 3
+  decided_at: 2026-12-19
+  score: 58
+  score_breakdown:
+    price_value:
+      score: 21
+      basis: "109 元 1800W 恒温 6 档，百元档配置完整，按「有额外价值」给 21 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分"
+    repurchase:
+      score: 17
+      basis: "吹风机通常用 2–4 年，复购频率低，给 17 分"
+    evidence:
+      score: 10
+      basis: "苏宁 12 条评价 100% 好评率，但混入同链接其他型号，给 10 分"
+  reasons:
+    - "109 元恒温 6 档，百元档配置完整"
+    - "1800W+漏电保护+2 年质保"
+    - "旗舰店渠道"
+  caveats:
+    - "不可折叠"
+    - "评价样本小且混型号"
+image:
+  src: /images/items/appliance-013.jpg
+  alt: 飞利浦 BHC020/05 黑色电吹风
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/0070111602/12453422086.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0070111602/12453422086.html"
+      checked_at: 2026-12-19
+      spec: "飞利浦 BHC020/05 恒温护发"
+      sample_basis: "苏宁商品页显示累计评价 10+、好评率 100%（评价含同链接其他型号）"
+      stance: mixed

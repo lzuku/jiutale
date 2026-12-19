@@ -37,7 +37,7 @@ price_gaps:
   - { spec: "刷头与除垢剂价格", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 8
+  category_rank: 11
   decided_at: 2026-12-11
   score: 45
   score_breakdown:

@@ -35,7 +35,7 @@ price_gaps:
   - { spec: "京东自营国补后到手价与评价数", note: "京东商品页未直采到，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 9
+  category_rank: 12
   decided_at: 2026-12-11
   score: 44
   score_breakdown:

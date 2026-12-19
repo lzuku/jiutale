@@ -1,0 +1,80 @@
+id: appliance-014
+name: 电吹风 EH-NA98Q-A 纳诺怡
+brand: 松下
+model: EH-NA98Q-A 双侧矿物质负离子
+model_note: 本页只锁 EH-NA98Q-A 双侧矿物质负离子；同品牌其他型号不入头条。
+decision_group: hair-dryer
+seo_title: 松下 NA98Q 吹风机：999 元纳诺怡
+seo_description: 松下 EH-NA98Q-A 电吹风，1800W、纳诺怡水离子+双侧矿物质负离子、可折叠、3 年质保，苏宁旗舰店 999 元、200+ 评价 99% 好评率。电吹风横评顺位第 4（产品分 40/75）：护发配置最全，价格同组最高。
+category: appliance
+price_scope: EH-NA98Q-A 人鱼姬色
+test_duration: 30天
+suitable_for: 看重护发离子技术、想要可折叠品牌款的人。
+unsuitable_for: 预算在 600 元以内，或追求高速速干的人。
+pros:
+  - 纳诺怡水离子+双侧矿物质负离子
+  - 可折叠，漏电+过热双保护
+  - 200+ 评价、99% 好评率，3 年质保
+cons:
+  - 999 元同组最高价
+  - 重量与噪音页面未标注
+  - 商品页与大图页价格不一致（999/699）
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "徕芬 LF03 高速吹风机", price_range: "579 元", note: "高速速干+大评价样本，横评顺位第 3" }
+  - { name: "飞科可折叠电吹风 1800W", price_range: "69–89 元", note: "百元内完成吹干，横评顺位第 1" }
+aliases: [电吹风, 松下吹风机, 纳诺怡, EH-NA98Q]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "松下 EH-NA98Q-A 双侧矿物质负离子", scope: headline, price_min: 999, price_max: 999, checked_at: 2026-12-19, note: "松下小家电苏宁旗舰店活动价 999.00 元（大图页标 699 元，两处不一致，本页按商品页活动价记录）" }
+price_gaps:
+  - { spec: "重量与噪音", note: "未采集，页面未标注" }
+  - { spec: "实测护发效果", note: "未采集，离子效果为页面宣称" }
+editor_pick:
+  tier: alternative
+  category_rank: 14
+  decided_at: 2026-12-19
+  score: 56
+  score_breakdown:
+    price_value:
+      score: 13
+      basis: "999 元同组最高价，护发溢价明显，按「偏贵」给 13 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分"
+    repurchase:
+      score: 17
+      basis: "吹风机通常用 2–4 年，复购频率低，给 17 分"
+    evidence:
+      score: 16
+      basis: "苏宁 279 条评价、99% 好评率，单平台样本中等，给 16 分"
+  reasons:
+    - "纳诺怡+双侧矿物质负离子"
+    - "可折叠，双重保护"
+    - "99% 好评率，3 年质保"
+  caveats:
+    - "999 元同组最高价"
+    - "重量噪音未标注"
+image:
+  src: /images/items/appliance-014.jpg
+  alt: 松下 EH-NA98Q-A 纳诺怡电吹风
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/0010327809/10573519152.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0010327809/10573519152.html"
+      checked_at: 2026-12-19
+      spec: "松下 EH-NA98Q-A 双侧矿物质负离子"
+      sample_basis: "苏宁商品页显示累计评价 200+、好评率 99%"
+      stance: mixed

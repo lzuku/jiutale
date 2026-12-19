@@ -62,6 +62,9 @@ export const decisionGroupLabels: Record<string, string> = {
   'desk-lamp': '护眼台灯',
   'electric-shaver': '电动剃须刀',
   'dehumidifier': '除湿机',
+  'cordless-vacuum': '无线吸尘器',
+  'hair-dryer': '电吹风',
+  'thermos-cup': '保温杯',
 };
 export function getDecisionGroupLabel(group?: string | null) {
   return group ? (decisionGroupLabels[group] ?? group) : null;

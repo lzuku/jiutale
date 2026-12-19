@@ -38,7 +38,7 @@ price_gaps:
   - { spec: "刷头更换成本", note: "原装刷头单价未采集，长期成本无法核算" }
 editor_pick:
   tier: alternative
-  category_rank: 11
+  category_rank: 13
   decided_at: 2026-12-11
   score: 61
   score_breakdown:

@@ -1,0 +1,80 @@
+id: personal-017
+name: 保温杯 MMJ-U48C 480ml
+brand: 虎牌
+model: MMJ-U48C 弹盖
+model_note: 本页只锁 MMJ-U48C 弹盖；同品牌其他型号不入头条。
+decision_group: thermos-cup
+seo_title: 虎牌保温杯 480ml：598 元
+seo_description: 虎牌 MMJ-U48C 保温杯，480ml、一按即开弹盖、U 型直饮口、杯盖垫圈可拆卸，页面宣称 6 小时保温 68°C 以上，苏宁第三方店 598 元。保温杯横评顺位第 4（产品分 40/75）：品牌与做工定位高，但价格约为同组最低价 8.6 倍且 0 评价。
+category: personal
+price_scope: MMJ-U48C 480ml
+test_duration: 30天
+suitable_for: 认虎牌品牌、看重杯盖可拆洗与保温宣称细节的人。
+unsuitable_for: 预算在 200 元以内，或在意评价样本的人。
+pros:
+  - 6 小时保温 68°C 以上宣称带测试条件
+  - 一按即开单手操作，U 型直饮口
+  - 杯盖垫圈可拆卸清洗
+cons:
+  - 598 元第三方专营店，0 评价
+  - 内胆材质 304 与 316L 两种说法并存
+  - 重量页面未标注
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "富光 FGZ2370-500 保温杯", price_range: "69.9 元", note: "同组最低价，横评顺位第 1" }
+  - { name: "膳魔师保温杯 500ml 弹盖款", price_range: "98–139 元", note: "证据最强，横评顺位第 3" }
+aliases: [保温杯, 虎牌保温杯, MMJ-U48C, TIGER保温杯]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "虎牌 MMJ-U48C 弹盖", scope: headline, price_min: 598, price_max: 598, checked_at: 2026-12-19, note: "成潮睿发厨房专营店（第三方）598.00 元" }
+price_gaps:
+  - { spec: "内胆材质复核", note: "页面 304 与 316L 说法并存，待向商家复核" }
+  - { spec: "保温时长实测", note: "未采集，68°C 为页面宣称" }
+editor_pick:
+  tier: alternative
+  category_rank: 18
+  decided_at: 2026-12-19
+  score: 46
+  score_breakdown:
+    price_value:
+      score: 12
+      basis: "598 元约为同组最低价 8.6 倍，品牌溢价明显，按「偏贵」给 12 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分"
+    repurchase:
+      score: 18
+      basis: "耐用品复购周期长，杯盖密封圈为可损件，给 18 分"
+    evidence:
+      score: 6
+      basis: "苏宁 0 评价、第三方店，材质说法矛盾，给 6 分"
+  reasons:
+    - "保温宣称带测试条件"
+    - "杯盖可拆洗，单手弹盖"
+    - "虎牌品牌做工定位"
+  caveats:
+    - "598 元同组最高价"
+    - "0 评价，材质说法矛盾"
+image:
+  src: /images/items/personal-017.jpg
+  alt: 虎牌 MMJ-U48C 弹盖保温杯
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/0071660977/12453366678.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0071660977/12453366678.html"
+      checked_at: 2026-12-19
+      spec: "虎牌 MMJ-U48C 弹盖"
+      sample_basis: "苏宁商品页显示 0 评价，无评价样本"
+      stance: mixed

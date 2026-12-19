@@ -2,6 +2,7 @@ id: appliance-002
 name: 可折叠电吹风 1800W
 brand: 飞科
 model: FH6277 电吹风 1800W 可折叠 6 档
+decision_group: hair-dryer
 model_note: 本页只锁 FH6277；同品牌 FH6372 高速款与礼盒装不入头条。
 seo_title: 飞科 FH6277 吹风机：69.52 元起
 seo_description: 飞科 FH6277 可折叠电吹风，1800W、6 档、带集风嘴。京东活动价 69.52 元、苏宁 89 元、淘宝 75.9 元，ZOL 评分 9.5。适合学生与差旅，编辑列为小家电备选（69 分）。
@@ -35,8 +36,8 @@ price_gaps:
   - { spec: "整机重量与噪音值", note: "页面未标注，未采集" }
   - { spec: "3C 证书编号", note: "未采集" }
 editor_pick:
-  tier: alternative
-  category_rank: 3
+  tier: primary
+  category_rank: 1
   decided_at: 2026-12-11
   score: 69
   score_breakdown:

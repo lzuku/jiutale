@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "欧乐B D12 模式数", note: "国内百科页未给出模式数，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 13
+  category_rank: 15
   decided_at: 2026-12-11
   score: 59
   score_breakdown:

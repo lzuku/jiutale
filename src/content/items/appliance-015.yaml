@@ -1,0 +1,80 @@
+id: appliance-015
+name: 高速吹风机 LF03
+brand: 徕芬
+model: LF03 11万转 407g
+model_note: 本页只锁 LF03 11万转 407g；同品牌其他型号不入头条。
+decision_group: hair-dryer
+seo_title: 徕芬 LF03 吹风机：579 元 11 万转
+seo_description: 徕芬 LF03 高速吹风机，11 万转高速马达、22m/s 风速、59dB 降噪宣称、407g、负离子护发，苏宁旗舰店 579 元、1.2 万+ 评价 99% 好评率。电吹风横评顺位第 3（产品分 45/75）：速干体验最强，价格约为传统款 5 倍。
+category: appliance
+price_scope: LF03 闪银
+test_duration: 30天
+suitable_for: 长发想要速干、在意噪音与重量、愿意为高速体验付费的人。
+unsuitable_for: 预算在 200 元以内，或需要折叠便携的人。
+pros:
+  - 11 万转高速马达，22m/s 风速
+  - 59dB 降噪宣称，机身 407g
+  - 1.2 万+ 评价、99% 好评率，3 年质保
+cons:
+  - 579 元约为传统款 5 倍
+  - 不可折叠，电源线长 1.5/1.7m 随机发出
+  - 负离子数量旗舰店页未标注
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "飞科可折叠电吹风 1800W", price_range: "69–89 元", note: "百元内完成吹干，横评顺位第 1" }
+  - { name: "飞利浦 BHC020/05 电吹风", price_range: "109 元", note: "恒温传统款，横评顺位第 2" }
+aliases: [电吹风, 徕芬吹风机, LF03, 高速吹风机, Laifen]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "徕芬 LF03 11万转 407g", scope: headline, price_min: 579, price_max: 579, checked_at: 2026-12-19, note: "徕芬苏宁旗舰店易购价 579.00 元" }
+price_gaps:
+  - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
+  - { spec: "实测风速与噪音", note: "未采集，22m/s 与 59dB 为页面宣称" }
+editor_pick:
+  tier: alternative
+  category_rank: 8
+  decided_at: 2026-12-19
+  score: 65
+  score_breakdown:
+    price_value:
+      score: 18
+      basis: "579 元高速款里属主流价，速干体验真实但溢价明显，给 18 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分"
+    repurchase:
+      score: 17
+      basis: "吹风机通常用 2–4 年，复购频率低，给 17 分"
+    evidence:
+      score: 20
+      basis: "苏宁 1.2 万+ 评价、99% 好评率，单平台大样本，给 20 分"
+  reasons:
+    - "11 万转速干，长发友好"
+    - "59dB 降噪+407g 轻量"
+    - "1.2 万+ 评价 99% 好评率"
+  caveats:
+    - "价格约为传统款 5 倍"
+    - "不可折叠，线长随机"
+image:
+  src: /images/items/appliance-015.jpg
+  alt: 徕芬 LF03 高速吹风机使用场景
+  credit: 中关村在线
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://jd.zol.com.cn/1282/12828770.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0010359096/12438795204.html"
+      checked_at: 2026-12-19
+      spec: "徕芬 LF03 11万转 407g"
+      sample_basis: "苏宁商品页显示累计评价 1.2 万+、好评率 99%"
+      stance: mixed

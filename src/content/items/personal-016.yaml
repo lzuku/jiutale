@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "实测续航与剃净度", note: "未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 9
+  category_rank: 10
   decided_at: 2026-12-19
   score: 63
   score_breakdown:

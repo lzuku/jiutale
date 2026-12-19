@@ -1,0 +1,80 @@
+id: clean-appliance-012
+name: 无线吸尘器 Z7 Complete
+brand: 美的
+model: ZERO Z7 Complete 吸拖一体
+model_note: 本页只锁 ZERO Z7 Complete 吸拖一体；同品牌其他型号不入头条。
+decision_group: cordless-vacuum
+seo_title: 美的 Z7 吸尘器：1889 元吸拖一体
+seo_description: 美的 ZERO Z7 Complete 无线吸尘器，190AW、灰尘感应、吸拖一体含水箱、70 分钟续航、0.6L 尘杯，苏宁 1889 元、90+ 评价 100% 好评率。无线吸尘器横评顺位第 3（产品分 41/75）。
+category: clean-appliance
+price_scope: Z7 Complete 标准款
+test_duration: 30天
+suitable_for: 想要吸拖一体一次解决地板、看重续航和尘杯容量的人。
+unsuitable_for: 预算在千元内，或在意整机重量与噪音的人。
+pros:
+  - 吸拖一体，含水箱与抹布，灰尘感应自动调吸力
+  - 70 分钟续航，0.6L 尘杯一键倒尘
+  - 90+ 评价、100% 好评率
+cons:
+  - 1889 元，第三方专营店
+  - 净重 1.85kg 同组最重，规格表噪音 81dB(A)
+  - 评价混入同链接其他型号，免弯腰折管需另购
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "追觅 V16Pro 无线吸尘器", price_range: "1000 元", note: "215AW+绿光显尘，价格不到本条六成，横评顺位第 1" }
+  - { name: "米家无线吸尘器 2 Lite", price_range: "379–399 元", note: "入门款，横评顺位第 2" }
+aliases: [无线吸尘器, 美的吸尘器, Z7, 吸拖一体, 手持吸尘器]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "美的 ZERO Z7 Complete 吸拖一体", scope: headline, price_min: 1889, price_max: 1889, checked_at: 2026-12-19, note: "博越乾行家用电器专营店（第三方）活动价 1889.00 元" }
+price_gaps:
+  - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
+  - { spec: "实测吸力与续航", note: "未采集，190AW 与 70 分钟为页面标称" }
+editor_pick:
+  tier: alternative
+  category_rank: 7
+  decided_at: 2026-12-19
+  score: 53
+  score_breakdown:
+    price_value:
+      score: 15
+      basis: "1889 元第三方店，吸拖一体有价值但溢价明显，按「偏贵」给 15 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分"
+    repurchase:
+      score: 16
+      basis: "滤芯、刷头与电池需定期更换，抹布为耗材，给 16 分"
+    evidence:
+      score: 12
+      basis: "苏宁 90+ 评价、100% 好评率，但评价混入同链接其他型号，给 12 分"
+  reasons:
+    - "吸拖一体+灰尘感应"
+    - "70 分钟续航、0.6L 大尘杯"
+    - "90+ 评价 100% 好评率"
+  caveats:
+    - "第三方店，价格偏高"
+    - "1.85kg 偏重，噪音标称 81dB"
+image:
+  src: /images/items/clean-appliance-012.jpg
+  alt: 美的 Z7 Complete 无线吸拖一体吸尘器
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/0070653308/12368222461.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0070653308/12368222461.html"
+      checked_at: 2026-12-19
+      spec: "美的 ZERO Z7 Complete 吸拖一体"
+      sample_basis: "苏宁商品页显示累计评价 90+、好评率 100%（评价混入同链接其他规格）"
+      stance: mixed
