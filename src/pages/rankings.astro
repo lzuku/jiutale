@@ -28,6 +28,17 @@ const latestUpdated = items.reduce(
   (latest, entry) => (entry.data.updated_at > latest ? entry.data.updated_at : latest),
   new Date(0),
 );
+// 标题与摘要数据驱动：月份取全站最新更新月，摘要前置具体首选+价格，对齐「XX买哪个」查询意图
+const updateMonth = `${latestUpdated.getFullYear()}年${latestUpdated.getMonth() + 1}月`;
+const headlinePicks = ['clean-appliance', 'appliance', 'personal', 'laundry']
+  .map((category) => getPicksByCategory(items, category as Category).find((entry) => entry.data.editor_pick?.tier === 'primary'))
+  .filter(Boolean)
+  .map((entry) => {
+    const price = getPriceHeadline(entry!.data);
+    return `${categoryLabels[entry!.data.category]}${entry!.data.brand} ${entry!.data.name}${price ? ` ¥${price.text}` : ''}`;
+  });
+const rankingsTitle = `日用品推荐榜（${updateMonth}更新）：${categories.length}类各一个暂定首选｜就它了`;
+const rankingsDescription = `${updateMonth}更新：${headlinePicks.join('；')}。${categories.length} 个品类各给一个暂定首选，同规格价、产品分与证据等级一屏看完。未实测前只是编辑暂定结论，不拿佣金。`;
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -51,9 +62,9 @@ const rankingSchema = {
 ---
 
 <BaseLayout
-  fullTitle="日用品推荐榜：每类一个暂定首选｜就它了"
+  fullTitle={rankingsTitle}
   schema={[rankingSchema, breadcrumbSchema]}
-  description={`${categories.length} 个日用品品类各给一个暂定首选，同规格价、产品分与证据等级一屏看完：扫拖机器人、洗衣液、空气炸锅、电饭煲等都在榜上。未实测、未同型横评前只是编辑暂定结论，不拿佣金。`}
+  description={rankingsDescription}
 >
   <header class="page-band">
     <div class="container page-band-inner">
