@@ -21,7 +21,7 @@ const EDGE_DIR = path.join(ROOT, 'functions', '_data');
 
 const SITE = 'https://jiutale.net';
 /** 固定页 22（含 /changes、/data、/scenes 与 6 张场景页）；单品与品类数按源数据动态计 */
-const FIXED_PAGES = 35; // 含 8 张同型横评页 + 横评索引页
+const FIXED_PAGES = 38; // 含 8 张同型横评页 + 横评索引页
 const MAX_TITLE = 60;
 const FORBIDDEN = ['jiutale.com', 'pages.dev', 'REPLACE_WITH_'];
 const DEBUG_MARKS = ['console.log(', 'TODO', 'lorem'];
@@ -283,7 +283,7 @@ if (searchIndex) {
     indexProblems.push(`词表 ${searchIndex.vocab?.length ?? 0} 词，疑似未做 jieba 分词`);
   }
   const pageCountIndex = searchIndex.pages?.length ?? 0;
-  if (pageCountIndex !== 38) indexProblems.push(`页面结果 ${pageCountIndex} 个，预期 38 个（11 张场景页 + 18 个品类页 + 9 张横评页）`);
+  if (pageCountIndex !== 41) indexProblems.push(`页面结果 ${pageCountIndex} 个，预期 41 个（11 张场景页 + 18 个品类页 + 12 张横评页）`);
   const intentCount = searchIndex.intents?.length ?? 0;
   if (intentCount < 30 || intentCount > 50) indexProblems.push(`意图词表 ${intentCount} 组，应在 30–50 组`);
   const missingPy = (searchIndex.items || []).filter((it) => !it.py || !it.pyi).length;
@@ -300,7 +300,7 @@ if (searchIndex) {
     { q: '除螨', slug: 'clean-appliance-004', rank: 1 },
     { q: '花洒', slug: 'bath-001', rank: 1 },
     { q: '地漏', slug: 'bath-005', rank: 1 },
-    { q: '台灯', slug: 'lighting-003', rank: 1 },
+    { q: '台灯', slug: 'lighting-008', rank: 1 },
     { q: '压缩袋', slug: 'fresh-004', rank: 1 },
     { q: 'xyqy', slug: 'laundry-liquid', rank: 2 },
     { q: 'xiyiye', slug: 'laundry-liquid', rank: 2 },

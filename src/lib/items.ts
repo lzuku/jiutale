@@ -59,6 +59,9 @@ export const decisionGroupLabels: Record<string, string> = {
   'air-fryer': '空气炸锅',
   'electric-toothbrush': '电动牙刷',
   'rice-cooker': '电饭煲',
+  'desk-lamp': '护眼台灯',
+  'electric-shaver': '电动剃须刀',
+  'dehumidifier': '除湿机',
 };
 export function getDecisionGroupLabel(group?: string | null) {
   return group ? (decisionGroupLabels[group] ?? group) : null;

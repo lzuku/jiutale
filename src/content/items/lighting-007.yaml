@@ -1,0 +1,81 @@
+id: lighting-007
+name: 护眼台灯 VL235B 插电款
+brand: 孩视宝
+model: VL235B 国AA级 Ra=95 18W
+model_note: 本页只锁 VL235B 插电款；充电款与其他 VL 型号不入头条。
+decision_group: desk-lamp
+seo_title: 孩视宝 VL235B 台灯：387 元全光谱 AA 级
+seo_description: 孩视宝 VL235B 护眼台灯，国AA级、Ra=95、216 颗全光谱灯珠、4 档色温、定时休息，苏宁 387 元、800+ 评价 99% 好评率。护眼台灯横评顺位第 3（产品分 41/75），功能最全但价格最高。
+category: lighting
+price_scope: VL235B 插电款
+test_duration: 30天
+suitable_for: 愿意为全光谱、定时休息和智能感光多付预算的家长或长时间读写的人。
+unsuitable_for: 预算卡在 200 元以内，或只需要一盏够亮的 AA 级台灯的人。
+pros:
+  - 国AA级，Ra=95，216 颗全光谱灯珠
+  - 4 档色温、智能感光、定时休息与小夜灯
+  - 苏宁 800+ 评价、99% 好评率
+cons:
+  - 387 元为同组最高，约为欧普元雅 2.9 倍
+  - 苏宁采集时显示无货（北京东城区）
+  - 功率与色温在主图与参数表口径不一致
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "欧普元雅护眼台灯", price_range: "135 元", note: "同为 AA 级 Ra≥95，价格不到本条四成，横评顺位第 1" }
+  - { name: "米家护眼台灯 2 Lite", price_range: "78–79 元", note: "入门 AA 级 Ra90，横评顺位第 2" }
+aliases: [护眼台灯, 孩视宝台灯, VL235B, 全光谱台灯, AA级台灯]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "孩视宝 VL235B 插电款", scope: headline, price_min: 387.0, price_max: 387.0, checked_at: 2026-12-19, note: "孩视宝苏宁自营旗舰店 387.00 元，采集时送至北京东城区显示无货" }
+price_gaps:
+  - { spec: "京东同规格价", note: "未采集，京东风控需登录（商品页 item.jd.com/10142285498453.html）" }
+  - { spec: "天猫同规格价", note: "未采集，需登录" }
+  - { spec: "实测照度与频闪", note: "未采集，国AA级为页面标称" }
+editor_pick:
+  tier: alternative
+  category_rank: 5
+  decided_at: 2026-12-19
+  score: 56
+  score_breakdown:
+    price_value:
+      score: 16
+      basis: "387 元为同组 AA 级最高价，功能多但溢价明显，按「偏贵」给 16 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分（LED 光衰与转轴寿命未测）"
+    repurchase:
+      score: 15
+      basis: "LED 光源寿命长、无固定耗材，按耐用品给 15 分"
+    evidence:
+      score: 15
+      basis: "苏宁 800+ 评价、99% 好评率，单平台样本量可观但缺第二渠道对照，给 15 分"
+  reasons:
+    - "全光谱 216 珠+Ra=95，功能同组最全"
+    - "定时休息与智能感光"
+    - "800+ 评价 99% 好评率"
+  caveats:
+    - "价格同组最高"
+    - "采集时苏宁显示无货"
+image:
+  src: /images/items/lighting-007.jpg
+  alt: 孩视宝 VL235B 白色折臂护眼台灯，国AA级
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/product/0000000000/11699367127.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://m.suning.com/product/0000000000/11699367127.html"
+      checked_at: 2026-12-19
+      spec: "孩视宝 VL235B 插电款"
+      sample_basis: "苏宁页显示评价(800+)、99%好评率"
+      stance: pro

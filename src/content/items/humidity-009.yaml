@@ -1,0 +1,81 @@
+id: humidity-009
+name: 除湿机 F-CYV45TC 22L/D
+brand: 松下
+model: F-CYV45TC
+model_note: 本页只锁 F-CYV45TC（22L/D）；松下其他 F-CY 型号不入头条。
+decision_group: dehumidifier
+seo_title: 松下 F-CYV45TC 除湿机：3499 元 22L
+seo_description: 松下 F-CYV45TC 除湿机，日除湿量 22L、5L 大水箱、纳诺怡X 除菌除味、适用约 55㎡，苏宁 3499 元。除湿机横评顺位第 4（产品分 38/75），大空间规格最强，但价格最高且 0 评价。
+category: humidity
+price_scope: F-CYV45TC 标准款
+test_duration: 30天
+suitable_for: 50㎡ 以上大空间、想要除菌除味附加功能、预算充足的人。
+unsuitable_for: 小房间使用，或在意价格与评价样本的人。
+pros:
+  - 日除湿量 22L/D 同组最高，适用约 55㎡
+  - 5L 大水箱同组最大，倒水频率低
+  - 纳诺怡X 除菌除味，功率 260W 同组最低
+cons:
+  - 3499 元同组最高价
+  - 0 评价，无口碑样本
+  - 噪音未采集（需登录），控制方式页面标注不一致
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "美的 CF20BD/N7-DA1 除湿机", price_range: "899 元", note: "20L/天，价格不到本条三成，横评顺位第 1" }
+  - { name: "德业 DYD-T22A3 除湿机", price_range: "1098–1388 元", note: "证据最强，横评顺位第 2" }
+aliases: [除湿机, 松下除湿机, F-CYV45TC, 纳诺怡除湿机]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "松下 F-CYV45TC", scope: headline, price_min: 3499.0, price_max: 3499.0, checked_at: 2026-12-19, note: "松下小家电旗舰店 3499.00 元" }
+price_gaps:
+  - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
+  - { spec: "噪音 dB", note: "未采集，需登录查看详情" }
+  - { spec: "实测除湿量", note: "未采集，22L/D 为页面标称" }
+editor_pick:
+  tier: alternative
+  category_rank: 9
+  decided_at: 2026-12-19
+  score: 44
+  score_breakdown:
+    price_value:
+      score: 12
+      basis: "3499 元为同组最高价，大空间与除菌功能撑不起近 4 倍差价，按「偏贵」给 12 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分（压缩机结构成熟，但无长测）"
+    repurchase:
+      score: 16
+      basis: "整机属耐用品、复购周期长，滤网维修成本未采集，给 16 分"
+    evidence:
+      score: 6
+      basis: "苏宁 0 评价，无任何口碑样本，给 6 分"
+  reasons:
+    - "22L/D+5L 水箱，大空间规格最强"
+    - "纳诺怡X 除菌除味"
+    - "功率 260W 同组最低"
+  caveats:
+    - "3499 元同组最高价"
+    - "0 评价，证据最弱"
+image:
+  src: /images/items/humidity-009.jpg
+  alt: 松下 F-CYV45TC 白色除湿机，除湿量 22L/D
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/0070115720/12446953105.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0070115720/12446953105.html"
+      checked_at: 2026-12-19
+      spec: "松下 F-CYV45TC"
+      sample_basis: "商品页显示评价（0），无评价样本"
+      stance: mixed

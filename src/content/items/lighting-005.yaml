@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "实测色温与显色指数", note: "页面只给标称，未采集实测数据" }
 editor_pick:
   tier: alternative
-  category_rank: 4
+  category_rank: 7
   decided_at: 2026-11-11
   score: 50
   score_breakdown:

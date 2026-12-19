@@ -713,5 +713,40 @@
     "up": 31,
     "down": 12,
     "skip": 3
+  },
+  "lighting-007": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "lighting-008": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "personal-015": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "personal-016": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "humidity-007": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "humidity-008": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
+  },
+  "humidity-009": {
+    "up": 0,
+    "down": 0,
+    "skip": 0
   }
 }

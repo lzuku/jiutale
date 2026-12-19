@@ -35,7 +35,7 @@ price_gaps:
   - { spec: "碘值或比表面积", note: "品牌页面未给出，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 6
+  category_rank: 7
   decided_at: 2026-12-11
   score: 64
   score_breakdown:

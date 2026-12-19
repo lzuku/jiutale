@@ -35,7 +35,7 @@ price_gaps:
   - { spec: "徕芬扫振电动牙刷 SE 京东商品页当前成交价与评价数", note: "京东商品页未直读到价格与评价数，未采集；214 元仅为转述" }
 editor_pick:
   tier: alternative
-  category_rank: 9
+  category_rank: 10
   decided_at: 2026-12-11
   score: 61
   score_breakdown:

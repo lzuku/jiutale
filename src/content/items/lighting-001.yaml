@@ -35,7 +35,7 @@ price_gaps:
   - { spec: "显色指数官方实测值", note: "标题标 Ra90，参数页未列 CRI 数值，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 6
+  category_rank: 8
   decided_at: 2026-11-10
   score: 40
   score_breakdown:

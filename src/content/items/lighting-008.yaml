@@ -1,0 +1,81 @@
+id: lighting-008
+name: 元雅护眼台灯 国AA级
+brand: 欧普
+model: 元雅 国AA级 侧发光 Ra≥95
+model_note: 本页只锁元雅国AA级侧发光白色款（苏宁商品编码 12409078080）；同店聚合页其他规格不入头条。
+decision_group: desk-lamp
+seo_title: 欧普元雅护眼台灯：135 元的国AA级
+seo_description: 欧普元雅护眼台灯，国AA级照度、Ra≥95、侧发光柔光、触控多档调光，苏宁 135 元。护眼台灯横评顺位第 1（产品分 47/75），同组 AA 级里价格最低；本规格暂无评价，证据偏弱。
+category: lighting
+price_scope: 元雅 国AA级 白色
+test_duration: 30天
+suitable_for: 预算有限、想要国AA级照度与高显色给孩子或自己读写用的人。
+unsuitable_for: 需要入座感应、定时休息提醒，或在意评价样本量的人。
+pros:
+  - 苏宁官方旗舰店 135 元，同组 AA 级里最低
+  - 国AA级照度，显色 Ra≥95
+  - 侧发光柔光，触控多档调光，页面明示三年质保
+cons:
+  - 本规格单品暂无评价，评价证据偏弱
+  - 无入座感应与定时休息明示
+  - 功率与色温在主图与参数表口径不一致（12瓦/3700K 与 5-9W/3300-5000K）
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "米家护眼台灯 2 Lite", price_range: "78–79 元", note: "更便宜，但显色 Ra90 低于本条 Ra≥95，横评顺位第 2" }
+  - { name: "孩视宝 VL235B", price_range: "387 元", note: "全光谱 216 珠+定时休息，价格约为本条 2.9 倍，横评顺位第 3" }
+aliases: [护眼台灯, 欧普台灯, 元雅台灯, AA级台灯, 读写台灯]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "欧普 元雅 国AA级 白色", scope: headline, price_min: 135.0, price_max: 135.0, checked_at: 2026-12-19, note: "OPPLE欧普照明官方旗舰店 135.00 元，店铺发货" }
+price_gaps:
+  - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
+  - { spec: "天猫同规格价", note: "未采集，需登录" }
+  - { spec: "实测照度与频闪", note: "未采集，国AA级为页面标称" }
+editor_pick:
+  tier: alternative
+  category_rank: 2
+  decided_at: 2026-12-19
+  score: 57
+  score_breakdown:
+    price_value:
+      score: 22
+      basis: "135 元拿到国AA级+Ra≥95+侧发光，同组 AA 级最低价，按「有额外价值」给 22 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分（页面明示三年质保，LED 光衰未测）"
+    repurchase:
+      score: 15
+      basis: "LED 光源寿命长、无固定耗材，按耐用品给 15 分"
+    evidence:
+      score: 10
+      basis: "本规格单品暂无评价，仅同店聚合页 10+ 评价 100% 好评率，单平台弱样本，给 10 分"
+  reasons:
+    - "135 元国AA级+Ra≥95，同组最低价"
+    - "侧发光柔光，触控多档调光"
+    - "页面明示三年质保"
+  caveats:
+    - "本规格暂无评价，证据偏弱"
+    - "无入座感应与定时提醒"
+image:
+  src: /images/items/lighting-008.jpg
+  alt: 欧普元雅护眼台灯白色弯管款，桌面读写场景
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://m.suning.com/product/0070067450/12409078080.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://m.suning.com/product/0070067450/12409078080.html"
+      checked_at: 2026-12-19
+      spec: "欧普 元雅 国AA级 白色"
+      sample_basis: "本规格单品页暂无评价；同店聚合页显示评价(10+)、100%好评率"
+      stance: mixed

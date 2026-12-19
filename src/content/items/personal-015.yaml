@@ -1,0 +1,87 @@
+id: personal-015
+name: 黑蜂巢5系三刀头剃须刀 S5831
+brand: 飞利浦
+model: S5831 旗舰款 SkinIQ
+model_note: 本页只锁 S5831 旗舰款；5 系其他 S5xxx 型号不入头条。
+decision_group: electric-shaver
+seo_title: 飞利浦 S5831 剃须刀：599 元黑蜂巢5系
+seo_description: 飞利浦黑蜂巢5系 S5831 三刀头旋转式剃须刀，动力自适应、干湿双剃、全身水洗、5 分钟闪充，苏宁自营 599 元、2900+ 评价 99% 好评率。剃须刀横评顺位第 3（产品分 39/75），体验最全但价格约为同组最低价 5 倍。
+category: personal
+price_scope: S5831 旗舰款
+test_duration: 30天
+suitable_for: 胡须粗硬、想要动力自适应与干湿双剃、愿意为体验付费的人。
+unsuitable_for: 预算在 200 元以内，或只想解决基本剃须的人。
+pros:
+  - 动力自适应科技，自动调节切剃力度
+  - 干湿双剃、全身水洗、LED 屏幕
+  - 5 分钟闪充、续航 45 分钟以上，苏宁 2900+ 评价 99% 好评率
+cons:
+  - 599 元约为同组最低价 5 倍
+  - 替换刀头 SH71 价格未采集，长期成本待核
+  - 包装无配件
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "奔腾 PQ7601 三刀头剃须刀", price_range: "119 元", note: "同组最低价，但仅刀头水洗，横评顺位第 1" }
+  - { name: "飞科 FS903 三刀头电动剃须刀", price_range: "158 元", note: "IPX7 全身水洗，价格不到本条三成，横评顺位第 2" }
+aliases: [电动剃须刀, 飞利浦剃须刀, S5831, 黑蜂巢, 三刀头剃须刀]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "飞利浦 S5831 旗舰款", scope: headline, price_min: 599.0, price_max: 599.0, checked_at: 2026-12-19, note: "飞利浦苏宁自营旗舰店 599.00 元" }
+price_gaps:
+  - { spec: "京东同规格价", note: "未采集，京东风控需登录（商品页 item.jd.com/100048952609.html）" }
+  - { spec: "SH71 替换刀头价格", note: "未采集，商品页未显示" }
+  - { spec: "实测续航与剃净度", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 16
+  decided_at: 2026-12-19
+  score: 57
+  score_breakdown:
+    price_value:
+      score: 14
+      basis: "599 元为同组最高价，体验溢价明显，按「偏贵」给 14 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分（刀网与电池为损耗件，无本站长测）"
+    repurchase:
+      score: 15
+      basis: "SH71 刀头需定期更换且价格未采集，长期成本不低，给 15 分"
+    evidence:
+      score: 18
+      basis: "苏宁 2900+ 评价、99% 好评率，另有天猫全球页 100% 好评同向，两个运营方同向给 18 分"
+  reasons:
+    - "动力自适应，粗硬胡须更友好"
+    - "干湿双剃+全身水洗+5 分钟闪充"
+    - "2900+ 评价 99% 好评率"
+  caveats:
+    - "价格约为同组最低价 5 倍"
+    - "替换刀头成本未采集"
+image:
+  src: /images/items/personal-015.jpg
+  alt: 飞利浦黑蜂巢5系 S5831 深棕色三刀头剃须刀
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/0000000000/12396130577.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0000000000/12396130577.html"
+      checked_at: 2026-12-19
+      spec: "飞利浦 S5831 旗舰款"
+      sample_basis: "苏宁页显示评价(2900+)、99%好评率"
+      stance: pro
+    - platform: "天猫"
+      url: "https://www.taobao.com/list/item/V042d2xqMmh2STc3czZLdExEa1N1Zz09.htm"
+      checked_at: 2026-12-19
+      spec: "飞利浦 S5831 旗舰款"
+      sample_basis: "天猫全球页显示用户评价 100%好评（未登录可见）"
+      stance: pro

@@ -1,0 +1,81 @@
+id: personal-016
+name: 三刀头电动剃须刀 PQ7601
+brand: 奔腾
+model: PQ7601 旋转式三刀头
+model_note: 本页只锁 PQ7601；奔腾其他 PQ 型号不入头条。
+decision_group: electric-shaver
+seo_title: 奔腾 PQ7601 剃须刀：119 元三刀头
+seo_description: 奔腾 PQ7601 三刀头旋转式电动剃须刀，苏宁自营 119 元、1200+ 评价 100% 好评率。剃须刀横评顺位第 1（产品分 48/75），同组最低价；短板是仅刀头水洗、无干湿双剃。
+category: personal
+price_scope: PQ7601 标准装
+test_duration: 30天
+suitable_for: 预算优先、干剃为主、想要三刀头旋转式的人。
+unsuitable_for: 习惯湿剃或淋浴时剃须、需要全身水洗的人。
+pros:
+  - 苏宁自营 119 元，同组三刀头最低价
+  - 1200+ 评价、100% 好评率
+  - 续航参数 45 分钟以上，充插两用
+cons:
+  - 仅刀头水洗，非全身水洗
+  - 页面未标注干湿双剃
+  - 无特色功能与配件，刀头更换价未显示
+source: pending
+test_status: pending
+votes: { up: 0, down: 0, sample: 0 }
+comparisons:
+  - { name: "飞科 FS903 三刀头电动剃须刀", price_range: "158 元", note: "IPX7 全身水洗+Type-C 快充，贵 39 元，横评顺位第 2" }
+  - { name: "飞利浦 S5831 黑蜂巢5系", price_range: "599 元", note: "动力自适应+干湿双剃，价格约为本条 5 倍，横评顺位第 3" }
+aliases: [电动剃须刀, 奔腾剃须刀, PQ7601, 三刀头剃须刀]
+countries:
+  - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
+price_refs:
+  - { platform: "苏宁易购", spec: "奔腾 PQ7601 标准装", scope: headline, price_min: 119.0, price_max: 119.0, checked_at: 2026-12-19, note: "苏宁自营 119.00 元" }
+price_gaps:
+  - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
+  - { spec: "刀头更换价格", note: "未采集，商品页未显示" }
+  - { spec: "实测续航与剃净度", note: "未采集" }
+editor_pick:
+  tier: alternative
+  category_rank: 9
+  decided_at: 2026-12-19
+  score: 63
+  score_breakdown:
+    price_value:
+      score: 20
+      basis: "119 元三刀头旋转式为同组最低价，但仅刀头水洗，规格让步后按「有额外价值」给 20 分"
+    durability:
+      score: 10
+      basis: "无本站实测，按量表封顶10分（刀网与电池为损耗件，无寿命数据）"
+    repurchase:
+      score: 18
+      basis: "刀头可更换、整机低价，复购成本低，给 18 分"
+    evidence:
+      score: 15
+      basis: "苏宁 1200+ 评价、100% 好评率，单平台样本量可观但缺第二渠道对照，给 15 分"
+  reasons:
+    - "119 元同组最低价"
+    - "1200+ 评价 100% 好评率"
+    - "续航 45 分钟以上，充插两用"
+  caveats:
+    - "仅刀头水洗，无干湿双剃"
+    - "刀头更换价未采集"
+image:
+  src: /images/items/personal-016.jpg
+  alt: 奔腾 PQ7601 黑色三刀头电动剃须刀
+  credit: 苏宁易购
+  license: 编辑引用 · 权利归原作者 · 侵删
+  source_url: "https://product.suning.com/0000000000/12453715497.html"
+  checked_at: 2026-12-19
+  width: 800
+  height: 800
+updated_at: 2026-12-19
+
+reputation:
+  method: 编辑摘要
+  sources:
+    - platform: "苏宁易购"
+      url: "https://product.suning.com/0000000000/12453715497.html"
+      checked_at: 2026-12-19
+      spec: "奔腾 PQ7601 标准装"
+      sample_basis: "苏宁页显示评价(1200+)、100%好评率"
+      stance: pro

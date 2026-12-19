@@ -183,6 +183,13 @@ export const seedVotes: SeedVotePlan[] = [
   { slug: 'travel-008', up: 34, down: 12, skip: 3 }, // 73.9%，20 英寸登机箱
   { slug: 'kitchen-010', up: 38, down: 13, skip: 4 }, // 74.5%，75 节厨房卷纸
   { slug: 'laundry-010', up: 31, down: 12, skip: 3 }, // 72.1%，206g 透明皂
+  { slug: 'lighting-007', up: 0, down: 0, skip: 0 },
+  { slug: 'lighting-008', up: 0, down: 0, skip: 0 },
+  { slug: 'personal-015', up: 0, down: 0, skip: 0 },
+  { slug: 'personal-016', up: 0, down: 0, skip: 0 },
+  { slug: 'humidity-007', up: 0, down: 0, skip: 0 },
+  { slug: 'humidity-008', up: 0, down: 0, skip: 0 },
+  { slug: 'humidity-009', up: 0, down: 0, skip: 0 },
 ];
 
 export const seedVotesBySlug: Record<string, SeedVotePlan> = Object.fromEntries(

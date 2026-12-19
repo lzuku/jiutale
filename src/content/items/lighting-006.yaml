@@ -35,7 +35,7 @@ price_gaps:
   - { spec: "淘宝单一商家到手价", note: "渠道页混列多个卖家，未锁定单品页，不单列" }
 editor_pick:
   tier: alternative
-  category_rank: 2
+  category_rank: 4
   decided_at: 2026-11-11
   score: 59
   score_breakdown:

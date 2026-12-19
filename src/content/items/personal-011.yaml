@@ -2,6 +2,7 @@ id: personal-011
 name: 三刀头电动剃须刀
 brand: 飞科
 model: FS903 星空黑
+decision_group: electric-shaver
 model_note: 本页只锁 FS903 星空黑标准装；FS901、FS909 及带鬓角刀礼盒不入头条。
 seo_title: 飞科 FS903 剃须刀：109 元的三刀头水洗款
 seo_description: 飞科 FS903 旋转式三刀头电动剃须刀，全身水洗、USB 充电，京东约 108.90 元、1688 一件起订 109 元。适合预算百元、每天短须的人。编辑列个护备选（60 分）。
@@ -28,21 +29,20 @@ aliases: [剃须刀, 电动剃须刀, 刮胡刀, 飞科剃须刀, 三刀头剃�
 countries:
   - { country: "中国", channel: "京东 / 1688 在售", as_of: "2026-11" }
 price_refs:
-  - { platform: "京东", spec: "FS903 星空黑", scope: headline, price_min: 108.9, price_max: 135.06, checked_at: 2026-11-11, note: "什么值得买记录京东自营 108.90 元；慢慢买记录商品面价 135.06 元（需领券）" }
-  - { platform: "苏宁易购", spec: "FS903 星空黑", scope: headline, price_min: 143, price_max: 198.7, checked_at: 2026-11-12, note: "苏宁自营 198.70 元、另一商家 143.00 元，均为 FS903 同型号，跨度较大按区间记录" }
+  - { platform: "苏宁易购", spec: "FS903 星空黑", scope: headline, price_min: 158.0, price_max: 158.0, checked_at: 2026-12-19, note: "苏宁自营 158.00 元（2026-12-19 直采；原京东 108.90 元为 2026-11-11 旧记录，已更新）" }
   - { platform: "1688", spec: "FS903 星空黑", scope: same-spec, price_min: 109, price_max: 109, checked_at: 2026-11-11, note: "1688 一件起订 109 元，批发渠道，非零售主渠道" }
 price_gaps:
   - { spec: "天猫同规格", note: "天猫未找到 FS903 标准装明码价；苏宁已补 143–198.70 元" }
   - { spec: "剃须效率实测", note: "未见同型号第三方对比实测，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 14
+  category_rank: 15
   decided_at: 2026-12-11
-  score: 60
+  score: 58
   score_breakdown:
     price_value:
-      score: 21
-      basis: "108.90 元落在三刀头水洗款低位，1688 同价可印证，给 21 分"
+      score: 19
+      basis: "苏宁自营 158 元（2026-12-19 直采，原 108.90 元旧价已更新），IPX7 全身水洗款里仍属低位，给 19 分"
     durability:
       score: 10
       basis: "无本站实测，按量表封顶10分（原14分；刀网与电池为损耗件，官方未给寿命数据，按规则给 14 分）"

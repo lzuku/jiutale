@@ -36,7 +36,7 @@ price_gaps:
   - { spec: "同型号第二运营方", note: "2026-11-12 复核：小米商城 49 元页为 MJYD02YL（标准版），本页标注 MJYD04YL；有品、淘宝在售为夜灯 3/4 等其他型号；已检索未找到同型号第二运营方" }
 editor_pick:
   tier: alternative
-  category_rank: 5
+  category_rank: 6
   decided_at: 2026-11-11
   score: 50
   score_breakdown:

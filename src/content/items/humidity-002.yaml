@@ -2,6 +2,7 @@ id: humidity-002
 name: 除湿机 22L/天 家用
 brand: 德业
 model: DYD-T22A3
+decision_group: dehumidifier
 model_note: 本页只锁 DYD-T22A3；DYD-W20A3（20L）、DYD-D50A3（50L）与工业机型均不入头条。
 category: humidity
 price_scope: DYD-T22A3
@@ -34,8 +35,8 @@ price_gaps:
   - { spec: "DYD-T22A3 官方建议零售价", note: "德业官网检索结果未给出该型号价格，未采集" }
   - { spec: "水箱容量与额定功率", note: "本次检索结果未给出，未采集" }
 editor_pick:
-  tier: primary
-  category_rank: 1
+  tier: alternative
+  category_rank: 6
   decided_at: 2026-12-11
   score: 68
   score_breakdown:
