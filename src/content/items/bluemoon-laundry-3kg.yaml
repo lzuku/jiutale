@@ -38,11 +38,11 @@ editor_pick:
   tier: alternative
   category_rank: 4
   decided_at: 2026-12-11
-  score: 62
+  score: 63
   score_breakdown:
     price_value:
-      score: 20
-      basis: "3kg 49.90–59.88 元，折合 16.6–20 元/kg，与大桶洗衣液常态价持平，给 20 分"
+      score: 21
+      basis: "2026-12-21 苏宁直采 48 元/3kg，折合 16 元/kg，低于此前 16.6–20 元/kg 区间；仍高于碧浪 11.6 元/kg，给 21 分"
     durability:
       score: 10
       basis: "液体耗材无耐久结构；本站未实测去污表现，按打分规则封顶 10 分"

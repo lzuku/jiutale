@@ -4,12 +4,12 @@ brand: 追觅
 model: V16Pro 215AW
 model_note: 本页只锁 V16Pro 215AW；同品牌其他型号不入头条。
 decision_group: cordless-vacuum
-seo_title: 追觅 V16Pro 吸尘器：1000 元 215AW
-seo_description: 追觅 V16Pro 无线手持吸尘器，215AW 大吸力、绿光显尘、16 万转马达、吸尘除螨随手吸三形态，苏宁旗舰店 1000 元。无线吸尘器横评顺位第 1（产品分 46/75）；短板是 0 评价、尘杯与过滤参数未公开。
+seo_title: 追觅 V16Pro 吸尘器：1999 元 215AW
+seo_description: 追觅 V16Pro 无线手持吸尘器，215AW 大吸力、绿光显尘、16 万转马达、吸尘除螨随手吸三形态，苏宁旗舰店 1999 元。无线吸尘器横评顺位第 2（产品分 42/75）；短板是 0 评价、尘杯与过滤参数未公开。
 category: clean-appliance
 price_scope: V16Pro 标准款
 test_duration: 30天
-suitable_for: 想要大吸力+绿光显尘、预算在千元档的人。
+suitable_for: 想要大吸力+绿光显尘、预算在两千元档的人。
 unsuitable_for: 在意评价样本，或需要明确尘杯容量与过滤等级再买的人。
 pros:
   - 215AW 大吸力，16 万转马达
@@ -23,8 +23,8 @@ source: pending
 test_status: pending
 votes: { up: 0, down: 0, sample: 0 }
 comparisons:
-  - { name: "米家无线吸尘器 2 Lite", price_range: "379–399 元", note: "入门款便宜一半多，吸力与续航弱一档，横评顺位第 2" }
-  - { name: "美的 Z7 Complete 无线吸尘器", price_range: "1889 元", note: "吸拖一体，价格近本条两倍，横评顺位第 3" }
+  - { name: "米家无线吸尘器 2 Lite", price_range: "379–399 元", note: "入门款便宜八成多，吸力与续航弱一档，横评顺位第 1" }
+  - { name: "美的 Z7 Complete 无线吸尘器", price_range: "1889 元", note: "吸拖一体，价格与本条接近，横评顺位第 3" }
 aliases: [无线吸尘器, 追觅吸尘器, V16Pro, 手持吸尘器, 绿光显尘]
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
@@ -35,13 +35,13 @@ price_gaps:
   - { spec: "实测吸力与续航", note: "未采集，215AW 与 85/90 分钟为页面标称" }
 editor_pick:
   tier: alternative
-  category_rank: 2
-  decided_at: 2026-12-19
-  score: 54
+  category_rank: 6
+  decided_at: 2026-12-21
+  score: 50
   score_breakdown:
     price_value:
-      score: 20
-      basis: "1000 元拿到 215AW+绿光显尘+全套配件，同组参数密度最高，按「有额外价值」给 20 分"
+      score: 16
+      basis: "2026-12-21 巡检更正价 1999 元（原 1000 元疑似占位价）：215AW+绿光显尘参数仍同组最强，但价格已与美的 Z7（1889 元）同档、逼近戴森 V10，按同组价格带给 16 分"
     durability:
       score: 10
       basis: "无本站实测，按量表封顶10分"
@@ -54,7 +54,7 @@ editor_pick:
   reasons:
     - "215AW 大吸力+绿光显尘"
     - "三形态一机多用，配件齐全"
-    - "千元档参数密度同组最高"
+    - "215AW+绿光显尘，同组参数最强"
   caveats:
     - "0 评价，证据偏弱"
     - "尘杯与过滤参数未公开"

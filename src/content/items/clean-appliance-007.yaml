@@ -37,7 +37,7 @@ price_gaps:
   - { spec: "京东自营当前直采价与评价数", note: "京东商品页未直采到价格与评价数，未采集" }
 editor_pick:
   tier: alternative
-  category_rank: 6
+  category_rank: 5
   decided_at: 2026-12-11
   score: 60
   score_breakdown:

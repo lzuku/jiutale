@@ -36,12 +36,12 @@ price_gaps:
 editor_pick:
   tier: primary
   category_rank: 1
-  decided_at: 2026-11-10
-  score: 65
+  decided_at: 2026-12-21
+  score: 67
   score_breakdown:
     price_value:
-      score: 20
-      basis: "1529 元落在轻智能马桶入门价位，淘宝同型号更低但坑距未标，按「持平」给 20 分"
+      score: 22
+      basis: "2026-12-21 苏宁直采 989.1 元（原 1529 元，-35%），跌破千元进入轻智能马桶低价带，按「有额外价值」给 22 分；双型号共页、内置水箱未明示，规格仍待逐项核对"
     durability:
       score: 10
       basis: "陶瓷体 + PP 盖板，页面标缓冲与停电冲水，本站未实测，按规则封顶 10 分"

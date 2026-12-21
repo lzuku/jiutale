@@ -69,7 +69,7 @@ export const compareGroups: CompareGroupMeta[] = [
   {
     slug: 'cordless-vacuum',
     dimensions: ['吸力（AW）与马达转速', '续航（分模式看）', '整机重量', '尘杯容量与过滤'],
-    budgetNote: '无线吸尘器先看续航口径：标称 40 分钟常是节能模式，强效模式可能只剩几分钟。千元档参数已不输大牌，贵的主要是品牌和轻量设计。',
+    budgetNote: '无线吸尘器先看续航口径：标称 40 分钟常是节能模式，强效模式可能只剩几分钟。四百元档入门款已能完成日常清洁，中档参数不输大牌，贵的主要是品牌和轻量设计。',
   },
   {
     slug: 'hair-dryer',

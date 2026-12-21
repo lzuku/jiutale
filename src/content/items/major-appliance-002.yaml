@@ -37,11 +37,11 @@ editor_pick:
   tier: primary
   category_rank: 1
   decided_at: 2026-11-10
-  score: 60
+  score: 61
   score_breakdown:
     price_value:
-      score: 20
-      basis: "5882 元的 10kg 热泵分体套装落在大盘中间价位，按「持平」给 20 分"
+      score: 21
+      basis: "2026-12-21 苏宁直采 4999.7 元（补贴到手价，原 5882 元），10kg 热泵分体套装跌破五千，按「有额外价值」给 21 分"
     durability:
       score: 10
       basis: "整机质保 3 年来自页面描述，本站未实测，按规则封顶 10 分"

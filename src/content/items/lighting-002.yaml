@@ -38,11 +38,11 @@ editor_pick:
   tier: primary
   category_rank: 1
   decided_at: 2026-11-10
-  score: 60
+  score: 61
   score_breakdown:
     price_value:
-      score: 20
-      basis: "21–30W 整灯 55 元，与同功率入门款持平，按「持平」给 20 分"
+      score: 21
+      basis: "2026-12-21 苏宁直采 48 元（原 55 元），21–30W 整灯低于同功率入门款常态价，按「有额外价值」给 21 分"
     durability:
       score: 10
       basis: "页面只写质保 3 年与 CCC 编号，本站未实测光衰，按规则封顶 10 分"

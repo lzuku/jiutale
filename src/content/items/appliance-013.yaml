@@ -36,12 +36,12 @@ price_gaps:
 editor_pick:
   tier: alternative
   category_rank: 3
-  decided_at: 2026-12-19
-  score: 58
+  decided_at: 2026-12-21
+  score: 59
   score_breakdown:
     price_value:
-      score: 21
-      basis: "109 元 1800W 恒温 6 档，百元档配置完整，按「有额外价值」给 21 分"
+      score: 22
+      basis: "2026-12-21 苏宁直采 92.65 元（政府补贴到手价，原 109 元），1800W 恒温 6 档跌破百元，按「有额外价值」给 22 分；补贴价波动时以页面价为准"
     durability:
       score: 10
       basis: "无本站实测，按量表封顶10分"
