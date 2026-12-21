@@ -3,6 +3,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getItems, getPriceHeadline, getScoreSplit, priceScopeLabels, categoryLabels } from '../../lib/items';
 import { getEvidenceTier } from '../../lib/reputation';
 import { scenes } from '../../data/scenes';
+import { siteConfig } from '../../config';
+
+const PAID_LIST_SCENES = new Set(['new-home-move-in', 'kitchen-from-zero', 'rental-first-set']);
 
 export function getStaticPaths() {
   return scenes.map((scene) => ({ params: { slug: scene.slug }, props: { scene } }));
@@ -173,6 +176,14 @@ const schema = [listSchema, breadcrumbSchema, faqSchema];
       </div>
     )}
 
+    {PAID_LIST_SCENES.has(scene.slug) && (
+      <section class="paidbox" aria-label="完整采购清单筹备">
+        <p class="paidbox-label">完整采购清单 · 筹备中</p>
+        <p class="paidbox-text">这页的结论永远免费。我们在筹备一份付费的执行版清单：按天采购顺序、按人数缩放的数量表、预算分档、每件下单前的避坑点，价格变动时还会更新。想买的话，点下面告诉编辑一声——攒够想买的人就做，邮箱只用来回这一封，不留列表、不发广告。</p>
+        <p class="paidbox-action"><a class="paidbox-btn" href={`mailto:${siteConfig.contactEmail}?subject=${encodeURIComponent(`想买完整采购清单：${scene.title}`)}&body=${encodeURIComponent(`我想买「${scene.title}」的完整采购清单（按天顺序+预算分档+避坑）。做好后请回我这封邮件。`)}`}>告诉编辑我想买</a></p>
+      </section>
+    )}
+
     {isRental && <p class="guide">用过清单里哪件，点进单品页给它点头或摇头——真实表态会印证或推翻这里的结论；还没买的，先点每件旁边的「收藏」，搬家前照着买。</p>}
     <p class="footnote">价格为同规格价快照，采集日期见每条明细，不是实时报价；本站不拿佣金、不提供购买链接。完整判断规则见 <a href="/standards/">我们怎么判断</a>。</p>
     {scene.related && scene.related.length > 0 && (
@@ -263,6 +274,12 @@ const schema = [listSchema, breadcrumbSchema, faqSchema];
   .gapbox { margin: 18px 0 0; padding: 12px 14px; border: 1px dashed rgba(127, 127, 127, .45); }
   .gapbox-label { margin: 0 0 4px; font-size: 11px; letter-spacing: .14em; font-weight: 700; opacity: .65; }
   .gapbox-text { margin: 0; font-size: 13.5px; line-height: 1.7; opacity: .85; }
+  .paidbox { margin: 18px 0 0; padding: 14px; border: 1.5px solid currentColor; }
+  .paidbox-label { margin: 0 0 6px; font-size: 11px; letter-spacing: .14em; font-weight: 700; opacity: .65; }
+  .paidbox-text { margin: 0; font-size: 14px; line-height: 1.75; }
+  .paidbox-action { margin: 12px 0 0; }
+  .paidbox-btn { display: inline-block; padding: 10px 18px; background: #111; color: #ffd23f; font-weight: 700; font-size: 14px; text-decoration: none; }
+  .paidbox-btn:hover { text-decoration: underline; }
   .faq-item { margin: 0 0 14px; }
   .faq-q { margin: 0 0 4px; font-size: 15px; font-weight: 700; }
   .faq-a { margin: 0; font-size: 14px; line-height: 1.85; opacity: .88; }
