@@ -29,7 +29,7 @@ aliases: [无线吸尘器, 戴森吸尘器, V10, 无绳吸尘器]
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "戴森 V10 Digital Slim 2023 铁镍色", scope: headline, price_min: 2320, price_max: 2320, checked_at: 2026-12-19, note: "启辰畅源电器专营店（第三方）易购价 2320.00 元，活动到手价 2299 元" }
+  - { platform: "苏宁易购", spec: "戴森 V10 Digital Slim 2023 铁镍色", scope: headline, price_min: 2299, price_max: 2299, checked_at: 2026-12-21, note: "苏宁易购搜索页到手价 2299 元（启辰畅源电器专营店）（2026-12-21 直采）" }
 price_gaps:
   - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
   - { spec: "实测续航", note: "未采集，40 分钟为节能模式标称" }
@@ -67,7 +67,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

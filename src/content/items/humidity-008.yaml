@@ -29,7 +29,7 @@ aliases: [除湿机, 格力除湿机, DH20EF, 梅雨除湿]
 countries:
   - { country: "中国", channel: "苏宁自营在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "格力 DH20EF", scope: headline, price_min: 2145.06, price_max: 2145.06, checked_at: 2026-12-19, note: "格力生活电器苏宁自营旗舰店 2145.06 元" }
+  - { platform: "苏宁易购", spec: "格力 DH20EF", scope: headline, price_min: 2145.06, price_max: 2145.06, checked_at: 2026-12-21, note: "格力生活电器苏宁自营旗舰店 2145.06 元" }
 price_gaps:
   - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
   - { spec: "水箱容量复核", note: "对比页与参数图口径不一致（20升/4L），待向商家复核" }
@@ -68,7 +68,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

@@ -29,7 +29,7 @@ aliases: [护眼台灯, 欧普台灯, 元雅台灯, AA级台灯, 读写台灯]
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "欧普 元雅 国AA级 白色", scope: headline, price_min: 135.0, price_max: 135.0, checked_at: 2026-12-19, note: "OPPLE欧普照明官方旗舰店 135.00 元，店铺发货" }
+  - { platform: "苏宁易购", spec: "欧普 元雅 国AA级 白色", scope: headline, price_min: 135.0, price_max: 135.0, checked_at: 2026-12-19, note: "OPPLE欧普照明官方旗舰店 135.00 元，店铺发货；2026-12-21 复采：苏宁搜索可见欧普AA级护眼台灯 ¥135，商品页需登录，元雅/侧发光/Ra≥95 字样未能复核，保留旧价" }
 price_gaps:
   - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
   - { spec: "天猫同规格价", note: "未采集，需登录" }
@@ -68,7 +68,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

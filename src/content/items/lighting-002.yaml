@@ -28,7 +28,7 @@ aliases: [吸顶灯, LED吸顶灯, 卧室灯, 阳台灯, 圆形吸顶灯, 欧普
 countries:
   - { country: "中国", channel: "苏宁 / 淘宝在售", as_of: "2026-11" }
 price_refs:
-  - { platform: "苏宁易购", spec: "欧普 WS 圆形 21–30W 白色", scope: headline, price_min: 55, price_max: 55, checked_at: 2026-11-10, note: "欧普照明官方旗舰店商品页标 55.00 元，参数标 21–30W、10–15㎡、质保 3 年" }
+  - { platform: "苏宁易购", spec: "欧普 WS 圆形 21–30W 白色", scope: headline, price_min: 48, price_max: 48, checked_at: 2026-12-21, note: "苏宁易购搜索页显示价 48 元（苏宁自营）（2026-12-21 直采）；多规格共页，默认颜色/具体瓦数未核对到" }
   - { platform: "淘宝", spec: "欧普 简尚全白 11.5W 直径 26cm", scope: other-model, price_min: 48, price_max: 48, checked_at: 2026-11-10, note: "店铺页 48.00 元、2 人付款；功率与尺寸均不同，不入头条" }
 price_gaps:
   - { spec: "色温与显色指数（Ra）", note: "两张商品页都未标注，未采集" }
@@ -68,7 +68,7 @@ image:
   checked_at: 2026-12-11
   width: 800
   height: 800
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

@@ -29,7 +29,7 @@ aliases: [保温杯, 苏泊尔保温杯, KC50KL20, 弹盖保温杯]
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "苏泊尔 KC50KL20 316L 弹盖", scope: headline, price_min: 138.6, price_max: 138.6, checked_at: 2026-12-19, note: "苏宁自营 138.60 元" }
+  - { platform: "苏宁易购", spec: "苏泊尔 KC50KL20 316L 弹盖", scope: headline, price_min: 138.6, price_max: 138.6, checked_at: 2026-12-21, note: "苏宁自营 138.60 元" }
 price_gaps:
   - { spec: "保温时长实测", note: "未采集，24h 为页面宣称无测试条件" }
   - { spec: "重量", note: "未采集，页面未标注" }
@@ -67,7 +67,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

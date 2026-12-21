@@ -29,7 +29,7 @@ aliases: [护眼台灯, 孩视宝台灯, VL235B, 全光谱台灯, AA级台灯]
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "孩视宝 VL235B 插电款", scope: headline, price_min: 387.0, price_max: 387.0, checked_at: 2026-12-19, note: "孩视宝苏宁自营旗舰店 387.00 元，采集时送至北京东城区显示无货" }
+  - { platform: "苏宁易购", spec: "孩视宝 VL235B 插电款", scope: headline, price_min: 387.0, price_max: 387.0, checked_at: 2026-12-19, note: "孩视宝苏宁自营旗舰店 387.00 元，采集时送至北京东城区显示无货；2026-12-21 复采：苏宁无同规格在售，保留旧价" }
 price_gaps:
   - { spec: "京东同规格价", note: "未采集，京东风控需登录（商品页 item.jd.com/10142285498453.html）" }
   - { spec: "天猫同规格价", note: "未采集，需登录" }
@@ -68,7 +68,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

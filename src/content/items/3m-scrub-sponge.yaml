@@ -29,6 +29,7 @@ countries:
   - { country: "中国", channel: "京东 / 淘宝在售", as_of: "2026-11" }
 price_refs:
   - { platform: "京东", spec: "3M 6105+1 六片装", scope: headline, price_min: 3.9, price_max: 7.9, checked_at: 2026-11-09, note: "自营 7.9 元，券后 3.9 元" }
+  - { platform: "苏宁易购", spec: "6 片装", scope: headline, price_min: 33.75, price_max: 33.75, checked_at: 2026-12-21, note: "苏宁易购商品页易购价 33.75 元（苏宁自营）（2026-12-21 直采）；6片装不粘锅专用，型号 6105+1 字样未标注" }
 price_gaps:
   - { spec: "淘宝 6 片装价格", note: "只见到 5 片装，6 片未采集" }
   - { spec: "单块使用天数", note: "未采集" }
@@ -66,7 +67,7 @@ image:
   checked_at: 2026-12-11
   width: 800
   height: 800
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

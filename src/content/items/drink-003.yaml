@@ -32,6 +32,7 @@ countries:
 price_refs:
   - { platform: "京东", spec: "美的 MK-SH15Colour102 1.5L", scope: headline, price_min: 58.88, price_max: 58.88, checked_at: 2026-11-06, note: "逛丢记录京东在售价 58.88 元，满 20 减 5 券后 53.88 元；页面显示 99% 好评率" }
   - { platform: "淘宝", spec: "美的 MK-SH15Colour102 电热水壶", scope: headline, price_min: 58.9, price_max: 58.9, checked_at: 2026-11-06, note: "淘宝列表页直显 58.90 元，100+ 人付款" }
+  - { platform: "苏宁易购", spec: "MK-SH15Colour102 1.5L", scope: headline, price_min: 59, price_max: 59, checked_at: 2026-12-21, note: "苏宁易购搜索页到手价 59 元（苏宁自营）（2026-12-21 直采）" }
 price_gaps:
   - { spec: "MK-SH15Colour102 美的商城会员价", note: "页面价格显示不完整，未采集" }
   - { spec: "MK-SH15Colour102 额定功率", note: "检索结果未给出该型号功率，未采集" }
@@ -69,7 +70,7 @@ image:
   checked_at: 2026-12-11
   width: 800
   height: 800
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

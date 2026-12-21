@@ -29,7 +29,7 @@ aliases: [保温杯, 虎牌保温杯, MMJ-U48C, TIGER保温杯]
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "虎牌 MMJ-U48C 弹盖", scope: headline, price_min: 598, price_max: 598, checked_at: 2026-12-19, note: "成潮睿发厨房专营店（第三方）598.00 元" }
+  - { platform: "苏宁易购", spec: "虎牌 MMJ-U48C 弹盖", scope: headline, price_min: 598, price_max: 598, checked_at: 2026-12-19, note: "成潮睿发厨房专营店（第三方）598.00 元；2026-12-21 复采：苏宁仅见模板占位价，已丢弃，保留旧价" }
 price_gaps:
   - { spec: "内胆材质复核", note: "页面 304 与 316L 说法并存，待向商家复核" }
   - { spec: "保温时长实测", note: "未采集，68°C 为页面宣称" }
@@ -67,7 +67,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

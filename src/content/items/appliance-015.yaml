@@ -29,7 +29,7 @@ aliases: [电吹风, 徕芬吹风机, LF03, 高速吹风机, Laifen]
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "徕芬 LF03 11万转 407g", scope: headline, price_min: 579, price_max: 579, checked_at: 2026-12-19, note: "徕芬苏宁旗舰店易购价 579.00 元" }
+  - { platform: "苏宁易购", spec: "徕芬 LF03 11万转 407g", scope: headline, price_min: 549, price_max: 549, checked_at: 2026-12-21, note: "苏宁易购搜索页显示价 549 元（苏宁自营）（2026-12-21 直采）" }
 price_gaps:
   - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
   - { spec: "实测风速与噪音", note: "未采集，22m/s 与 59dB 为页面宣称" }
@@ -67,7 +67,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

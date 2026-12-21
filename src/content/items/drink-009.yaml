@@ -31,6 +31,7 @@ countries:
   - { country: "中国", channel: "京东自营在售（中关村在线转述）", as_of: "2026-12" }
 price_refs:
   - { platform: "京东自营（经中关村在线转述）", spec: "苏泊尔 SW-15T81A 1.5L", scope: headline, price_min: 88.2, price_max: 88.2, checked_at: 2026-12-11, note: "2026-12-11 打开中关村在线 2026-11-15 导购页：京东自营原价 88.20 元，叠加国家补贴后实付 74.97 元，补贴已预减、部分地区可享；京东商品页未直读到价格，当前价下单前需复核。来源 https://jd.zol.com.cn/1272/12728914.html" }
+  - { platform: "苏宁易购", spec: "SW-15T81A 1.5L", scope: headline, price_min: 89, price_max: 89, checked_at: 2026-12-21, note: "苏宁易购搜索页显示价 89 元（苏泊尔小家电旗舰店）（2026-12-21 直采）" }
 price_gaps:
   - { spec: "SW-15T81A 额定功率", note: "已打开页面未给出功率，未采集" }
   - { spec: "SW-15T81A 京东自营当前直采价与评价数", note: "京东商品页未直读到价格与评价数，未采集" }
@@ -68,7 +69,7 @@ image:
   checked_at: 2026-12-11
   width: 400
   height: 400
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

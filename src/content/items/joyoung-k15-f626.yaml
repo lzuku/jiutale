@@ -31,7 +31,7 @@ countries:
   - { country: "中国", channel: "淘宝 / 苏宁在售", as_of: "2026-11" }
 price_refs:
   - { platform: "淘宝", spec: "Joyoung/九阳 K15-F626 1.5L", scope: headline, price_min: 54.90, price_max: 54.90, checked_at: 2026-11-10, note: "小家电集采之家商品页 54.90 元，9 人付款" }
-  - { platform: "苏宁易购", spec: "九阳 K15-F626 1.5L 蓝色萌宠", scope: headline, price_min: 89.00, price_max: 89.00, checked_at: 2026-11-10, note: "苏宁商家页 89.00 元，标注好评率 100%，评价量未显示" }
+  - { platform: "苏宁易购", spec: "九阳 K15-F626 1.5L 蓝色萌宠", scope: headline, price_min: 89.00, price_max: 89.00, checked_at: 2026-12-21, note: "苏宁商家页 89.00 元，标注好评率 100%，评价量未显示" }
   - { platform: "苏宁易购", spec: "九阳 K15-F626 1.5L", scope: same-spec, price_min: 62.40, price_max: 62.40, checked_at: 2026-11-10, note: "同一型号另一商家 62.40 元，说明 89 元并非最低渠道价" }
 price_gaps:
   - { spec: "K15-F626 京东自营当前价", note: "未采集，京东商品页价格未渲染" }
@@ -70,7 +70,7 @@ image:
   checked_at: 2026-12-11
   width: 800
   height: 800
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

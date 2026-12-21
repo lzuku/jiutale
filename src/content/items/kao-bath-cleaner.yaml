@@ -31,6 +31,7 @@ price_refs:
   - { platform: "京东", spec: "花王 500ml 喷雾", scope: headline, price_min: 19.9, price_max: 19.9, checked_at: 2026-12-11, note: "什么值得买百科全网比价转述京东 19.9 元，未标券后口径；同页京东 PLUS 价 28 元/29.8 元不入头条" }
   - { platform: "天猫超市", spec: "花王 500ml 喷雾", scope: headline, price_min: 39.9, price_max: 39.9, checked_at: 2026-12-11, note: "什么值得买百科全网比价转述天猫超市 39.9 元（页面标价口径，券后价不入头条）" }
   - { platform: "京东中采云", spec: "花王 500ml 喷雾", scope: headline, price_min: 25.9, price_max: 25.9, checked_at: 2026-11-09, note: "京东中采云 25.9 元" }
+  - { platform: "苏宁易购", spec: "500ml 喷雾单瓶", scope: headline, price_min: 39, price_max: 39, checked_at: 2026-12-21, note: "苏宁易购搜索页显示价 39 元（苏宁自营）（2026-12-21 直采）；页面未见喷雾字样，喷雾口径未核对到" }
 price_gaps:
   - { spec: "完整成分表", note: "中国版页面未列，未采集" }
   - { spec: "单瓶可用次数", note: "未采集" }
@@ -68,7 +69,7 @@ image:
   checked_at: 2026-12-11
   width: 800
   height: 800
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

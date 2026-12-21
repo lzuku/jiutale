@@ -29,7 +29,7 @@ aliases: [蓝月亮洗衣液, 洗衣液3kg, 深层洁净, 大桶洗衣液, 自�
 countries:
   - { country: "中国", channel: "苏宁 / 淘宝在售", as_of: "2026-11" }
 price_refs:
-  - { platform: "苏宁易购", spec: "深层洁净护理洗衣液 自然清香 3kg/瓶", scope: headline, price_min: 59.88, price_max: 59.88, checked_at: 2026-11-10, note: "苏宁商品页标价 59.88 元，3kg/瓶" }
+  - { platform: "苏宁易购", spec: "深层洁净护理洗衣液 自然清香 3kg/瓶", scope: headline, price_min: 48, price_max: 48, checked_at: 2026-12-21, note: "苏宁易购搜索页显示价 48 元（蓝月亮旗舰店）（2026-12-21 直采）" }
   - { platform: "淘宝", spec: "蓝月亮洗衣液 3kg 瓶装", scope: headline, price_min: 49.90, price_max: 49.90, checked_at: 2026-11-10, note: "蓝月亮清洁馆商品页 49.90 元，300+ 人付款；标题同时含自然清香与薰衣草，香型未逐一核实" }
   - { platform: "苏宁易购", spec: "深层洁净洗衣液 3kg 薰衣草香", scope: same-spec, price_min: 59.90, price_max: 59.90, checked_at: 2026-11-10, note: "同一 3kg 规格的薰衣草香款 59.90 元，香型不同，仅作同规格旁证" }
 price_gaps:
@@ -68,7 +68,7 @@ image:
   checked_at: 2026-12-11
   width: 800
   height: 800
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

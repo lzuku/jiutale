@@ -29,7 +29,7 @@ aliases: [无线吸尘器, 追觅吸尘器, V16Pro, 手持吸尘器, 绿光显�
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "追觅 V16Pro 215AW", scope: headline, price_min: 1000, price_max: 1000, checked_at: 2026-12-19, note: "追觅家用吸尘器苏宁旗舰店 1000.00 元（商品图片页直采，商品页价格区未登录不显示）" }
+  - { platform: "苏宁易购", spec: "追觅 V16Pro 215AW", scope: headline, price_min: 1999, price_max: 1999, checked_at: 2026-12-21, note: "苏宁易购搜索页显示价 1999 元（追觅家用吸尘器苏宁旗舰店）（2026-12-21 直采）；原 ¥1000 疑似模板占位价（整齐数字、0评价），已更正" }
 price_gaps:
   - { spec: "尘杯容量与过滤等级", note: "未采集，免登录可见区未公开" }
   - { spec: "实测吸力与续航", note: "未采集，215AW 与 85/90 分钟为页面标称" }
@@ -67,7 +67,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

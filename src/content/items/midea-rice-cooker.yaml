@@ -31,7 +31,7 @@ countries:
   - { country: "中国", channel: "京东 / 美的商城在售", as_of: "2026-11" }
 price_refs:
   - { platform: "京东", spec: "美的 FB30M161 3L", scope: headline, price_min: 128.09, price_max: 142.32, checked_at: 2026-11-09, note: "渠道价 128.09 元，页面标价 142.32 元" }
-  - { platform: "苏宁易购", spec: "美的 FB30M161 3L", scope: headline, price_min: 198.9, price_max: 198.9, checked_at: 2026-11-12, note: "苏宁单品页直显 198.90 元，型号与容量一致" }
+  - { platform: "苏宁易购", spec: "美的 FB30M161 3L", scope: headline, price_min: 198.9, price_max: 198.9, checked_at: 2026-11-12, note: "苏宁单品页直显 198.90 元，型号与容量一致；2026-12-21 复采：苏宁无同规格在售，保留旧价" }
 price_gaps:
   - { spec: "内胆涂层材质", note: "页面只写蜂窝聚能内胆，涂层未采集" }
   - { spec: "3C 证书编号", note: "未采集" }
@@ -69,7 +69,7 @@ image:
   checked_at: 2026-12-11
   width: 400
   height: 400
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

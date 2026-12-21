@@ -29,7 +29,7 @@ aliases: [剃须刀, 电动剃须刀, 刮胡刀, 飞科剃须刀, 三刀头剃�
 countries:
   - { country: "中国", channel: "京东 / 1688 在售", as_of: "2026-11" }
 price_refs:
-  - { platform: "苏宁易购", spec: "FS903 星空黑", scope: headline, price_min: 158.0, price_max: 158.0, checked_at: 2026-12-19, note: "苏宁自营 158.00 元（2026-12-19 直采；原京东 108.90 元为 2026-11-11 旧记录，已更新）" }
+  - { platform: "苏宁易购", spec: "FS903 星空黑", scope: headline, price_min: 158.0, price_max: 158.0, checked_at: 2026-12-21, note: "苏宁自营 158.00 元（2026-12-19 直采；原京东 108.90 元为 2026-11-11 旧记录，已更新）；2026-12-21 复采一致；FS903 黑色款，星空黑字样未核对到" }
   - { platform: "1688", spec: "FS903 星空黑", scope: same-spec, price_min: 109, price_max: 109, checked_at: 2026-11-11, note: "1688 一件起订 109 元，批发渠道，非零售主渠道" }
 price_gaps:
   - { spec: "天猫同规格", note: "天猫未找到 FS903 标准装明码价；苏宁已补 143–198.70 元" }
@@ -58,7 +58,7 @@ editor_pick:
   caveats:
     - "日常价接近 135 元"
     - "无第三方实测"
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

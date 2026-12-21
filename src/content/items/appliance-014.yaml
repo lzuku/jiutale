@@ -29,7 +29,7 @@ aliases: [电吹风, 松下吹风机, 纳诺怡, EH-NA98Q]
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "松下 EH-NA98Q-A 双侧矿物质负离子", scope: headline, price_min: 999, price_max: 999, checked_at: 2026-12-19, note: "松下小家电苏宁旗舰店活动价 999.00 元（大图页标 699 元，两处不一致，本页按商品页活动价记录）" }
+  - { platform: "苏宁易购", spec: "松下 EH-NA98Q-A 双侧矿物质负离子", scope: headline, price_min: 999, price_max: 999, checked_at: 2026-12-21, note: "松下小家电苏宁旗舰店活动价 999.00 元（大图页标 699 元，两处不一致，本页按商品页活动价记录）" }
 price_gaps:
   - { spec: "重量与噪音", note: "未采集，页面未标注" }
   - { spec: "实测护发效果", note: "未采集，离子效果为页面宣称" }
@@ -67,7 +67,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

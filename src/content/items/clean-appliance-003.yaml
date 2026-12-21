@@ -29,7 +29,7 @@ aliases: [吸尘器, 无线吸尘器, 手持吸尘器, 米家吸尘器, 车载�
 countries:
   - { country: "中国", channel: "苏宁 / 小米商城 / 小米有品在售", as_of: "2026-11" }
 price_refs:
-  - { platform: "苏宁易购", spec: "米家无线吸尘器 2 Lite 标准套装", scope: headline, price_min: 399, price_max: 399, checked_at: 2026-11-11, note: "小米旗舰店商品页 399.00 元，好评率 100%，未给评价数" }
+  - { platform: "苏宁易购", spec: "米家无线吸尘器 2 Lite 标准套装", scope: headline, price_min: 389, price_max: 389, checked_at: 2026-12-21, note: "苏宁易购搜索页显示价 389 元（小米电脑苏宁旗舰店）（2026-12-21 直采）" }
   - { platform: "小米商城", spec: "米家无线吸尘器 2 Lite 标准套装", scope: headline, price_min: 399, price_max: 399, checked_at: 2026-11-11, note: "小米商城 399 元，页面标原价 499 元" }
   - { platform: "小米有品", spec: "米家无线吸尘器 2 Lite 标准套装", scope: headline, price_min: 379, price_max: 399, checked_at: 2026-11-11, note: "有品页面标价 399 元、到手价 379 元，划线价 499 元" }
 price_gaps:
@@ -69,7 +69,7 @@ image:
   checked_at: 2026-12-11
   width: 800
   height: 800
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

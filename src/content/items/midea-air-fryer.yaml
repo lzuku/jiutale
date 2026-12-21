@@ -31,7 +31,7 @@ countries:
   - { country: "中国", channel: "美的商城 / 苏宁 / 京东在售", as_of: "2026-11" }
 price_refs:
   - { platform: "美的商城", spec: "美的 KZC5089 5L 触控款", scope: headline, price_min: 209.0, price_max: 209.0, checked_at: 2026-11-09, note: "美的商城限时 209 元，页面标原价 249 元" }
-  - { platform: "苏宁", spec: "美的 KZC5089 5L 触控款", scope: headline, price_min: 248.0, price_max: 248.0, checked_at: 2026-12-11, note: "苏宁商品页商家列表直采：苏宁自营 248.00 元（同页九旺美的苏宁专营店 229.00 元）" }
+  - { platform: "苏宁", spec: "美的 KZC5089 5L 触控款", scope: headline, price_min: 213, price_max: 213, checked_at: 2026-12-21, note: "苏宁易购搜索页到手价 213 元（苏宁自营）（2026-12-21 直采）" }
 price_gaps:
   - { spec: "额定容量实测与炸篮涂层", note: "页面未标涂层类型，未采集" }
   - { spec: "噪音值", note: "未采集" }
@@ -69,7 +69,7 @@ image:
   checked_at: 2026-12-11
   width: 800
   height: 800
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

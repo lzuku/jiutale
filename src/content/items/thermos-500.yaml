@@ -29,7 +29,7 @@ countries:
   - { country: "中国台湾", channel: "THERMOS 台湾官网产品页", as_of: "2026-11" }
   - { country: "印度尼西亚", channel: "Tokopedia 在售（JNL-502-CP）", as_of: "2026-11" }
 price_refs:
-  - { platform: "苏宁", spec: "JNL-502 500ml 单只", scope: headline, price_min: 139, price_max: 139, checked_at: 2026-11-06, note: "苏宁商品页直显 139.00 元" }
+  - { platform: "苏宁", spec: "JNL-502 500ml 单只", scope: headline, price_min: 139, price_max: 139, checked_at: 2026-12-21, note: "苏宁商品页直显 139.00 元" }
   - { platform: "京东（百亿补贴，经慢慢买）", spec: "JNL-502 500ml 单只", scope: headline, price_min: 98, price_max: 98, checked_at: 2026-10-28, note: "慢慢买记录京东百亿补贴 98 元，2026-10-28" }
   - { platform: "天猫国际（经什么值得买）", spec: "JNL-502 500ml 单只", scope: same-spec, price_min: 69, price_max: 69, checked_at: 2026-11-02, note: "跨境渠道价 69 元，是否含税/运费未核实，不入头条" }
   - { platform: "识货比价", spec: "JNL-502 500ml", scope: same-spec, price_min: 90, price_max: 130, checked_at: 2026-11-06, note: "聚合比价：天猫 90 / 得物 100 / 京东 100 / 淘宝 130，未逐平台核验" }
@@ -71,7 +71,7 @@ image:
   checked_at: 2026-12-11
   width: 350
   height: 350
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

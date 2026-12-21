@@ -29,7 +29,7 @@ aliases: [电吹风, 飞利浦吹风机, BHC020, 恒温吹风机]
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "飞利浦 BHC020/05 恒温护发", scope: headline, price_min: 109, price_max: 109, checked_at: 2026-12-19, note: "飞利浦电器旗舰店易购价 109.00 元（政府补贴价 92.65 元，补贴资格因人而异）" }
+  - { platform: "苏宁易购", spec: "飞利浦 BHC020/05 恒温护发", scope: headline, price_min: 92.65, price_max: 92.65, checked_at: 2026-12-21, note: "苏宁易购搜索页到手价（政府补贴口径） 92.65 元（2026-12-21 直采）" }
 price_gaps:
   - { spec: "重量与噪音", note: "未采集，页面未标注" }
   - { spec: "实测风速与温度", note: "未采集" }
@@ -67,7 +67,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

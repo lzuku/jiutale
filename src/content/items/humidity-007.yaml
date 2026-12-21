@@ -29,7 +29,7 @@ aliases: [除湿机, 美的除湿机, CF20BD, 梅雨除湿, 干衣除湿机]
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "美的 CF20BD/N7-DA1", scope: headline, price_min: 899.0, price_max: 899.0, checked_at: 2026-12-19, note: "启辰电器专营店（第三方）899.00 元，会员价；商品页价格区未登录不显示，取搜索页直采价" }
+  - { platform: "苏宁易购", spec: "美的 CF20BD/N7-DA1", scope: headline, price_min: 899.0, price_max: 899.0, checked_at: 2026-12-21, note: "启辰电器专营店（第三方）899.00 元，会员价；商品页价格区未登录不显示，取搜索页直采价" }
 price_gaps:
   - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
   - { spec: "实测除湿量与噪音", note: "未采集，20L/天与 45dB 为页面标称" }
@@ -67,7 +67,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

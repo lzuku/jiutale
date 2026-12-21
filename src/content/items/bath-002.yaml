@@ -28,7 +28,7 @@ aliases: [智能马桶, 轻智能马桶, 马桶, 坐便器, 惠达马桶, 座圈
 countries:
   - { country: "中国", channel: "苏宁 / 淘宝在售", as_of: "2026-11" }
 price_refs:
-  - { platform: "苏宁易购", spec: "惠达 ES20-Q 坑距 400mm", scope: headline, price_min: 1529, price_max: 1529, checked_at: 2026-11-10, note: "苏宁自营页面 1529.00 元，标注遥控冲水、低水压限制、坑距 400mm" }
+  - { platform: "苏宁易购", spec: "惠达 ES20-Q 坑距 400mm", scope: headline, price_min: 989.1, price_max: 989.1, checked_at: 2026-12-21, note: "苏宁易购搜索页到手价 989.1 元（惠达卫浴旗舰店）（2026-12-21 直采）；ES20N-Q1/ES20-Q 双型号共页，内置水箱未在核心参数明示，规格选项未能逐项核对" }
   - { platform: "淘宝", spec: "惠达 ES20-Q 轻智能马桶", scope: same-spec, price_min: 1152.94, price_max: 1152.94, checked_at: 2026-11-10, note: "淘宝页面 1152.94 元，未标坑距，按同型号记录但不计入头条" }
 price_gaps:
   - { spec: "ES20-Q 坑距 305mm 价格", note: "苏宁惠达卫浴旗舰店页面暂无报价，未采集" }
@@ -67,7 +67,7 @@ image:
   checked_at: 2026-12-11
   width: 800
   height: 800
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

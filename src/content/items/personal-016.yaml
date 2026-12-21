@@ -29,7 +29,7 @@ aliases: [电动剃须刀, 奔腾剃须刀, PQ7601, 三刀头剃须刀]
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "奔腾 PQ7601 标准装", scope: headline, price_min: 119.0, price_max: 119.0, checked_at: 2026-12-19, note: "苏宁自营 119.00 元" }
+  - { platform: "苏宁易购", spec: "奔腾 PQ7601 标准装", scope: headline, price_min: 119.0, price_max: 119.0, checked_at: 2026-12-21, note: "苏宁自营 119.00 元" }
 price_gaps:
   - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
   - { spec: "刀头更换价格", note: "未采集，商品页未显示" }
@@ -68,7 +68,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

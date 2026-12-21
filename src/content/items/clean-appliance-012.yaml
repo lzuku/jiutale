@@ -29,7 +29,7 @@ aliases: [无线吸尘器, 美的吸尘器, Z7, 吸拖一体, 手持吸尘器]
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "美的 ZERO Z7 Complete 吸拖一体", scope: headline, price_min: 1889, price_max: 1889, checked_at: 2026-12-19, note: "博越乾行家用电器专营店（第三方）活动价 1889.00 元" }
+  - { platform: "苏宁易购", spec: "美的 ZERO Z7 Complete 吸拖一体", scope: headline, price_min: 1889, price_max: 1889, checked_at: 2026-12-21, note: "博越乾行家用电器专营店（第三方）活动价 1889.00 元" }
 price_gaps:
   - { spec: "京东同规格价", note: "未采集，京东风控需登录" }
   - { spec: "实测吸力与续航", note: "未采集，190AW 与 70 分钟为页面标称" }
@@ -67,7 +67,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

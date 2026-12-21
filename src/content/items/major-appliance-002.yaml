@@ -28,7 +28,7 @@ aliases: [洗烘套装, 洗烘分体, 洗衣机烘干机套装, 热泵烘干, �
 countries:
   - { country: "中国", channel: "苏宁 / 京东在售", as_of: "2026-11" }
 price_refs:
-  - { platform: "苏宁易购", spec: "TG10V628T+TH10VH628T 套装", scope: headline, price_min: 5882, price_max: 5882, checked_at: 2026-11-10, note: "苏宁自营商品页标价 5882.00 元，页面宣传 11.11 到手不高于 4999 元" }
+  - { platform: "苏宁易购", spec: "TG10V628T+TH10VH628T 套装", scope: headline, price_min: 4999.7, price_max: 4999.7, checked_at: 2026-12-21, note: "苏宁易购搜索页到手价 4999.7 元（流心家电苏宁专营店）（2026-12-21 直采）" }
   - { platform: "京东", spec: "TG10V628T+TH10VH628T 套装 黑色", scope: headline, price_min: 3500, price_max: 3500, checked_at: 2026-11-12, note: "识货商品页标京东渠道 3500 元起（14 家店，含官方旗舰店），同页淘宝 3800 元、天猫 4250 元；未打开京东单品页复核" }
 price_gaps:
   - { spec: "京东单品页当前价", note: "识货渠道页标 3500 元起，未打开京东单品页复核活动价与到手价" }
@@ -67,7 +67,7 @@ image:
   checked_at: 2026-12-11
   width: 790
   height: 1636
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

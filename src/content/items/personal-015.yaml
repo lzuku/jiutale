@@ -29,7 +29,7 @@ aliases: [电动剃须刀, 飞利浦剃须刀, S5831, 黑蜂巢, 三刀头剃须
 countries:
   - { country: "中国", channel: "苏宁在售", as_of: "2026-12" }
 price_refs:
-  - { platform: "苏宁易购", spec: "飞利浦 S5831 旗舰款", scope: headline, price_min: 599.0, price_max: 599.0, checked_at: 2026-12-19, note: "飞利浦苏宁自营旗舰店 599.00 元" }
+  - { platform: "苏宁易购", spec: "飞利浦 S5831 旗舰款", scope: headline, price_min: 599.0, price_max: 599.0, checked_at: 2026-12-21, note: "飞利浦苏宁自营旗舰店 599.00 元" }
 price_gaps:
   - { spec: "京东同规格价", note: "未采集，京东风控需登录（商品页 item.jd.com/100048952609.html）" }
   - { spec: "SH71 替换刀头价格", note: "未采集，商品页未显示" }
@@ -68,7 +68,7 @@ image:
   checked_at: 2026-12-19
   width: 800
   height: 800
-updated_at: 2026-12-19
+updated_at: 2026-12-21
 
 reputation:
   method: 编辑摘要

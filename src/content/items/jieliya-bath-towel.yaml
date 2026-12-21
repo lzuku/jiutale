@@ -32,6 +32,7 @@ price_refs:
   - { platform: "天猫", spec: "洁丽雅 春日花语 140×70cm 浴巾", scope: headline, price_min: 70.0, price_max: 70.0, checked_at: 2026-11-09, note: "识货聚合页记录天猫渠道 70 元" }
   - { platform: "京东", spec: "洁丽雅 春日花语 140×70cm 浴巾", scope: headline, price_min: 70.0, price_max: 70.0, checked_at: 2026-11-09, note: "识货聚合页记录京东渠道 70 元" }
   - { platform: "得物", spec: "洁丽雅 春日花语 140×70cm 浴巾", scope: same-spec, price_min: 150.0, price_max: 150.0, checked_at: 2026-11-09, note: "同规格但价差过大，不并入头条区间" }
+  - { platform: "苏宁易购", spec: "140×70cm 单条", scope: headline, price_min: 98, price_max: 98, checked_at: 2026-12-21, note: "苏宁易购搜索页显示价 98 元（苏宁自营）（2026-12-21 直采）；10A/140×70cm 已核对，100%棉字样未核对到（页面为全棉/纯棉）" }
 price_gaps:
   - { spec: "克重", note: "商品页未标注，未采集" }
   - { spec: "是否可烘干", note: "未采集" }
@@ -69,7 +70,7 @@ image:
   checked_at: 2026-12-11
   width: 800
   height: 800
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

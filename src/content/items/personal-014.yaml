@@ -31,6 +31,7 @@ countries:
   - { country: "中国", channel: "什么值得买百科在售", as_of: "2026-12" }
 price_refs:
   - { platform: "什么值得买百科", spec: "欧乐B D12 紫色 刷头×1", scope: headline, price_min: 105, price_max: 105, checked_at: 2026-12-11, note: "2026-12-11 打开什么值得买欧乐b牙刷榜单页，D12 紫色刷头×1 标 105 元起，一次充电最长达 5 天；起价口径，商品页成交价未直读。来源 https://post.smzdm.com/ju/ag8xx82/" }
+  - { platform: "苏宁易购", spec: "欧乐B D12 紫色单手柄加 1 刷头", scope: headline, price_min: 109, price_max: 109, checked_at: 2026-12-21, note: "苏宁易购搜索页显示价 109 元（苏宁自营）（2026-12-21 直采）" }
 price_gaps:
   - { spec: "欧乐B D12 国内商品页成交价与评价数", note: "国内商品页未直读到成交价与评价数，未采集" }
   - { spec: "欧乐B D12 模式数", note: "国内百科页未给出模式数，未采集" }
@@ -68,7 +69,7 @@ image:
   checked_at: 2026-12-11
   width: 800
   height: 800
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:

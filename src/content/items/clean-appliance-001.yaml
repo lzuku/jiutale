@@ -30,7 +30,7 @@ aliases: [扫地机器人, 扫拖机器人, 扫地机, 米家扫地机, 激光�
 countries:
   - { country: "中国", channel: "苏宁 / 小米商城在售", as_of: "2026-11" }
 price_refs:
-  - { platform: "苏宁易购", spec: "米家 3C 增强版 单机", scope: headline, price_min: 1089, price_max: 1089, checked_at: 2026-11-10, note: "小米旗舰店页面 1089.00 元，标注好评率 100%，未给评价数" }
+  - { platform: "苏宁易购", spec: "米家 3C 增强版 单机", scope: headline, price_min: 989, price_max: 989, checked_at: 2026-12-21, note: "苏宁易购搜索页显示价 989 元（小米旗舰店）（2026-12-21 直采）" }
   - { platform: "小米商城", spec: "米家 3C 增强版 单机", scope: headline, price_min: 1099, price_max: 1099, checked_at: 2026-11-10, note: "小米商城售价 1099 元，原价 1299 元，页面显示 3 万+条评论" }
 price_gaps:
   - { spec: "实测吸力与续航", note: "官方标 5000Pa，续航数值页面未标注，未采集" }
@@ -68,7 +68,7 @@ image:
   checked_at: 2026-12-11
   width: 800
   height: 800
-updated_at: 2026-12-11
+updated_at: 2026-12-21
 
 reputation:
   sources:
